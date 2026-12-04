@@ -1,0 +1,304 @@
+"""Release Delta core pipeline.
+
+Given two releases of the same scanned document (older, newer), find what the
+newer release reveals (text that was blacked out or blanked before) and what it
+newly hides. Works on image-only scans, which is what NARA publishes.
+
+Steps
+  1. Render each PDF page to grayscale at a fixed DPI.
+  2. OCR every page with Tesseract, keeping word boxes.
+  3. Match pages across releases (releases add cover sheets, drop or reorder pages).
+  4. Register each matched page pair (ORB features + RANSAC homography).
+  5. For every word in one release, look at the same spot in the other release:
+       dark solid block  -> was a black-box redaction
+       blank paper       -> was a white-out redaction
+       ink present       -> unchanged
+  6. Merge flagged words into spans per line and write a JSON report and
+     optional overlay images.
+
+Usage: python delta.py OLD.pdf NEW.pdf --out out_dir [--overlays]
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+from dataclasses import dataclass, asdict, field
+
+import cv2
+import numpy as np
+import pymupdf
+import pytesseract
+
+DPI = 150
+MIN_CONF = 55          # tesseract word confidence to trust a word
+DARK = 90              # gray level below which a pixel counts as dark
+INK = 140              # gray level below which a pixel counts as ink
+
+
+# ---------------------------------------------------------------- rendering
+def render(pdf_path: str, dpi: int = DPI) -> list[np.ndarray]:
+    doc = pymupdf.open(pdf_path)
+    pages = []
+    for p in doc:
+        pix = p.get_pixmap(dpi=dpi, colorspace=pymupdf.csGRAY)
+        pages.append(np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width).copy())
+    return pages
+
+
+def pdf_metadata(pdf_path: str) -> dict:
+    doc = pymupdf.open(pdf_path)
+    meta = {k: v for k, v in (doc.metadata or {}).items() if v and v.strip()}
+    meta["page_count"] = doc.page_count
+    meta["has_text_layer"] = any(p.get_text().strip() for p in doc)
+    meta["vector_boxes"] = sum(len(p.get_drawings()) for p in doc)
+    meta["annotations"] = sum(len(list(p.annots() or [])) for p in doc)
+    return meta
+
+
+# ---------------------------------------------------------------- OCR
+@dataclass
+class Word:
+    text: str
+    x: int
+    y: int
+    w: int
+    h: int
+    conf: float
+    line: tuple
+
+
+def ocr(img: np.ndarray) -> list[Word]:
+    d = pytesseract.image_to_data(img, config="--psm 3", output_type=pytesseract.Output.DICT)
+    out = []
+    for i, t in enumerate(d["text"]):
+        t = t.strip()
+        c = float(d["conf"][i])
+        if not t or c < MIN_CONF or not re.search(r"[A-Za-z0-9]", t):
+            continue
+        out.append(Word(t, d["left"][i], d["top"][i], d["width"][i], d["height"][i], c,
+                        (d["block_num"][i], d["par_num"][i], d["line_num"][i])))
+    return out
+
+
+def shingles(words: list[Word], k: int = 2) -> set:
+    toks = [re.sub(r"[^a-z0-9]", "", w.text.lower()) for w in words]
+    toks = [t for t in toks if len(t) > 1]
+    return {" ".join(toks[i:i + k]) for i in range(max(0, len(toks) - k + 1))}
+
+
+# ---------------------------------------------------------------- page matching
+def match_pages(old_words, new_words, old_imgs, new_imgs):
+    """Monotone alignment of pages (like a sequence alignment) scored by OCR
+    text overlap plus a small image-similarity term. Returns [(i, j, score)]."""
+    n, m = len(old_words), len(new_words)
+    so = [shingles(w) for w in old_words]
+    sn = [shingles(w) for w in new_words]
+    thumbs_o = [cv2.resize(i, (64, 84)).astype(np.float32) for i in old_imgs]
+    thumbs_n = [cv2.resize(i, (64, 84)).astype(np.float32) for i in new_imgs]
+
+    def sim(i, j):
+        a, b = so[i], sn[j]
+        txt = len(a & b) / max(1, min(len(a), len(b))) if a and b else 0.0
+        ta, tb = thumbs_o[i] - thumbs_o[i].mean(), thumbs_n[j] - thumbs_n[j].mean()
+        img = float((ta * tb).sum() / (np.linalg.norm(ta) * np.linalg.norm(tb) + 1e-6))
+        return 0.8 * txt + 0.2 * max(0.0, img)
+
+    S = np.array([[sim(i, j) for j in range(m)] for i in range(n)]) if n and m else np.zeros((n, m))
+    gap = 0.15
+    D = np.zeros((n + 1, m + 1))
+    P = np.zeros((n + 1, m + 1), dtype=np.int8)
+    for i in range(1, n + 1):
+        D[i, 0], P[i, 0] = D[i - 1, 0] - gap, 1
+    for j in range(1, m + 1):
+        D[0, j], P[0, j] = D[0, j - 1] - gap, 2
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            opts = (D[i - 1, j - 1] + S[i - 1, j - 1], D[i - 1, j] - gap, D[i, j - 1] - gap)
+            k = int(np.argmax(opts))
+            D[i, j], P[i, j] = opts[k], k
+    pairs, i, j = [], n, m
+    while i > 0 and j > 0:
+        if P[i, j] == 0:
+            if S[i - 1, j - 1] > 0.2:
+                pairs.append((i - 1, j - 1, round(float(S[i - 1, j - 1]), 3)))
+            i, j = i - 1, j - 1
+        elif P[i, j] == 1:
+            i -= 1
+        else:
+            j -= 1
+    return pairs[::-1]
+
+
+# ---------------------------------------------------------------- registration
+def register(src: np.ndarray, dst: np.ndarray):
+    """Homography mapping src pixel coords into dst pixel coords."""
+    orb = cv2.ORB_create(5000)
+    k1, d1 = orb.detectAndCompute(src, None)
+    k2, d2 = orb.detectAndCompute(dst, None)
+    if d1 is None or d2 is None or len(k1) < 20 or len(k2) < 20:
+        return None, 0
+    bf = cv2.BFMatcher(cv2.NORM_HAMMING)
+    good = []
+    for pair in bf.knnMatch(d1, d2, k=2):
+        if len(pair) == 2 and pair[0].distance < 0.75 * pair[1].distance:
+            good.append(pair[0])
+    if len(good) < 20:
+        return None, len(good)
+    a = np.float32([k1[g.queryIdx].pt for g in good]).reshape(-1, 1, 2)
+    b = np.float32([k2[g.trainIdx].pt for g in good]).reshape(-1, 1, 2)
+    H, mask = cv2.findHomography(a, b, cv2.RANSAC, 4.0)
+    return H, int(mask.sum()) if mask is not None else 0
+
+
+def map_box(H, x, y, w, h):
+    pts = np.float32([[x, y], [x + w, y], [x + w, y + h], [x, y + h]]).reshape(-1, 1, 2)
+    q = cv2.perspectiveTransform(pts, H).reshape(-1, 2)
+    x0, y0 = q.min(0)
+    x1, y1 = q.max(0)
+    return int(x0), int(y0), int(x1 - x0), int(y1 - y0)
+
+
+# ---------------------------------------------------------------- classification
+def region_state(img: np.ndarray, x, y, w, h, pad=2) -> str:
+    H, W = img.shape
+    x0, y0 = max(0, x - pad), max(0, y - pad)
+    x1, y1 = min(W, x + w + pad), min(H, y + h + pad)
+    if x1 - x0 < 3 or y1 - y0 < 3:
+        return "outside"
+    r = img[y0:y1, x0:x1]
+    dark = float((r < DARK).mean())
+    ink = float((r < INK).mean())
+    if dark > 0.85:
+        return "black"
+    if ink < 0.004:
+        return "blank"
+    return "ink"
+
+
+@dataclass
+class Span:
+    page_new: int
+    page_old: int
+    kind: str            # revealed | hidden
+    method: str          # black-box | white-out
+    text: str
+    chars: int
+    words: int
+    bbox_new: list = field(default_factory=list)
+    bbox_old: list = field(default_factory=list)
+
+
+def compare_words(words, img_other, H, page_self, page_other, kind):
+    """For words on one page, check the mapped region on the other page."""
+    flagged = []
+    for w in words:
+        mx, my, mw, mh = map_box(H, w.x, w.y, w.w, w.h)
+        st = region_state(img_other, mx, my, mw, mh)
+        if st in ("black", "blank"):
+            flagged.append((w, st, (mx, my, mw, mh)))
+    spans = []
+    for key in sorted({f[0].line for f in flagged}):
+        group = [f for f in flagged if f[0].line == key]
+        # split a line into runs of the same method
+        for method in ("black", "blank"):
+            g = [f for f in group if f[1] == method]
+            if not g:
+                continue
+            g.sort(key=lambda f: f[0].x)
+            text = " ".join(f[0].text for f in g)
+            xs = [f[0].x for f in g] + [f[0].x + f[0].w for f in g]
+            ys = [f[0].y for f in g] + [f[0].y + f[0].h for f in g]
+            oxs = [f[2][0] for f in g] + [f[2][0] + f[2][2] for f in g]
+            oys = [f[2][1] for f in g] + [f[2][1] + f[2][3] for f in g]
+            self_box = [min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)]
+            other_box = [min(oxs), min(oys), max(oxs) - min(oxs), max(oys) - min(oys)]
+            if kind == "revealed":
+                spans.append(Span(page_self, page_other, kind,
+                                  "black-box" if method == "black" else "white-out",
+                                  text, len(text), len(g), self_box, other_box))
+            else:
+                spans.append(Span(page_other, page_self, kind,
+                                  "black-box" if method == "black" else "white-out",
+                                  text, len(text), len(g), other_box, self_box))
+    return spans
+
+
+def residual_ok(img_a, img_b, H) -> float:
+    """Share of ink pixels that line up after warping; a sanity score for H."""
+    warped = cv2.warpPerspective(img_a, H, (img_b.shape[1], img_b.shape[0]), borderValue=255)
+    a, b = warped < INK, img_b < INK
+    b_d = cv2.dilate(b.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    return float((a & b_d).sum() / max(1, a.sum()))
+
+
+# ---------------------------------------------------------------- driver
+def run(old_pdf, new_pdf, out_dir, overlays=False):
+    os.makedirs(out_dir, exist_ok=True)
+    old_imgs, new_imgs = render(old_pdf), render(new_pdf)
+    old_words = [ocr(i) for i in old_imgs]
+    new_words = [ocr(i) for i in new_imgs]
+    pairs = match_pages(old_words, new_words, old_imgs, new_imgs)
+
+    report = {
+        "old": {"file": os.path.basename(old_pdf), **pdf_metadata(old_pdf)},
+        "new": {"file": os.path.basename(new_pdf), **pdf_metadata(new_pdf)},
+        "dpi": DPI,
+        "page_pairs": [],
+        "unmatched_old_pages": sorted(set(range(len(old_imgs))) - {p[0] for p in pairs}),
+        "unmatched_new_pages": sorted(set(range(len(new_imgs))) - {p[1] for p in pairs}),
+        "spans": [],
+    }
+    for i, j, score in pairs:
+        H, inliers = register(old_imgs[i], new_imgs[j])  # old -> new
+        entry = {"old": i, "new": j, "match": score, "inliers": inliers}
+        if H is None:
+            entry["status"] = "unregistered"
+            report["page_pairs"].append(entry)
+            continue
+        Hinv = np.linalg.inv(H)                           # new -> old
+        entry["fit"] = round(residual_ok(old_imgs[i], new_imgs[j], H), 3)
+        entry["status"] = "ok" if entry["fit"] > 0.6 else "poor-fit"
+        revealed = compare_words(new_words[j], old_imgs[i], Hinv, j, i, "revealed")
+        hidden = compare_words(old_words[i], new_imgs[j], H, i, j, "hidden")
+        entry["revealed"] = len(revealed)
+        entry["hidden"] = len(hidden)
+        report["page_pairs"].append(entry)
+        report["spans"] += [asdict(s) for s in revealed + hidden]
+        if overlays and (revealed or hidden):
+            draw_overlay(new_imgs[j], revealed, hidden, os.path.join(out_dir, f"new-p{j + 1}.png"))
+
+    sp = report["spans"]
+    report["summary"] = {
+        "pages_old": len(old_imgs), "pages_new": len(new_imgs), "pages_matched": len(pairs),
+        "revealed_spans": sum(s["kind"] == "revealed" for s in sp),
+        "revealed_chars": sum(s["chars"] for s in sp if s["kind"] == "revealed"),
+        "hidden_spans": sum(s["kind"] == "hidden" for s in sp),
+        "hidden_chars": sum(s["chars"] for s in sp if s["kind"] == "hidden"),
+    }
+    with open(os.path.join(out_dir, "delta.json"), "w") as f:
+        json.dump(report, f, indent=1)
+    return report
+
+
+def draw_overlay(img, revealed, hidden, path):
+    c = cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
+    for s in revealed:
+        x, y, w, h = s.bbox_new
+        cv2.rectangle(c, (x - 3, y - 3), (x + w + 3, y + h + 3), (40, 170, 40), 2)
+    for s in hidden:
+        x, y, w, h = s.bbox_new
+        cv2.rectangle(c, (x - 3, y - 3), (x + w + 3, y + h + 3), (30, 30, 220), 2)
+    cv2.imwrite(path, c)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("old")
+    ap.add_argument("new")
+    ap.add_argument("--out", default="out")
+    ap.add_argument("--overlays", action="store_true")
+    a = ap.parse_args()
+    r = run(a.old, a.new, a.out, a.overlays)
+    print(json.dumps(r["summary"], indent=1))

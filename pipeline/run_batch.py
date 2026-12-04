@@ -1,0 +1,32 @@
+"""Process one shard of pairs: download both PDFs, run the delta, keep only
+the JSON (PDFs are discarded; the site links back to archives.gov).
+Usage: python run_batch.py index/pairs.json SHARD NSHARDS out_dir
+"""
+import json, os, sys, tempfile, traceback, urllib.request
+sys.path.insert(0, os.path.dirname(__file__))
+from delta import run
+from manifests import UA
+
+pairs_path, shard, nshards, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
+pairs = json.load(open(pairs_path))[shard::nshards]
+os.makedirs(out, exist_ok=True)
+for p in pairs:
+    key = f"{p['rif']}__{p['old']['release']}__{p['new']['release']}"
+    dest = os.path.join(out, key)
+    if os.path.exists(os.path.join(dest, "delta.json")):
+        continue
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            paths = []
+            for side in ("old", "new"):
+                fp = os.path.join(td, side + ".pdf")
+                req = urllib.request.Request(p[side]["url"], headers=UA)
+                with urllib.request.urlopen(req, timeout=180) as r, open(fp, "wb") as f:
+                    f.write(r.read())
+                paths.append(fp)
+            rep = run(paths[0], paths[1], dest)
+            print(key, rep["summary"], flush=True)
+    except Exception:
+        os.makedirs(dest, exist_ok=True)
+        open(os.path.join(dest, "error.txt"), "w").write(traceback.format_exc())
+        print(key, "ERROR", flush=True)
