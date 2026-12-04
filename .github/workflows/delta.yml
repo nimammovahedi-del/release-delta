@@ -1,0 +1,45 @@
+name: delta
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max pairs per shard (blank = all)"
+        required: false
+  schedule:
+    - cron: "17 7 * * *"   # nightly: picks up new releases and unfinished pairs
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python pipeline/manifests.py index
+      - uses: actions/upload-artifact@v4
+        with: { name: index, path: index }
+  delta:
+    needs: index
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q tesseract-ocr
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { name: index, path: index }
+      - name: Run shard
+        run: |
+          if [ -n "${{ inputs.limit }}" ]; then
+            python -c "import json;p=json.load(open('index/pairs.json'));json.dump(p[:20*int('${{ inputs.limit }}')],open('index/pairs.json','w'))"
+          fi
+          timeout 300m python pipeline/run_batch.py index/pairs.json ${{ matrix.shard }} 20 deltas || true
+      - uses: actions/upload-artifact@v4
+        with: { name: "deltas-${{ matrix.shard }}", path: deltas }
