@@ -1,0 +1,262 @@
+{
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.862,
+   "inliers": 4168,
+   "fit": 0.855,
+   "status": "ok",
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.99,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.873,
+   "inliers": 4598,
+   "fit": 0.933,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.877,
+   "inliers": 4743,
+   "fit": 0.975,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.984,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.99,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    784,
+    144,
+    95,
+    12
+   ],
+   "bbox_old": [
+    784,
+    144,
+    95,
+    12
+   ]
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kennedy",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    818,
+    169,
+    86,
+    15
+   ],
+   "bbox_old": [
+    818,
+    169,
+    86,
+    15
+   ]
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Assassination",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    785,
+    195,
+    156,
+    11
+   ],
+   "bbox_old": [
+    785,
+    195,
+    156,
+    11
+   ]
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(44 USC 2107",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    785,
+    243,
+    142,
+    16
+   ],
+   "bbox_old": [
+    785,
+    243,
+    142,
+    15
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEYMOUR POLLACK",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    346,
+    669,
+    229,
+    18
+   ],
+   "bbox_old": [
+    346,
+    669,
+    229,
+    18
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK Act (4)",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    928,
+    686,
+    185,
+    18
+   ],
+   "bbox_old": [
+    929,
+    687,
+    185,
+    18
+   ]
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK Act 6 (4)",
+   "chars": 13,
+   "words": 4,
+   "bbox_new": [
+    45,
+    1274,
+    185,
+    19
+   ],
+   "bbox_old": [
+    44,
+    1273,
+    185,
+    19
+   ]
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "PCL JFK Act 6 (4)",
+   "chars": 17,
+   "words": 5,
+   "bbox_new": [
+    198,
+    924,
+    895,
+    22
+   ],
+   "bbox_old": [
+    198,
+    924,
+    895,
+    22
+   ]
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "revealed_spans": 6,
+  "revealed_chars": 68,
+  "hidden_spans": 2,
+  "hidden_chars": 28
+ }
+}
