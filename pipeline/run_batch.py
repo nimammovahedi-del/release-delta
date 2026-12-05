@@ -15,6 +15,9 @@ for p in pairs:
     dest = os.path.join(out, key)
     if os.path.exists(os.path.join(dest, "delta.json")):
         continue
+    done = os.environ.get("DONE_DIR")
+    if done and os.path.exists(os.path.join(done, key, "delta.json")):
+        continue
     try:
         with tempfile.TemporaryDirectory() as td:
             paths = []
