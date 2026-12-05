@@ -184,8 +184,14 @@ def region_state(img: np.ndarray, x, y, w, h) -> str:
 # by design; they are not redactions.
 BOILERPLATE = re.compile(
     r"release under|assassination records|records collection|collection act|usc 2107|"
-    r"released under|\bnw \d|docid|doc ?ld|case#|^page\b|\bpage \d|^\d{2}-0{4}$|kennedy assassinati",
+    r"released under|\bnw \d|docid|doc ?ld|case#|^page\b|\bpage \d|^\d{2}-0{4,5}$|kennedy assassinati|^kennedy$|^ollection|\bdate:|^b?\d{1,2}-\d{2}-\d{4}$",
     re.I)
+
+
+# Labels the reviewers wrote inside a redaction to give its legal reason, e.g.
+# "JFK Act 6 (4)", "OTHER 4", "6 (1)(B)". When a later release drops one, the
+# redaction was lifted: record it as the reason, not as newly hidden text.
+REASON = re.compile(r"jfk act|^(pcl )?other \d|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)", re.I)
 
 
 def is_boilerplate(text: str) -> bool:
@@ -225,7 +231,14 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
                 continue
             g.sort(key=lambda f: f[0].x)
             text = " ".join(f[0].text for f in g)
+            if REASON.search(text):
+                spans.append(Span(page_self if kind == "revealed" else page_other,
+                                  page_other if kind == "revealed" else page_self,
+                                  "reason-label", "label", text, len(text), len(g), [], []))
+                continue
             if is_boilerplate(text):
+                continue
+            if kind == "hidden" and len(re.sub(r"[^A-Za-z0-9]", "", text)) < 5:
                 continue
             xs = [f[0].x for f in g] + [f[0].x + f[0].w for f in g]
             ys = [f[0].y for f in g] + [f[0].y + f[0].h for f in g]
@@ -299,6 +312,7 @@ def run(old_pdf, new_pdf, out_dir, overlays=False):
         "revealed_chars": sum(s["chars"] for s in sp if s["kind"] == "revealed"),
         "hidden_spans": sum(s["kind"] == "hidden" for s in sp),
         "hidden_chars": sum(s["chars"] for s in sp if s["kind"] == "hidden"),
+        "reason_labels": sorted({s["text"] for s in sp if s["kind"] == "reason-label"}),
     }
     with open(os.path.join(out_dir, "delta.json"), "w") as f:
         json.dump(report, f, indent=1)
