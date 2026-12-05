@@ -1,0 +1,157 @@
+{
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106132719-05'00'",
+  "modDate": "D:20171106132719-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.607,
+   "inliers": 2288,
+   "fit": 0.964,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.852,
+   "inliers": 1937,
+   "fit": 0.976,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.881,
+   "inliers": 1987,
+   "fit": 0.986,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MORRIS BROWN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    772,
+    657,
+    183,
+    18
+   ],
+   "bbox_old": [
+    771,
+    657,
+    182,
+    18
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1179,
+    654,
+    88,
+    24
+   ],
+   "bbox_old": [
+    1179,
+    655,
+    88,
+    25
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MORRIS BROWN,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    746,
+    651,
+    191,
+    21
+   ],
+   "bbox_old": [
+    745,
+    651,
+    190,
+    21
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1179,
+    643,
+    87,
+    33
+   ],
+   "bbox_old": [
+    1179,
+    644,
+    87,
+    34
+   ]
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "revealed_spans": 2,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}
