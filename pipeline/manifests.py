@@ -33,10 +33,19 @@ def get(url):
 
 def from_sheet(release, url):
     df = pd.read_excel(io.BytesIO(get(url)))
+    cols = {c.lower().strip(): c for c in df.columns}
+    fcol = next((cols[c] for c in cols if "file" in c and "name" in c), None) or next((cols[c] for c in cols if "file" in c and "num" not in c), None)
+    rcol = next((cols[c] for c in cols if c.startswith("record n")), None)
+    if not fcol or not rcol:
+        print(release, "sheet columns not understood:", list(df.columns), file=sys.stderr)
+        return []
+    df = df.rename(columns={fcol: "File Name", rcol: "Record Num"})
     out = []
     for _, r in df.iterrows():
         fn = str(r.get("File Name", "")).strip()
         rif = str(r.get("Record Num", "")).strip()
+        if fn.lower().startswith("http"):
+            fn = fn.split("/files/research/jfk/releases/", 1)[-1]
         if not RIF.fullmatch(rif) or not fn or fn == "nan":
             continue
         date = str(r.get("NARA Release Date", ""))
@@ -62,10 +71,17 @@ def from_page(release, url):
     first = get(url).decode("utf8", "replace")
     sheets = [absolute(u) for u in SHEET.findall(first)]
     print(release, "page bytes", len(first), "pdf links", len(LINK.findall(first)), "sheets", sheets, file=sys.stderr)
+    by_name = {absolute(u).rsplit("/", 1)[-1].lower(): absolute(u) for u in LINK.findall(first)}
     for sh in sheets:
         try:
             rows = from_sheet(release, sh)
             if rows:
+                fixed = 0
+                for r in rows:  # trust the page's real link when the file name matches
+                    real = by_name.get(r["url"].rsplit("/", 1)[-1].lower())
+                    if real and real != r["url"]:
+                        r["url"] = real; fixed += 1
+                print(release, "sheet rows", len(rows), "urls fixed from page", fixed, "sample", rows[0]["url"], file=sys.stderr)
                 return rows
         except Exception as e:
             print("sheet failed", sh, e, file=sys.stderr)
