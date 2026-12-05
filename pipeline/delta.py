@@ -267,7 +267,8 @@ def run(old_pdf, new_pdf, out_dir, overlays=False):
         report["page_pairs"].append(entry)
         report["spans"] += [asdict(s) for s in revealed + hidden]
         if overlays and (revealed or hidden):
-            draw_overlay(new_imgs[j], revealed, hidden, os.path.join(out_dir, f"new-p{j + 1}.png"))
+            draw_overlay(new_imgs[j], revealed, hidden, os.path.join(out_dir, f"new-p{j + 1}.jpg"),
+                         old_imgs[i], Hinv)
 
     sp = report["spans"]
     report["summary"] = {
@@ -282,15 +283,26 @@ def run(old_pdf, new_pdf, out_dir, overlays=False):
     return report
 
 
-def draw_overlay(img, revealed, hidden, path):
+def draw_overlay(img, revealed, hidden, path, old_img=None, Hinv=None):
+    """Side by side: old page warped onto the new page's frame (left), new page (right)."""
     c = cv2.cvtColor(img, cv2.COLOR_GRAY2BGR)
+    o = None
+    if old_img is not None and Hinv is not None:
+        warped = cv2.warpPerspective(old_img, np.linalg.inv(Hinv), (img.shape[1], img.shape[0]), borderValue=255)
+        o = cv2.cvtColor(warped, cv2.COLOR_GRAY2BGR)
     for s in revealed:
         x, y, w, h = s.bbox_new
         cv2.rectangle(c, (x - 3, y - 3), (x + w + 3, y + h + 3), (40, 170, 40), 2)
     for s in hidden:
         x, y, w, h = s.bbox_new
         cv2.rectangle(c, (x - 3, y - 3), (x + w + 3, y + h + 3), (30, 30, 220), 2)
-    cv2.imwrite(path, c)
+    if o is not None:
+        for s, col in [(s, (40, 170, 40)) for s in revealed] + [(s, (30, 30, 220)) for s in hidden]:
+            x, y, w, h = s.bbox_new
+            cv2.rectangle(o, (x - 3, y - 3), (x + w + 3, y + h + 3), col, 2)
+        c = np.hstack([o, c])
+    c = cv2.resize(c, None, fx=0.5, fy=0.5, interpolation=cv2.INTER_AREA)
+    cv2.imwrite(path, c, [cv2.IMWRITE_JPEG_QUALITY, 60])
 
 
 if __name__ == "__main__":

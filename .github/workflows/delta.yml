@@ -39,7 +39,7 @@ jobs:
       - name: Run shard
         run: |
           LIMIT="${{ inputs.limit }}"
-          if [ "${{ github.event_name }}" = "push" ]; then LIMIT=5; fi
+          if [ "${{ github.event_name }}" = "push" ]; then LIMIT=5; export OVERLAYS=1; fi
           if [ -n "$LIMIT" ]; then
             python -c "import json,random;p=json.load(open('index/pairs.json'));random.Random(1).shuffle(p);json.dump(p[:20*$LIMIT],open('index/pairs.json','w'))"
           fi
@@ -60,3 +60,11 @@ jobs:
       - run: cat summary/summary.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with: { name: summary, path: summary }
+      - name: Save trial results to the repo
+        if: github.event_name == 'push'
+        run: |
+          dest=results/trial-${{ github.run_number }}
+          mkdir -p $dest && cp -r deltas/. $dest/ && cp summary/* $dest/
+          git config user.name "release-delta bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results && git commit -qm "Trial results ${{ github.run_number }}" && git pull -q --rebase && git push -q
