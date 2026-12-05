@@ -1,5 +1,7 @@
 name: delta
 on:
+  push:
+    paths: ["runs/request.txt"]   # edit this file to start a trial run (5 pairs per shard)
   workflow_dispatch:
     inputs:
       limit:
@@ -36,8 +38,10 @@ jobs:
         with: { name: index, path: index }
       - name: Run shard
         run: |
-          if [ -n "${{ inputs.limit }}" ]; then
-            python -c "import json;p=json.load(open('index/pairs.json'));json.dump(p[:20*int('${{ inputs.limit }}')],open('index/pairs.json','w'))"
+          LIMIT="${{ inputs.limit }}"
+          if [ "${{ github.event_name }}" = "push" ]; then LIMIT=5; fi
+          if [ -n "$LIMIT" ]; then
+            python -c "import json,random;p=json.load(open('index/pairs.json'));random.Random(1).shuffle(p);json.dump(p[:20*$LIMIT],open('index/pairs.json','w'))"
           fi
           timeout 300m python pipeline/run_batch.py index/pairs.json ${{ matrix.shard }} 20 deltas || true
       - uses: actions/upload-artifact@v4
