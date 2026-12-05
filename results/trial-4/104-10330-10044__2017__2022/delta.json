@@ -1,0 +1,342 @@
+{
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123716-05'00'",
+  "modDate": "D:20221207123716-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.743,
+   "inliers": 759,
+   "fit": 0.92,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.734,
+   "inliers": 819,
+   "fit": 0.871,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 3
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.716,
+   "inliers": 663,
+   "fit": 0.927,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.767,
+   "inliers": 1162,
+   "fit": 0.734,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 5,
+   "new": 4,
+   "match": 0.556,
+   "inliers": 995,
+   "fit": 0.792,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "L.",
+   "chars": 2,
+   "words": 1,
+   "bbox_new": [
+    410,
+    387,
+    23,
+    21
+   ],
+   "bbox_old": [
+    419,
+    412,
+    23,
+    21
+   ]
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "NW 55157 DocId:32404031 Page 2",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    35,
+    1569,
+    398,
+    16
+   ],
+   "bbox_old": [
+    22,
+    1615,
+    398,
+    15
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "M.",
+   "chars": 2,
+   "words": 1,
+   "bbox_new": [
+    664,
+    1291,
+    26,
+    15
+   ],
+   "bbox_old": [
+    622,
+    1333,
+    26,
+    15
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6 (1)(B)",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1144,
+    8,
+    75,
+    12
+   ],
+   "bbox_old": [
+    1118,
+    47,
+    74,
+    11
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "NW 55157",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    66,
+    1575,
+    98,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1617,
+    98,
+    12
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DocId: 32404031 Page 3",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    190,
+    1571,
+    275,
+    15
+   ],
+   "bbox_old": [
+    146,
+    1617,
+    274,
+    15
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1027,
+    37,
+    24,
+    9
+   ],
+   "bbox_old": [
+    1037,
+    63,
+    24,
+    9
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HW 55157 DocId:32404031 Page 4",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    32,
+    1583,
+    402,
+    21
+   ],
+   "bbox_old": [
+    22,
+    1617,
+    398,
+    16
+   ]
+  },
+  {
+   "page_new": 3,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HW 55157 DocId:32404031 Page 5",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    42,
+    1596,
+    405,
+    23
+   ],
+   "bbox_old": [
+    22,
+    1615,
+    398,
+    16
+   ]
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "5 6",
+   "chars": 3,
+   "words": 2,
+   "bbox_new": [
+    1037,
+    337,
+    82,
+    4
+   ],
+   "bbox_old": [
+    1044,
+    391,
+    81,
+    3
+   ]
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6",
+   "chars": 1,
+   "words": 1,
+   "bbox_new": [
+    1117,
+    342,
+    3,
+    21
+   ],
+   "bbox_old": [
+    1122,
+    396,
+    3,
+    22
+   ]
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HW 55157 DocId:32404031 Page 6",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    51,
+    1542,
+    394,
+    23
+   ],
+   "bbox_old": [
+    22,
+    1620,
+    397,
+    16
+   ]
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "revealed_spans": 2,
+  "revealed_chars": 4,
+  "hidden_spans": 10,
+  "hidden_chars": 165
+ }
+}
