@@ -231,21 +231,23 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
                 continue
             g.sort(key=lambda f: f[0].x)
             text = " ".join(f[0].text for f in g)
-            if REASON.search(text):
-                spans.append(Span(page_self if kind == "revealed" else page_other,
-                                  page_other if kind == "revealed" else page_self,
-                                  "reason-label", "label", text, len(text), len(g), [], []))
-                continue
-            if is_boilerplate(text):
-                continue
-            if kind == "hidden" and len(re.sub(r"[^A-Za-z0-9]", "", text)) < 5:
-                continue
             xs = [f[0].x for f in g] + [f[0].x + f[0].w for f in g]
             ys = [f[0].y for f in g] + [f[0].y + f[0].h for f in g]
             oxs = [f[2][0] for f in g] + [f[2][0] + f[2][2] for f in g]
             oys = [f[2][1] for f in g] + [f[2][1] + f[2][3] for f in g]
             self_box = [min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)]
             other_box = [min(oxs), min(oys), max(oxs) - min(oxs), max(oys) - min(oys)]
+            if REASON.search(text):
+                spans.append(Span(page_self if kind == "revealed" else page_other,
+                                  page_other if kind == "revealed" else page_self,
+                                  "reason-label", "label", text, len(text), len(g),
+                                  self_box if kind == "revealed" else other_box,
+                                  other_box if kind == "revealed" else self_box))
+                continue
+            if is_boilerplate(text):
+                continue
+            if kind == "hidden" and len(re.sub(r"[^A-Za-z0-9]", "", text)) < 5:
+                continue
             if kind == "revealed":
                 spans.append(Span(page_self, page_other, kind,
                                   "black-box" if method == "black" else "white-out",
@@ -326,6 +328,8 @@ def draw_overlay(img, revealed, hidden, path, old_img=None, Hinv=None):
     if old_img is not None and Hinv is not None:
         warped = cv2.warpPerspective(old_img, np.linalg.inv(Hinv), (img.shape[1], img.shape[0]), borderValue=255)
         o = cv2.cvtColor(warped, cv2.COLOR_GRAY2BGR)
+    revealed = [s for s in revealed if s.kind != "reason-label"]
+    hidden = [s for s in hidden if s.kind != "reason-label"]
     for s in revealed:
         x, y, w, h = s.bbox_new
         cv2.rectangle(c, (x - 3, y - 3), (x + w + 3, y + h + 3), (40, 170, 40), 2)
