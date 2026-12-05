@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 27, in <module>
+    rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1')
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/release-delta/release-delta/pipeline/delta.py", line 305, in run
+    draw_overlay(new_imgs[j], revealed, hidden, os.path.join(out_dir, f"new-p{j + 1}.jpg"),
+  File "/home/runner/work/release-delta/release-delta/pipeline/delta.py", line 333, in draw_overlay
+    x, y, w, h = s.bbox_new
+    ^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 0)
