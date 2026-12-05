@@ -161,10 +161,13 @@ def map_box(H, x, y, w, h):
 
 
 # ---------------------------------------------------------------- classification
-def region_state(img: np.ndarray, x, y, w, h, pad=2) -> str:
+def region_state(img: np.ndarray, x, y, w, h) -> str:
+    """Look at the inner part of the word box only, so the outline that
+    some reviewers drew around a white-out box doesn't count as ink."""
     H, W = img.shape
-    x0, y0 = max(0, x - pad), max(0, y - pad)
-    x1, y1 = min(W, x + w + pad), min(H, y + h + pad)
+    ix, iy = max(1, int(w * 0.12)), max(1, int(h * 0.2))
+    x0, y0 = max(0, x + ix), max(0, y + iy)
+    x1, y1 = min(W, x + w - ix), min(H, y + h - iy)
     if x1 - x0 < 3 or y1 - y0 < 3:
         return "outside"
     r = img[y0:y1, x0:x1]
@@ -175,6 +178,20 @@ def region_state(img: np.ndarray, x, y, w, h, pad=2) -> str:
     if ink < 0.004:
         return "blank"
     return "ink"
+
+
+# Release stamps, Bates-style footers and page numbers differ between releases
+# by design; they are not redactions.
+BOILERPLATE = re.compile(
+    r"release under|assassination records|records collection|collection act|usc 2107|"
+    r"released under|\bnw \d|docid|doc ?ld|case#|^page\b|\bpage \d|^\d{2}-0{4}$|kennedy assassinati",
+    re.I)
+
+
+def is_boilerplate(text: str) -> bool:
+    if len(re.sub(r"[^A-Za-z0-9]", "", text)) < 3:
+        return True
+    return bool(BOILERPLATE.search(text))
 
 
 @dataclass
@@ -208,6 +225,8 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
                 continue
             g.sort(key=lambda f: f[0].x)
             text = " ".join(f[0].text for f in g)
+            if is_boilerplate(text):
+                continue
             xs = [f[0].x for f in g] + [f[0].x + f[0].w for f in g]
             ys = [f[0].y for f in g] + [f[0].y + f[0].h for f in g]
             oxs = [f[2][0] for f in g] + [f[2][0] + f[2][2] for f in g]
@@ -260,6 +279,9 @@ def run(old_pdf, new_pdf, out_dir, overlays=False):
         Hinv = np.linalg.inv(H)                           # new -> old
         entry["fit"] = round(residual_ok(old_imgs[i], new_imgs[j], H), 3)
         entry["status"] = "ok" if entry["fit"] > 0.6 else "poor-fit"
+        if entry["status"] != "ok":   # pages that don't line up give noise, not findings
+            report["page_pairs"].append(entry)
+            continue
         revealed = compare_words(new_words[j], old_imgs[i], Hinv, j, i, "revealed")
         hidden = compare_words(old_words[i], new_imgs[j], H, i, j, "hidden")
         entry["revealed"] = len(revealed)
