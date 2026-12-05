@@ -39,17 +39,40 @@ def from_sheet(release, url):
         rif = str(r.get("Record Num", "")).strip()
         if not RIF.fullmatch(rif) or not fn or fn == "nan":
             continue
-        out.append({"rif": rif, "release": release, "url": BASE + "releases/" + fn.lstrip("/"),
+        date = str(r.get("NARA Release Date", ""))
+        rel = release
+        if release == "2017-2018":
+            m = re.search(r"(2017|2018)", date)
+            rel = m.group(1) if m else "2017"
+        out.append({"rif": rif, "release": rel, "url": BASE + "releases/" + fn.lstrip("/"),
                     "pages": None if pd.isna(r.get("Num Pages")) else int(r["Num Pages"]),
-                    "date": str(r.get("NARA Release Date", ""))})
+                    "date": date})
     return out
 
 
+LINK = re.compile(r'href="((?:https?://www\.archives\.gov)?/files/research/jfk/releases/[^"]+\.pdf)"', re.I)
+SHEET = re.compile(r'href="((?:https?://www\.archives\.gov)?/files/research/jfk/[^"]+\.xlsx)"', re.I)
+
+
+def absolute(u):
+    return u if u.startswith("http") else "https://www.archives.gov" + u
+
+
 def from_page(release, url):
+    first = get(url).decode("utf8", "replace")
+    sheets = [absolute(u) for u in SHEET.findall(first)]
+    print(release, "page bytes", len(first), "pdf links", len(LINK.findall(first)), "sheets", sheets, file=sys.stderr)
+    for sh in sheets:
+        try:
+            rows = from_sheet(release, sh)
+            if rows:
+                return rows
+        except Exception as e:
+            print("sheet failed", sh, e, file=sys.stderr)
     out, seen, page = [], set(), 0
     while True:
-        html = get(url + (f"?page={page}" if page else "")).decode("utf8", "replace")
-        links = re.findall(r'href="(https://www\.archives\.gov/files/research/jfk/releases/[^"]+\.pdf)"', html, re.I)
+        html = first if page == 0 else get(url + f"?page={page}").decode("utf8", "replace")
+        links = [absolute(u) for u in LINK.findall(html)]
         new = [l for l in links if l not in seen]
         if not new:
             break
@@ -64,7 +87,7 @@ def from_page(release, url):
     return out
 
 
-ORDER = ["2017-2018", "2021", "2022", "2023", "2025"]
+ORDER = ["2017", "2018", "2021", "2022", "2023", "2025"]
 
 
 def main(out_dir="index"):
@@ -78,15 +101,22 @@ def main(out_dir="index"):
         except Exception as e:  # keep going; report the gap
             print("FAILED", rel, e, file=sys.stderr)
     versions = {}
+    seen = set()
     for r in rows:
+        if r["url"].lower() in seen:
+            continue
+        seen.add(r["url"].lower())
         versions.setdefault(r["rif"], []).append(r)
     pairs = []
     for rif, vs in versions.items():
-        vs.sort(key=lambda v: ORDER.index(v["release"]))
+        vs.sort(key=lambda v: (ORDER.index(v["release"]), v["date"][-4:] + v["date"][:5]))
         for a, b in zip(vs, vs[1:]):
             pairs.append({"rif": rif, "old": a, "new": b})
     json.dump(versions, open(f"{out_dir}/versions.json", "w"))
     json.dump(pairs, open(f"{out_dir}/pairs.json", "w"))
+    from collections import Counter
+    print("versions per release:", Counter(r["release"] for vs in versions.values() for r in vs), file=sys.stderr)
+    print("pairs by release:", Counter(f"{p['old']['release']}->{p['new']['release']}" for p in pairs), file=sys.stderr)
     multi = sum(len(v) > 1 for v in versions.values())
     print(f"{len(versions)} records, {multi} with 2+ versions, {len(pairs)} pairs", file=sys.stderr)
 
