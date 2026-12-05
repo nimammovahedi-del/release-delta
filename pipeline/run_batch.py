@@ -24,7 +24,7 @@ for p in pairs:
                 with urllib.request.urlopen(req, timeout=180) as r, open(fp, "wb") as f:
                     f.write(r.read())
                 paths.append(fp)
-            rep = run(paths[0], paths[1], dest)
+            rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1')
             print(key, rep["summary"], flush=True)
     except Exception:
         os.makedirs(dest, exist_ok=True)
