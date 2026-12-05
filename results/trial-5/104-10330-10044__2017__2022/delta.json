@@ -1,0 +1,237 @@
+{
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123716-05'00'",
+  "modDate": "D:20221207123716-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.743,
+   "inliers": 759,
+   "fit": 0.92,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.734,
+   "inliers": 819,
+   "fit": 0.871,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.716,
+   "inliers": 663,
+   "fit": 0.927,
+   "status": "ok",
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.767,
+   "inliers": 1162,
+   "fit": 0.734,
+   "status": "ok",
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 4,
+   "match": 0.556,
+   "inliers": 995,
+   "fit": 0.792,
+   "status": "ok",
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eric L.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    327,
+    386,
+    106,
+    25
+   ],
+   "bbox_old": [
+    337,
+    409,
+    105,
+    26
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "M. Palmer:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    664,
+    1287,
+    142,
+    21
+   ],
+   "bbox_old": [
+    622,
+    1330,
+    141,
+    22
+   ]
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6 (1)(B)",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1144,
+    8,
+    75,
+    12
+   ],
+   "bbox_old": [
+    1118,
+    47,
+    74,
+    11
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "13-00000",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    2,
+    4,
+    106,
+    31
+   ],
+   "bbox_old": [
+    27,
+    3,
+    105,
+    34
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    546,
+    288,
+    108,
+    33
+   ],
+   "bbox_old": [
+    557,
+    304,
+    106,
+    36
+   ]
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1027,
+    37,
+    24,
+    9
+   ],
+   "bbox_old": [
+    1037,
+    63,
+    24,
+    9
+   ]
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ginda Cipriani",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    469,
+    421,
+    228,
+    31
+   ],
+   "bbox_old": [
+    482,
+    457,
+    225,
+    32
+   ]
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "revealed_spans": 5,
+  "revealed_chars": 46,
+  "hidden_spans": 2,
+  "hidden_chars": 11
+ }
+}
