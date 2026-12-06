@@ -1,0 +1,151 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145613-04'00'",
+  "modDate": "D:20250925145613-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.948,
+   "inliers": 646,
+   "fit": 0.948,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.898,
+   "inliers": 682,
+   "fit": 0.898,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 20
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazili",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    134,
+    221,
+    90,
+    18
+   ],
+   "bbox_old": [
+    84,
+    160,
+    98,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de Janeiro:",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    244,
+    412,
+    145,
+    17
+   ],
+   "bbox_old": [
+    205,
+    371,
+    159,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "circular Nr.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    340,
+    547,
+    160,
+    18
+   ],
+   "bbox_old": [
+    311,
+    519,
+    175,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 23,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

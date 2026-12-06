@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pymupdf/__init__.py", line 3023, in __init__
+    doc = mupdf.fz_open_document(filename)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pymupdf/mupdf.py", line 49157, in fz_open_document
+    return _mupdf.fz_open_document(filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pymupdf.mupdf.FzErrorFormat: code=7: no objects found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 35, in <module>
+    rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1', years=yrs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/release-delta/release-delta/pipeline/driver.py", line 108, in run
+    old_imgs, new_imgs = render(old_pdf), render(new_pdf)
+                                          ^^^^^^^^^^^^^^^
+  File "/home/runner/work/release-delta/release-delta/pipeline/delta.py", line 42, in render
+    doc = pymupdf.open(pdf_path)
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pymupdf/__init__.py", line 3026, in __init__
+    raise FileDataError(f'Failed to open file {filename!r}.') from e
+pymupdf.FileDataError: Failed to open file '/tmp/tmp3so1q6ig/new.pdf'.

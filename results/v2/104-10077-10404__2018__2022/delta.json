@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10077-10404.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091335-05'00'",
+  "modDate": "D:20180310091335-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207122126-05'00'",
+  "modDate": "D:20221207122126-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 3856,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.945,
+   "inliers": 3239,
+   "fit": 0.945,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORDS ACT OF 1992",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    911,
+    17,
+    207,
+    23
+   ],
+   "bbox_old": [
+    910,
+    17,
+    206,
+    23
+   ],
+   "conf": 87.8,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    713,
+    1482,
+    290,
+    61
+   ],
+   "bbox_old": [
+    713,
+    1481,
+    289,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    901,
+    1438,
+    334,
+    66
+   ],
+   "bbox_old": [
+    900,
+    1438,
+    333,
+    66
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    99,
+    1444,
+    303,
+    59
+   ],
+   "bbox_old": [
+    99,
+    1444,
+    302,
+    59
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 19,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 3,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

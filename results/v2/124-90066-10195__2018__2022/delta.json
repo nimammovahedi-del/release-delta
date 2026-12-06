@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.785,
+   "inliers": 1674,
+   "fit": 0.785,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 1894,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 2268,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.954,
+   "inliers": 2180,
+   "fit": 0.954,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.996,
+   "inliers": 2039,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.997,
+   "inliers": 1843,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    894,
+    1170,
+    318,
+    81
+   ],
+   "bbox_old": [
+    892,
+    1170,
+    318,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    918,
+    218,
+    131,
+    12
+   ],
+   "bbox_old": [
+    918,
+    219,
+    132,
+    12
+   ],
+   "conf": 95.3,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PCI YVONNE SPENCE,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    198,
+    923,
+    265,
+    24
+   ],
+   "bbox_old": [
+    197,
+    923,
+    264,
+    24
+   ],
+   "conf": 94.7,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    44,
+    1273,
+    132,
+    16
+   ],
+   "bbox_old": [
+    45,
+    1274,
+    131,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 1,
+  "hidden_chars": 11,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 73,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

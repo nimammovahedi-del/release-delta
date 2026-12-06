@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103161709-04'00'",
+  "modDate": "D:20171103161709-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.985,
+   "inliers": 2417,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2624,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.96,
+   "inliers": 2734,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 2593,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.959,
+   "inliers": 2758,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSE MIGUEL PORTELA,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    296,
+    518,
+    296,
+    23
+   ],
+   "bbox_old": [
+    295,
+    518,
+    295,
+    23
+   ],
+   "conf": 93.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1048,
+    507,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1048,
+    508,
+    86,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSE MIGUEL PORTELA,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    298,
+    516,
+    296,
+    23
+   ],
+   "bbox_old": [
+    297,
+    516,
+    295,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1052,
+    524,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1052,
+    525,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

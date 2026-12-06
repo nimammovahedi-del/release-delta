@@ -1,0 +1,539 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318233113+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.925,
+   "inliers": 4777,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.824,
+   "inliers": 4363,
+   "fit": 0.824,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 7
+   },
+   "revealed": 5,
+   "hidden": 4
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4420,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4524,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe ID: 6879113 Doc",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    42,
+    48,
+    377,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    377,
+    14
+   ],
+   "conf": 80.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    33,
+    1589,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    33,
+    1589,
+    1199,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1611,
+    326,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1611,
+    326,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ref ID: A4269434",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    426,
+    42,
+    155,
+    29
+   ],
+   "bbox_old": [
+    426,
+    41,
+    154,
+    29
+   ],
+   "conf": 87.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKADN YEKNDK YWQALA",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    445,
+    143,
+    301,
+    20
+   ],
+   "bbox_old": [
+    445,
+    142,
+    300,
+    20
+   ],
+   "conf": 89.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1104,
+    187,
+    11,
+    39
+   ],
+   "bbox_old": [
+    1104,
+    187,
+    11,
+    38
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE ASSASSINATIONS PRES.",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    1104,
+    300,
+    11,
+    298
+   ],
+   "bbox_old": [
+    1103,
+    300,
+    11,
+    297
+   ],
+   "conf": 93.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASS. RECORDS",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    1104,
+    679,
+    11,
+    212
+   ],
+   "bbox_old": [
+    1103,
+    678,
+    11,
+    211
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44USC2107(5) (g) (2) (D)",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    387,
+    435,
+    255,
+    17
+   ],
+   "bbox_old": [
+    388,
+    435,
+    255,
+    17
+   ],
+   "conf": 88.8,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released on",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    966,
+    1408,
+    114,
+    14
+   ],
+   "bbox_old": [
+    966,
+    1408,
+    114,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "under the John F.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    966,
+    1432,
+    155,
+    14
+   ],
+   "bbox_old": [
+    966,
+    1432,
+    155,
+    14
+   ],
+   "conf": 92.8,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Records Act",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    966,
+    1471,
+    186,
+    35
+   ],
+   "bbox_old": [
+    966,
+    1471,
+    186,
+    35
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1104,
+    187,
+    11,
+    39
+   ],
+   "bbox_old": [
+    1104,
+    186,
+    11,
+    39
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1104,
+    243,
+    14,
+    39
+   ],
+   "bbox_old": [
+    1104,
+    242,
+    14,
+    39
+   ],
+   "conf": 80.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released Executive Order 14176, pursuant to DECLASS. RECORDS THE ASSASSINATIONS PRES.",
+   "chars": 85,
+   "words": 11,
+   "bbox_new": [
+    1103,
+    299,
+    16,
+    1087
+   ],
+   "bbox_old": [
+    1103,
+    298,
+    16,
+    1087
+   ],
+   "conf": 94.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    1125,
+    1053,
+    14,
+    333
+   ],
+   "bbox_old": [
+    1125,
+    1053,
+    14,
+    333
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    10,
+    1597,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    10,
+    1596,
+    1198,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    10,
+    1619,
+    333,
+    14
+   ],
+   "bbox_old": [
+    10,
+    1618,
+    332,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 479,
+  "hidden_spans": 4,
+  "hidden_chars": 63,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 3,
+   "3": 10
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

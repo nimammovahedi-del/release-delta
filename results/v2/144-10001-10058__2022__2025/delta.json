@@ -1,0 +1,751 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200223+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.886,
+   "inliers": 3782,
+   "fit": 0.886,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 19
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.857,
+   "inliers": 2290,
+   "fit": 0.857,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 30
+   },
+   "revealed": 21,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    42,
+    49,
+    34,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    34,
+    14
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    69,
+    732,
+    87,
+    21
+   ],
+   "bbox_old": [
+    69,
+    731,
+    86,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COLUMBIA,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    69,
+    777,
+    128,
+    24
+   ],
+   "bbox_old": [
+    69,
+    776,
+    127,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1122,
+    1595,
+    88,
+    11
+   ],
+   "bbox_old": [
+    1121,
+    1594,
+    87,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    18,
+    1617,
+    40,
+    13
+   ],
+   "bbox_old": [
+    18,
+    1616,
+    39,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    159,
+    774,
+    800,
+    81
+   ],
+   "bbox_old": [
+    158,
+    773,
+    799,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878884 Doc Ref ID: A4268687",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    43,
+    48,
+    538,
+    14
+   ],
+   "bbox_old": [
+    42,
+    47,
+    538,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pelice 3rd Div Hqtrs, Barguisimete te Caracas Venezuela reported",
+   "chars": 64,
+   "words": 9,
+   "bbox_new": [
+    175,
+    240,
+    954,
+    26
+   ],
+   "bbox_old": [
+    174,
+    239,
+    954,
+    26
+   ],
+   "conf": 93.7,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that eperatien by subversive cemmence",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    175,
+    271,
+    939,
+    25
+   ],
+   "bbox_old": [
+    174,
+    270,
+    939,
+    25
+   ],
+   "conf": 89.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "teday. The ebject ef the is to kidnap the children",
+   "chars": 50,
+   "words": 10,
+   "bbox_new": [
+    176,
+    302,
+    910,
+    25
+   ],
+   "bbox_old": [
+    175,
+    301,
+    910,
+    25
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ef high ranking efficers and civilians of this state. (2X/0/VEM/",
+   "chars": 64,
+   "words": 10,
+   "bbox_new": [
+    175,
+    330,
+    967,
+    26
+   ],
+   "bbox_old": [
+    174,
+    329,
+    967,
+    26
+   ],
+   "conf": 92.3,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "R14-63) (TOP SECRET DINAR)",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    175,
+    361,
+    402,
+    25
+   ],
+   "bbox_old": [
+    174,
+    360,
+    402,
+    25
+   ],
+   "conf": 88.5,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexice City Mexican",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    538,
+    484,
+    519,
+    24
+   ],
+   "bbox_old": [
+    538,
+    483,
+    519,
+    24
+   ],
+   "conf": 93.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bogota, Colombia",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    924,
+    727,
+    237,
+    25
+   ],
+   "bbox_old": [
+    924,
+    727,
+    236,
+    25
+   ],
+   "conf": 87.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6. PROTESTANT MISSIONARIES REPORTEDLY LEAVING ANGOLA THROUGH",
+   "chars": 60,
+   "words": 7,
+   "bbox_new": [
+    252,
+    1544,
+    908,
+    22
+   ],
+   "bbox_old": [
+    251,
+    1543,
+    907,
+    22
+   ],
+   "conf": 90.7,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FEAR OF MASSACRES",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    312,
+    1576,
+    255,
+    18
+   ],
+   "bbox_old": [
+    311,
+    1575,
+    255,
+    18
+   ],
+   "conf": 95.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "On 18 Nevember the Pertuguese Embassy in Ottawa reperted",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    312,
+    1634,
+    834,
+    26
+   ],
+   "bbox_old": [
+    311,
+    1633,
+    833,
+    26
+   ],
+   "conf": 91.0,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "cenfirmatieon frem an ecclessiastical seurce that two ef the three",
+   "chars": 66,
+   "words": 10,
+   "bbox_new": [
+    176,
+    1658,
+    967,
+    32
+   ],
+   "bbox_old": [
+    175,
+    1657,
+    966,
+    32
+   ],
+   "conf": 90.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pretestant missionaries from Cabinda and Quimpende would seen return",
+   "chars": 68,
+   "words": 9,
+   "bbox_new": [
+    175,
+    1687,
+    1016,
+    31
+   ],
+   "bbox_old": [
+    174,
+    1686,
+    1015,
+    31
+   ],
+   "conf": 89.1,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "te Canada, while a third weuld remain in Africa \u201cawaiting impertant",
+   "chars": 67,
+   "words": 11,
+   "bbox_new": [
+    177,
+    1723,
+    998,
+    26
+   ],
+   "bbox_old": [
+    176,
+    1722,
+    997,
+    26
+   ],
+   "conf": 84.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "events which are expected.\" The Embassy's infermant was told that",
+   "chars": 65,
+   "words": 10,
+   "bbox_new": [
+    176,
+    1752,
+    983,
+    27
+   ],
+   "bbox_old": [
+    175,
+    1751,
+    982,
+    27
+   ],
+   "conf": 91.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "these events bear the name ef \"revelutien.\" The Embassy states\u2019",
+   "chars": 63,
+   "words": 10,
+   "bbox_new": [
+    176,
+    1784,
+    945,
+    26
+   ],
+   "bbox_old": [
+    175,
+    1783,
+    944,
+    26
+   ],
+   "conf": 92.4,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that, while a lack ef funds was alse mentiened, the principal",
+   "chars": 61,
+   "words": 11,
+   "bbox_new": [
+    176,
+    1816,
+    909,
+    26
+   ],
+   "bbox_old": [
+    175,
+    1815,
+    908,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "reasens for the departure ef the missionaries is fear of massacres",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    176,
+    1847,
+    982,
+    24
+   ],
+   "bbox_old": [
+    175,
+    1846,
+    981,
+    24
+   ],
+   "conf": 93.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in which no white person would escape (TOP SECRET",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    177,
+    1877,
+    1027,
+    25
+   ],
+   "bbox_old": [
+    176,
+    1876,
+    1026,
+    25
+   ],
+   "conf": 94.4,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    35,
+    2041,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    34,
+    2040,
+    1198,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    2063,
+    333,
+    14
+   ],
+   "bbox_old": [
+    34,
+    2062,
+    333,
+    14
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    89,
+    2072,
+    97,
+    13
+   ],
+   "bbox_old": [
+    89,
+    2072,
+    98,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 25,
+  "revealed_chars": 1115,
+  "hidden_spans": 2,
+  "hidden_chars": 8,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 14,
+   "3": 8
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

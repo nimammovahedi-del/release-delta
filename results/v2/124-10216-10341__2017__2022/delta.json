@@ -1,0 +1,644 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.848,
+   "inliers": 1785,
+   "fit": 0.848,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.966,
+   "inliers": 1712,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.985,
+   "inliers": 1835,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.932,
+   "inliers": 1758,
+   "fit": 0.932,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 10
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1739,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1868,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.912,
+   "inliers": 1562,
+   "fit": 0.912,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.96,
+   "inliers": 2021,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS, WALTER J. SHARKEY,",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    178,
+    694,
+    463,
+    27
+   ],
+   "bbox_old": [
+    177,
+    695,
+    462,
+    27
+   ],
+   "conf": 94.0,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    920,
+    812,
+    117,
+    20
+   ],
+   "bbox_old": [
+    918,
+    813,
+    116,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    184,
+    854,
+    67,
+    21
+   ],
+   "bbox_old": [
+    183,
+    854,
+    66,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    999,
+    542,
+    101,
+    15
+   ],
+   "bbox_old": [
+    998,
+    544,
+    101,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALFRED CHARLES ZAPPA",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    539,
+    1215,
+    302,
+    21
+   ],
+   "bbox_old": [
+    538,
+    1215,
+    301,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    951,
+    1393,
+    132,
+    24
+   ],
+   "bbox_old": [
+    950,
+    1394,
+    132,
+    24
+   ],
+   "conf": 88.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER J. SHARKEY,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    243,
+    618,
+    267,
+    25
+   ],
+   "bbox_old": [
+    242,
+    619,
+    266,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    321,
+    645,
+    99,
+    20
+   ],
+   "bbox_old": [
+    320,
+    646,
+    98,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER J. SHARKEY",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    576,
+    688,
+    258,
+    20
+   ],
+   "bbox_old": [
+    575,
+    689,
+    257,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHARKEY",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    175,
+    895,
+    103,
+    19
+   ],
+   "bbox_old": [
+    174,
+    895,
+    102,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    732,
+    961,
+    166,
+    19
+   ],
+   "bbox_old": [
+    730,
+    961,
+    165,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    920,
+    548,
+    131,
+    16
+   ],
+   "bbox_old": [
+    919,
+    550,
+    131,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    240,
+    522,
+    176,
+    21
+   ],
+   "bbox_old": [
+    239,
+    523,
+    175,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMAS ARNETT,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    363,
+    796,
+    207,
+    21
+   ],
+   "bbox_old": [
+    362,
+    796,
+    206,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT LEO VAUGHN,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    246,
+    971,
+    266,
+    21
+   ],
+   "bbox_old": [
+    245,
+    971,
+    265,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VERNA HOLTENREITER,",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    261,
+    1021,
+    282,
+    21
+   ],
+   "bbox_old": [
+    260,
+    1021,
+    281,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROCCO SCHIRALLI,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    263,
+    1122,
+    236,
+    20
+   ],
+   "bbox_old": [
+    262,
+    1122,
+    235,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH KERNAN,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    268,
+    344,
+    207,
+    21
+   ],
+   "bbox_old": [
+    267,
+    345,
+    206,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER J. SHARKEY,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    267,
+    418,
+    270,
+    21
+   ],
+   "bbox_old": [
+    266,
+    419,
+    269,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    907,
+    205,
+    130,
+    16
+   ],
+   "bbox_old": [
+    906,
+    207,
+    130,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 235,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 15,
+   "3": 1
+  },
+  "top_salience": 68,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ }
+}

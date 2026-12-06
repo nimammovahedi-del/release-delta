@@ -1,0 +1,132 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10310-10271.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121645-05'00'",
+  "modDate": "D:20180310121645-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.738,
+   "inliers": 1215,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.782,
+   "inliers": 819,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ERICH W. ISENSTEAD",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    615,
+    936,
+    223,
+    18
+   ],
+   "bbox_old": [
+    618,
+    949,
+    223,
+    18
+   ],
+   "conf": 91.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10310-10271",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    12,
+    0,
+    101,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    102,
+    17
+   ],
+   "conf": 75.0,
+   "salience": 58,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 18,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ }
+}

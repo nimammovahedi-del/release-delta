@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221433+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.933,
+   "inliers": 4607,
+   "fit": 0.933,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.672,
+   "inliers": 2131,
+   "fit": 0.672,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 13
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    33,
+    14
+   ],
+   "conf": 90.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF JFK, SEN.",
+   "chars": 92,
+   "words": 14,
+   "bbox_new": [
+    141,
+    1599,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    141,
+    1599,
+    1098,
+    15
+   ],
+   "conf": 94.6,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK, JR",
+   "chars": 24,
+   "words": 6,
+   "bbox_new": [
+    96,
+    1621,
+    270,
+    14
+   ],
+   "bbox_old": [
+    95,
+    1621,
+    270,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6879031 Doc Ref ID: A4269371",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    48,
+    537,
+    14
+   ],
+   "bbox_old": [
+    41,
+    47,
+    537,
+    14
+   ],
+   "conf": 93.9,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish TUDN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    178,
+    163,
+    287,
+    17
+   ],
+   "bbox_old": [
+    177,
+    162,
+    287,
+    17
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Tunis:",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    180,
+    421,
+    145,
+    17
+   ],
+   "bbox_old": [
+    179,
+    420,
+    144,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Ankara:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    179,
+    450,
+    161,
+    17
+   ],
+   "bbox_old": [
+    178,
+    449,
+    160,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TUDB $6112",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    621,
+    1340,
+    150,
+    20
+   ],
+   "bbox_old": [
+    621,
+    1340,
+    149,
+    20
+   ],
+   "conf": 85.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    182,
+    1400,
+    106,
+    17
+   ],
+   "bbox_old": [
+    182,
+    1399,
+    105,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive OF JFK, SEN.",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    276,
+    1577,
+    963,
+    15
+   ],
+   "bbox_old": [
+    276,
+    1576,
+    962,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    40,
+    1599,
+    41,
+    13
+   ],
+   "bbox_old": [
+    40,
+    1598,
+    40,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 200,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10113-10276.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093010-05'00'",
+  "modDate": "D:20180310093010-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.662,
+   "inliers": 1020,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 16
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.689,
+   "inliers": 1062,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.692,
+   "inliers": 1376,
+   "fit": 0.924,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tom Flores,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    560,
+    406,
+    138,
+    19
+   ],
+   "bbox_old": [
+    546,
+    429,
+    136,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    370,
+    536,
+    77,
+    15
+   ],
+   "bbox_old": [
+    358,
+    559,
+    76,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    947,
+    603,
+    74,
+    16
+   ],
+   "bbox_old": [
+    928,
+    629,
+    73,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    374,
+    890,
+    77,
+    15
+   ],
+   "bbox_old": [
+    359,
+    914,
+    76,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    209,
+    1018,
+    77,
+    16
+   ],
+   "bbox_old": [
+    195,
+    1041,
+    76,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tom Flores,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    503,
+    456,
+    136,
+    19
+   ],
+   "bbox_old": [
+    486,
+    484,
+    134,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    861,
+    557,
+    76,
+    15
+   ],
+   "bbox_old": [
+    840,
+    585,
+    75,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    168,
+    609,
+    76,
+    16
+   ],
+   "bbox_old": [
+    154,
+    638,
+    75,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    515,
+    910,
+    75,
+    16
+   ],
+   "bbox_old": [
+    498,
+    940,
+    74,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    686,
+    179,
+    76,
+    17
+   ],
+   "bbox_old": [
+    675,
+    204,
+    75,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    791,
+    379,
+    77,
+    16
+   ],
+   "bbox_old": [
+    778,
+    404,
+    76,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 4,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 22,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 9,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

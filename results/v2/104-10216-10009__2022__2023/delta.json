@@ -1,0 +1,119 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130820-05'00'",
+  "modDate": "D:20221207130820-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090826-04'00'",
+  "modDate": "D:20230406090826-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4783,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LIMA",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    418,
+    684,
+    46,
+    17
+   ],
+   "bbox_old": [
+    418,
+    684,
+    46,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LIMA",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    322,
+    767,
+    47,
+    18
+   ],
+   "bbox_old": [
+    322,
+    767,
+    47,
+    18
+   ],
+   "conf": 84.0,
+   "salience": 26,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 8,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 28,
+  "reason_labels": []
+ }
+}

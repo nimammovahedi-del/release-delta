@@ -1,0 +1,385 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Manager 5.0.21 #S1500",
+  "producer": "Adobe PDF Scan Library 3.1",
+  "creationDate": "D:20171101193100-04'00'",
+  "modDate": "D:20171101193100-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.615,
+   "inliers": 728,
+   "fit": 0.955,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.57,
+   "inliers": 774,
+   "fit": 0.923,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.595,
+   "inliers": 599,
+   "fit": 0.879,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 31,
+    "hide": 13
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    883,
+    486,
+    318,
+    80
+   ],
+   "bbox_old": [
+    871,
+    517,
+    306,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK biiii)",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    684,
+    931,
+    103,
+    24
+   ],
+   "bbox_old": [
+    680,
+    953,
+    100,
+    24
+   ],
+   "conf": 83.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "PULLEY, Ingrid",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    280,
+    339,
+    177,
+    18
+   ],
+   "bbox_old": [
+    363,
+    403,
+    169,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "20 January 1934,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    370,
+    361,
+    198,
+    21
+   ],
+   "bbox_old": [
+    449,
+    424,
+    189,
+    20
+   ],
+   "conf": 94.7,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "PULLEY, Ingrid",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    55,
+    147,
+    176,
+    19
+   ],
+   "bbox_old": [
+    159,
+    230,
+    170,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "1934",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    271,
+    169,
+    48,
+    21
+   ],
+   "bbox_old": [
+    368,
+    253,
+    46,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Arthur Lee Jr., 425-94-4603,",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    231,
+    443,
+    350,
+    21
+   ],
+   "bbox_old": [
+    329,
+    522,
+    337,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    621,
+    497,
+    37,
+    15
+   ],
+   "bbox_old": [
+    705,
+    577,
+    35,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    368,
+    521,
+    37,
+    15
+   ],
+   "bbox_old": [
+    461,
+    599,
+    35,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    167,
+    571,
+    36,
+    15
+   ],
+   "bbox_old": [
+    268,
+    647,
+    34,
+    14
+   ],
+   "conf": 84.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    584,
+    596,
+    35,
+    15
+   ],
+   "bbox_old": [
+    669,
+    674,
+    33,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    570,
+    722,
+    36,
+    15
+   ],
+   "bbox_old": [
+    656,
+    797,
+    34,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 72,
+  "hidden_spans": 1,
+  "hidden_chars": 10,
+  "image_spans": 1,
+  "bands": {
+   "0": 6,
+   "1": 1,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

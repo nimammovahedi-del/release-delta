@@ -1,0 +1,141 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107140327-05'00'",
+  "modDate": "D:20171107140327-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.979,
+   "inliers": 1612,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guido de Phillips",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    633,
+    590,
+    254,
+    21
+   ],
+   "bbox_old": [
+    631,
+    591,
+    253,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "De Phillips",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    348,
+    744,
+    163,
+    20
+   ],
+   "bbox_old": [
+    347,
+    745,
+    162,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    647,
+    15,
+    319,
+    86
+   ],
+   "bbox_old": [
+    645,
+    17,
+    318,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 28,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

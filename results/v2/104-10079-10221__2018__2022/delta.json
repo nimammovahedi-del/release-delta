@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10079-10221.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091422-05'00'",
+  "modDate": "D:20180310091422-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014121546-04'00'",
+  "modDate": "D:20221014121546-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.977,
+   "inliers": 3112,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.986,
+   "inliers": 3471,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.982,
+   "inliers": 3302,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 17
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.992,
+   "inliers": 4083,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SE UNDER THE PRESIDENT",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    305,
+    17,
+    252,
+    14
+   ],
+   "bbox_old": [
+    305,
+    16,
+    252,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cornell",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    606,
+    342,
+    90,
+    23
+   ],
+   "bbox_old": [
+    606,
+    342,
+    90,
+    23
+   ],
+   "conf": 69.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Legion of",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    417,
+    991,
+    114,
+    22
+   ],
+   "bbox_old": [
+    417,
+    991,
+    114,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tthacal?",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    444,
+    967,
+    91,
+    38
+   ],
+   "bbox_old": [
+    443,
+    966,
+    91,
+    38
+   ],
+   "conf": 69.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "City.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1120,
+    1282,
+    7,
+    7
+   ],
+   "bbox_old": [
+    1120,
+    1282,
+    7,
+    7
+   ],
+   "conf": 93.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 22,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ }
+}

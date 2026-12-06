@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20180306160341-05'00'",
+  "modDate": "D:20180306160341-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1668,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.963,
+   "inliers": 1896,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.996,
+   "inliers": 1739,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    708,
+    1104,
+    318,
+    81
+   ],
+   "bbox_old": [
+    706,
+    1105,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAN",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    399,
+    575,
+    43,
+    18
+   ],
+   "bbox_old": [
+    398,
+    576,
+    42,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1184,
+    405,
+    89,
+    37
+   ],
+   "bbox_old": [
+    1182,
+    407,
+    89,
+    37
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 3,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

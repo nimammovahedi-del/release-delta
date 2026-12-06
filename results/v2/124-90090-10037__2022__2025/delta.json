@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.888,
+   "inliers": 424,
+   "fit": 0.888,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.933,
+   "inliers": 906,
+   "fit": 0.933,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.953,
+   "inliers": 1340,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    799,
+    1149,
+    52,
+    14
+   ],
+   "bbox_old": [
+    1039,
+    1543,
+    73,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Miami: Consulate",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    207,
+    348,
+    394,
+    26
+   ],
+   "bbox_old": [
+    224,
+    441,
+    542,
+    38
+   ],
+   "conf": 93.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\\Santo Foreign Ministry",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    208,
+    383,
+    466,
+    25
+   ],
+   "bbox_old": [
+    225,
+    489,
+    641,
+    37
+   ],
+   "conf": 83.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg DSE-45",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    149,
+    409,
+    218,
+    32
+   ],
+   "bbox_old": [
+    144,
+    525,
+    300,
+    45
+   ],
+   "conf": 90.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act 5 (g)(2)(D) Act 5",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    144,
+    1432,
+    873,
+    35
+   ],
+   "bbox_old": [
+    129,
+    1934,
+    1203,
+    49
+   ],
+   "conf": 78.4,
+   "salience": 61,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 50,
+  "hidden_spans": 2,
+  "hidden_chars": 27,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

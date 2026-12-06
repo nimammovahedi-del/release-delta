@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106085146-05'00'",
+  "modDate": "D:20171106085146-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 1700,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.958,
+   "inliers": 1420,
+   "fit": 0.958,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "inedy",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1085,
+    164,
+    34,
+    13
+   ],
+   "bbox_old": [
+    1082,
+    165,
+    33,
+    12
+   ],
+   "conf": 78.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ler the John",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    950,
+    161,
+    81,
+    13
+   ],
+   "bbox_old": [
+    947,
+    162,
+    80,
+    13
+   ],
+   "conf": 83.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ote].",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1010,
+    200,
+    30,
+    17
+   ],
+   "bbox_old": [
+    1007,
+    201,
+    29,
+    16
+   ],
+   "conf": 75.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH MEROLA,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    383,
+    607,
+    207,
+    23
+   ],
+   "bbox_old": [
+    382,
+    608,
+    206,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEROLA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    84,
+    814,
+    86,
+    18
+   ],
+   "bbox_old": [
+    84,
+    815,
+    85,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEROLA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    569,
+    956,
+    88,
+    19
+   ],
+   "bbox_old": [
+    567,
+    957,
+    87,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEROLA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    887,
+    999,
+    89,
+    19
+   ],
+   "bbox_old": [
+    885,
+    1000,
+    88,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 44,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": []
+ }
+}

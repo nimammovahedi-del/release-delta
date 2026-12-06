@@ -1,0 +1,235 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10216-10379.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028205956-04'00'",
+  "modDate": "D:20171028205956-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10216-10379.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315140335-04'00'",
+  "modDate": "D:20180315140335-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.976,
+   "inliers": 4581,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.972,
+   "inliers": 4568,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.988,
+   "inliers": 4714,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.993,
+   "inliers": 4849,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RABAT",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    361,
+    319,
+    62,
+    16
+   ],
+   "bbox_old": [
+    361,
+    319,
+    62,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PARIS is",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    449,
+    320,
+    155,
+    17
+   ],
+   "bbox_old": [
+    449,
+    320,
+    155,
+    17
+   ],
+   "conf": 75.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RCA'S BROTHER-IN-LAW.",
+   "chars": 21,
+   "words": 2,
+   "bbox_new": [
+    729,
+    880,
+    253,
+    18
+   ],
+   "bbox_old": [
+    728,
+    880,
+    253,
+    18
+   ],
+   "conf": 85.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PARI",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    621,
+    554,
+    48,
+    17
+   ],
+   "bbox_old": [
+    620,
+    553,
+    48,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PARI/MADR",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    842,
+    892,
+    111,
+    20
+   ],
+   "bbox_old": [
+    841,
+    892,
+    111,
+    20
+   ],
+   "conf": 86.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 47,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 32,
+  "reason_labels": []
+ }
+}

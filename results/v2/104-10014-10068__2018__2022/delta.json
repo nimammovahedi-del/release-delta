@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10014-10068.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085302-05'00'",
+  "modDate": "D:20180310085302-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122303-04'00'",
+  "modDate": "D:20221014122303-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 3643,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 2653,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Torchuk, Sluzer,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    848,
+    1057,
+    216,
+    17
+   ],
+   "bbox_old": [
+    848,
+    1057,
+    216,
+    17
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Schlobochekov.",
+   "chars": 14,
+   "words": 1,
+   "bbox_new": [
+    262,
+    1084,
+    133,
+    15
+   ],
+   "bbox_old": [
+    262,
+    1083,
+    132,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Aleksey YEGOROV Leonid GOLUBOVSKIY",
+   "chars": 34,
+   "words": 4,
+   "bbox_new": [
+    224,
+    1110,
+    431,
+    19
+   ],
+   "bbox_old": [
+    224,
+    1109,
+    430,
+    19
+   ],
+   "conf": 91.2,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 50,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106100231-05'00'",
+  "modDate": "D:20171106100231-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.98,
+   "inliers": 2351,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.952,
+   "inliers": 2169,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.967,
+   "inliers": 2329,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH I, BREEN, JR.,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    594,
+    849,
+    312,
+    22
+   ],
+   "bbox_old": [
+    593,
+    849,
+    311,
+    22
+   ],
+   "conf": 87.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT VREELAND,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    594,
+    949,
+    240,
+    21
+   ],
+   "bbox_old": [
+    593,
+    949,
+    239,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND MORRISON,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    649,
+    361,
+    252,
+    20
+   ],
+   "bbox_old": [
+    648,
+    361,
+    251,
+    20
+   ],
+   "conf": 93.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NAOMI FOSTER,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    649,
+    461,
+    193,
+    21
+   ],
+   "bbox_old": [
+    648,
+    461,
+    192,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 67,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ }
+}

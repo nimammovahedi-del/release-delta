@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124930-05'00'",
+  "modDate": "D:20221207124930-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034924-04'00'",
+  "modDate": "D:20250318034924-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.978,
+   "inliers": 3829,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "establishment of urier routes U.S. and i",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    160,
+    635,
+    749,
+    22
+   ],
+   "bbox_old": [
+    159,
+    635,
+    749,
+    22
+   ],
+   "conf": 88.1,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "contacts in Cuba",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    160,
+    661,
+    239,
+    18
+   ],
+   "bbox_old": [
+    159,
+    661,
+    239,
+    18
+   ],
+   "conf": 94.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "assist in establishing",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    702,
+    883,
+    330,
+    23
+   ],
+   "bbox_old": [
+    702,
+    882,
+    330,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "courtier",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    159,
+    909,
+    106,
+    18
+   ],
+   "bbox_old": [
+    158,
+    909,
+    106,
+    18
+   ],
+   "conf": 68.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "establish such a",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    160,
+    958,
+    238,
+    18
+   ],
+   "bbox_old": [
+    159,
+    958,
+    238,
+    18
+   ],
+   "conf": 94.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "assist the establishment of~a courier a",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    205,
+    1057,
+    737,
+    19
+   ],
+   "bbox_old": [
+    204,
+    1056,
+    737,
+    19
+   ],
+   "conf": 89.3,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 133,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

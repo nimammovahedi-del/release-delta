@@ -1,0 +1,462 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145437-04'00'",
+  "modDate": "D:20250925145437-04'00'",
+  "page_count": 31,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.483,
+   "inliers": 551,
+   "fit": 0.807,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 5,
+   "match": 0.659,
+   "inliers": 764,
+   "fit": 0.894,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 12,
+   "match": 0.642,
+   "inliers": 811,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 13,
+   "match": 0.646,
+   "inliers": 548,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 24
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 17,
+   "match": 0.335,
+   "inliers": 683,
+   "fit": 0.639,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 5,
+   "new": 20,
+   "match": 0.782,
+   "inliers": 605,
+   "fit": 0.945,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 30,
+   "match": 0.414,
+   "inliers": 387,
+   "fit": 0.675,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14,
+  15,
+  16,
+  18,
+  19,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    966,
+    277,
+    120,
+    10
+   ],
+   "bbox_old": [
+    998,
+    225,
+    132,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H, WHITE",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    334,
+    934,
+    150,
+    19
+   ],
+   "bbox_old": [
+    308,
+    950,
+    165,
+    21
+   ],
+   "conf": 80.5,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C, WALLACE.",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    335,
+    957,
+    228,
+    18
+   ],
+   "bbox_old": [
+    309,
+    975,
+    251,
+    20
+   ],
+   "conf": 81.3,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Grand Jury Act",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    216,
+    1406,
+    133,
+    31
+   ],
+   "bbox_old": [
+    176,
+    1466,
+    146,
+    34
+   ],
+   "conf": 94.7,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 17,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C, WALLACE,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    377,
+    535,
+    229,
+    20
+   ],
+   "bbox_old": [
+    356,
+    511,
+    252,
+    22
+   ],
+   "conf": 91.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 17,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JEK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    747,
+    443,
+    119,
+    15
+   ],
+   "bbox_old": [
+    766,
+    412,
+    131,
+    17
+   ],
+   "conf": 93.3,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 20,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK EDWARD LOBIANCO",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    344,
+    1099,
+    288,
+    18
+   ],
+   "bbox_old": [
+    319,
+    1130,
+    317,
+    19
+   ],
+   "conf": 92.3,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 20,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P. WHITE",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    387,
+    1122,
+    107,
+    19
+   ],
+   "bbox_old": [
+    366,
+    1155,
+    118,
+    20
+   ],
+   "conf": 80.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 20,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C. WALLACE",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    345,
+    1191,
+    218,
+    18
+   ],
+   "bbox_old": [
+    320,
+    1231,
+    240,
+    19
+   ],
+   "conf": 89.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 30,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK EDWARD LOBIANCO,",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    422,
+    395,
+    298,
+    19
+   ],
+   "bbox_old": [
+    406,
+    357,
+    328,
+    21
+   ],
+   "conf": 93.3,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 30,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE,",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    423,
+    463,
+    161,
+    20
+   ],
+   "bbox_old": [
+    407,
+    432,
+    177,
+    22
+   ],
+   "conf": 79.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 30,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES WALLACE,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    424,
+    599,
+    228,
+    20
+   ],
+   "bbox_old": [
+    408,
+    581,
+    251,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 31,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 149,
+  "hidden_spans": 2,
+  "hidden_chars": 20,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 9,
+   "3": 2
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

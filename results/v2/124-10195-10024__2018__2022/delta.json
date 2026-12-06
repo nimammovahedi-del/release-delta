@@ -1,0 +1,392 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 14,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 14,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.774,
+   "inliers": 1656,
+   "fit": 0.774,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1782,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1824,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.988,
+   "inliers": 1790,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1910,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1814,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.998,
+   "inliers": 1716,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.998,
+   "inliers": 1727,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.998,
+   "inliers": 1857,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.988,
+   "inliers": 1786,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.997,
+   "inliers": 1833,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.998,
+   "inliers": 1627,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.997,
+   "inliers": 1949,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 0.997,
+   "inliers": 1980,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the John F. kennedy",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    878,
+    1123,
+    152,
+    32
+   ],
+   "bbox_old": [
+    876,
+    1123,
+    151,
+    32
+   ],
+   "conf": 91.2,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "92 (44 LISC 2107 Note].",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    775,
+    1163,
+    172,
+    32
+   ],
+   "bbox_old": [
+    773,
+    1163,
+    171,
+    32
+   ],
+   "conf": 80.4,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Anthony Ceriali",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    459,
+    392,
+    226,
+    25
+   ],
+   "bbox_old": [
+    458,
+    393,
+    225,
+    25
+   ],
+   "conf": 90.5,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    868,
+    532,
+    131,
+    16
+   ],
+   "bbox_old": [
+    867,
+    534,
+    131,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 9,
+   "page_old": 9,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ben Krell",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    296,
+    1091,
+    134,
+    19
+   ],
+   "bbox_old": [
+    295,
+    1091,
+    133,
+    19
+   ],
+   "conf": 90.5,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 9,
+   "page_old": 9,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    890,
+    1027,
+    100,
+    16
+   ],
+   "bbox_old": [
+    889,
+    1028,
+    100,
+    16
+   ],
+   "conf": 83.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 14,
+  "pages_new": 14,
+  "pages_matched": 14,
+  "pages_ok": 14,
+  "ocr_pages": 28,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 66,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ }
+}

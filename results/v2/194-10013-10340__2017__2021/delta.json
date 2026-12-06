@@ -1,0 +1,375 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Manager 5.0.21 #S1500",
+  "producer": "Adobe PDF Scan Library 3.1",
+  "creationDate": "D:20171102081022-04'00'",
+  "modDate": "D:20171102081022-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.584,
+   "inliers": 625,
+   "fit": 0.933,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 27
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.581,
+   "inliers": 581,
+   "fit": 0.901,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 22
+   },
+   "revealed": 11,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  2
+ ],
+ "unmatched_new_pages": [
+  1,
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    915,
+    456,
+    318,
+    80
+   ],
+   "bbox_old": [
+    899,
+    492,
+    304,
+    78
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Ingrid Pulley nee",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    782,
+    426,
+    216,
+    19
+   ],
+   "bbox_old": [
+    840,
+    457,
+    208,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Katterre.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    109,
+    451,
+    113,
+    16
+   ],
+   "bbox_old": [
+    193,
+    479,
+    108,
+    15
+   ],
+   "conf": 90.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    291,
+    500,
+    77,
+    20
+   ],
+   "bbox_old": [
+    367,
+    528,
+    74,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    975,
+    548,
+    76,
+    20
+   ],
+   "bbox_old": [
+    1025,
+    576,
+    73,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    175,
+    698,
+    86,
+    20
+   ],
+   "bbox_old": [
+    255,
+    720,
+    82,
+    19
+   ],
+   "conf": 87.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    265,
+    797,
+    77,
+    20
+   ],
+   "bbox_old": [
+    341,
+    816,
+    74,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    433,
+    822,
+    77,
+    20
+   ],
+   "bbox_old": [
+    503,
+    841,
+    74,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "James W. Pulley,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    111,
+    995,
+    201,
+    20
+   ],
+   "bbox_old": [
+    193,
+    1008,
+    192,
+    20
+   ],
+   "conf": 92.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    949,
+    1070,
+    77,
+    20
+   ],
+   "bbox_old": [
+    998,
+    1084,
+    74,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    291,
+    1216,
+    77,
+    20
+   ],
+   "bbox_old": [
+    365,
+    1224,
+    73,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Pulley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    614,
+    1339,
+    76,
+    20
+   ],
+   "bbox_old": [
+    674,
+    1344,
+    73,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 33,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 9,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

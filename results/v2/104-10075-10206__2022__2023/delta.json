@@ -1,0 +1,191 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207122050-05'00'",
+  "modDate": "D:20221207122050-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090741-04'00'",
+  "modDate": "D:20230406090741-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 4000,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REYNA (CALLARRETA) DE",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    439,
+    527,
+    332,
+    28
+   ],
+   "bbox_old": [
+    439,
+    527,
+    332,
+    28
+   ],
+   "conf": 82.7,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAMLET GONCALVEZ, FIRST SECRETARY",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    600,
+    569,
+    524,
+    42
+   ],
+   "bbox_old": [
+    600,
+    569,
+    524,
+    42
+   ],
+   "conf": 90.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "URUGUAYAN EMBASSY ALFREDO AND MARCELO,",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    98,
+    626,
+    891,
+    43
+   ],
+   "bbox_old": [
+    98,
+    626,
+    890,
+    43
+   ],
+   "conf": 84.4,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DIP 2757.) 257",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    97,
+    681,
+    992,
+    35
+   ],
+   "bbox_old": [
+    97,
+    681,
+    991,
+    35
+   ],
+   "conf": 76.7,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALFREDO)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    660,
+    986,
+    123,
+    46
+   ],
+   "bbox_old": [
+    659,
+    985,
+    122,
+    45
+   ],
+   "conf": 56.0,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 114,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

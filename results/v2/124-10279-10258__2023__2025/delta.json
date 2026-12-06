@@ -1,0 +1,943 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161554-04'00'",
+  "modDate": "D:20230614161554-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034930-04'00'",
+  "modDate": "D:20250318034930-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3124,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.99,
+   "inliers": 2726,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 4,
+   "hidden": 3
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2733,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.992,
+   "inliers": 1699,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 15,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.972,
+   "inliers": 1110,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 3
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INTELLIGENCE",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    398,
+    1203,
+    182,
+    21
+   ],
+   "bbox_old": [
+    397,
+    1204,
+    182,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VASILEVIC en ory",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    139,
+    1208,
+    857,
+    53
+   ],
+   "bbox_old": [
+    138,
+    1209,
+    857,
+    53
+   ],
+   "conf": 73.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Latter. mad \u00a30 Los Angeles 1960, pPprtcd",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    141,
+    1246,
+    936,
+    43
+   ],
+   "bbox_old": [
+    140,
+    1247,
+    936,
+    43
+   ],
+   "conf": 83.1,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Soviets 4",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    140,
+    1259,
+    169,
+    57
+   ],
+   "bbox_old": [
+    139,
+    1260,
+    169,
+    57
+   ],
+   "conf": 74.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FBI INFORMATION CONTAINED",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    48,
+    10,
+    270,
+    11
+   ],
+   "bbox_old": [
+    49,
+    13,
+    270,
+    11
+   ],
+   "conf": 89.3,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "IS UNCLASSIFIED",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    82,
+    31,
+    160,
+    12
+   ],
+   "bbox_old": [
+    83,
+    34,
+    160,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "06-12-2023 BY ADG",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    60,
+    53,
+    293,
+    11
+   ],
+   "bbox_old": [
+    61,
+    56,
+    293,
+    11
+   ],
+   "conf": 90.3,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INTELLIGENCE",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    252,
+    780,
+    181,
+    46
+   ],
+   "bbox_old": [
+    252,
+    781,
+    181,
+    46
+   ],
+   "conf": 96.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"VALENTIN,\" the new,Spviet of",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    146,
+    917,
+    588,
+    26
+   ],
+   "bbox_old": [
+    145,
+    918,
+    588,
+    26
+   ],
+   "conf": 85.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a Soviet Embas \u2018ee who",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    584,
+    944,
+    438,
+    20
+   ],
+   "bbox_old": [
+    584,
+    945,
+    438,
+    20
+   ],
+   "conf": 87.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "arrived in Mexico City with_his family ber 3}",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    144,
+    941,
+    803,
+    76
+   ],
+   "bbox_old": [
+    143,
+    942,
+    803,
+    76
+   ],
+   "conf": 80.6,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "As soon as a ograph off it",
+   "chars": 26,
+   "words": 7,
+   "bbox_new": [
+    145,
+    993,
+    830,
+    23
+   ],
+   "bbox_old": [
+    144,
+    994,
+    830,
+    23
+   ],
+   "conf": 85.4,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "shown who immediately and positively identified",
+   "chars": 47,
+   "words": 6,
+   "bbox_new": [
+    145,
+    1007,
+    877,
+    39
+   ],
+   "bbox_old": [
+    144,
+    1008,
+    877,
+    39
+   ],
+   "conf": 89.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "him as(his principal \u201cVALENTIN,",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    143,
+    1035,
+    466,
+    51
+   ],
+   "bbox_old": [
+    142,
+    1036,
+    466,
+    51
+   ],
+   "conf": 81.2,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ganuary 11)",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    341,
+    1094,
+    149,
+    22
+   ],
+   "bbox_old": [
+    341,
+    1095,
+    149,
+    22
+   ],
+   "conf": 87.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BAKU.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    341,
+    1144,
+    60,
+    17
+   ],
+   "bbox_old": [
+    341,
+    1145,
+    60,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "report \u2018of his activities A",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    235,
+    1167,
+    499,
+    30
+   ],
+   "bbox_old": [
+    235,
+    1168,
+    499,
+    30
+   ],
+   "conf": 84.8,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Soviet message on",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    614,
+    1218,
+    257,
+    22
+   ],
+   "bbox_old": [
+    614,
+    1219,
+    257,
+    22
+   ],
+   "conf": 94.7,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "drop at Pildres and Pestalozz",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    447,
+    1242,
+    438,
+    22
+   ],
+   "bbox_old": [
+    447,
+    1243,
+    438,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on KULIN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    250,
+    1295,
+    543,
+    25
+   ],
+   "bbox_old": [
+    250,
+    1296,
+    543,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(February",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    446,
+    1306,
+    137,
+    45
+   ],
+   "bbox_old": [
+    446,
+    1307,
+    137,
+    45
+   ],
+   "conf": 95.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "retrieved Soviet Message No. 22\\on",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    401,
+    1368,
+    515,
+    23
+   ],
+   "bbox_old": [
+    401,
+    1369,
+    515,
+    23
+   ],
+   "conf": 90.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "was type",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    897,
+    267,
+    120,
+    22
+   ],
+   "bbox_old": [
+    897,
+    268,
+    120,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "undeveloped_35 mm. film. The Soviets",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    442,
+    291,
+    560,
+    28
+   ],
+   "bbox_old": [
+    441,
+    292,
+    560,
+    28
+   ],
+   "conf": 89.6,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "inquired how and Where LA",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    143,
+    324,
+    377,
+    27
+   ],
+   "bbox_old": [
+    143,
+    325,
+    376,
+    27
+   ],
+   "conf": 95.6,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "e Ios Angeles",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    355,
+    373,
+    194,
+    22
+   ],
+   "bbox_old": [
+    354,
+    374,
+    193,
+    22
+   ],
+   "conf": 84.7,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "e displacement of a",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    174,
+    423,
+    286,
+    25
+   ],
+   "bbox_old": [
+    174,
+    424,
+    285,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "e intensity of",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    174,
+    449,
+    210,
+    24
+   ],
+   "bbox_old": [
+    174,
+    450,
+    209,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "depos: Giessage No. 22 in the established",
+   "chars": 41,
+   "words": 7,
+   "bbox_new": [
+    402,
+    579,
+    711,
+    46
+   ],
+   "bbox_old": [
+    402,
+    580,
+    711,
+    46
+   ],
+   "conf": 92.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dead drop on ary 25",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    145,
+    621,
+    348,
+    26
+   ],
+   "bbox_old": [
+    145,
+    622,
+    347,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the prior Soviet",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    434,
+    643,
+    240,
+    25
+   ],
+   "bbox_old": [
+    434,
+    644,
+    239,
+    25
+   ],
+   "conf": 93.3,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Soviet Message No. 2 (retrieved)",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    298,
+    678,
+    533,
+    48
+   ],
+   "bbox_old": [
+    298,
+    679,
+    532,
+    48
+   ],
+   "conf": 88.6,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Monday of the month",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    662,
+    740,
+    287,
+    25
+   ],
+   "bbox_old": [
+    661,
+    741,
+    287,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ast Monday of the",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    163,
+    772,
+    256,
+    24
+   ],
+   "bbox_old": [
+    163,
+    773,
+    255,
+    24
+   ],
+   "conf": 95.2,
+   "salience": 13,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 20,
+  "revealed_chars": 522,
+  "hidden_spans": 3,
+  "hidden_chars": 57,
+  "image_spans": 0,
+  "bands": {
+   "0": 11,
+   "1": 14,
+   "2": 6,
+   "3": 3
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122112-04'00'",
+  "modDate": "D:20221014122112-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.697,
+   "inliers": 877,
+   "fit": 0.939,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 6,
+   "match": 0.764,
+   "inliers": 1062,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 7,
+   "match": 0.752,
+   "inliers": 938,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0,
+  2,
+  3,
+  4,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Cite",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    318,
+    867,
+    58,
+    18
+   ],
+   "bbox_old": [
+    312,
+    850,
+    57,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    760,
+    939,
+    42,
+    18
+   ],
+   "bbox_old": [
+    753,
+    924,
+    41,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "The Guatemala",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    375,
+    214,
+    202,
+    18
+   ],
+   "bbox_old": [
+    382,
+    197,
+    201,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 8,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 11,
+  "reason_labels": []
+ }
+}

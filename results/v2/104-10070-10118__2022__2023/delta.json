@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130321-05'00'",
+  "modDate": "D:20221207130321-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230331113640-04'00'",
+  "modDate": "D:20230331113640-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 4671,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mail coverage on the offices. We do not know how",
+   "chars": 48,
+   "words": 10,
+   "bbox_new": [
+    201,
+    1065,
+    764,
+    23
+   ],
+   "bbox_old": [
+    200,
+    1064,
+    764,
+    23
+   ],
+   "conf": 92.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "such a or a8 to bo the case",
+   "chars": 27,
+   "words": 8,
+   "bbox_new": [
+    202,
+    1087,
+    803,
+    20
+   ],
+   "bbox_old": [
+    201,
+    1086,
+    803,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "it extends this category of foreign rail.",
+   "chars": 41,
+   "words": 7,
+   "bbox_new": [
+    204,
+    1109,
+    598,
+    21
+   ],
+   "bbox_old": [
+    203,
+    1108,
+    598,
+    21
+   ],
+   "conf": 88.9,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "continued",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    833,
+    1044,
+    117,
+    15
+   ],
+   "bbox_old": [
+    833,
+    1043,
+    117,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 7,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 116,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

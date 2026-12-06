@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130329-05'00'",
+  "modDate": "D:20221207130329-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318133138-04'00'",
+  "modDate": "D:20250318133138-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4077,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4. One source of Tyler's income has been the Agency. He",
+   "chars": 55,
+   "words": 11,
+   "bbox_new": [
+    278,
+    197,
+    767,
+    25
+   ],
+   "bbox_old": [
+    278,
+    196,
+    766,
+    25
+   ],
+   "conf": 95.2,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "has been utilized by Central Cover Staff, the Office of Security and the",
+   "chars": 72,
+   "words": 13,
+   "bbox_new": [
+    198,
+    226,
+    915,
+    25
+   ],
+   "bbox_old": [
+    198,
+    225,
+    914,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Office of General Counsel to my knowledge. I do not think he has been",
+   "chars": 69,
+   "words": 14,
+   "bbox_new": [
+    198,
+    254,
+    915,
+    23
+   ],
+   "bbox_old": [
+    198,
+    253,
+    914,
+    23
+   ],
+   "conf": 95.9,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "heavily involved in operations, but rather has furnished backstopping",
+   "chars": 69,
+   "words": 9,
+   "bbox_new": [
+    197,
+    284,
+    896,
+    26
+   ],
+   "bbox_old": [
+    197,
+    283,
+    895,
+    26
+   ],
+   "conf": 94.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and safehouse support. On at least one occasion I raised the question",
+   "chars": 69,
+   "words": 12,
+   "bbox_new": [
+    198,
+    312,
+    906,
+    25
+   ],
+   "bbox_old": [
+    198,
+    311,
+    905,
+    25
+   ],
+   "conf": 93.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as to whether we were not using Tyler too much. In view of your interest\u2019",
+   "chars": 73,
+   "words": 15,
+   "bbox_new": [
+    198,
+    338,
+    965,
+    28
+   ],
+   "bbox_old": [
+    198,
+    337,
+    964,
+    28
+   ],
+   "conf": 94.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "I have asked for a summary of our association with Tyler.",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    197,
+    371,
+    756,
+    24
+   ],
+   "bbox_old": [
+    196,
+    370,
+    756,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 47,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 464,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ }
+}

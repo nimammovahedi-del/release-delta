@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.766,
+   "inliers": 3646,
+   "fit": 0.766,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.906,
+   "inliers": 3111,
+   "fit": 0.906,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 30
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "under the John",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    803,
+    394,
+    172,
+    13
+   ],
+   "bbox_old": [
+    804,
+    395,
+    173,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    828,
+    469,
+    131,
+    12
+   ],
+   "bbox_old": [
+    829,
+    470,
+    132,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fin",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    571,
+    1223,
+    29,
+    9
+   ],
+   "bbox_old": [
+    570,
+    1222,
+    29,
+    9
+   ],
+   "conf": 85.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    341,
+    1161,
+    382,
+    90
+   ],
+   "bbox_old": [
+    340,
+    1160,
+    382,
+    90
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 25,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 3
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

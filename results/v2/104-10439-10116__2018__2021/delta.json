@@ -1,0 +1,448 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10439-10116.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310125719-05'00'",
+  "modDate": "D:20180310125719-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.456,
+   "inliers": 673,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 11
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.599,
+   "inliers": 1212,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.597,
+   "inliers": 803,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.537,
+   "inliers": 1167,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 12
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid Paris.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    479,
+    900,
+    251,
+    17
+   ],
+   "bbox_old": [
+    568,
+    925,
+    250,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    945,
+    1100,
+    91,
+    17
+   ],
+   "bbox_old": [
+    1029,
+    1131,
+    91,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    345,
+    1118,
+    73,
+    36
+   ],
+   "bbox_old": [
+    429,
+    1139,
+    73,
+    36
+   ],
+   "conf": 82.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Earle",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    795,
+    1202,
+    73,
+    17
+   ],
+   "bbox_old": [
+    877,
+    1229,
+    73,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "-CIA HISTORICAL REVIEW PROGRAM",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    638,
+    1687,
+    505,
+    60
+   ],
+   "bbox_old": [
+    708,
+    1706,
+    505,
+    68
+   ],
+   "conf": 87.8,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IN FULL 1998",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    865,
+    1749,
+    197,
+    34
+   ],
+   "bbox_old": [
+    934,
+    1771,
+    197,
+    37
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    512,
+    967,
+    91,
+    18
+   ],
+   "bbox_old": [
+    529,
+    965,
+    91,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    894,
+    1199,
+    76,
+    17
+   ],
+   "bbox_old": [
+    909,
+    1203,
+    76,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    319,
+    1275,
+    75,
+    18
+   ],
+   "bbox_old": [
+    333,
+    1274,
+    75,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    152,
+    1351,
+    91,
+    18
+   ],
+   "bbox_old": [
+    166,
+    1348,
+    91,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    410,
+    1375,
+    91,
+    17
+   ],
+   "bbox_old": [
+    423,
+    1374,
+    91,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    893,
+    1525,
+    76,
+    17
+   ],
+   "bbox_old": [
+    905,
+    1527,
+    76,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hadrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    609,
+    457,
+    90,
+    17
+   ],
+   "bbox_old": [
+    631,
+    464,
+    90,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    382,
+    507,
+    91,
+    18
+   ],
+   "bbox_old": [
+    403,
+    513,
+    91,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 55,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 11,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 53,
+  "reason_labels": []
+ }
+}

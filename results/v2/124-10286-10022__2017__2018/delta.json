@@ -1,0 +1,157 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108104507-05'00'",
+  "modDate": "D:20171108104540-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 2437,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.944,
+   "inliers": 2114,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY JOHN WISE,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    530,
+    998,
+    267,
+    21
+   ],
+   "bbox_old": [
+    529,
+    998,
+    266,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GENE HOWARD MC CUTCHEON,",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    545,
+    1073,
+    359,
+    22
+   ],
+   "bbox_old": [
+    544,
+    1073,
+    358,
+    22
+   ],
+   "conf": 93.8,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1016,
+    908,
+    102,
+    16
+   ],
+   "bbox_old": [
+    1016,
+    909,
+    102,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 42,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10413-10044.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028230244-04'00'",
+  "modDate": "D:20171028230244-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10413-10044.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310123845-05'00'",
+  "modDate": "D:20180310123845-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.975,
+   "inliers": 4355,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    914,
+    542,
+    43,
+    18
+   ],
+   "bbox_old": [
+    913,
+    542,
+    43,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1111,
+    693,
+    42,
+    18
+   ],
+   "bbox_old": [
+    1111,
+    693,
+    42,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican Government l\u00e9aders",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    443,
+    1019,
+    392,
+    19
+   ],
+   "bbox_old": [
+    442,
+    1018,
+    392,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 26,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 16,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,369 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185239+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145957-04'00'",
+  "modDate": "D:20250925145957-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.879,
+   "inliers": 1086,
+   "fit": 0.879,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.633,
+   "inliers": 563,
+   "fit": 0.633,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 11
+   },
+   "revealed": 6,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SALVADORAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    443,
+    817,
+    180,
+    33
+   ],
+   "bbox_old": [
+    291,
+    584,
+    148,
+    27
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    912,
+    1434,
+    272,
+    98
+   ],
+   "bbox_old": [
+    677,
+    1097,
+    223,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "A4269361",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    270,
+    172,
+    103,
+    16
+   ],
+   "bbox_old": [
+    150,
+    49,
+    85,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Salvadoran SADY",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    302,
+    327,
+    352,
+    20
+   ],
+   "bbox_old": [
+    177,
+    176,
+    290,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SALVADORAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    305,
+    532,
+    182,
+    19
+   ],
+   "bbox_old": [
+    179,
+    347,
+    150,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR San Ministry",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    306,
+    667,
+    645,
+    27
+   ],
+   "bbox_old": [
+    179,
+    459,
+    531,
+    23
+   ],
+   "conf": 94.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington: Embassy",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    305,
+    701,
+    647,
+    27
+   ],
+   "bbox_old": [
+    179,
+    488,
+    533,
+    23
+   ],
+   "conf": 94.3,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    831,
+    1732,
+    51,
+    19
+   ],
+   "bbox_old": [
+    610,
+    1347,
+    42,
+    15
+   ],
+   "conf": 72.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Salvadoran",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    321,
+    1801,
+    173,
+    21
+   ],
+   "bbox_old": [
+    190,
+    1403,
+    142,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269361",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    137,
+    172,
+    234,
+    16
+   ],
+   "bbox_old": [
+    42,
+    48,
+    193,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    566,
+    256,
+    789,
+    23
+   ],
+   "bbox_old": [
+    395,
+    117,
+    651,
+    19
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    836,
+    1153,
+    379,
+    94
+   ],
+   "bbox_old": [
+    615,
+    865,
+    312,
+    78
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 72,
+  "hidden_spans": 4,
+  "hidden_chars": 28,
+  "image_spans": 3,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 2,
+   "3": 4
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

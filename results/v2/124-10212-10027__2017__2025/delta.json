@@ -1,0 +1,377 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925144626-04'00'",
+  "modDate": "D:20250925144626-04'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.809,
+   "inliers": 529,
+   "fit": 0.809,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 602,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.922,
+   "inliers": 849,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.99,
+   "inliers": 714,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 575,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.959,
+   "inliers": 672,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    271,
+    1159,
+    292,
+    55
+   ],
+   "bbox_old": [
+    234,
+    1194,
+    320,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ohn F. Kennedy",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    832,
+    227,
+    158,
+    14
+   ],
+   "bbox_old": [
+    851,
+    170,
+    173,
+    16
+   ],
+   "conf": 92.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Records",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    980,
+    249,
+    76,
+    11
+   ],
+   "bbox_old": [
+    1013,
+    195,
+    84,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    946,
+    272,
+    120,
+    10
+   ],
+   "bbox_old": [
+    976,
+    220,
+    132,
+    12
+   ],
+   "conf": 95.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRS [JFK Law",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    1013,
+    697,
+    87,
+    14
+   ],
+   "bbox_old": [
+    1048,
+    685,
+    95,
+    15
+   ],
+   "conf": 83.7,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHNNY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    694,
+    979,
+    82,
+    15
+   ],
+   "bbox_old": [
+    698,
+    995,
+    89,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRONO\u2019s",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    254,
+    1046,
+    120,
+    18
+   ],
+   "bbox_old": [
+    216,
+    1068,
+    131,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Grand Jury [JFK Act 10(a)2]",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    940,
+    659,
+    182,
+    15
+   ],
+   "bbox_old": [
+    968,
+    644,
+    199,
+    16
+   ],
+   "conf": 87.8,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRS [JFK Law 11(a)]",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    940,
+    677,
+    131,
+    14
+   ],
+   "bbox_old": [
+    968,
+    663,
+    143,
+    15
+   ],
+   "conf": 87.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Grand Jury [JFK Act 10(a)2]",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    970,
+    1480,
+    183,
+    15
+   ],
+   "bbox_old": [
+    1001,
+    1545,
+    200,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 46,
+  "hidden_spans": 3,
+  "hidden_chars": 32,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 5,
+   "3": 3
+  },
+  "top_salience": 75,
+  "reason_labels": [
+   "Grand Jury [JFK Act 10(a)2]"
+  ]
+ }
+}

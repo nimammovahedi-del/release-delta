@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "HighView Image",
+  "author": "SESMALLWOOD",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107125302-05'00'",
+  "modDate": "D:20171107125315-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.947,
+   "inliers": 2331,
+   "fit": 0.947,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.971,
+   "inliers": 2174,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NICHOLAS GRAZIANO,",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    377,
+    713,
+    267,
+    22
+   ],
+   "bbox_old": [
+    376,
+    713,
+    266,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRAZIANO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    138,
+    888,
+    119,
+    18
+   ],
+   "bbox_old": [
+    138,
+    888,
+    118,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRAZIANO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    559,
+    938,
+    120,
+    18
+   ],
+   "bbox_old": [
+    558,
+    938,
+    119,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRAZIANO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    484,
+    989,
+    120,
+    19
+   ],
+   "bbox_old": [
+    483,
+    989,
+    119,
+    19
+   ],
+   "conf": 81.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1179,
+    707,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    708,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 42,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 39,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

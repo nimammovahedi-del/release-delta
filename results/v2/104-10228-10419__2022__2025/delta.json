@@ -1,0 +1,239 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121750-05'00'",
+  "modDate": "D:20221207121750-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034857-04'00'",
+  "modDate": "D:20250318034857-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3552,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DIAZ,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    680,
+    715,
+    54,
+    37
+   ],
+   "bbox_old": [
+    679,
+    715,
+    54,
+    37
+   ],
+   "conf": 57.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERRERO HERNANDEZ,",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    785,
+    761,
+    216,
+    37
+   ],
+   "bbox_old": [
+    784,
+    761,
+    216,
+    37
+   ],
+   "conf": 77.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EUGENIA Z DIAZ",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    629,
+    811,
+    201,
+    18
+   ],
+   "bbox_old": [
+    628,
+    811,
+    201,
+    18
+   ],
+   "conf": 91.7,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RADIO",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    591,
+    850,
+    58,
+    15
+   ],
+   "bbox_old": [
+    590,
+    850,
+    58,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TITLE COORDINADOR",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    822,
+    1100,
+    208,
+    18
+   ],
+   "bbox_old": [
+    822,
+    1100,
+    208,
+    18
+   ],
+   "conf": 80.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUXILIAR. ND LOCAL CONSEJO DAILY HALF HOUR",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    187,
+    1130,
+    767,
+    28
+   ],
+   "bbox_old": [
+    186,
+    1130,
+    767,
+    28
+   ],
+   "conf": 88.3,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RADIO PROGRAM ON MIRAMAR.",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    186,
+    1171,
+    370,
+    24
+   ],
+   "bbox_old": [
+    185,
+    1171,
+    370,
+    24
+   ],
+   "conf": 92.2,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 126,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

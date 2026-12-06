@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130143-05'00'",
+  "modDate": "D:20221207130143-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162447-04'00'",
+  "modDate": "D:20230614162447-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.99,
+   "inliers": 4319,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 4512,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Oslo",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    420,
+    588,
+    53,
+    18
+   ],
+   "bbox_old": [
+    420,
+    587,
+    53,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Norvay.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    679,
+    639,
+    88,
+    23
+   ],
+   "bbox_old": [
+    679,
+    638,
+    88,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Oslo",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    436,
+    553,
+    51,
+    16
+   ],
+   "bbox_old": [
+    436,
+    552,
+    51,
+    16
+   ],
+   "conf": 82.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Norway.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    689,
+    594,
+    85,
+    31
+   ],
+   "bbox_old": [
+    689,
+    593,
+    85,
+    31
+   ],
+   "conf": 93.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Norwegian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    516,
+    777,
+    117,
+    23
+   ],
+   "bbox_old": [
+    515,
+    776,
+    117,
+    23
+   ],
+   "conf": 59.0,
+   "salience": 4,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 6,
+  "reason_labels": []
+ }
+}

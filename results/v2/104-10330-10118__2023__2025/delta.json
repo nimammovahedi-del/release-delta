@@ -1,0 +1,789 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163611-04'00'",
+  "modDate": "D:20230614163611-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318131700-04'00'",
+  "modDate": "D:20250318131700-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4677,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 4567,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.969,
+   "inliers": 2830,
+   "fit": 0.969,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 0
+   },
+   "revealed": 19,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.99,
+   "inliers": 4359,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign government forgeries (the Mexican and Panamanian passports",
+   "chars": 66,
+   "words": 8,
+   "bbox_new": [
+    222,
+    908,
+    725,
+    24
+   ],
+   "bbox_old": [
+    222,
+    907,
+    724,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "forged",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    948,
+    585,
+    66,
+    24
+   ],
+   "bbox_old": [
+    947,
+    585,
+    65,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican and Panamanian",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    182,
+    614,
+    256,
+    20
+   ],
+   "bbox_old": [
+    182,
+    613,
+    255,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with Mexico and Panama;",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    540,
+    1324,
+    259,
+    23
+   ],
+   "bbox_old": [
+    540,
+    1324,
+    258,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign government forgeries.",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    518,
+    448,
+    315,
+    24
+   ],
+   "bbox_old": [
+    518,
+    448,
+    314,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(The Mexican and Panamanian passports carried",
+   "chars": 45,
+   "words": 6,
+   "bbox_new": [
+    295,
+    480,
+    483,
+    24
+   ],
+   "bbox_old": [
+    294,
+    480,
+    482,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with Mexico and Panama",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    710,
+    539,
+    269,
+    19
+   ],
+   "bbox_old": [
+    709,
+    538,
+    268,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    972,
+    657,
+    86,
+    19
+   ],
+   "bbox_old": [
+    971,
+    656,
+    85,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "forged Mexican",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    453,
+    716,
+    158,
+    24
+   ],
+   "bbox_old": [
+    453,
+    716,
+    158,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    183,
+    745,
+    86,
+    19
+   ],
+   "bbox_old": [
+    182,
+    745,
+    86,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican government",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    267,
+    805,
+    224,
+    23
+   ],
+   "bbox_old": [
+    266,
+    805,
+    224,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by producing false passports and birth certificates of",
+   "chars": 54,
+   "words": 8,
+   "bbox_new": [
+    543,
+    863,
+    525,
+    24
+   ],
+   "bbox_old": [
+    543,
+    862,
+    524,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican citizens.",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    221,
+    893,
+    172,
+    19
+   ],
+   "bbox_old": [
+    220,
+    893,
+    172,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian intelligence officials summoned",
+   "chars": 39,
+   "words": 4,
+   "bbox_new": [
+    693,
+    1067,
+    395,
+    24
+   ],
+   "bbox_old": [
+    693,
+    1066,
+    394,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "our people and threatened that if all such documents were not destroyed immediately and",
+   "chars": 87,
+   "words": 14,
+   "bbox_new": [
+    184,
+    1096,
+    891,
+    24
+   ],
+   "bbox_old": [
+    183,
+    1095,
+    890,
+    24
+   ],
+   "conf": 96.1,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the practice ended, there would be exceptionally dire consequences in the spheres of both",
+   "chars": 89,
+   "words": 14,
+   "bbox_new": [
+    183,
+    1125,
+    894,
+    24
+   ],
+   "bbox_old": [
+    182,
+    1124,
+    893,
+    24
+   ],
+   "conf": 96.1,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "diplomatic relations and intelligence cooperation.",
+   "chars": 50,
+   "words": 5,
+   "bbox_new": [
+    184,
+    1154,
+    489,
+    25
+   ],
+   "bbox_old": [
+    183,
+    1154,
+    489,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1011,
+    1216,
+    75,
+    23
+   ],
+   "bbox_old": [
+    1010,
+    1215,
+    74,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    551,
+    1275,
+    81,
+    25
+   ],
+   "bbox_old": [
+    551,
+    1275,
+    81,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(S) The Germans also registered their ire in strong terms, noting that in using",
+   "chars": 79,
+   "words": 14,
+   "bbox_new": [
+    259,
+    1365,
+    777,
+    24
+   ],
+   "bbox_old": [
+    259,
+    1364,
+    777,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "German passports outside the Warsaw Pact theater we had exceeded our negotiated right",
+   "chars": 85,
+   "words": 13,
+   "bbox_new": [
+    184,
+    1394,
+    893,
+    25
+   ],
+   "bbox_old": [
+    183,
+    1393,
+    893,
+    25
+   ],
+   "conf": 96.1,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to reproduce their documentation for use by our officers. During this demarche, similar",
+   "chars": 87,
+   "words": 13,
+   "bbox_new": [
+    183,
+    1423,
+    878,
+    25
+   ],
+   "bbox_old": [
+    182,
+    1422,
+    878,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "threats were made to end the liaison relationship with their intelligence service.",
+   "chars": 82,
+   "words": 12,
+   "bbox_new": [
+    183,
+    1453,
+    786,
+    25
+   ],
+   "bbox_old": [
+    182,
+    1452,
+    786,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(either forged or produced with prior negotiated agreement)",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    326,
+    827,
+    621,
+    24
+   ],
+   "bbox_old": [
+    326,
+    827,
+    620,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "club, record and book club membership, AAA, specific bank cards, travel club,",
+   "chars": 77,
+   "words": 12,
+   "bbox_new": [
+    266,
+    856,
+    787,
+    24
+   ],
+   "bbox_old": [
+    266,
+    856,
+    786,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Continental Insurance Co.)",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    183,
+    886,
+    270,
+    23
+   ],
+   "bbox_old": [
+    183,
+    886,
+    269,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "both forged",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    285,
+    1089,
+    117,
+    24
+   ],
+   "bbox_old": [
+    285,
+    1088,
+    116,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 954,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 12,
+   "1": 4,
+   "2": 10,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

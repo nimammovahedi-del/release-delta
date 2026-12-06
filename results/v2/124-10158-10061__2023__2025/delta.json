@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161845-04'00'",
+  "modDate": "D:20230614161845-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034608-04'00'",
+  "modDate": "D:20250318034608-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3565,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 3627,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chief, Special",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    654,
+    709,
+    360,
+    21
+   ],
+   "bbox_old": [
+    653,
+    709,
+    359,
+    21
+   ],
+   "conf": 85.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Assistant (covert CIA,",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    155,
+    736,
+    316,
+    20
+   ],
+   "bbox_old": [
+    154,
+    735,
+    315,
+    20
+   ],
+   "conf": 95.7,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FBI AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    4,
+    32,
+    392,
+    12
+   ],
+   "bbox_old": [
+    5,
+    33,
+    391,
+    11
+   ],
+   "conf": 92.2,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DATE 06-12-2023 BY: F54M93K42",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    4,
+    53,
+    370,
+    12
+   ],
+   "bbox_old": [
+    5,
+    54,
+    369,
+    11
+   ],
+   "conf": 91.8,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FBI ONLY",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    4,
+    76,
+    219,
+    11
+   ],
+   "bbox_old": [
+    5,
+    76,
+    218,
+    11
+   ],
+   "conf": 76.5,
+   "salience": 57,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 36,
+  "hidden_spans": 3,
+  "hidden_chars": 73,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

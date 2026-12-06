@@ -1,0 +1,580 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103100344-04'00'",
+  "modDate": "D:20171103100344-04'00'",
+  "page_count": 12,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 12,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.88,
+   "inliers": 4929,
+   "fit": 0.88,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.848,
+   "inliers": 4844,
+   "fit": 0.848,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.925,
+   "inliers": 4734,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.957,
+   "inliers": 4129,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.964,
+   "inliers": 4628,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.975,
+   "inliers": 4778,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.9,
+   "inliers": 4447,
+   "fit": 0.9,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.886,
+   "inliers": 4329,
+   "fit": 0.886,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.901,
+   "inliers": 4273,
+   "fit": 0.901,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.897,
+   "inliers": 4393,
+   "fit": 0.897,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.927,
+   "inliers": 4244,
+   "fit": 0.927,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.93,
+   "inliers": 4500,
+   "fit": 0.93,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598302",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    43,
+    49,
+    143,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    143,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    234,
+    540,
+    365,
+    42
+   ],
+   "bbox_old": [
+    234,
+    539,
+    364,
+    42
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released John F.",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    93,
+    1563,
+    390,
+    15
+   ],
+   "bbox_old": [
+    94,
+    1564,
+    390,
+    15
+   ],
+   "conf": 90.3,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "\u2018ennedy of 1992 (44",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    510,
+    1562,
+    528,
+    20
+   ],
+   "bbox_old": [
+    511,
+    1563,
+    528,
+    20
+   ],
+   "conf": 89.8,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    41,
+    40,
+    65,
+    39
+   ],
+   "bbox_old": [
+    42,
+    41,
+    65,
+    39
+   ],
+   "conf": 92.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    383,
+    1172,
+    846,
+    66
+   ],
+   "bbox_old": [
+    382,
+    1171,
+    846,
+    66
+   ],
+   "conf": 0.0,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    724,
+    1166,
+    310,
+    64
+   ],
+   "bbox_old": [
+    724,
+    1165,
+    310,
+    64
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ID: 6598302",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    81,
+    47,
+    105,
+    23
+   ],
+   "bbox_old": [
+    82,
+    48,
+    105,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    404,
+    1310,
+    303,
+    35
+   ],
+   "bbox_old": [
+    403,
+    1309,
+    303,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44USC2107(5)(g)(2)(D)",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    887,
+    100,
+    216,
+    20
+   ],
+   "bbox_old": [
+    888,
+    101,
+    216,
+    20
+   ],
+   "conf": 74.0,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44USC2107(5)(g)(2)(D)",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    993,
+    118,
+    215,
+    19
+   ],
+   "bbox_old": [
+    994,
+    119,
+    215,
+    19
+   ],
+   "conf": 68.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6598302",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    114,
+    37,
+    83,
+    24
+   ],
+   "bbox_old": [
+    115,
+    38,
+    84,
+    24
+   ],
+   "conf": 61.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID;",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    41,
+    47,
+    60,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    61,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 11,
+   "page_old": 11,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6598302",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    114,
+    49,
+    72,
+    14
+   ],
+   "bbox_old": [
+    115,
+    49,
+    72,
+    14
+   ],
+   "conf": 86.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 11,
+   "page_old": 11,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc II",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    41,
+    49,
+    46,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    46,
+    14
+   ],
+   "conf": 80.5,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 12,
+  "pages_new": 12,
+  "pages_matched": 12,
+  "pages_ok": 12,
+  "ocr_pages": 24,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 0,
+  "hidden_spans": 12,
+  "hidden_chars": 137,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 6,
+   "3": 9
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ }
+}

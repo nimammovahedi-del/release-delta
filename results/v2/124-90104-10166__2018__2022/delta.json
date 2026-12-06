@@ -1,0 +1,357 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.815,
+   "inliers": 1729,
+   "fit": 0.815,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 1791,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.984,
+   "inliers": 1716,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1876,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 1948,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1733,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.998,
+   "inliers": 1809,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.997,
+   "inliers": 1730,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.996,
+   "inliers": 2060,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.963,
+   "inliers": 1721,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    686,
+    1168,
+    319,
+    81
+   ],
+   "bbox_old": [
+    684,
+    1168,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Ssassination Records",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    877,
+    189,
+    246,
+    12
+   ],
+   "bbox_old": [
+    876,
+    191,
+    246,
+    12
+   ],
+   "conf": 72.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1002,
+    214,
+    132,
+    12
+   ],
+   "bbox_old": [
+    1001,
+    216,
+    132,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss PRIAM,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    224,
+    566,
+    285,
+    25
+   ],
+   "bbox_old": [
+    224,
+    567,
+    284,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss PRIAM.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    492,
+    716,
+    284,
+    18
+   ],
+   "bbox_old": [
+    491,
+    717,
+    283,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 9,
+   "page_old": 9,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss FRANCES PRIAM,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    308,
+    544,
+    283,
+    20
+   ],
+   "bbox_old": [
+    307,
+    545,
+    282,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 9,
+   "page_old": 9,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "T. LISTER,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    309,
+    918,
+    284,
+    22
+   ],
+   "bbox_old": [
+    308,
+    918,
+    283,
+    21
+   ],
+   "conf": 93.5,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 10,
+  "pages_matched": 10,
+  "pages_ok": 10,
+  "ocr_pages": 20,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 51,
+  "hidden_spans": 2,
+  "hidden_chars": 31,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 6,
+   "3": 1
+  },
+  "top_salience": 73,
+  "reason_labels": []
+ }
+}

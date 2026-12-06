@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205001+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.915,
+   "inliers": 3969,
+   "fit": 0.915,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 25
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.867,
+   "inliers": 3106,
+   "fit": 0.867,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 11
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878898",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    82,
+    41,
+    104,
+    22
+   ],
+   "bbox_old": [
+    82,
+    41,
+    103,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNITED",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    53,
+    725,
+    88,
+    20
+   ],
+   "bbox_old": [
+    52,
+    725,
+    88,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1127,
+    1582,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1127,
+    1582,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    24,
+    1604,
+    287,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1604,
+    287,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID; 6878898 Doc ID:",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    42,
+    49,
+    444,
+    22
+   ],
+   "bbox_old": [
+    41,
+    49,
+    444,
+    22
+   ],
+   "conf": 89.4,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UN JIDY",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    172,
+    286,
+    287,
+    16
+   ],
+   "bbox_old": [
+    171,
+    286,
+    287,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Doha:",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    173,
+    514,
+    146,
+    17
+   ],
+   "bbox_old": [
+    172,
+    514,
+    146,
+    17
+   ],
+   "conf": 91.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: Mr. AHMAD",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    172,
+    543,
+    377,
+    17
+   ],
+   "bbox_old": [
+    171,
+    543,
+    377,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "c/6 Mr. THANT",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    294,
+    570,
+    224,
+    21
+   ],
+   "bbox_old": [
+    293,
+    570,
+    224,
+    21
+   ],
+   "conf": 86.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 82,
+   "words": 13,
+   "bbox_new": [
+    124,
+    1583,
+    1099,
+    16
+   ],
+   "bbox_old": [
+    124,
+    1582,
+    1098,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    24,
+    1605,
+    40,
+    14
+   ],
+   "bbox_old": [
+    24,
+    1604,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 186,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

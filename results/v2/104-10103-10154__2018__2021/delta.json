@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10103-10154.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092353-05'00'",
+  "modDate": "D:20180310092353-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.632,
+   "inliers": 717,
+   "fit": 0.951,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 51,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.737,
+   "inliers": 583,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.753,
+   "inliers": 597,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.749,
+   "inliers": 830,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The Hague",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    369,
+    268,
+    132,
+    19
+   ],
+   "bbox_old": [
+    429,
+    327,
+    131,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE HAGUE",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    354,
+    432,
+    132,
+    15
+   ],
+   "bbox_old": [
+    413,
+    491,
+    131,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE HAGUE",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    353,
+    457,
+    133,
+    15
+   ],
+   "bbox_old": [
+    412,
+    517,
+    132,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "W 65924",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    36,
+    1550,
+    81,
+    16
+   ],
+   "bbox_old": [
+    88,
+    1608,
+    80,
+    16
+   ],
+   "conf": 75.5,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

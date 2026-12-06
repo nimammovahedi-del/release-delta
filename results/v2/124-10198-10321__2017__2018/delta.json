@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106125444-05'00'",
+  "modDate": "D:20171106125444-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.973,
+   "inliers": 2411,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.969,
+   "inliers": 2098,
+   "fit": 0.969,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 1988,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIE MAE JACKSON,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    498,
+    735,
+    282,
+    24
+   ],
+   "bbox_old": [
+    497,
+    735,
+    281,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES W. DONOFRIO,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    499,
+    961,
+    266,
+    23
+   ],
+   "bbox_old": [
+    498,
+    961,
+    265,
+    23
+   ],
+   "conf": 79.3,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1153,
+    732,
+    63,
+    12
+   ],
+   "bbox_old": [
+    1153,
+    733,
+    63,
+    12
+   ],
+   "conf": 94.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIE MAE JACKSON,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    496,
+    798,
+    282,
+    23
+   ],
+   "bbox_old": [
+    495,
+    798,
+    281,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1153,
+    790,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1153,
+    791,
+    85,
+    13
+   ],
+   "conf": 84.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 56,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

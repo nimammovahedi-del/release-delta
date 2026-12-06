@@ -1,0 +1,120 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10331-10082.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310122051-05'00'",
+  "modDate": "D:20180310122051-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014121133-04'00'",
+  "modDate": "D:20221014121133-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 3383,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Mexican Federal Security Directorate) in",
+   "chars": 41,
+   "words": 5,
+   "bbox_new": [
+    401,
+    450,
+    611,
+    23
+   ],
+   "bbox_old": [
+    401,
+    449,
+    611,
+    23
+   ],
+   "conf": 95.6,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico City cable #7029,",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    172,
+    476,
+    357,
+    28
+   ],
+   "bbox_old": [
+    172,
+    475,
+    356,
+    28
+   ],
+   "conf": 91.2,
+   "salience": 26,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 65,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 28,
+  "reason_labels": []
+ }
+}

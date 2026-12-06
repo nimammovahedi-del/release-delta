@@ -1,0 +1,221 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106091741-05'00'",
+  "modDate": "D:20171106091741-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.956,
+   "inliers": 2342,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 2327,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.978,
+   "inliers": 2396,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.888,
+   "inliers": 2096,
+   "fit": 0.888,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.986,
+   "inliers": 2247,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "WW 45945",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    21,
+    1621,
+    98,
+    12
+   ],
+   "bbox_old": [
+    22,
+    1621,
+    98,
+    12
+   ],
+   "conf": 74.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEFH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    689,
+    287,
+    91,
+    21
+   ],
+   "bbox_old": [
+    688,
+    287,
+    90,
+    20
+   ],
+   "conf": 88.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr, ROBERT",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    630,
+    439,
+    151,
+    19
+   ],
+   "bbox_old": [
+    629,
+    439,
+    150,
+    19
+   ],
+   "conf": 84.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HW 45945",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    21,
+    1621,
+    98,
+    12
+   ],
+   "bbox_old": [
+    22,
+    1621,
+    98,
+    12
+   ],
+   "conf": 78.5,
+   "salience": 57,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 16,
+  "hidden_spans": 2,
+  "hidden_chars": 16,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": []
+ }
+}

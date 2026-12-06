@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200140+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.901,
+   "inliers": 4016,
+   "fit": 0.901,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 22
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.816,
+   "inliers": 3375,
+   "fit": 0.816,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 14
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878876",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    82,
+    42,
+    105,
+    21
+   ],
+   "bbox_old": [
+    82,
+    42,
+    104,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUSTRIA,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    53,
+    725,
+    113,
+    25
+   ],
+   "bbox_old": [
+    53,
+    724,
+    112,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1141,
+    1584,
+    88,
+    14
+   ],
+   "bbox_old": [
+    1141,
+    1584,
+    88,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    37,
+    1606,
+    40,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1605,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: Doc Ref ID: A4268697",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    42,
+    49,
+    539,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    538,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Austrian AUDE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    153,
+    349,
+    284,
+    33
+   ],
+   "bbox_old": [
+    153,
+    348,
+    283,
+    32
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Vienna: .Foreign",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    154,
+    615,
+    314,
+    21
+   ],
+   "bbox_old": [
+    154,
+    614,
+    313,
+    21
+   ],
+   "conf": 82.7,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington: Embassy",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    152,
+    644,
+    377,
+    21
+   ],
+   "bbox_old": [
+    152,
+    643,
+    376,
+    21
+   ],
+   "conf": 88.7,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Austrian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    154,
+    1404,
+    119,
+    18
+   ],
+   "bbox_old": [
+    153,
+    1403,
+    118,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "14176, PRES. JFK, SEN.",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    454,
+    1585,
+    782,
+    15
+   ],
+   "bbox_old": [
+    453,
+    1585,
+    782,
+    15
+   ],
+   "conf": 95.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK, JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    92,
+    1607,
+    278,
+    14
+   ],
+   "bbox_old": [
+    91,
+    1606,
+    277,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 160,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161752-04'00'",
+  "modDate": "D:20230614161752-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034359-04'00'",
+  "modDate": "D:20250318034359-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4931,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4050,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4757,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "arlos",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    438,
+    319,
+    57,
+    27
+   ],
+   "bbox_old": [
+    438,
+    319,
+    56,
+    26
+   ],
+   "conf": 91.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Anita Cande",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    420,
+    839,
+    452,
+    47
+   ],
+   "bbox_old": [
+    419,
+    838,
+    451,
+    47
+   ],
+   "conf": 76.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ca hi.",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    526,
+    1023,
+    139,
+    29
+   ],
+   "bbox_old": [
+    525,
+    1022,
+    139,
+    29
+   ],
+   "conf": 72.5,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "/PED!",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    247,
+    1137,
+    39,
+    16
+   ],
+   "bbox_old": [
+    246,
+    1137,
+    39,
+    16
+   ],
+   "conf": 73.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    387,
+    738,
+    280,
+    95
+   ],
+   "bbox_old": [
+    386,
+    737,
+    279,
+    95
+   ],
+   "conf": 0.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    432,
+    200,
+    249,
+    47
+   ],
+   "bbox_old": [
+    432,
+    200,
+    249,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 5,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ }
+}

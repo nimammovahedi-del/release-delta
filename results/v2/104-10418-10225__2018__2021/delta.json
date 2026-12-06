@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10418-10225.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310124151-05'00'",
+  "modDate": "D:20180310124151-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.376,
+   "inliers": 1702,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.714,
+   "inliers": 1220,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.703,
+   "inliers": 1205,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.715,
+   "inliers": 1259,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.7,
+   "inliers": 1062,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.658,
+   "inliers": 2030,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10418-10225",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    2,
+    0,
+    104,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    104,
+    17
+   ],
+   "conf": 57.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for use by Dutch CA assets.",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    591,
+    1465,
+    354,
+    24
+   ],
+   "bbox_old": [
+    595,
+    1467,
+    354,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 11,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 27,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ }
+}

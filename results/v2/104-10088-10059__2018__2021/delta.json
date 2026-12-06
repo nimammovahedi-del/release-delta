@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10088-10059.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091806-05'00'",
+  "modDate": "D:20180310091807-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.412,
+   "inliers": 1096,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 37,
+    "hide": 20
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.551,
+   "inliers": 844,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.577,
+   "inliers": 803,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 19
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.639,
+   "inliers": 703,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.215,
+   "inliers": 813,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 41,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [
+  0,
+  1
+ ],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1108,
+    598,
+    37,
+    16
+   ],
+   "bbox_old": [
+    1088,
+    583,
+    37,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mother,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    172,
+    621,
+    86,
+    20
+   ],
+   "bbox_old": [
+    150,
+    601,
+    86,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mother. would-be writer",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    436,
+    1481,
+    583,
+    21
+   ],
+   "bbox_old": [
+    413,
+    1451,
+    583,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "literary 4:",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    173,
+    1691,
+    126,
+    19
+   ],
+   "bbox_old": [
+    150,
+    1657,
+    126,
+    19
+   ],
+   "conf": 77.0,
+   "salience": 13,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 23,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 20,
+  "reason_labels": []
+ }
+}

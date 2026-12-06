@@ -1,0 +1,513 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185038+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221152+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.908,
+   "inliers": 4292,
+   "fit": 0.908,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 14
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.794,
+   "inliers": 2686,
+   "fit": 0.794,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 27
+   },
+   "revealed": 14,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GHANA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    337,
+    593,
+    73,
+    21
+   ],
+   "bbox_old": [
+    337,
+    592,
+    72,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 98,
+   "words": 15,
+   "bbox_new": [
+    143,
+    1601,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    142,
+    1601,
+    1098,
+    15
+   ],
+   "conf": 94.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    716,
+    512,
+    66,
+    16
+   ],
+   "bbox_old": [
+    716,
+    512,
+    66,
+    16
+   ],
+   "conf": 84.5,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268835",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian GHDY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    152,
+    293,
+    288,
+    31
+   ],
+   "bbox_old": [
+    152,
+    292,
+    287,
+    31
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GHANA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    153,
+    444,
+    75,
+    16
+   ],
+   "bbox_old": [
+    153,
+    443,
+    75,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    154,
+    557,
+    223,
+    21
+   ],
+   "bbox_old": [
+    154,
+    556,
+    223,
+    21
+   ],
+   "conf": 93.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO -FOREIGN",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    154,
+    587,
+    287,
+    16
+   ],
+   "bbox_old": [
+    153,
+    586,
+    287,
+    16
+   ],
+   "conf": 89.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WA/368",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    304,
+    613,
+    91,
+    22
+   ],
+   "bbox_old": [
+    304,
+    612,
+    91,
+    22
+   ],
+   "conf": 87.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "For Osagyefo RIBEIRIO, to",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    231,
+    702,
+    575,
+    22
+   ],
+   "bbox_old": [
+    230,
+    701,
+    575,
+    22
+   ],
+   "conf": 89.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghana's",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    610,
+    846,
+    105,
+    17
+   ],
+   "bbox_old": [
+    610,
+    845,
+    105,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENSAH,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    157,
+    961,
+    99,
+    20
+   ],
+   "bbox_old": [
+    156,
+    961,
+    99,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghana",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    202,
+    1019,
+    73,
+    16
+   ],
+   "bbox_old": [
+    201,
+    1019,
+    73,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghana",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    672,
+    1104,
+    74,
+    17
+   ],
+   "bbox_old": [
+    672,
+    1104,
+    74,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    157,
+    1361,
+    120,
+    17
+   ],
+   "bbox_old": [
+    156,
+    1361,
+    120,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    29,
+    1580,
+    1199,
+    15
+   ],
+   "bbox_old": [
+    28,
+    1580,
+    1199,
+    15
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    29,
+    1602,
+    40,
+    13
+   ],
+   "bbox_old": [
+    28,
+    1602,
+    40,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    575,
+    381,
+    69,
+    15
+   ],
+   "bbox_old": [
+    576,
+    381,
+    69,
+    15
+   ],
+   "conf": 80.5,
+   "salience": 63,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 309,
+  "hidden_spans": 2,
+  "hidden_chars": 12,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 7,
+   "2": 3,
+   "3": 3
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

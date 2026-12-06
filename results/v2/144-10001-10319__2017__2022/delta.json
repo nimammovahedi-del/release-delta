@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101321-04'00'",
+  "modDate": "D:20171103101321-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185041+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.868,
+   "inliers": 4487,
+   "fit": 0.868,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.872,
+   "inliers": 3290,
+   "fit": 0.872,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 12
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    804,
+    519,
+    35,
+    15
+   ],
+   "bbox_old": [
+    803,
+    518,
+    35,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released on 1 under the John F.",
+   "chars": 31,
+   "words": 7,
+   "bbox_new": [
+    104,
+    1359,
+    390,
+    15
+   ],
+   "bbox_old": [
+    104,
+    1359,
+    390,
+    15
+   ],
+   "conf": 93.9,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1013,
+    306,
+    42,
+    16
+   ],
+   "bbox_old": [
+    1013,
+    306,
+    42,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 1357",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    188,
+    443,
+    197,
+    25
+   ],
+   "bbox_old": [
+    187,
+    442,
+    197,
+    25
+   ],
+   "conf": 74.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    51,
+    1579,
+    1100,
+    12
+   ],
+   "bbox_old": [
+    50,
+    1578,
+    1100,
+    12
+   ],
+   "conf": 0.0,
+   "salience": 80,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 18,
+  "hidden_spans": 2,
+  "hidden_chars": 31,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 83,
+  "reason_labels": []
+ }
+}

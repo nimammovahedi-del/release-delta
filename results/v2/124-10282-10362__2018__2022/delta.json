@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10282-10362.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130744-05'00'",
+  "modDate": "D:20180310130744-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123734-04'00'",
+  "modDate": "D:20221014123734-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 4950,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.994,
+   "inliers": 4731,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 4859,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ssels,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    807,
+    605,
+    69,
+    20
+   ],
+   "bbox_old": [
+    807,
+    605,
+    69,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgium's",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    677,
+    780,
+    115,
+    20
+   ],
+   "bbox_old": [
+    677,
+    779,
+    115,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brussels",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    879,
+    856,
+    101,
+    16
+   ],
+   "bbox_old": [
+    879,
+    855,
+    100,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    317,
+    347,
+    90,
+    18
+   ],
+   "bbox_old": [
+    317,
+    347,
+    90,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 13,
+  "reason_labels": []
+ }
+}

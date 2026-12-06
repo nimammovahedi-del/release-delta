@@ -1,0 +1,222 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145321-04'00'",
+  "modDate": "D:20250925145321-04'00'",
+  "page_count": 16,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.417,
+   "inliers": 502,
+   "fit": 0.793,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 3,
+   "match": 0.584,
+   "inliers": 650,
+   "fit": 0.907,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 4,
+   "match": 0.362,
+   "inliers": 566,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 5,
+   "match": 0.444,
+   "inliers": 785,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 6,
+   "match": 0.536,
+   "inliers": 620,
+   "fit": 0.923,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 7,
+   "match": 0.443,
+   "inliers": 635,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 8,
+   "match": 0.287,
+   "inliers": 504,
+   "fit": 0.906,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 9,
+   "match": 0.512,
+   "inliers": 632,
+   "fit": 0.926,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 10,
+   "match": 0.36,
+   "inliers": 536,
+   "fit": 0.923,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 11,
+   "match": 0.657,
+   "inliers": 988,
+   "fit": 0.855,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  12,
+  13,
+  14,
+  15
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kenne",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    834,
+    965,
+    43,
+    13
+   ],
+   "bbox_old": [
+    852,
+    977,
+    47,
+    14
+   ],
+   "conf": 65.0,
+   "salience": 7,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 16,
+  "pages_matched": 10,
+  "pages_ok": 10,
+  "ocr_pages": 20,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 7,
+  "reason_labels": []
+ }
+}

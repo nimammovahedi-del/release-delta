@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.851,
+   "inliers": 364,
+   "fit": 0.851,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.892,
+   "inliers": 931,
+   "fit": 0.892,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guatemalan",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    157,
+    161,
+    143,
+    30
+   ],
+   "bbox_old": [
+    151,
+    184,
+    196,
+    41
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "|New york: Guatemalan Consul",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    228,
+    304,
+    407,
+    17
+   ],
+   "bbox_old": [
+    249,
+    378,
+    559,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guatemala President of",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    229,
+    331,
+    421,
+    18
+   ],
+   "bbox_old": [
+    250,
+    415,
+    579,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Republic",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    274,
+    359,
+    170,
+    20
+   ],
+   "bbox_old": [
+    312,
+    455,
+    234,
+    28
+   ],
+   "conf": 95.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    326,
+    243,
+    203,
+    22
+   ],
+   "bbox_old": [
+    385,
+    297,
+    280,
+    31
+   ],
+   "conf": 93.8,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "K Act 5 (g)(2)(D)",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    274,
+    1217,
+    174,
+    26
+   ],
+   "bbox_old": [
+    316,
+    1636,
+    241,
+    37
+   ],
+   "conf": 92.8,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 72,
+  "hidden_spans": 1,
+  "hidden_chars": 17,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

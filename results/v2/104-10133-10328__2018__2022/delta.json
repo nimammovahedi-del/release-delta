@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10133-10328.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093701-05'00'",
+  "modDate": "D:20180310093701-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122114-04'00'",
+  "modDate": "D:20221014122114-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.994,
+   "inliers": 4233,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.979,
+   "inliers": 3607,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.988,
+   "inliers": 3899,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 3839,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Guatemala Station",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    826,
+    614,
+    263,
+    29
+   ],
+   "bbox_old": [
+    825,
+    613,
+    263,
+    29
+   ],
+   "conf": 87.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guatemala",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    752,
+    768,
+    140,
+    29
+   ],
+   "bbox_old": [
+    751,
+    767,
+    140,
+    29
+   ],
+   "conf": 74.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guatemala",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    435,
+    842,
+    144,
+    28
+   ],
+   "bbox_old": [
+    434,
+    842,
+    143,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Station)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    648,
+    196,
+    103,
+    25
+   ],
+   "bbox_old": [
+    648,
+    196,
+    102,
+    25
+   ],
+   "conf": 59.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 25,
+  "reason_labels": []
+ }
+}

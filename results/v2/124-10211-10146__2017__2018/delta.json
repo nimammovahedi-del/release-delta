@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103100820-04'00'",
+  "modDate": "D:20171103100820-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.939,
+   "inliers": 1902,
+   "fit": 0.939,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.991,
+   "inliers": 2417,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.991,
+   "inliers": 2832,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.975,
+   "inliers": 2488,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.874,
+   "inliers": 2113,
+   "fit": 0.874,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.992,
+   "inliers": 2089,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "32293370",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    222,
+    1625,
+    96,
+    12
+   ],
+   "bbox_old": [
+    222,
+    1621,
+    96,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KENNETH LEON",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    353,
+    1268,
+    179,
+    25
+   ],
+   "bbox_old": [
+    352,
+    1268,
+    178,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1104,
+    651,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1104,
+    652,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    294,
+    421,
+    74,
+    17
+   ],
+   "bbox_old": [
+    294,
+    421,
+    74,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1104,
+    315,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1104,
+    316,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 17,
+  "hidden_spans": 1,
+  "hidden_chars": 8,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

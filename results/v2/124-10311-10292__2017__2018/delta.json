@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10311-10292.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234347-04'00'",
+  "modDate": "D:20171028234347-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10311-10292.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130904-05'00'",
+  "modDate": "D:20180310130904-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.966,
+   "inliers": 4328,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Embass Bern;",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    590,
+    738,
+    266,
+    20
+   ],
+   "bbox_old": [
+    589,
+    737,
+    265,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    350,
+    791,
+    41,
+    17
+   ],
+   "bbox_old": [
+    350,
+    790,
+    40,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "American General, Vienna;",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    318,
+    812,
+    523,
+    23
+   ],
+   "bbox_old": [
+    318,
+    811,
+    522,
+    23
+   ],
+   "conf": 94.3,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    773,
+    837,
+    42,
+    17
+   ],
+   "bbox_old": [
+    772,
+    836,
+    41,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Embassy;",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    592,
+    887,
+    175,
+    23
+   ],
+   "bbox_old": [
+    591,
+    886,
+    174,
+    23
+   ],
+   "conf": 77.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "covert CIA",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    576,
+    838,
+    149,
+    18
+   ],
+   "bbox_old": [
+    576,
+    838,
+    149,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 25,
+  "hidden_spans": 1,
+  "hidden_chars": 10,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

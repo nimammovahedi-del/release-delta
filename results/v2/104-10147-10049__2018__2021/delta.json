@@ -1,0 +1,284 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10147-10049.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310094008-05'00'",
+  "modDate": "D:20180310094008-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.638,
+   "inliers": 1115,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.713,
+   "inliers": 990,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.673,
+   "inliers": 1079,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.713,
+   "inliers": 906,
+   "fit": 0.937,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.663,
+   "inliers": 637,
+   "fit": 0.951,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.666,
+   "inliers": 881,
+   "fit": 0.954,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1549,
+    375,
+    29
+   ],
+   "bbox_old": [
+    59,
+    1546,
+    373,
+    30
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    1551,
+    365,
+    28
+   ],
+   "bbox_old": [
+    65,
+    1550,
+    365,
+    29
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BELITSKIY",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    261,
+    348,
+    117,
+    16
+   ],
+   "bbox_old": [
+    332,
+    362,
+    114,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KEYSERS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    671,
+    396,
+    89,
+    17
+   ],
+   "bbox_old": [
+    732,
+    415,
+    87,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1542,
+    375,
+    39
+   ],
+   "bbox_old": [
+    61,
+    1532,
+    369,
+    45
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    6,
+    1547,
+    369,
+    37
+   ],
+   "bbox_old": [
+    87,
+    1513,
+    358,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 11,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 16,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

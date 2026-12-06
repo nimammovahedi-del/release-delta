@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.826,
+   "inliers": 2161,
+   "fit": 0.826,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2318,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.981,
+   "inliers": 1910,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    736,
+    1072,
+    319,
+    80
+   ],
+   "bbox_old": [
+    734,
+    1072,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "under the John",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    942,
+    248,
+    173,
+    12
+   ],
+   "bbox_old": [
+    941,
+    250,
+    173,
+    12
+   ],
+   "conf": 95.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH HEGEMAN,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    502,
+    803,
+    219,
+    23
+   ],
+   "bbox_old": [
+    501,
+    803,
+    218,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AL DARGIS.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    500,
+    853,
+    146,
+    20
+   ],
+   "bbox_old": [
+    499,
+    853,
+    145,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 25,
+  "hidden_spans": 1,
+  "hidden_chars": 14,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

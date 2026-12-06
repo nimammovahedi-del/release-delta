@@ -1,0 +1,230 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10297-10156.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130851-05'00'",
+  "modDate": "D:20180310130851-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125005-05'00'",
+  "modDate": "D:20221207125005-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 4925,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.979,
+   "inliers": 4372,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and Mr. DANIEL F.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    653,
+    589,
+    250,
+    18
+   ],
+   "bbox_old": [
+    652,
+    588,
+    249,
+    18
+   ],
+   "conf": 91.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    143,
+    612,
+    42,
+    17
+   ],
+   "bbox_old": [
+    143,
+    611,
+    42,
+    17
+   ],
+   "conf": 79.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr, BONNER[",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    293,
+    961,
+    149,
+    18
+   ],
+   "bbox_old": [
+    293,
+    960,
+    149,
+    18
+   ],
+   "conf": 73.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BONNER is th",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    850,
+    987,
+    179,
+    17
+   ],
+   "bbox_old": [
+    849,
+    986,
+    178,
+    17
+   ],
+   "conf": 90.7,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "new Chief o tation at the CIA in Managua",
+   "chars": 40,
+   "words": 9,
+   "bbox_new": [
+    144,
+    1011,
+    629,
+    22
+   ],
+   "bbox_old": [
+    144,
+    1010,
+    628,
+    22
+   ],
+   "conf": 91.7,
+   "salience": 97,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "first Chief of Station post,|",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    384,
+    1036,
+    415,
+    22
+   ],
+   "bbox_old": [
+    384,
+    1035,
+    414,
+    22
+   ],
+   "conf": 87.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 112,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 97,
+  "reason_labels": []
+ }
+}

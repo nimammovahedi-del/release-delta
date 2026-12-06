@@ -1,0 +1,143 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121857-05'00'",
+  "modDate": "D:20221207121857-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230307132553-05'00'",
+  "modDate": "D:20230307132553-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3929,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Conia to the uUnltod States,",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    420,
+    709,
+    527,
+    35
+   ],
+   "bbox_old": [
+    419,
+    709,
+    527,
+    35
+   ],
+   "conf": 77.8,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Facto",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    487,
+    811,
+    62,
+    18
+   ],
+   "bbox_old": [
+    486,
+    811,
+    62,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Goazelo Facto",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    542,
+    893,
+    155,
+    20
+   ],
+   "bbox_old": [
+    541,
+    893,
+    155,
+    20
+   ],
+   "conf": 61.5,
+   "salience": 7,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 14,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103154646-04'00'",
+  "modDate": "D:20171103154646-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 2328,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2152,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.953,
+   "inliers": 1750,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.996,
+   "inliers": 2016,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "J. JESUS GALINDO VAZQUEZ,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    296,
+    872,
+    371,
+    26
+   ],
+   "bbox_old": [
+    295,
+    872,
+    370,
+    26
+   ],
+   "conf": 94.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GALINDO VAZQUEZ",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    507,
+    1023,
+    223,
+    23
+   ],
+   "bbox_old": [
+    506,
+    1023,
+    222,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GALINBO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1064,
+    1080,
+    103,
+    18
+   ],
+   "bbox_old": [
+    1063,
+    1080,
+    102,
+    18
+   ],
+   "conf": 72.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VAZQUEZ",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    142,
+    1094,
+    104,
+    21
+   ],
+   "bbox_old": [
+    142,
+    1094,
+    103,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GALINDO VAZQUEZ",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    293,
+    1170,
+    224,
+    22
+   ],
+   "bbox_old": [
+    292,
+    1170,
+    223,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 69,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

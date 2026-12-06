@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10146-10067.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310141235-05'00'",
+  "modDate": "D:20180310141235-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.544,
+   "inliers": 937,
+   "fit": 0.88,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.486,
+   "inliers": 916,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dan Niesciur",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    263,
+    707,
+    158,
+    25
+   ],
+   "bbox_old": [
+    305,
+    743,
+    159,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    839,
+    208,
+    368,
+    61
+   ],
+   "bbox_old": [
+    889,
+    242,
+    371,
+    65
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "RETURN TO CIA",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    730,
+    388,
+    191,
+    23
+   ],
+   "bbox_old": [
+    779,
+    426,
+    193,
+    22
+   ],
+   "conf": 89.7,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    714,
+    415,
+    222,
+    25
+   ],
+   "bbox_old": [
+    763,
+    454,
+    224,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Do Not Reproduce",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    731,
+    441,
+    189,
+    23
+   ],
+   "bbox_old": [
+    780,
+    480,
+    190,
+    23
+   ],
+   "conf": 92.7,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    873,
+    156,
+    284,
+    72
+   ],
+   "bbox_old": [
+    903,
+    171,
+    288,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 12,
+  "hidden_spans": 3,
+  "hidden_chars": 48,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

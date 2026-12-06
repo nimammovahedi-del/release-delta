@@ -1,0 +1,554 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.801,
+   "inliers": 1789,
+   "fit": 0.801,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.959,
+   "inliers": 2274,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.948,
+   "inliers": 2086,
+   "fit": 0.948,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 12
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.99,
+   "inliers": 1852,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1691,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN MICHAEL GRIZZAFFI",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    300,
+    1126,
+    330,
+    21
+   ],
+   "bbox_old": [
+    299,
+    1126,
+    329,
+    20
+   ],
+   "conf": 90.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED M. SULLIVAN",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    299,
+    1151,
+    242,
+    20
+   ],
+   "bbox_old": [
+    298,
+    1151,
+    241,
+    19
+   ],
+   "conf": 82.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WYNNE H. MILLER",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    299,
+    1176,
+    226,
+    20
+   ],
+   "bbox_old": [
+    298,
+    1176,
+    225,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAM LADART",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    300,
+    1201,
+    149,
+    19
+   ],
+   "bbox_old": [
+    299,
+    1201,
+    148,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENNY H. BICKERS",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    299,
+    1226,
+    240,
+    20
+   ],
+   "bbox_old": [
+    298,
+    1226,
+    239,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ED BUTLER",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    540,
+    1254,
+    136,
+    19
+   ],
+   "bbox_old": [
+    539,
+    1254,
+    135,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    861,
+    1153,
+    131,
+    16
+   ],
+   "bbox_old": [
+    860,
+    1154,
+    131,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EARL! FINDLING",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    575,
+    281,
+    209,
+    18
+   ],
+   "bbox_old": [
+    574,
+    282,
+    208,
+    18
+   ],
+   "conf": 77.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM B. WILSON",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    573,
+    307,
+    257,
+    18
+   ],
+   "bbox_old": [
+    572,
+    308,
+    256,
+    18
+   ],
+   "conf": 92.7,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED M. SULLIVAN",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    497,
+    506,
+    242,
+    18
+   ],
+   "bbox_old": [
+    496,
+    507,
+    241,
+    18
+   ],
+   "conf": 90.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN MICHAEL GRIZZAFFI",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    498,
+    556,
+    330,
+    17
+   ],
+   "bbox_old": [
+    497,
+    557,
+    329,
+    17
+   ],
+   "conf": 92.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELMER WATSON,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    497,
+    581,
+    191,
+    21
+   ],
+   "bbox_old": [
+    496,
+    582,
+    190,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAM LADART",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    498,
+    631,
+    149,
+    17
+   ],
+   "bbox_old": [
+    497,
+    632,
+    148,
+    16
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENNY H, BICKERS,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    436,
+    656,
+    252,
+    21
+   ],
+   "bbox_old": [
+    435,
+    657,
+    251,
+    21
+   ],
+   "conf": 88.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WYNNE H. MILLER",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    495,
+    678,
+    227,
+    18
+   ],
+   "bbox_old": [
+    494,
+    679,
+    226,
+    18
+   ],
+   "conf": 86.7,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u201cJFK Act",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    988,
+    682,
+    118,
+    22
+   ],
+   "bbox_old": [
+    987,
+    684,
+    118,
+    22
+   ],
+   "conf": 74.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "G. C. BRINKLEY,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    466,
+    765,
+    222,
+    21
+   ],
+   "bbox_old": [
+    465,
+    766,
+    221,
+    21
+   ],
+   "conf": 91.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    776,
+    693,
+    131,
+    16
+   ],
+   "bbox_old": [
+    775,
+    695,
+    131,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 227,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 15,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": [
+   "JFK Act 6",
+   "\u201cJFK Act"
+  ]
+ }
+}

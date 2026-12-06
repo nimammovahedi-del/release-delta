@@ -1,0 +1,238 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10129-10032.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093519-05'00'",
+  "modDate": "D:20180310093519-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.523,
+   "inliers": 1021,
+   "fit": 0.909,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 37
+   },
+   "revealed": 4,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Rew York",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    416,
+    518,
+    112,
+    24
+   ],
+   "bbox_old": [
+    390,
+    488,
+    112,
+    25
+   ],
+   "conf": 86.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hew York State",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    722,
+    690,
+    176,
+    20
+   ],
+   "bbox_old": [
+    695,
+    664,
+    177,
+    22
+   ],
+   "conf": 91.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "New York",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    596,
+    770,
+    102,
+    18
+   ],
+   "bbox_old": [
+    567,
+    741,
+    102,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "New York",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    304,
+    1485,
+    101,
+    20
+   ],
+   "bbox_old": [
+    263,
+    1452,
+    102,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "RETURN TO CIA",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    549,
+    141,
+    194,
+    25
+   ],
+   "bbox_old": [
+    530,
+    118,
+    194,
+    26
+   ],
+   "conf": 90.7,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    534,
+    170,
+    225,
+    27
+   ],
+   "bbox_old": [
+    514,
+    147,
+    225,
+    29
+   ],
+   "conf": 88.7,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Do Not Reproduce",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    550,
+    197,
+    192,
+    25
+   ],
+   "bbox_old": [
+    530,
+    173,
+    192,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 14,
+  "hidden_spans": 3,
+  "hidden_chars": 48,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 3
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

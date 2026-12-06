@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125019-05'00'",
+  "modDate": "D:20221207125019-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162801-04'00'",
+  "modDate": "D:20230614162801-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3454,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3419,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 1
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASSIFICATION DERIVED FROM:",
+   "chars": 30,
+   "words": 3,
+   "bbox_new": [
+    5,
+    11,
+    432,
+    11
+   ],
+   "bbox_old": [
+    4,
+    11,
+    432,
+    11
+   ],
+   "conf": 91.3,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRI AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    5,
+    32,
+    392,
+    12
+   ],
+   "bbox_old": [
+    4,
+    32,
+    392,
+    12
+   ],
+   "conf": 84.8,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DATE",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    5,
+    54,
+    42,
+    11
+   ],
+   "bbox_old": [
+    4,
+    54,
+    42,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the letter",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    877,
+    746,
+    150,
+    20
+   ],
+   "bbox_old": [
+    877,
+    745,
+    150,
+    20
+   ],
+   "conf": 87.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA, HUBBELL is described reli source of (0)",
+   "chars": 44,
+   "words": 8,
+   "bbox_new": [
+    259,
+    775,
+    910,
+    34
+   ],
+   "bbox_old": [
+    259,
+    774,
+    910,
+    34
+   ],
+   "conf": 90.8,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FORM NO.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    206,
+    59,
+    55,
+    8
+   ],
+   "bbox_old": [
+    207,
+    60,
+    56,
+    8
+   ],
+   "conf": 93.0,
+   "salience": 67,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 110,
+  "hidden_spans": 1,
+  "hidden_chars": 8,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ }
+}

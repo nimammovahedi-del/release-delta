@@ -1,0 +1,620 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 4166,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.968,
+   "inliers": 4773,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.948,
+   "inliers": 4914,
+   "fit": 0.948,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.981,
+   "inliers": 4466,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.967,
+   "inliers": 4281,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 14
+   },
+   "revealed": 9,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.902,
+   "inliers": 4508,
+   "fit": 0.902,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    859,
+    141,
+    95,
+    12
+   ],
+   "bbox_old": [
+    859,
+    141,
+    95,
+    12
+   ],
+   "conf": 92.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ohn F.",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    868,
+    166,
+    69,
+    12
+   ],
+   "bbox_old": [
+    868,
+    166,
+    69,
+    12
+   ],
+   "conf": 82.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(44 USC",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    860,
+    240,
+    80,
+    16
+   ],
+   "bbox_old": [
+    860,
+    239,
+    80,
+    16
+   ],
+   "conf": 79.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"MOON\" MESSER",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    373,
+    803,
+    302,
+    22
+   ],
+   "bbox_old": [
+    373,
+    802,
+    302,
+    22
+   ],
+   "conf": 95.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    836,
+    963,
+    130,
+    16
+   ],
+   "bbox_old": [
+    836,
+    963,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE MESSER",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    481,
+    823,
+    195,
+    18
+   ],
+   "bbox_old": [
+    481,
+    823,
+    194,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    736,
+    974,
+    90,
+    19
+   ],
+   "bbox_old": [
+    735,
+    974,
+    89,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    675,
+    1149,
+    91,
+    18
+   ],
+   "bbox_old": [
+    674,
+    1149,
+    90,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    614,
+    1324,
+    92,
+    18
+   ],
+   "bbox_old": [
+    614,
+    1324,
+    91,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u2018JFK Act 6",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    828,
+    1439,
+    135,
+    24
+   ],
+   "bbox_old": [
+    828,
+    1439,
+    135,
+    24
+   ],
+   "conf": 88.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    648,
+    274,
+    91,
+    18
+   ],
+   "bbox_old": [
+    647,
+    274,
+    91,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    558,
+    299,
+    91,
+    18
+   ],
+   "bbox_old": [
+    557,
+    299,
+    91,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    422,
+    323,
+    91,
+    19
+   ],
+   "bbox_old": [
+    421,
+    323,
+    90,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    573,
+    373,
+    91,
+    18
+   ],
+   "bbox_old": [
+    572,
+    373,
+    91,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    121,
+    498,
+    90,
+    18
+   ],
+   "bbox_old": [
+    120,
+    498,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    317,
+    597,
+    90,
+    18
+   ],
+   "bbox_old": [
+    316,
+    596,
+    89,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    904,
+    649,
+    92,
+    18
+   ],
+   "bbox_old": [
+    904,
+    648,
+    92,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    498,
+    797,
+    100,
+    22
+   ],
+   "bbox_old": [
+    497,
+    796,
+    100,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MESSER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    332,
+    898,
+    91,
+    18
+   ],
+   "bbox_old": [
+    331,
+    897,
+    91,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 113,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 13,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": [
+   "JFK Act 6",
+   "\u2018JFK Act 6"
+  ]
+ }
+}

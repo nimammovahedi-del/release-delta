@@ -1,0 +1,724 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 12,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20250401084923-04'00'",
+  "modDate": "D:20250401085104-04'00'",
+  "page_count": 12,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.935,
+   "inliers": 350,
+   "fit": 0.935,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.968,
+   "inliers": 508,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.971,
+   "inliers": 417,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.818,
+   "inliers": 786,
+   "fit": 0.818,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.796,
+   "inliers": 634,
+   "fit": 0.796,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.968,
+   "inliers": 303,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.956,
+   "inliers": 613,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 12
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.958,
+   "inliers": 687,
+   "fit": 0.958,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.963,
+   "inliers": 590,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.965,
+   "inliers": 322,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.845,
+   "inliers": 404,
+   "fit": 0.845,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.926,
+   "inliers": 247,
+   "fit": 0.926,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive Order 14176, DECLASS. OF RECORDS",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    296,
+    1521,
+    439,
+    14
+   ],
+   "bbox_old": [
+    262,
+    1587,
+    470,
+    15
+   ],
+   "conf": 94.8,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. MLK,",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    79,
+    1544,
+    266,
+    12
+   ],
+   "bbox_old": [
+    29,
+    1611,
+    285,
+    13
+   ],
+   "conf": 87.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    84,
+    1458,
+    12,
+    85
+   ],
+   "bbox_old": [
+    29,
+    1457,
+    12,
+    87
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    105,
+    1504,
+    12,
+    41
+   ],
+   "bbox_old": [
+    51,
+    1505,
+    12,
+    42
+   ],
+   "conf": 74.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to Executive Order 14176, DECLASS. OF",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    78,
+    1478,
+    603,
+    15
+   ],
+   "bbox_old": [
+    24,
+    1466,
+    620,
+    15
+   ],
+   "conf": 91.9,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. REK, AND THE REV. DR. MLK,",
+   "chars": 31,
+   "words": 7,
+   "bbox_new": [
+    78,
+    1499,
+    335,
+    14
+   ],
+   "bbox_old": [
+    24,
+    1488,
+    344,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive THE ASSASSINATIONS OF",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    77,
+    1413,
+    991,
+    17
+   ],
+   "bbox_old": [
+    10,
+    1427,
+    1040,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    392,
+    1451,
+    555,
+    68
+   ],
+   "bbox_old": [
+    341,
+    1468,
+    583,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NATIONS OF PRES. JFK,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    969,
+    1521,
+    224,
+    16
+   ],
+   "bbox_old": [
+    937,
+    1509,
+    233,
+    19
+   ],
+   "conf": 90.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, OF RECORDS CONC. THE",
+   "chars": 64,
+   "words": 10,
+   "bbox_new": [
+    85,
+    1521,
+    797,
+    17
+   ],
+   "bbox_old": [
+    30,
+    1500,
+    816,
+    26
+   ],
+   "conf": 93.4,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. RFK, AND THE REV. DR. MLK,",
+   "chars": 31,
+   "words": 7,
+   "bbox_new": [
+    86,
+    1543,
+    335,
+    13
+   ],
+   "bbox_old": [
+    32,
+    1522,
+    340,
+    17
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    898,
+    391,
+    65,
+    15
+   ],
+   "bbox_old": [
+    860,
+    343,
+    68,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released Pursuant to Executive Order ASSASSINATIONS",
+   "chars": 51,
+   "words": 6,
+   "bbox_new": [
+    81,
+    1402,
+    960,
+    31
+   ],
+   "bbox_old": [
+    24,
+    1387,
+    987,
+    38
+   ],
+   "conf": 92.3,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. RFK, AND THE REV. DR. MLK,",
+   "chars": 31,
+   "words": 7,
+   "bbox_new": [
+    82,
+    1429,
+    334,
+    28
+   ],
+   "bbox_old": [
+    25,
+    1419,
+    343,
+    31
+   ],
+   "conf": 88.9,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC, THE ASSASSINATIONS OF PRES,",
+   "chars": 97,
+   "words": 14,
+   "bbox_new": [
+    63,
+    1497,
+    1043,
+    27
+   ],
+   "bbox_old": [
+    21,
+    1492,
+    1077,
+    42
+   ],
+   "conf": 90.4,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. RFK, AND THE REV. DR. MLK, OR,",
+   "chars": 35,
+   "words": 8,
+   "bbox_new": [
+    63,
+    1517,
+    375,
+    19
+   ],
+   "bbox_old": [
+    21,
+    1522,
+    388,
+    24
+   ],
+   "conf": 91.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RPK, AND THE REV. DR MLK, JR",
+   "chars": 28,
+   "words": 7,
+   "bbox_new": [
+    126,
+    1562,
+    315,
+    14
+   ],
+   "bbox_old": [
+    74,
+    1553,
+    322,
+    15
+   ],
+   "conf": 93.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE OF PRES.",
+   "chars": 82,
+   "words": 13,
+   "bbox_new": [
+    74,
+    1508,
+    1050,
+    16
+   ],
+   "bbox_old": [
+    15,
+    1517,
+    1089,
+    17
+   ],
+   "conf": 94.7,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    129,
+    1529,
+    321,
+    14
+   ],
+   "bbox_old": [
+    73,
+    1539,
+    334,
+    14
+   ],
+   "conf": 93.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    708,
+    102,
+    51,
+    11
+   ],
+   "bbox_old": [
+    905,
+    91,
+    72,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 11,
+   "page_old": 11,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    470,
+    135,
+    50,
+    11
+   ],
+   "bbox_old": [
+    556,
+    118,
+    71,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 12,
+  "pages_new": 12,
+  "pages_matched": 12,
+  "pages_ok": 12,
+  "ocr_pages": 24,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 667,
+  "hidden_spans": 4,
+  "hidden_chars": 18,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 17
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

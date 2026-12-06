@@ -1,0 +1,339 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.792,
+   "inliers": 1546,
+   "fit": 0.792,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 2175,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.974,
+   "inliers": 2142,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.993,
+   "inliers": 2056,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.98,
+   "inliers": 2518,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.985,
+   "inliers": 2077,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 2242,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    863,
+    1039,
+    318,
+    80
+   ],
+   "bbox_old": [
+    861,
+    1039,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "feleased under the John",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    841,
+    139,
+    282,
+    12
+   ],
+   "bbox_old": [
+    840,
+    141,
+    282,
+    12
+   ],
+   "conf": 91.2,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "27 0077 70",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    855,
+    297,
+    140,
+    22
+   ],
+   "bbox_old": [
+    853,
+    298,
+    139,
+    21
+   ],
+   "conf": 70.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(a) DIRM 103",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    795,
+    439,
+    152,
+    26
+   ],
+   "bbox_old": [
+    793,
+    440,
+    151,
+    25
+   ],
+   "conf": 81.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(b) IR 6 827 O2hh",
+   "chars": 17,
+   "words": 5,
+   "bbox_new": [
+    795,
+    460,
+    217,
+    27
+   ],
+   "bbox_old": [
+    793,
+    461,
+    216,
+    26
+   ],
+   "conf": 82.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6 827 70",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    884,
+    487,
+    167,
+    22
+   ],
+   "bbox_old": [
+    882,
+    488,
+    166,
+    21
+   ],
+   "conf": 94.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "827 0077 70",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1037,
+    111,
+    139,
+    22
+   ],
+   "bbox_old": [
+    1035,
+    113,
+    138,
+    21
+   ],
+   "conf": 79.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    302,
+    4,
+    235,
+    64
+   ],
+   "bbox_old": [
+    301,
+    6,
+    234,
+    63
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 58,
+  "hidden_spans": 1,
+  "hidden_chars": 23,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 73,
+  "reason_labels": []
+ }
+}

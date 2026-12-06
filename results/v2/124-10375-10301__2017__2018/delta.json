@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107125357-05'00'",
+  "modDate": "D:20171107125357-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.981,
+   "inliers": 2458,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.943,
+   "inliers": 2142,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RICHARD SAMUELS,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    337,
+    688,
+    236,
+    19
+   ],
+   "bbox_old": [
+    336,
+    688,
+    235,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RICHARD SAMUELS.",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    367,
+    935,
+    237,
+    15
+   ],
+   "bbox_old": [
+    366,
+    935,
+    236,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RICHARD SAMUELS",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    716,
+    985,
+    225,
+    15
+   ],
+   "bbox_old": [
+    715,
+    985,
+    224,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTR 3/4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1139,
+    678,
+    110,
+    16
+   ],
+   "bbox_old": [
+    1139,
+    679,
+    110,
+    16
+   ],
+   "conf": 74.0,
+   "salience": 54,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 47,
+  "hidden_spans": 1,
+  "hidden_chars": 7,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ }
+}

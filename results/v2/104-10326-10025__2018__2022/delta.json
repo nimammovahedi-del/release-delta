@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10326-10025.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121905-05'00'",
+  "modDate": "D:20180310121905-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123656-05'00'",
+  "modDate": "D:20221207123656-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.86,
+   "inliers": 3030,
+   "fit": 0.86,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.949,
+   "inliers": 2781,
+   "fit": 0.949,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MXG, LA/MXSTB, LADORECORD,",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    466,
+    330,
+    359,
+    17
+   ],
+   "bbox_old": [
+    466,
+    329,
+    359,
+    17
+   ],
+   "conf": 90.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MXO",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    192,
+    333,
+    73,
+    16
+   ],
+   "bbox_old": [
+    191,
+    332,
+    73,
+    16
+   ],
+   "conf": 84.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MXO LA/MXG",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    392,
+    546,
+    224,
+    18
+   ],
+   "bbox_old": [
+    392,
+    545,
+    224,
+    18
+   ],
+   "conf": 87.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HUM 4-82.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    372,
+    1343,
+    107,
+    13
+   ],
+   "bbox_old": [
+    372,
+    1343,
+    107,
+    13
+   ],
+   "conf": 90.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORIG:",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    122,
+    1411,
+    57,
+    12
+   ],
+   "bbox_old": [
+    122,
+    1411,
+    57,
+    12
+   ],
+   "conf": 58.0,
+   "salience": 20,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 62,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

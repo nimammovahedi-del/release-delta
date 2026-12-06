@@ -1,0 +1,381 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.806,
+   "inliers": 1751,
+   "fit": 0.806,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.952,
+   "inliers": 1966,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.978,
+   "inliers": 1713,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "feleased under the John",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    849,
+    146,
+    282,
+    13
+   ],
+   "bbox_old": [
+    848,
+    148,
+    282,
+    13
+   ],
+   "conf": 88.5,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Records",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1021,
+    196,
+    84,
+    13
+   ],
+   "bbox_old": [
+    1020,
+    198,
+    84,
+    13
+   ],
+   "conf": 87.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    983,
+    221,
+    133,
+    12
+   ],
+   "bbox_old": [
+    982,
+    223,
+    133,
+    12
+   ],
+   "conf": 94.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WHITE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    462,
+    961,
+    76,
+    18
+   ],
+   "bbox_old": [
+    461,
+    961,
+    75,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JO ANN SHAW",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    373,
+    1010,
+    165,
+    18
+   ],
+   "bbox_old": [
+    372,
+    1010,
+    164,
+    18
+   ],
+   "conf": 95.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES. MOORE",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    615,
+    1111,
+    195,
+    18
+   ],
+   "bbox_old": [
+    613,
+    1111,
+    194,
+    18
+   ],
+   "conf": 90.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    895,
+    919,
+    130,
+    16
+   ],
+   "bbox_old": [
+    894,
+    920,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EARL FINDLING",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    610,
+    238,
+    196,
+    19
+   ],
+   "bbox_old": [
+    609,
+    239,
+    195,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM D. WILSON",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    611,
+    263,
+    256,
+    23
+   ],
+   "bbox_old": [
+    610,
+    264,
+    255,
+    23
+   ],
+   "conf": 92.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOE CAMPISI",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    611,
+    288,
+    163,
+    18
+   ],
+   "bbox_old": [
+    610,
+    289,
+    162,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JO ANN SHAW,",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    597,
+    486,
+    175,
+    21
+   ],
+   "bbox_old": [
+    596,
+    487,
+    174,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    1065,
+    244,
+    130,
+    16
+   ],
+   "bbox_old": [
+    1064,
+    246,
+    130,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 83,
+  "hidden_spans": 3,
+  "hidden_chars": 41,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 7,
+   "3": 3
+  },
+  "top_salience": 75,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

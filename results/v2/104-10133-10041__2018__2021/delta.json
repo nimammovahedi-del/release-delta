@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10133-10041.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093628-05'00'",
+  "modDate": "D:20180310093628-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.322,
+   "inliers": 1234,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 17
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.781,
+   "inliers": 771,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John S. Hunt",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    193,
+    254,
+    193,
+    19
+   ],
+   "bbox_old": [
+    261,
+    255,
+    194,
+    20
+   ],
+   "conf": 82.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    824,
+    138,
+    252,
+    93
+   ],
+   "bbox_old": [
+    895,
+    145,
+    253,
+    95
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "black-box",
+   "text": "SECRET",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    590,
+    1482,
+    101,
+    42
+   ],
+   "bbox_old": [
+    579,
+    1471,
+    101,
+    40
+   ],
+   "conf": 82.0,
+   "salience": 64,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 12,
+  "hidden_spans": 2,
+  "hidden_chars": 6,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

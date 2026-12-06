@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103170631-04'00'",
+  "modDate": "D:20171103170631-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 2469,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2586,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.98,
+   "inliers": 2277,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.98,
+   "inliers": 2519,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HARRY A. SCOTT,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    177,
+    1047,
+    221,
+    25
+   ],
+   "bbox_old": [
+    177,
+    1047,
+    220,
+    25
+   ],
+   "conf": 89.3,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SCOT",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    630,
+    1154,
+    74,
+    18
+   ],
+   "bbox_old": [
+    629,
+    1154,
+    73,
+    18
+   ],
+   "conf": 79.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SCOTT's",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    250,
+    1272,
+    103,
+    18
+   ],
+   "bbox_old": [
+    249,
+    1272,
+    102,
+    18
+   ],
+   "conf": 84.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "scorT",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    960,
+    1335,
+    74,
+    17
+   ],
+   "bbox_old": [
+    959,
+    1335,
+    73,
+    17
+   ],
+   "conf": 63.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HARRY A,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    329,
+    901,
+    115,
+    20
+   ],
+   "bbox_old": [
+    328,
+    901,
+    114,
+    20
+   ],
+   "conf": 88.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1186,
+    900,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1186,
+    901,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121631-05'00'",
+  "modDate": "D:20221207121631-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034733-04'00'",
+  "modDate": "D:20250318034733-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 4381,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bank of America",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    591,
+    780,
+    149,
+    14
+   ],
+   "bbox_old": [
+    590,
+    779,
+    148,
+    14
+   ],
+   "conf": 92.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wilshire-Sweetzer Branch,",
+   "chars": 25,
+   "words": 2,
+   "bbox_new": [
+    589,
+    800,
+    246,
+    18
+   ],
+   "bbox_old": [
+    588,
+    799,
+    245,
+    18
+   ],
+   "conf": 90.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6507 Wilshire Blvd.,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    589,
+    819,
+    196,
+    19
+   ],
+   "bbox_old": [
+    588,
+    818,
+    195,
+    19
+   ],
+   "conf": 91.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Los Angeles 48, California",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    589,
+    840,
+    258,
+    18
+   ],
+   "bbox_old": [
+    588,
+    839,
+    257,
+    18
+   ],
+   "conf": 93.2,
+   "salience": 24,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 86,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 24,
+  "reason_labels": []
+ }
+}

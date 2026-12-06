@@ -1,0 +1,493 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184919+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221147+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 4356,
+   "fit": 0.929,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.922,
+   "inliers": 3990,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 14
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.967,
+   "inliers": 4612,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.934,
+   "inliers": 4114,
+   "fit": 0.934,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1135,
+    1596,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1135,
+    1596,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    31,
+    1617,
+    40,
+    13
+   ],
+   "bbox_old": [
+    30,
+    1617,
+    40,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268815",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CLDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    384,
+    202,
+    63,
+    18
+   ],
+   "bbox_old": [
+    383,
+    201,
+    63,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign Minister ORTUZAR",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    329,
+    458,
+    362,
+    24
+   ],
+   "bbox_old": [
+    328,
+    457,
+    362,
+    24
+   ],
+   "conf": 93.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador GUTIERREZ OLIVOS",
+   "chars": 27,
+   "words": 3,
+   "bbox_new": [
+    357,
+    519,
+    408,
+    21
+   ],
+   "bbox_old": [
+    356,
+    518,
+    408,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1134,
+    1595,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1133,
+    1594,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    31,
+    1617,
+    288,
+    13
+   ],
+   "bbox_old": [
+    31,
+    1616,
+    287,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268815",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    31,
+    1595,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    30,
+    1594,
+    1198,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    31,
+    1617,
+    179,
+    14
+   ],
+   "bbox_old": [
+    30,
+    1617,
+    179,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DR. MLK, JR.",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    234,
+    1618,
+    130,
+    13
+   ],
+   "bbox_old": [
+    234,
+    1618,
+    130,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268815",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    453,
+    1319,
+    42,
+    21
+   ],
+   "bbox_old": [
+    453,
+    1318,
+    41,
+    20
+   ],
+   "conf": 87.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    31,
+    1596,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    31,
+    1595,
+    1198,
+    16
+   ],
+   "conf": 94.6,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    31,
+    1618,
+    333,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1617,
+    332,
+    14
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 422,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 7,
+   "3": 3
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

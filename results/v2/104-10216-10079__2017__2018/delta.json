@@ -1,0 +1,169 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10216-10079.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028205800-04'00'",
+  "modDate": "D:20171028205800-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10216-10079.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315140244-04'00'",
+  "modDate": "D:20180315140244-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 4402,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 9
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MANAGUA",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    286,
+    331,
+    74,
+    15
+   ],
+   "bbox_old": [
+    286,
+    330,
+    74,
+    15
+   ],
+   "conf": 59.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INTERCEPT",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    477,
+    664,
+    91,
+    17
+   ],
+   "bbox_old": [
+    477,
+    663,
+    91,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PACY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    700,
+    584,
+    41,
+    16
+   ],
+   "bbox_old": [
+    700,
+    583,
+    41,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PACY!",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    469,
+    1036,
+    43,
+    15
+   ],
+   "bbox_old": [
+    468,
+    1036,
+    43,
+    15
+   ],
+   "conf": 69.0,
+   "salience": 21,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 29,
+  "reason_labels": []
+ }
+}

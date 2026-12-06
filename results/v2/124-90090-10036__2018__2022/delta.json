@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.644,
+   "inliers": 281,
+   "fit": 0.835,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.303,
+   "inliers": 95,
+   "fit": 0.519,
+   "status": "poor-fit"
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.256,
+   "inliers": 62,
+   "fit": 0.541,
+   "status": "poor-fit"
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.396,
+   "inliers": 78,
+   "fit": 0.453,
+   "status": "poor-fit"
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.363,
+   "inliers": 96,
+   "fit": 0.63,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 64,
+    "hide": 34
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.205,
+   "inliers": 116,
+   "fit": 0.307,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  2
+ ],
+ "unmatched_new_pages": [
+  1,
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Page1",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    292,
+    2161,
+    65,
+    20
+   ],
+   "bbox_old": [
+    184,
+    1628,
+    50,
+    16
+   ],
+   "conf": 73.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1258,
+    2587,
+    351,
+    205
+   ],
+   "bbox_old": [
+    1056,
+    1427,
+    188,
+    116
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 6,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

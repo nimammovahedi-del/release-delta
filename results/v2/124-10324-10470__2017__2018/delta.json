@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106152449-05'00'",
+  "modDate": "D:20171106152449-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 2506,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2535,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 2653,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.994,
+   "inliers": 2752,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.962,
+   "inliers": 2533,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FLORENCE E. KUZINA,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    323,
+    333,
+    282,
+    20
+   ],
+   "bbox_old": [
+    322,
+    333,
+    281,
+    20
+   ],
+   "conf": 86.7,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2434 E. Miller,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    325,
+    354,
+    220,
+    27
+   ],
+   "bbox_old": [
+    324,
+    354,
+    219,
+    26
+   ],
+   "conf": 79.3,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1028,
+    380,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1028,
+    381,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 40,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

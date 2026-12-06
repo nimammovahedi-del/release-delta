@@ -1,0 +1,391 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205356+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.889,
+   "inliers": 3886,
+   "fit": 0.889,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.82,
+   "inliers": 3263,
+   "fit": 0.82,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 15
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878925",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    43,
+    49,
+    143,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    142,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BELGIUM,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    67,
+    730,
+    112,
+    23
+   ],
+   "bbox_old": [
+    67,
+    729,
+    111,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    67,
+    753,
+    97,
+    23
+   ],
+   "bbox_old": [
+    67,
+    752,
+    96,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Order DECLASS. OF CONC. ASSASSINATIONS OF JFK, SEN",
+   "chars": 62,
+   "words": 10,
+   "bbox_new": [
+    120,
+    1607,
+    1092,
+    15
+   ],
+   "bbox_old": [
+    119,
+    1607,
+    1092,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1629,
+    332,
+    13
+   ],
+   "bbox_old": [
+    19,
+    1629,
+    332,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878925 Doc Ref ID: A4268752",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    43,
+    49,
+    538,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    538,
+    14
+   ],
+   "conf": 94.1,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BEDC",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    418,
+    126,
+    61,
+    38
+   ],
+   "bbox_old": [
+    418,
+    125,
+    61,
+    38
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    193,
+    137,
+    103,
+    24
+   ],
+   "bbox_old": [
+    192,
+    136,
+    103,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Mexico WERY",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    196,
+    315,
+    330,
+    22
+   ],
+   "bbox_old": [
+    195,
+    314,
+    330,
+    22
+   ],
+   "conf": 92.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Brussels: Foreign",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    196,
+    344,
+    328,
+    23
+   ],
+   "bbox_old": [
+    195,
+    343,
+    328,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    480,
+    1250,
+    41,
+    18
+   ],
+   "bbox_old": [
+    480,
+    1249,
+    40,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Belgian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    207,
+    1328,
+    104,
+    25
+   ],
+   "bbox_old": [
+    206,
+    1327,
+    104,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1027,
+    1581,
+    197,
+    11
+   ],
+   "bbox_old": [
+    1026,
+    1580,
+    196,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 206,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 7,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

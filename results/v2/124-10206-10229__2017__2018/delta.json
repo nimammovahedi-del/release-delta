@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108081539-05'00'",
+  "modDate": "D:20171108081539-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.943,
+   "inliers": 2409,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.983,
+   "inliers": 2711,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.961,
+   "inliers": 2175,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIO CESAR CAPAZ,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    486,
+    1081,
+    265,
+    26
+   ],
+   "bbox_old": [
+    485,
+    1081,
+    264,
+    26
+   ],
+   "conf": 93.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JUDITH SALVAT,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    486,
+    1132,
+    204,
+    24
+   ],
+   "bbox_old": [
+    485,
+    1132,
+    203,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE FUQUA,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    485,
+    1157,
+    190,
+    24
+   ],
+   "bbox_old": [
+    484,
+    1157,
+    189,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1153,
+    1072,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1153,
+    1073,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 45,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

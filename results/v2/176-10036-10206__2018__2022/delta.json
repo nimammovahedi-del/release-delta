@@ -1,0 +1,497 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.79,
+   "inliers": 1939,
+   "fit": 0.79,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.995,
+   "inliers": 919,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 1027,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.991,
+   "inliers": 913,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.996,
+   "inliers": 1455,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 967,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.995,
+   "inliers": 1030,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.995,
+   "inliers": 924,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.974,
+   "inliers": 1397,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.985,
+   "inliers": 1425,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.996,
+   "inliers": 963,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.995,
+   "inliers": 997,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.861,
+   "inliers": 677,
+   "fit": 0.861,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 4
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Such an agreement would represent ea moment of Act",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    252,
+    151,
+    698,
+    23
+   ],
+   "bbox_old": [
+    251,
+    153,
+    696,
+    23
+   ],
+   "conf": 88.4,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "On the one hand, limitations on proposals for nuclear delivery vehicles",
+   "chars": 71,
+   "words": 11,
+   "bbox_new": [
+    191,
+    201,
+    891,
+    24
+   ],
+   "bbox_old": [
+    190,
+    203,
+    889,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "has been the position supported Act the moment",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    191,
+    250,
+    766,
+    24
+   ],
+   "bbox_old": [
+    190,
+    251,
+    764,
+    24
+   ],
+   "conf": 94.9,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "proposed it in 1953 ost recent state-",
+   "chars": 37,
+   "words": 7,
+   "bbox_new": [
+    391,
+    300,
+    691,
+    24
+   ],
+   "bbox_old": [
+    390,
+    301,
+    689,
+    24
+   ],
+   "conf": 89.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ment following the signing of the test ban. We can and should take the",
+   "chars": 70,
+   "words": 14,
+   "bbox_new": [
+    189,
+    350,
+    893,
+    25
+   ],
+   "bbox_old": [
+    188,
+    351,
+    891,
+    25
+   ],
+   "conf": 95.6,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "position that we are willing to share some of our",
+   "chars": 49,
+   "words": 10,
+   "bbox_new": [
+    191,
+    403,
+    616,
+    24
+   ],
+   "bbox_old": [
+    190,
+    404,
+    615,
+    23
+   ],
+   "conf": 95.9,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "delivery vehicles agree to the",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    454,
+    451,
+    616,
+    23
+   ],
+   "bbox_old": [
+    453,
+    452,
+    614,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "test ban and a cessation of further Act ay or may",
+   "chars": 49,
+   "words": 11,
+   "bbox_new": [
+    191,
+    492,
+    881,
+    37
+   ],
+   "bbox_old": [
+    190,
+    493,
+    879,
+    36
+   ],
+   "conf": 93.4,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "not agree to participate on such terms. In eny case, the political",
+   "chars": 66,
+   "words": 12,
+   "bbox_new": [
+    190,
+    553,
+    843,
+    27
+   ],
+   "bbox_old": [
+    189,
+    554,
+    841,
+    26
+   ],
+   "conf": 94.1,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pressure for agreement should be very great. (This is discussed in",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    191,
+    601,
+    842,
+    29
+   ],
+   "bbox_old": [
+    190,
+    602,
+    840,
+    28
+   ],
+   "conf": 95.9,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    951,
+    373,
+    100,
+    15
+   ],
+   "bbox_old": [
+    950,
+    375,
+    100,
+    15
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 13,
+  "pages_new": 13,
+  "pages_matched": 13,
+  "pages_ok": 13,
+  "ocr_pages": 26,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 534,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 9,
+   "3": 0
+  },
+  "top_salience": 63,
+  "reason_labels": [
+   "JFK Act"
+  ]
+ }
+}

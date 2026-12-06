@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162503-04'00'",
+  "modDate": "D:20230614162503-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034237-04'00'",
+  "modDate": "D:20250318034237-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3572,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.96,
+   "inliers": 3522,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 3471,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.972,
+   "inliers": 3649,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 3564,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DECLASSIFICATION AUTHORITY DERIVED FROM:",
+   "chars": 40,
+   "words": 4,
+   "bbox_new": [
+    4,
+    10,
+    433,
+    12
+   ],
+   "bbox_old": [
+    5,
+    11,
+    432,
+    11
+   ],
+   "conf": 92.5,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FRI AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    4,
+    31,
+    393,
+    13
+   ],
+   "bbox_old": [
+    5,
+    32,
+    392,
+    12
+   ],
+   "conf": 84.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "AUTHORITY FROM:",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    190,
+    10,
+    247,
+    11
+   ],
+   "bbox_old": [
+    190,
+    11,
+    247,
+    11
+   ],
+   "conf": 78.0,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 32,
+   "words": 3,
+   "bbox_new": [
+    47,
+    31,
+    350,
+    12
+   ],
+   "bbox_old": [
+    48,
+    32,
+    349,
+    12
+   ],
+   "conf": 86.7,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "usually reliable Cuban exile sources in Madrid,",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    350,
+    446,
+    587,
+    23
+   ],
+   "bbox_old": [
+    349,
+    446,
+    586,
+    22
+   ],
+   "conf": 94.9,
+   "salience": 53,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 47,
+  "hidden_spans": 4,
+  "hidden_chars": 123,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

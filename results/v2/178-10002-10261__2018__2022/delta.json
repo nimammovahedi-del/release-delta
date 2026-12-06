@@ -1,0 +1,248 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "178-10002-10261.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310134115-05'00'",
+  "modDate": "D:20180310134115-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123828-04'00'",
+  "modDate": "D:20221014123828-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 4763,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 4765,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.99,
+   "inliers": 4760,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.986,
+   "inliers": 4648,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Daly",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    796,
+    624,
+    60,
+    22
+   ],
+   "bbox_old": [
+    796,
+    623,
+    59,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Luis Bueno",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    632,
+    718,
+    150,
+    17
+   ],
+   "bbox_old": [
+    632,
+    717,
+    149,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guat secret service",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    875,
+    811,
+    287,
+    18
+   ],
+   "bbox_old": [
+    874,
+    811,
+    287,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Guat",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    269,
+    859,
+    104,
+    18
+   ],
+   "bbox_old": [
+    269,
+    858,
+    103,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Guatemala",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    223,
+    936,
+    180,
+    17
+   ],
+   "bbox_old": [
+    223,
+    935,
+    179,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 29,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 22,
+  "reason_labels": []
+ }
+}

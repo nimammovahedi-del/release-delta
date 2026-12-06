@@ -1,0 +1,295 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 2074,
+   "fit": 0.929,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.921,
+   "inliers": 2251,
+   "fit": 0.921,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2345,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 2168,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2241,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.999,
+   "inliers": 2331,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 2095,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.993,
+   "inliers": 2855,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.987,
+   "inliers": 2184,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    719,
+    1115,
+    318,
+    81
+   ],
+   "bbox_old": [
+    717,
+    1115,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANDREW FAVA",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    175,
+    638,
+    184,
+    22
+   ],
+   "bbox_old": [
+    174,
+    639,
+    183,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GODIN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    295,
+    814,
+    76,
+    19
+   ],
+   "bbox_old": [
+    294,
+    815,
+    75,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MART MURRAY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    178,
+    1186,
+    164,
+    20
+   ],
+   "bbox_old": [
+    177,
+    1186,
+    163,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GERARD C, MURRAY",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    343,
+    1208,
+    242,
+    22
+   ],
+   "bbox_old": [
+    342,
+    1208,
+    241,
+    21
+   ],
+   "conf": 85.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 9,
+  "pages_new": 9,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 18,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

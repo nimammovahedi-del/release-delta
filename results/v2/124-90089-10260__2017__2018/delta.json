@@ -1,0 +1,153 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett Packard MFP",
+  "producer": "Adobe Acrobat 11.0.22 Paper Capture Plug-in",
+  "creationDate": "D:20171101165010-04'00'",
+  "modDate": "D:20171101180959-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 12,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.9,
+   "inliers": 282,
+   "fit": 0.9,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 54,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.929,
+   "inliers": 495,
+   "fit": 0.929,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 66,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bes",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    160,
+    239,
+    45,
+    22
+   ],
+   "bbox_old": [
+    254,
+    231,
+    32,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Havana,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    150,
+    890,
+    103,
+    26
+   ],
+   "bbox_old": [
+    256,
+    696,
+    73,
+    19
+   ],
+   "conf": 74.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Republics",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    144,
+    911,
+    139,
+    48
+   ],
+   "bbox_old": [
+    252,
+    711,
+    99,
+    35
+   ],
+   "conf": 61.0,
+   "salience": 4,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 6,
+  "reason_labels": []
+ }
+}

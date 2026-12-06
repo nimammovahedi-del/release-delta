@@ -1,0 +1,925 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10312-10013.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121647-05'00'",
+  "modDate": "D:20180310121647-05'00'",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.608,
+   "inliers": 472,
+   "fit": 0.898,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 28
+   },
+   "revealed": 11,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.609,
+   "inliers": 642,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.765,
+   "inliers": 722,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.651,
+   "inliers": 433,
+   "fit": 0.947,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 27
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.74,
+   "inliers": 665,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 7,
+   "match": 0.795,
+   "inliers": 766,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 8,
+   "match": 0.701,
+   "inliers": 495,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [
+  0,
+  1
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jane Marill\u00e9y,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    434,
+    686,
+    181,
+    24
+   ],
+   "bbox_old": [
+    441,
+    695,
+    182,
+    27
+   ],
+   "conf": 92.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    314,
+    771,
+    108,
+    23
+   ],
+   "bbox_old": [
+    322,
+    783,
+    109,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates,",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    748,
+    837,
+    267,
+    25
+   ],
+   "bbox_old": [
+    760,
+    838,
+    269,
+    29
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    451,
+    890,
+    106,
+    23
+   ],
+   "bbox_old": [
+    462,
+    899,
+    107,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    540,
+    921,
+    255,
+    23
+   ],
+   "bbox_old": [
+    552,
+    925,
+    257,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    893,
+    957,
+    107,
+    23
+   ],
+   "bbox_old": [
+    908,
+    957,
+    108,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Helen",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    851,
+    1129,
+    70,
+    17
+   ],
+   "bbox_old": [
+    869,
+    1130,
+    70,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jane Marilley,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    370,
+    1176,
+    181,
+    25
+   ],
+   "bbox_old": [
+    386,
+    1183,
+    182,
+    28
+   ],
+   "conf": 91.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates. Marilley's",
+   "chars": 31,
+   "words": 3,
+   "bbox_new": [
+    563,
+    1209,
+    490,
+    30
+   ],
+   "bbox_old": [
+    581,
+    1207,
+    494,
+    38
+   ],
+   "conf": 79.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1629 K St.,",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    419,
+    1233,
+    136,
+    24
+   ],
+   "bbox_old": [
+    436,
+    1240,
+    137,
+    26
+   ],
+   "conf": 83.7,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    413,
+    1292,
+    104,
+    24
+   ],
+   "bbox_old": [
+    431,
+    1300,
+    105,
+    25
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    718,
+    0,
+    422,
+    77
+   ],
+   "bbox_old": [
+    713,
+    3,
+    426,
+    84
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sc@lye",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    350,
+    276,
+    75,
+    28
+   ],
+   "bbox_old": [
+    351,
+    283,
+    75,
+    28
+   ],
+   "conf": 70.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    698,
+    484,
+    106,
+    22
+   ],
+   "bbox_old": [
+    702,
+    491,
+    106,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    642,
+    600,
+    256,
+    21
+   ],
+   "bbox_old": [
+    646,
+    607,
+    258,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    375,
+    686,
+    255,
+    22
+   ],
+   "bbox_old": [
+    377,
+    693,
+    256,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    759,
+    1107,
+    107,
+    22
+   ],
+   "bbox_old": [
+    764,
+    1107,
+    108,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    541,
+    247,
+    106,
+    22
+   ],
+   "bbox_old": [
+    548,
+    257,
+    107,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    566,
+    392,
+    106,
+    21
+   ],
+   "bbox_old": [
+    573,
+    401,
+    107,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    959,
+    622,
+    106,
+    22
+   ],
+   "bbox_old": [
+    968,
+    633,
+    107,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    422,
+    799,
+    107,
+    23
+   ],
+   "bbox_old": [
+    425,
+    806,
+    108,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    904,
+    883,
+    111,
+    22
+   ],
+   "bbox_old": [
+    911,
+    893,
+    112,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Associates Courtesy Associates",
+   "chars": 30,
+   "words": 3,
+   "bbox_new": [
+    234,
+    913,
+    647,
+    23
+   ],
+   "bbox_old": [
+    235,
+    919,
+    652,
+    26
+   ],
+   "conf": 95.7,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    561,
+    972,
+    105,
+    22
+   ],
+   "bbox_old": [
+    565,
+    980,
+    106,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    237,
+    1031,
+    254,
+    23
+   ],
+   "bbox_old": [
+    237,
+    1036,
+    256,
+    24
+   ],
+   "conf": 92.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    308,
+    1088,
+    105,
+    22
+   ],
+   "bbox_old": [
+    309,
+    1094,
+    106,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    562,
+    1201,
+    106,
+    22
+   ],
+   "bbox_old": [
+    564,
+    1208,
+    107,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    951,
+    1344,
+    109,
+    21
+   ],
+   "bbox_old": [
+    956,
+    1353,
+    110,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    437,
+    237,
+    103,
+    22
+   ],
+   "bbox_old": [
+    429,
+    244,
+    104,
+    22
+   ],
+   "conf": 88.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    834,
+    561,
+    107,
+    21
+   ],
+   "bbox_old": [
+    833,
+    564,
+    108,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marilley",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    757,
+    937,
+    107,
+    22
+   ],
+   "bbox_old": [
+    757,
+    938,
+    108,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Courtesy Associates",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    530,
+    1081,
+    256,
+    22
+   ],
+   "bbox_old": [
+    529,
+    1082,
+    258,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 9,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 215,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 20,
+   "1": 11,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

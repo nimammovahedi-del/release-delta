@@ -1,0 +1,455 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145447-04'00'",
+  "modDate": "D:20250925145447-04'00'",
+  "page_count": 33,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.554,
+   "inliers": 543,
+   "fit": 0.814,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.7,
+   "inliers": 587,
+   "fit": 0.913,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 7,
+   "match": 0.384,
+   "inliers": 658,
+   "fit": 0.781,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 9,
+   "match": 0.724,
+   "inliers": 767,
+   "fit": 0.94,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 11,
+   "match": 0.689,
+   "inliers": 626,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 14,
+   "match": 0.618,
+   "inliers": 750,
+   "fit": 0.904,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 20,
+   "match": 0.767,
+   "inliers": 720,
+   "fit": 0.919,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 32,
+   "match": 0.647,
+   "inliers": 885,
+   "fit": 0.871,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  3,
+  4,
+  5,
+  6,
+  8,
+  10,
+  12,
+  13,
+  15,
+  16,
+  17,
+  18,
+  19,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    520,
+    1117,
+    292,
+    55
+   ],
+   "bbox_old": [
+    508,
+    1148,
+    320,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H, P. WHITE",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    295,
+    768,
+    150,
+    17
+   ],
+   "bbox_old": [
+    265,
+    767,
+    165,
+    18
+   ],
+   "conf": 76.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EARL FINDLING",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    514,
+    836,
+    177,
+    17
+   ],
+   "bbox_old": [
+    506,
+    842,
+    195,
+    18
+   ],
+   "conf": 90.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EARL",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    369,
+    338,
+    53,
+    22
+   ],
+   "bbox_old": [
+    349,
+    295,
+    58,
+    24
+   ],
+   "conf": 87.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    388,
+    218,
+    119,
+    14
+   ],
+   "bbox_old": [
+    371,
+    165,
+    131,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 9,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    323,
+    932,
+    150,
+    23
+   ],
+   "bbox_old": [
+    296,
+    947,
+    165,
+    25
+   ],
+   "conf": 77.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    368,
+    884,
+    151,
+    18
+   ],
+   "bbox_old": [
+    345,
+    895,
+    166,
+    19
+   ],
+   "conf": 78.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES WALLACE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    369,
+    907,
+    219,
+    16
+   ],
+   "bbox_old": [
+    346,
+    920,
+    241,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 20,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    353,
+    940,
+    151,
+    19
+   ],
+   "bbox_old": [
+    329,
+    955,
+    166,
+    20
+   ],
+   "conf": 76.3,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 20,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES WALLACE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    353,
+    963,
+    219,
+    17
+   ],
+   "bbox_old": [
+    329,
+    980,
+    241,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 32,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE,",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    383,
+    500,
+    159,
+    20
+   ],
+   "bbox_old": [
+    363,
+    472,
+    175,
+    22
+   ],
+   "conf": 91.7,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 33,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 99,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

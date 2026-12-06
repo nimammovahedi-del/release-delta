@@ -1,0 +1,277 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123817-05'00'",
+  "modDate": "D:20221207123817-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163552-04'00'",
+  "modDate": "D:20230614163552-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.995,
+   "inliers": 4300,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 1
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 4255,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IMS/ESG CE/R/IO, CIC/CEG, CIC/CEGEUR, CIC/CEGLA,",
+   "chars": 48,
+   "words": 5,
+   "bbox_new": [
+    195,
+    338,
+    770,
+    32
+   ],
+   "bbox_old": [
+    194,
+    337,
+    770,
+    32
+   ],
+   "conf": 91.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIC/LA, CIC/OG, CIC/OGUCT, CIC/PRC, DC/EUR, DO/IRO, EUR/DCCI, EUR/SG,",
+   "chars": 69,
+   "words": 8,
+   "bbox_new": [
+    117,
+    359,
+    860,
+    31
+   ],
+   "bbox_old": [
+    116,
+    358,
+    860,
+    31
+   ],
+   "conf": 86.6,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EUR/SGF, IMDORECORD, LA/FIG, LA/FIGSC, LA/MXG, LA/MXO, LA/MXSTB,",
+   "chars": 64,
+   "words": 7,
+   "bbox_new": [
+    117,
+    380,
+    797,
+    30
+   ],
+   "bbox_old": [
+    116,
+    379,
+    797,
+    30
+   ],
+   "conf": 89.0,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "C/EUR, C/LA, CE/R, CE/R/XO, CIC/EUR",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    342,
+    405,
+    438,
+    26
+   ],
+   "bbox_old": [
+    341,
+    404,
+    438,
+    26
+   ],
+   "conf": 89.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2103140,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    672,
+    1051,
+    92,
+    14
+   ],
+   "bbox_old": [
+    671,
+    1051,
+    92,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOC 4-82.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    533,
+    1074,
+    107,
+    13
+   ],
+   "bbox_old": [
+    532,
+    1074,
+    107,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTH: C/IMS/ESG",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    508,
+    1136,
+    199,
+    17
+   ],
+   "bbox_old": [
+    507,
+    1136,
+    199,
+    17
+   ],
+   "conf": 92.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COORD: CE/R, AA/MXO, LA/FIGSC, EUR/SGF, INFO",
+   "chars": 44,
+   "words": 6,
+   "bbox_new": [
+    257,
+    1158,
+    589,
+    20
+   ],
+   "bbox_old": [
+    256,
+    1158,
+    589,
+    20
+   ],
+   "conf": 84.8,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 284,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 81,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124923-05'00'",
+  "modDate": "D:20221207124923-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161604-04'00'",
+  "modDate": "D:20230614161604-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3517,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3568,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 3668,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 3583,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 3510,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASSIFICATION",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    5,
+    11,
+    174,
+    11
+   ],
+   "bbox_old": [
+    4,
+    10,
+    174,
+    11
+   ],
+   "conf": 90.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 32,
+   "words": 3,
+   "bbox_new": [
+    48,
+    32,
+    349,
+    12
+   ],
+   "bbox_old": [
+    47,
+    31,
+    349,
+    12
+   ],
+   "conf": 86.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "official Portuguese",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    330,
+    1015,
+    286,
+    27
+   ],
+   "bbox_old": [
+    330,
+    1015,
+    286,
+    27
+   ],
+   "conf": 78.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASSIFICATION AUTHORITY DERIVED FROM:",
+   "chars": 40,
+   "words": 4,
+   "bbox_new": [
+    5,
+    11,
+    432,
+    11
+   ],
+   "bbox_old": [
+    5,
+    11,
+    432,
+    11
+   ],
+   "conf": 92.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRI AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    5,
+    32,
+    392,
+    12
+   ],
+   "bbox_old": [
+    5,
+    32,
+    392,
+    12
+   ],
+   "conf": 84.8,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DATE 05-24-2023 BY: F54M93K42",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    5,
+    54,
+    402,
+    11
+   ],
+   "bbox_old": [
+    5,
+    54,
+    402,
+    11
+   ],
+   "conf": 88.2,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "offletal Portuguese gervicg,",
+   "chars": 28,
+   "words": 3,
+   "bbox_new": [
+    429,
+    1028,
+    410,
+    32
+   ],
+   "bbox_old": [
+    429,
+    1027,
+    410,
+    32
+   ],
+   "conf": 83.0,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 181,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10145-10374.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093929-05'00'",
+  "modDate": "D:20180310093929-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.77,
+   "inliers": 901,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.724,
+   "inliers": 741,
+   "fit": 0.921,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.817,
+   "inliers": 1005,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Henry Lopez",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    373,
+    1008,
+    164,
+    21
+   ],
+   "bbox_old": [
+    441,
+    1001,
+    164,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "only",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    760,
+    1117,
+    58,
+    22
+   ],
+   "bbox_old": [
+    826,
+    1107,
+    57,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tele-",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    928,
+    1139,
+    70,
+    17
+   ],
+   "bbox_old": [
+    993,
+    1129,
+    69,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a hostile",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    838,
+    1214,
+    133,
+    20
+   ],
+   "bbox_old": [
+    904,
+    1204,
+    132,
+    20
+   ],
+   "conf": 94.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "they for",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    793,
+    1239,
+    223,
+    26
+   ],
+   "bbox_old": [
+    859,
+    1229,
+    222,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 4,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

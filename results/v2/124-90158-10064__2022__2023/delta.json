@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125040-05'00'",
+  "modDate": "D:20221207125040-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163154-04'00'",
+  "modDate": "D:20230614163154-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3382,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3205,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "National",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    730,
+    407,
+    117,
+    18
+   ],
+   "bbox_old": [
+    730,
+    405,
+    117,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "anamanian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    895,
+    809,
+    131,
+    22
+   ],
+   "bbox_old": [
+    895,
+    806,
+    131,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "National Guard",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    202,
+    828,
+    209,
+    18
+   ],
+   "bbox_old": [
+    201,
+    826,
+    209,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guar",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    202,
+    953,
+    57,
+    17
+   ],
+   "bbox_old": [
+    201,
+    951,
+    57,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guard}G-2",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    202,
+    1002,
+    130,
+    17
+   ],
+   "bbox_old": [
+    201,
+    1000,
+    130,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Panamanian National",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    783,
+    926,
+    287,
+    29
+   ],
+   "bbox_old": [
+    783,
+    923,
+    287,
+    29
+   ],
+   "conf": 76.5,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 11,
+  "reason_labels": []
+ }
+}

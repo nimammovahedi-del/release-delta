@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103150639-04'00'",
+  "modDate": "D:20171103150639-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 1484,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.962,
+   "inliers": 1487,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 9
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    103,
+    75,
+    27,
+    14
+   ],
+   "bbox_old": [
+    103,
+    77,
+    26,
+    13
+   ],
+   "conf": 74.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILFREDO ROBIANA,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    305,
+    592,
+    253,
+    22
+   ],
+   "bbox_old": [
+    304,
+    593,
+    252,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILFREDO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    893,
+    760,
+    121,
+    19
+   ],
+   "bbox_old": [
+    891,
+    761,
+    120,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBIANA,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    248,
+    794,
+    115,
+    22
+   ],
+   "bbox_old": [
+    247,
+    795,
+    114,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBIANA",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    473,
+    848,
+    105,
+    19
+   ],
+   "bbox_old": [
+    472,
+    849,
+    104,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1144,
+    591,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1142,
+    593,
+    86,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

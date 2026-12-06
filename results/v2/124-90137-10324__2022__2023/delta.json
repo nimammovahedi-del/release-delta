@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124927-05'00'",
+  "modDate": "D:20221207124927-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161856-04'00'",
+  "modDate": "D:20230614161856-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3707,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2700,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTHORITY DERIVED FROM:",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    190,
+    13,
+    248,
+    11
+   ],
+   "bbox_old": [
+    190,
+    10,
+    247,
+    11
+   ],
+   "conf": 95.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASSIFICATION GUIDE",
+   "chars": 22,
+   "words": 2,
+   "bbox_new": [
+    158,
+    34,
+    239,
+    12
+   ],
+   "bbox_old": [
+    158,
+    31,
+    238,
+    12
+   ],
+   "conf": 85.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BY: E54M93K42",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    267,
+    56,
+    140,
+    11
+   ],
+   "bbox_old": [
+    267,
+    53,
+    139,
+    11
+   ],
+   "conf": 82.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[the",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    943,
+    837,
+    53,
+    31
+   ],
+   "bbox_old": [
+    942,
+    835,
+    52,
+    31
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Office of the President of the Dominican (0)",
+   "chars": 44,
+   "words": 8,
+   "bbox_new": [
+    152,
+    863,
+    1038,
+    26
+   ],
+   "bbox_old": [
+    151,
+    861,
+    1037,
+    26
+   ],
+   "conf": 92.4,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 89,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 38,
+  "reason_labels": []
+ }
+}

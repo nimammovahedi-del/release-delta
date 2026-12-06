@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121720-05'00'",
+  "modDate": "D:20221207121720-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034743-04'00'",
+  "modDate": "D:20250318034743-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4241,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.992,
+   "inliers": 3040,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GAL,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    709,
+    1182,
+    8,
+    12
+   ],
+   "bbox_old": [
+    708,
+    1181,
+    7,
+    12
+   ],
+   "conf": 63.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(B10 Street,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    380,
+    382,
+    185,
+    28
+   ],
+   "bbox_old": [
+    380,
+    381,
+    185,
+    28
+   ],
+   "conf": 71.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(his Private pretice \"I\" street,",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    202,
+    445,
+    704,
+    49
+   ],
+   "bbox_old": [
+    201,
+    444,
+    703,
+    49
+   ],
+   "conf": 70.6,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Staff of",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    618,
+    489,
+    102,
+    18
+   ],
+   "bbox_old": [
+    618,
+    488,
+    101,
+    17
+   ],
+   "conf": 84.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in) Dental",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    556,
+    511,
+    302,
+    25
+   ],
+   "bbox_old": [
+    556,
+    510,
+    301,
+    25
+   ],
+   "conf": 62.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "vera)",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    643,
+    569,
+    63,
+    14
+   ],
+   "bbox_old": [
+    643,
+    568,
+    62,
+    13
+   ],
+   "conf": 60.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 36,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 21,
+  "reason_labels": []
+ }
+}

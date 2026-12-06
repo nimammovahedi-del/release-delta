@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10122-10369.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093310-05'00'",
+  "modDate": "D:20180310093310-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130923-05'00'",
+  "modDate": "D:20221207130923-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 4201,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 3848,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3988,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 22
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "202",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    194,
+    17,
+    30,
+    14
+   ],
+   "bbox_old": [
+    193,
+    16,
+    30,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2 THE",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    226,
+    17,
+    218,
+    14
+   ],
+   "bbox_old": [
+    225,
+    16,
+    218,
+    14
+   ],
+   "conf": 83.5,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RESIDENT JOHN F.",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    464,
+    17,
+    168,
+    14
+   ],
+   "bbox_old": [
+    464,
+    16,
+    168,
+    14
+   ],
+   "conf": 91.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IEDY RE\u2018",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    698,
+    17,
+    228,
+    14
+   ],
+   "bbox_old": [
+    698,
+    16,
+    228,
+    14
+   ],
+   "conf": 76.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CORDS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    928,
+    17,
+    66,
+    14
+   ],
+   "bbox_old": [
+    928,
+    16,
+    66,
+    14
+   ],
+   "conf": 58.0,
+   "salience": 20,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": []
+ }
+}

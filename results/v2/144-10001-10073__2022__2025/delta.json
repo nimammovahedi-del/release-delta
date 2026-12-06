@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204938+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.906,
+   "inliers": 3697,
+   "fit": 0.906,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 20
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.766,
+   "inliers": 2949,
+   "fit": 0.766,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 10
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878892",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    37,
+    144,
+    25
+   ],
+   "bbox_old": [
+    42,
+    37,
+    143,
+    25
+   ],
+   "conf": 92.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARGENTINA,",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    53,
+    725,
+    142,
+    24
+   ],
+   "bbox_old": [
+    53,
+    724,
+    141,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant JFK, SEN.",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    132,
+    1593,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    131,
+    1592,
+    1098,
+    15
+   ],
+   "conf": 95.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    31,
+    1614,
+    40,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1613,
+    39,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1D: 6878892 Doc Ref 701",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    82,
+    40,
+    496,
+    23
+   ],
+   "bbox_old": [
+    82,
+    39,
+    495,
+    23
+   ],
+   "conf": 86.8,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Argentine ARDV-3",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    231,
+    97,
+    315,
+    33
+   ],
+   "bbox_old": [
+    230,
+    97,
+    314,
+    33
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Vienna:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    234,
+    320,
+    160,
+    19
+   ],
+   "bbox_old": [
+    234,
+    320,
+    159,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Buenos Aires:",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    233,
+    351,
+    251,
+    19
+   ],
+   "bbox_old": [
+    233,
+    351,
+    250,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    506,
+    1207,
+    40,
+    17
+   ],
+   "bbox_old": [
+    506,
+    1206,
+    39,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Argentine",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    231,
+    1282,
+    135,
+    24
+   ],
+   "bbox_old": [
+    231,
+    1281,
+    134,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant 14176, DECLASS. RECORDS",
+   "chars": 41,
+   "words": 5,
+   "bbox_new": [
+    33,
+    1576,
+    707,
+    15
+   ],
+   "bbox_old": [
+    33,
+    1575,
+    706,
+    15
+   ],
+   "conf": 94.2,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1598,
+    333,
+    13
+   ],
+   "bbox_old": [
+    33,
+    1597,
+    332,
+    13
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 186,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 7,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ }
+}

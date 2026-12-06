@@ -1,0 +1,399 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.891,
+   "inliers": 398,
+   "fit": 0.891,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.851,
+   "inliers": 958,
+   "fit": 0.851,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 15
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.921,
+   "inliers": 656,
+   "fit": 0.921,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.911,
+   "inliers": 605,
+   "fit": 0.911,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.916,
+   "inliers": 653,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.965,
+   "inliers": 942,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992 (44",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    770,
+    1133,
+    137,
+    18
+   ],
+   "bbox_old": [
+    996,
+    1518,
+    189,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "New York: ((A))",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    155,
+    518,
+    372,
+    21
+   ],
+   "bbox_old": [
+    150,
+    670,
+    511,
+    29
+   ],
+   "conf": 84.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Santo Domingo: ROGE",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    156,
+    575,
+    273,
+    21
+   ],
+   "bbox_old": [
+    151,
+    748,
+    375,
+    29
+   ],
+   "conf": 86.3,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "aragua Hotel, 22131, in S.D.]",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    242,
+    684,
+    619,
+    22
+   ],
+   "bbox_old": [
+    269,
+    898,
+    850,
+    30
+   ],
+   "conf": 85.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Des",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    184,
+    1018,
+    39,
+    16
+   ],
+   "bbox_old": [
+    188,
+    1357,
+    53,
+    22
+   ],
+   "conf": 71.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FK Act 5 (g)(2)(D)",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    91,
+    205,
+    191,
+    32
+   ],
+   "bbox_old": [
+    65,
+    242,
+    262,
+    45
+   ],
+   "conf": 92.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "N.Y.2",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    146,
+    883,
+    68,
+    17
+   ],
+   "bbox_old": [
+    134,
+    1168,
+    94,
+    23
+   ],
+   "conf": 67.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    107,
+    1461,
+    203,
+    23
+   ],
+   "bbox_old": [
+    75,
+    1967,
+    281,
+    32
+   ],
+   "conf": 93.8,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    114,
+    1146,
+    203,
+    22
+   ],
+   "bbox_old": [
+    90,
+    1538,
+    280,
+    31
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Page5",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    262,
+    1597,
+    48,
+    14
+   ],
+   "bbox_old": [
+    293,
+    2161,
+    67,
+    20
+   ],
+   "conf": 67.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    705,
+    1178,
+    203,
+    22
+   ],
+   "bbox_old": [
+    909,
+    1581,
+    280,
+    31
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 48,
+  "hidden_spans": 3,
+  "hidden_chars": 38,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 1,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

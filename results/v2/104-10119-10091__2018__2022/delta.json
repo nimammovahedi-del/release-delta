@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10119-10091.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134449-04'00'",
+  "modDate": "D:20180315134450-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122849-04'00'",
+  "modDate": "D:20221014122849-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 3400,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.994,
+   "inliers": 3316,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4288,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Spenish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    756,
+    963,
+    90,
+    20
+   ],
+   "bbox_old": [
+    755,
+    962,
+    89,
+    20
+   ],
+   "conf": 82.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    728,
+    263,
+    78,
+    39
+   ],
+   "bbox_old": [
+    728,
+    262,
+    78,
+    39
+   ],
+   "conf": 62.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gpanish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    673,
+    313,
+    100,
+    34
+   ],
+   "bbox_old": [
+    673,
+    312,
+    100,
+    34
+   ],
+   "conf": 67.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gpanish Ambas:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    257,
+    947,
+    170,
+    26
+   ],
+   "bbox_old": [
+    256,
+    947,
+    170,
+    26
+   ],
+   "conf": 69.5,
+   "salience": 13,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 13,
+  "reason_labels": []
+ }
+}

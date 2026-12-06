@@ -1,0 +1,385 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106134349-05'00'",
+  "modDate": "D:20171106134349-05'00'",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 1731,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2410,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.977,
+   "inliers": 1423,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.928,
+   "inliers": 1092,
+   "fit": 0.928,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.928,
+   "inliers": 1679,
+   "fit": 0.928,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 1874,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.996,
+   "inliers": 1752,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.997,
+   "inliers": 1727,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    851,
+    159,
+    318,
+    81
+   ],
+   "bbox_old": [
+    849,
+    161,
+    316,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"MOON\" MESSER,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    181,
+    1288,
+    314,
+    24
+   ],
+   "bbox_old": [
+    180,
+    1288,
+    313,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    884,
+    805,
+    96,
+    14
+   ],
+   "bbox_old": [
+    883,
+    807,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"ZIP\" ZAPPA,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    181,
+    377,
+    282,
+    23
+   ],
+   "bbox_old": [
+    180,
+    378,
+    281,
+    23
+   ],
+   "conf": 90.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENRY J. BARBER,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    179,
+    504,
+    239,
+    21
+   ],
+   "bbox_old": [
+    178,
+    505,
+    238,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MISS MARIAN FOGEL,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    181,
+    653,
+    268,
+    21
+   ],
+   "bbox_old": [
+    180,
+    654,
+    267,
+    21
+   ],
+   "conf": 93.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERMAN ISRAEL,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    184,
+    977,
+    207,
+    20
+   ],
+   "bbox_old": [
+    183,
+    978,
+    206,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM A. DOBKIN,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    184,
+    1127,
+    269,
+    20
+   ],
+   "bbox_old": [
+    183,
+    1127,
+    268,
+    19
+   ],
+   "conf": 83.3,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"MOON\" MESSER,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    336,
+    497,
+    315,
+    26
+   ],
+   "bbox_old": [
+    335,
+    498,
+    314,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 127,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

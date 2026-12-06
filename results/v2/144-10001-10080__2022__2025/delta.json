@@ -1,0 +1,549 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204927+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 4914,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.892,
+   "inliers": 4201,
+   "fit": 0.892,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 18
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.848,
+   "inliers": 2899,
+   "fit": 0.848,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    43,
+    48,
+    64,
+    14
+   ],
+   "bbox_old": [
+    43,
+    48,
+    63,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    33,
+    1569,
+    1199,
+    15
+   ],
+   "bbox_old": [
+    32,
+    1569,
+    1199,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1591,
+    333,
+    13
+   ],
+   "bbox_old": [
+    32,
+    1591,
+    332,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: Doc Ref ID: A4268708",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    82,
+    48,
+    499,
+    14
+   ],
+   "bbox_old": [
+    82,
+    48,
+    498,
+    14
+   ],
+   "conf": 93.6,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Accra:",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    257,
+    423,
+    86,
+    18
+   ],
+   "bbox_old": [
+    257,
+    423,
+    85,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 02122",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    474,
+    1181,
+    391,
+    23
+   ],
+   "bbox_old": [
+    474,
+    1181,
+    391,
+    23
+   ],
+   "conf": 78.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released PRES. JFK, SEN",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    25,
+    1579,
+    1192,
+    12
+   ],
+   "bbox_old": [
+    24,
+    1579,
+    1192,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    26,
+    1601,
+    332,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1601,
+    332,
+    14
+   ],
+   "conf": 90.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released Act of 1992",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    209,
+    1551,
+    810,
+    15
+   ],
+   "bbox_old": [
+    209,
+    1552,
+    812,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Algiers, Athens, Bamako, Beirut, Belgrade,",
+   "chars": 45,
+   "words": 6,
+   "bbox_new": [
+    423,
+    682,
+    657,
+    32
+   ],
+   "bbox_old": [
+    422,
+    682,
+    656,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Berlin, Bern, Brussels, Bucharest, Budapest, Cairo, Colombo,",
+   "chars": 60,
+   "words": 7,
+   "bbox_new": [
+    287,
+    712,
+    881,
+    33
+   ],
+   "bbox_old": [
+    286,
+    712,
+    880,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Conakry, Copenhagen, Djakarta, Geneva, Hanoi, Helsinki,",
+   "chars": 55,
+   "words": 6,
+   "bbox_new": [
+    285,
+    743,
+    809,
+    33
+   ],
+   "bbox_old": [
+    284,
+    743,
+    808,
+    33
+   ],
+   "conf": 94.3,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Karachi, London, Moscow, New Delhi, Osio, Paris, Peking,",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    286,
+    774,
+    824,
+    32
+   ],
+   "bbox_old": [
+    285,
+    774,
+    823,
+    32
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pyongyang, Rabat, Rome, Sofia, Tel Aviv, The Hague, Tokyo,",
+   "chars": 58,
+   "words": 9,
+   "bbox_new": [
+    287,
+    799,
+    853,
+    38
+   ],
+   "bbox_old": [
+    286,
+    799,
+    852,
+    38
+   ],
+   "conf": 96.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ulan Bator, Warsaw, Vatican City, and Vienna.",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    287,
+    837,
+    664,
+    29
+   ],
+   "bbox_old": [
+    286,
+    837,
+    663,
+    29
+   ],
+   "conf": 95.7,
+   "salience": 84,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS",
+   "chars": 63,
+   "words": 9,
+   "bbox_new": [
+    26,
+    1577,
+    707,
+    16
+   ],
+   "bbox_old": [
+    25,
+    1577,
+    707,
+    16
+   ],
+   "conf": 95.2,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONC. THE ASSASS",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    746,
+    1578,
+    178,
+    11
+   ],
+   "bbox_old": [
+    745,
+    1578,
+    177,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to INATIONS OF PRES. JFK, SEN.",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    26,
+    1578,
+    1199,
+    35
+   ],
+   "bbox_old": [
+    25,
+    1578,
+    1198,
+    35
+   ],
+   "conf": 91.1,
+   "salience": 79,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 660,
+  "hidden_spans": 1,
+  "hidden_chars": 20,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 2,
+   "3": 12
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125555-05'00'",
+  "modDate": "D:20221207125555-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162900-04'00'",
+  "modDate": "D:20230614162900-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.893,
+   "inliers": 1088,
+   "fit": 0.893,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 34,
+    "hide": 25
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 1043,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Domestic\u2019 \u201cCollection (wen)",
+   "chars": 27,
+   "words": 3,
+   "bbox_new": [
+    411,
+    572,
+    521,
+    45
+   ],
+   "bbox_old": [
+    412,
+    575,
+    521,
+    46
+   ],
+   "conf": 68.3,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Domestic Collection Division (DCD)",
+   "chars": 34,
+   "words": 4,
+   "bbox_new": [
+    426,
+    596,
+    514,
+    34
+   ],
+   "bbox_old": [
+    424,
+    592,
+    514,
+    35
+   ],
+   "conf": 89.2,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "z prepared in to your request and is not for",
+   "chars": 44,
+   "words": 10,
+   "bbox_new": [
+    96,
+    1384,
+    710,
+    49
+   ],
+   "bbox_old": [
+    92,
+    1382,
+    712,
+    49
+   ],
+   "conf": 87.8,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "your Com ihe content 8 to official by",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    95,
+    1422,
+    786,
+    32
+   ],
+   "bbox_old": [
+    91,
+    1420,
+    788,
+    32
+   ],
+   "conf": 82.6,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nel the expres to",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    94,
+    1443,
+    580,
+    33
+   ],
+   "bbox_old": [
+    90,
+    1441,
+    582,
+    33
+   ],
+   "conf": 85.2,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 115,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": []
+ }
+}

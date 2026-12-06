@@ -1,0 +1,433 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.902,
+   "inliers": 1929,
+   "fit": 0.902,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.939,
+   "inliers": 1975,
+   "fit": 0.939,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.967,
+   "inliers": 2169,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.995,
+   "inliers": 2272,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.954,
+   "inliers": 1912,
+   "fit": 0.954,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    774,
+    1115,
+    318,
+    81
+   ],
+   "bbox_old": [
+    772,
+    1115,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RODNEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    426,
+    969,
+    92,
+    27
+   ],
+   "bbox_old": [
+    425,
+    969,
+    91,
+    26
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOYCE LANE",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    427,
+    1018,
+    150,
+    18
+   ],
+   "bbox_old": [
+    426,
+    1018,
+    149,
+    17
+   ],
+   "conf": 75.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENDERSON L. WILLIAMS",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    427,
+    1067,
+    316,
+    20
+   ],
+   "bbox_old": [
+    426,
+    1067,
+    315,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT ZIEMAN",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    426,
+    1108,
+    196,
+    28
+   ],
+   "bbox_old": [
+    425,
+    1108,
+    195,
+    27
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRENE TOEROSS",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    428,
+    1166,
+    193,
+    18
+   ],
+   "bbox_old": [
+    427,
+    1166,
+    192,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAUL TIMRECH",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    428,
+    1216,
+    181,
+    17
+   ],
+   "bbox_old": [
+    427,
+    1216,
+    180,
+    17
+   ],
+   "conf": 87.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    943,
+    1140,
+    130,
+    16
+   ],
+   "bbox_old": [
+    942,
+    1141,
+    130,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOYCE LANE,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    544,
+    1128,
+    159,
+    21
+   ],
+   "bbox_old": [
+    543,
+    1128,
+    158,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LANE",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    725,
+    1224,
+    59,
+    18
+   ],
+   "bbox_old": [
+    723,
+    1224,
+    58,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENDERSON L.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    664,
+    808,
+    176,
+    18
+   ],
+   "bbox_old": [
+    663,
+    809,
+    175,
+    17
+   ],
+   "conf": 91.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAMS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    874,
+    933,
+    121,
+    18
+   ],
+   "bbox_old": [
+    872,
+    933,
+    120,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRENE TOEROSS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    605,
+    1055,
+    205,
+    22
+   ],
+   "bbox_old": [
+    604,
+    1055,
+    204,
+    21
+   ],
+   "conf": 90.5,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 124,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 12,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

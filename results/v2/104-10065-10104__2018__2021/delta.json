@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10065-10104.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090536-05'00'",
+  "modDate": "D:20180310090536-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.496,
+   "inliers": 558,
+   "fit": 0.817,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 32
+   },
+   "revealed": 2,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENRY P, LOPEZ",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    349,
+    671,
+    203,
+    20
+   ],
+   "bbox_old": [
+    404,
+    655,
+    202,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLOS JURADO DELMAR",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    349,
+    745,
+    291,
+    20
+   ],
+   "bbox_old": [
+    405,
+    728,
+    289,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1135,
+    301,
+    72,
+    423
+   ],
+   "bbox_old": [
+    1188,
+    286,
+    72,
+    418
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1116,
+    729,
+    91,
+    534
+   ],
+   "bbox_old": [
+    1170,
+    709,
+    91,
+    525
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 34,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

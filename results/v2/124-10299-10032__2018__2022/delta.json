@@ -1,0 +1,331 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.563,
+   "inliers": 597,
+   "fit": 0.831,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.559,
+   "inliers": 270,
+   "fit": 0.584,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.701,
+   "inliers": 353,
+   "fit": 0.779,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 30
+   },
+   "revealed": 4,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  4,
+  5
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "eleased under the John F. Kennedy",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    451,
+    1330,
+    425,
+    26
+   ],
+   "bbox_old": [
+    294,
+    1052,
+    342,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    1242,
+    1485,
+    272,
+    31
+   ],
+   "bbox_old": [
+    1036,
+    1108,
+    206,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    649,
+    53,
+    311,
+    50
+   ],
+   "bbox_old": [
+    587,
+    4,
+    237,
+    39
+   ],
+   "conf": 0.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    965,
+    56,
+    323,
+    94
+   ],
+   "bbox_old": [
+    828,
+    6,
+    246,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    497,
+    1826,
+    464,
+    58
+   ],
+   "bbox_old": [
+    469,
+    1371,
+    352,
+    46
+   ],
+   "conf": 0.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    968,
+    1828,
+    277,
+    55
+   ],
+   "bbox_old": [
+    827,
+    1372,
+    210,
+    43
+   ],
+   "conf": 0.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "eu NSA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    67,
+    1095,
+    140,
+    61
+   ],
+   "bbox_old": [
+    142,
+    811,
+    108,
+    48
+   ],
+   "conf": 74.5,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    233,
+    1064,
+    482,
+    71
+   ],
+   "bbox_old": [
+    268,
+    786,
+    368,
+    55
+   ],
+   "conf": 0.0,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1308,
+    1982,
+    168,
+    132
+   ],
+   "bbox_old": [
+    1085,
+    1489,
+    127,
+    101
+   ],
+   "conf": 0.0,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1368,
+    2086,
+    176,
+    88
+   ],
+   "bbox_old": [
+    1130,
+    1568,
+    133,
+    67
+   ],
+   "conf": 0.0,
+   "salience": 83,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 33,
+  "hidden_spans": 4,
+  "hidden_chars": 6,
+  "image_spans": 7,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 5,
+   "3": 4
+  },
+  "top_salience": 83,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

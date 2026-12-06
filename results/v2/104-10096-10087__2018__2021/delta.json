@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10096-10087.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091952-05'00'",
+  "modDate": "D:20180310091952-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.394,
+   "inliers": 852,
+   "fit": 0.945,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.722,
+   "inliers": 784,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10096-10087",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    -53,
+    20,
+    103,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    104,
+    17
+   ],
+   "conf": 74.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kingston Station",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    616,
+    1185,
+    233,
+    23
+   ],
+   "bbox_old": [
+    698,
+    1198,
+    234,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    9,
+    1464,
+    382,
+    95
+   ],
+   "bbox_old": [
+    88,
+    1480,
+    385,
+    98
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 16,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": []
+ }
+}

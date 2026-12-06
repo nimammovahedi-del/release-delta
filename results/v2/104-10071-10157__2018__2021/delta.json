@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10071-10157.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134100-04'00'",
+  "modDate": "D:20180315134100-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.626,
+   "inliers": 816,
+   "fit": 0.931,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 21
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.728,
+   "inliers": 1001,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 12
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "65924. Decld:32349253 Pa",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    73,
+    1538,
+    255,
+    16
+   ],
+   "bbox_old": [
+    51,
+    1523,
+    255,
+    18
+   ],
+   "conf": 75.3,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A, MEDEORD~",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    875,
+    559,
+    175,
+    29
+   ],
+   "bbox_old": [
+    869,
+    568,
+    175,
+    29
+   ],
+   "conf": 69.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    5,
+    837,
+    381,
+    733
+   ],
+   "bbox_old": [
+    0,
+    839,
+    380,
+    713
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 35,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103102920-04'00'",
+  "modDate": "D:20171103102920-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.861,
+   "inliers": 4428,
+   "fit": 0.861,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.86,
+   "inliers": 4123,
+   "fit": 0.86,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    829,
+    697,
+    67,
+    15
+   ],
+   "bbox_old": [
+    828,
+    697,
+    67,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598212",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    47,
+    145,
+    15
+   ],
+   "bbox_old": [
+    42,
+    48,
+    145,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "F. Kennedy",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    438,
+    1605,
+    103,
+    19
+   ],
+   "bbox_old": [
+    438,
+    1605,
+    103,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    905,
+    1038,
+    72,
+    16
+   ],
+   "bbox_old": [
+    905,
+    1037,
+    71,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ID: 6598212",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    81,
+    48,
+    104,
+    19
+   ],
+   "bbox_old": [
+    82,
+    49,
+    105,
+    19
+   ],
+   "conf": 79.5,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 12,
+  "hidden_spans": 3,
+  "hidden_chars": 36,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10143-10441.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310140157-05'00'",
+  "modDate": "D:20180310140157-05'00'",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 12,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 9,
+   "new": 8,
+   "match": 0.205,
+   "inliers": 777,
+   "fit": 0.883,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 54,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  10,
+  11,
+  12
+ ],
+ "unmatched_new_pages": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  10,
+  11
+ ],
+ "spans": [
+  {
+   "page_new": 8,
+   "page_old": 9,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    192,
+    216,
+    601,
+    130
+   ],
+   "bbox_old": [
+    159,
+    241,
+    591,
+    132
+   ],
+   "conf": 0.0,
+   "salience": 23,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 13,
+  "pages_new": 12,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "different",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 23,
+  "reason_labels": []
+ }
+}

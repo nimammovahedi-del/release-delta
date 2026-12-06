@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125014-05'00'",
+  "modDate": "D:20221207125014-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162508-04'00'",
+  "modDate": "D:20230614162508-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3513,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3388,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3302,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTHORITY DERIVED FROM:",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    190,
+    11,
+    247,
+    11
+   ],
+   "bbox_old": [
+    190,
+    11,
+    247,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 32,
+   "words": 3,
+   "bbox_new": [
+    48,
+    32,
+    349,
+    12
+   ],
+   "bbox_old": [
+    48,
+    32,
+    348,
+    12
+   ],
+   "conf": 86.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DATE BY:",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    5,
+    54,
+    290,
+    11
+   ],
+   "bbox_old": [
+    5,
+    54,
+    289,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CABANAS BATISTA (0)",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    752,
+    494,
+    330,
+    57
+   ],
+   "bbox_old": [
+    752,
+    493,
+    330,
+    57
+   ],
+   "conf": 82.7,
+   "salience": 34,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 74,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 37,
+  "reason_labels": []
+ }
+}

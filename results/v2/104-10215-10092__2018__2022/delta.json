@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10215-10092.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180411084044-04'00'",
+  "modDate": "D:20180411084044-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122813-04'00'",
+  "modDate": "D:20221014122813-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.966,
+   "inliers": 3430,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.972,
+   "inliers": 3686,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COPENHAGEN HELSINKI",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    256,
+    292,
+    269,
+    22
+   ],
+   "bbox_old": [
+    256,
+    292,
+    268,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COPE HELS",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    252,
+    483,
+    383,
+    37
+   ],
+   "bbox_old": [
+    252,
+    483,
+    382,
+    37
+   ],
+   "conf": 93.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COPE)",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    724,
+    575,
+    74,
+    36
+   ],
+   "bbox_old": [
+    723,
+    575,
+    74,
+    36
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HELS COPE'S",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    295,
+    1052,
+    361,
+    20
+   ],
+   "bbox_old": [
+    294,
+    1051,
+    361,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COPENHAGEN HELSINKI",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    265,
+    304,
+    273,
+    28
+   ],
+   "bbox_old": [
+    264,
+    304,
+    272,
+    28
+   ],
+   "conf": 92.5,
+   "salience": 40,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 63,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 40,
+  "reason_labels": []
+ }
+}

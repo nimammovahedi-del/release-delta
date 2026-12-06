@@ -1,0 +1,151 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10131-10104.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093613-05'00'",
+  "modDate": "D:20180310093613-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.202,
+   "inliers": 981,
+   "fit": 0.93,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 20
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "unmatched_new_pages": [
+  0,
+  2,
+  3,
+  4,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Piret)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    152,
+    308,
+    66,
+    14
+   ],
+   "bbox_old": [
+    131,
+    278,
+    66,
+    14
+   ],
+   "conf": 81.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OR SCRIPT ase at",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    335,
+    352,
+    411,
+    16
+   ],
+   "bbox_old": [
+    315,
+    323,
+    413,
+    18
+   ],
+   "conf": 82.2,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10131-10104",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    33,
+    46,
+    103,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    104,
+    17
+   ],
+   "conf": 82.0,
+   "salience": 19,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "different",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 19,
+  "reason_labels": []
+ }
+}

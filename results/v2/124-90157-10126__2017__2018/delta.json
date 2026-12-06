@@ -1,0 +1,560 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett Packard MFP",
+  "creationDate": "D:20171101171621-04'00'",
+  "modDate": "D:20171101171621-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.838,
+   "inliers": 353,
+   "fit": 0.838,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 46,
+    "hide": 0
+   },
+   "revealed": 16,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.952,
+   "inliers": 509,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 90,
+    "hide": 9
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "5/6/2015",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1098,
+    48,
+    73,
+    15
+   ],
+   "bbox_old": [
+    944,
+    98,
+    51,
+    11
+   ],
+   "conf": 92.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AGENCY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    240,
+    174,
+    78,
+    15
+   ],
+   "bbox_old": [
+    327,
+    177,
+    56,
+    11
+   ],
+   "conf": 84.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORD NUMBER:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    157,
+    199,
+    171,
+    15
+   ],
+   "bbox_old": [
+    267,
+    194,
+    124,
+    12
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORD HQ",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    174,
+    249,
+    213,
+    18
+   ],
+   "bbox_old": [
+    279,
+    231,
+    154,
+    15
+   ],
+   "conf": 94.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AGENCY FILENUMBER: CR 105-49241-800",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    110,
+    299,
+    409,
+    15
+   ],
+   "bbox_old": [
+    232,
+    266,
+    297,
+    15
+   ],
+   "conf": 88.8,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Information",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    629,
+    349,
+    89,
+    16
+   ],
+   "bbox_old": [
+    609,
+    307,
+    63,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORIGINATOR:",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    199,
+    387,
+    126,
+    15
+   ],
+   "bbox_old": [
+    297,
+    330,
+    91,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM: CG",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    264,
+    412,
+    121,
+    15
+   ],
+   "bbox_old": [
+    345,
+    349,
+    87,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TITLE:",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    265,
+    487,
+    60,
+    15
+   ],
+   "bbox_old": [
+    345,
+    403,
+    43,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGES: 2",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    258,
+    612,
+    115,
+    15
+   ],
+   "bbox_old": [
+    340,
+    492,
+    83,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SUBJECTS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    228,
+    662,
+    88,
+    15
+   ],
+   "bbox_old": [
+    318,
+    528,
+    63,
+    11
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOUIS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    357,
+    692,
+    60,
+    14
+   ],
+   "bbox_old": [
+    412,
+    550,
+    43,
+    10
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATUS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    245,
+    835,
+    69,
+    15
+   ],
+   "bbox_old": [
+    331,
+    652,
+    50,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DATE OF",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    107,
+    860,
+    78,
+    14
+   ],
+   "bbox_old": [
+    230,
+    669,
+    56,
+    10
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CRITERIA",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    230,
+    910,
+    86,
+    14
+   ],
+   "bbox_old": [
+    320,
+    706,
+    62,
+    10
+   ],
+   "conf": 93.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COMMENTS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    197,
+    959,
+    106,
+    15
+   ],
+   "bbox_old": [
+    296,
+    741,
+    76,
+    11
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018STATES [7",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    228,
+    35,
+    905,
+    32
+   ],
+   "bbox_old": [
+    307,
+    76,
+    654,
+    27
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "regarding ER LIN, DIA",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    249,
+    584,
+    346,
+    22
+   ],
+   "bbox_old": [
+    326,
+    474,
+    249,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Fos",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1011,
+    639,
+    80,
+    27
+   ],
+   "bbox_old": [
+    875,
+    511,
+    57,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Buy Savings",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    250,
+    1449,
+    177,
+    28
+   ],
+   "bbox_old": [
+    332,
+    1092,
+    126,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 163,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 13,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ }
+}

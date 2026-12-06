@@ -1,0 +1,274 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10290-10040.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310120335-05'00'",
+  "modDate": "D:20180310120335-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.965,
+   "inliers": 2466,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.988,
+   "inliers": 3024,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VALOSEK",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    976,
+    688,
+    103,
+    19
+   ],
+   "bbox_old": [
+    975,
+    688,
+    102,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    168,
+    131,
+    171,
+    31
+   ],
+   "bbox_old": [
+    168,
+    131,
+    170,
+    31
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    1621,
+    363,
+    28
+   ],
+   "bbox_old": [
+    10,
+    1621,
+    362,
+    28
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    4,
+    269,
+    54
+   ],
+   "bbox_old": [
+    0,
+    4,
+    268,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    757,
+    9,
+    316,
+    76
+   ],
+   "bbox_old": [
+    756,
+    9,
+    315,
+    76
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    357,
+    14,
+    334,
+    34
+   ],
+   "bbox_old": [
+    356,
+    14,
+    333,
+    34
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    944,
+    1230,
+    239,
+    85
+   ],
+   "bbox_old": [
+    943,
+    1229,
+    238,
+    84
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    5,
+    270,
+    52
+   ],
+   "bbox_old": [
+    0,
+    5,
+    269,
+    52
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 7,
+  "hidden_spans": 4,
+  "hidden_chars": 0,
+  "image_spans": 7,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 4
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

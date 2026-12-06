@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10014-10057.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085300-05'00'",
+  "modDate": "D:20180310085300-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122303-04'00'",
+  "modDate": "D:20221014122303-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 3676,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 4111,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3916,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Michael K. Cline",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    455,
+    330,
+    235,
+    19
+   ],
+   "bbox_old": [
+    455,
+    330,
+    234,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Warsaw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    974,
+    532,
+    93,
+    16
+   ],
+   "bbox_old": [
+    973,
+    532,
+    92,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Warsaw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    451,
+    884,
+    90,
+    16
+   ],
+   "bbox_old": [
+    451,
+    883,
+    89,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Warsaw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    195,
+    1211,
+    92,
+    16
+   ],
+   "bbox_old": [
+    195,
+    1211,
+    92,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Michael K. Cline",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    712,
+    601,
+    240,
+    20
+   ],
+   "bbox_old": [
+    712,
+    601,
+    240,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 51,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,776 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20180322124939-04'00'",
+  "modDate": "D:20180322124956-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.972,
+   "inliers": 775,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.648,
+   "inliers": 331,
+   "fit": 0.648,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 20
+   },
+   "revealed": 25,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "BEER, HENRY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    291,
+    208,
+    133,
+    21
+   ],
+   "bbox_old": [
+    283,
+    208,
+    134,
+    21
+   ],
+   "conf": 76.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "DPOB: 20 JANUARY 1920, VIENNA, AUSTRIA",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    290,
+    257,
+    471,
+    24
+   ],
+   "bbox_old": [
+    282,
+    256,
+    473,
+    26
+   ],
+   "conf": 85.5,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "tained from Headquarters,",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    172,
+    373,
+    293,
+    24
+   ],
+   "bbox_old": [
+    164,
+    374,
+    295,
+    25
+   ],
+   "conf": 95.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "dorf Federal Re:",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    172,
+    398,
+    296,
+    19
+   ],
+   "bbox_old": [
+    164,
+    399,
+    298,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Tise Hehsel:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    172,
+    422,
+    136,
+    17
+   ],
+   "bbox_old": [
+    165,
+    423,
+    137,
+    17
+   ],
+   "conf": 77.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "18 1909",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    565,
+    523,
+    192,
+    21
+   ],
+   "bbox_old": [
+    561,
+    522,
+    192,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Germany",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    659,
+    573,
+    87,
+    21
+   ],
+   "bbox_old": [
+    656,
+    572,
+    87,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Married to Walter Koedderman, born 21 July 1906",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    561,
+    763,
+    564,
+    28
+   ],
+   "bbox_old": [
+    560,
+    759,
+    565,
+    32
+   ],
+   "conf": 89.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "in Berlin, on 5 September 1940 in",
+   "chars": 33,
+   "words": 7,
+   "bbox_new": [
+    562,
+    788,
+    397,
+    23
+   ],
+   "bbox_old": [
+    561,
+    786,
+    398,
+    25
+   ],
+   "conf": 93.9,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "nick, ended in divorce on 29 September",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    561,
+    811,
+    576,
+    28
+   ],
+   "bbox_old": [
+    560,
+    807,
+    577,
+    32
+   ],
+   "conf": 95.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "1950 in After the divorce Hessel re~",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    561,
+    835,
+    541,
+    23
+   ],
+   "bbox_old": [
+    560,
+    831,
+    542,
+    27
+   ],
+   "conf": 90.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "verted to her maiden name,",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    560,
+    858,
+    312,
+    22
+   ],
+   "bbox_old": [
+    559,
+    856,
+    313,
+    24
+   ],
+   "conf": 88.6,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "A check of the files, by of the",
+   "chars": 31,
+   "words": 8,
+   "bbox_new": [
+    559,
+    906,
+    446,
+    24
+   ],
+   "bbox_old": [
+    559,
+    903,
+    447,
+    27
+   ],
+   "conf": 94.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "(Inhabitants Registration Office),",
+   "chars": 34,
+   "words": 3,
+   "bbox_new": [
+    743,
+    930,
+    401,
+    29
+   ],
+   "bbox_old": [
+    744,
+    926,
+    401,
+    32
+   ],
+   "conf": 84.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "in revealed that she had left West~",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    559,
+    953,
+    565,
+    24
+   ],
+   "bbox_old": [
+    559,
+    949,
+    566,
+    28
+   ],
+   "conf": 91.1,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Berlin for Caneda on 15 July 1971, giving her",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    560,
+    977,
+    539,
+    28
+   ],
+   "bbox_old": [
+    561,
+    973,
+    540,
+    32
+   ],
+   "conf": 90.2,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "address there as 309 Averue, Toronto 13,",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    559,
+    1001,
+    608,
+    27
+   ],
+   "bbox_old": [
+    560,
+    997,
+    609,
+    32
+   ],
+   "conf": 88.4,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "file check by FRG, in Berlin revealed that. Hessel",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    292,
+    1044,
+    866,
+    29
+   ],
+   "bbox_old": [
+    291,
+    1040,
+    869,
+    36
+   ],
+   "conf": 92.2,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "a Fragebogen preparatory te taking up work with 2 in",
+   "chars": 52,
+   "words": 10,
+   "bbox_new": [
+    280,
+    1068,
+    853,
+    28
+   ],
+   "bbox_old": [
+    280,
+    1064,
+    856,
+    35
+   ],
+   "conf": 92.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "jJanuary 1958 Hessel did not take up this but in her Fragebogen she",
+   "chars": 67,
+   "words": 13,
+   "bbox_new": [
+    155,
+    1089,
+    954,
+    34
+   ],
+   "bbox_old": [
+    154,
+    1085,
+    958,
+    42
+   ],
+   "conf": 91.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "stated that she had come to West-Berlin on 21 Oetober 1956 from and",
+   "chars": 67,
+   "words": 13,
+   "bbox_new": [
+    162,
+    1114,
+    958,
+    30
+   ],
+   "bbox_old": [
+    161,
+    1110,
+    962,
+    38
+   ],
+   "conf": 91.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "being there, been a member of the Freie FOGB",
+   "chars": 44,
+   "words": 9,
+   "bbox_new": [
+    232,
+    1139,
+    889,
+    32
+   ],
+   "bbox_old": [
+    232,
+    1135,
+    892,
+    40
+   ],
+   "conf": 92.2,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Hermen Trade Union). In March 1969 she is reported to have applied for eni-",
+   "chars": 75,
+   "words": 14,
+   "bbox_new": [
+    231,
+    1163,
+    913,
+    32
+   ],
+   "bbox_old": [
+    231,
+    1158,
+    916,
+    40
+   ],
+   "conf": 86.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "gration to Canada. \u2018there is no trace in Duesseldorf, FRG, or",
+   "chars": 61,
+   "words": 11,
+   "bbox_new": [
+    160,
+    1185,
+    948,
+    35
+   ],
+   "bbox_old": [
+    160,
+    1181,
+    952,
+    44
+   ],
+   "conf": 89.4,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Serlin records with to,",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    160,
+    1209,
+    347,
+    25
+   ],
+   "bbox_old": [
+    160,
+    1211,
+    349,
+    28
+   ],
+   "conf": 76.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    656,
+    356,
+    513,
+    76
+   ],
+   "bbox_old": [
+    651,
+    353,
+    514,
+    78
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    544,
+    756,
+    609,
+    127
+   ],
+   "bbox_old": [
+    542,
+    752,
+    611,
+    131
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    541,
+    900,
+    643,
+    133
+   ],
+   "bbox_old": [
+    541,
+    896,
+    645,
+    138
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    146,
+    1039,
+    1047,
+    200
+   ],
+   "bbox_old": [
+    144,
+    1034,
+    1053,
+    209
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 18,
+  "revealed_chars": 796,
+  "hidden_spans": 4,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 7,
+   "1": 3,
+   "2": 10,
+   "3": 9
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094354-04'00'",
+  "modDate": "D:20171103094354-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185242+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.831,
+   "inliers": 4629,
+   "fit": 0.831,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.793,
+   "inliers": 3031,
+   "fit": 0.793,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 28
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    860,
+    461,
+    70,
+    16
+   ],
+   "bbox_old": [
+    859,
+    460,
+    69,
+    16
+   ],
+   "conf": 90.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Vientiane: SOUVANNA PHOUMA",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    194,
+    510,
+    467,
+    21
+   ],
+   "bbox_old": [
+    194,
+    509,
+    466,
+    21
+   ],
+   "conf": 91.8,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington; AMBALAO",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    193,
+    541,
+    362,
+    24
+   ],
+   "bbox_old": [
+    193,
+    540,
+    362,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 157/PC",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    191,
+    569,
+    227,
+    26
+   ],
+   "bbox_old": [
+    191,
+    568,
+    227,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Laotian P/L [French]",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    194,
+    1347,
+    403,
+    26
+   ],
+   "bbox_old": [
+    193,
+    1347,
+    403,
+    26
+   ],
+   "conf": 92.3,
+   "salience": 23,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 91,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

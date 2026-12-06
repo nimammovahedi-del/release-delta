@@ -1,0 +1,198 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10061-10218.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090327-05'00'",
+  "modDate": "D:20180310090327-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.534,
+   "inliers": 1213,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 14
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.537,
+   "inliers": 1185,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.749,
+   "inliers": 923,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.774,
+   "inliers": 1210,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.255,
+   "inliers": 1710,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "M. L. Latta",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    456,
+    271,
+    167,
+    16
+   ],
+   "bbox_old": [
+    528,
+    262,
+    167,
+    16
+   ],
+   "conf": 88.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Latta",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    656,
+    690,
+    73,
+    15
+   ],
+   "bbox_old": [
+    735,
+    666,
+    73,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "14-00000,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    -74,
+    28,
+    101,
+    20
+   ],
+   "bbox_old": [
+    3,
+    4,
+    102,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 59,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 11,
+  "hidden_spans": 1,
+  "hidden_chars": 9,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": []
+ }
+}

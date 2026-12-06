@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108091816-05'00'",
+  "modDate": "D:20171108091816-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 2421,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.988,
+   "inliers": 2820,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.973,
+   "inliers": 1753,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. ARISTIDE MANOPULO,",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    580,
+    1059,
+    322,
+    21
+   ],
+   "bbox_old": [
+    580,
+    1058,
+    321,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. MANOPULO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    399,
+    1209,
+    178,
+    17
+   ],
+   "bbox_old": [
+    399,
+    1208,
+    177,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. MANOPULO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    396,
+    325,
+    179,
+    17
+   ],
+   "bbox_old": [
+    395,
+    324,
+    178,
+    17
+   ],
+   "conf": 91.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. MANOPULO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    576,
+    425,
+    178,
+    16
+   ],
+   "bbox_old": [
+    575,
+    424,
+    177,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. MANOPULO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    350,
+    600,
+    180,
+    16
+   ],
+   "bbox_old": [
+    349,
+    599,
+    179,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 70,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

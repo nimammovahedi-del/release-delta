@@ -1,0 +1,394 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20171101164230-04'00'",
+  "modDate": "D:20171101164510-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20180322094509-04'00'",
+  "modDate": "D:20180322094529-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.974,
+   "inliers": 597,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.837,
+   "inliers": 728,
+   "fit": 0.837,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 8,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "alt?",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    477,
+    1061,
+    87,
+    36
+   ],
+   "bbox_old": [
+    473,
+    1059,
+    87,
+    36
+   ],
+   "conf": 55.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK b(iii)",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    732,
+    904,
+    101,
+    23
+   ],
+   "bbox_old": [
+    729,
+    903,
+    100,
+    23
+   ],
+   "conf": 74.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "SLOBODA, Vladimir Walter aka Wladimir",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    153,
+    194,
+    442,
+    18
+   ],
+   "bbox_old": [
+    144,
+    197,
+    443,
+    20
+   ],
+   "conf": 88.2,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "RA10$12604",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    225,
+    216,
+    118,
+    21
+   ],
+   "bbox_old": [
+    216,
+    220,
+    118,
+    21
+   ],
+   "conf": 56.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "7 January 1927",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    224,
+    243,
+    165,
+    19
+   ],
+   "bbox_old": [
+    216,
+    247,
+    165,
+    19
+   ],
+   "conf": 94.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "On June 1960, authorities in West Berlin",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    271,
+    471,
+    592,
+    22
+   ],
+   "bbox_old": [
+    264,
+    472,
+    593,
+    24
+   ],
+   "conf": 92.6,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Germany, requested CIS coverage be initiated on",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    154,
+    499,
+    564,
+    15
+   ],
+   "bbox_old": [
+    147,
+    501,
+    565,
+    17
+   ],
+   "conf": 93.6,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "suspected Letter drop for",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    669,
+    524,
+    302,
+    18
+   ],
+   "bbox_old": [
+    663,
+    525,
+    302,
+    19
+   ],
+   "conf": 95.2,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "and other residents of East CIS",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    538,
+    548,
+    480,
+    16
+   ],
+   "bbox_old": [
+    532,
+    548,
+    481,
+    18
+   ],
+   "conf": 88.2,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "was on 10 dune 1960.",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    154,
+    570,
+    355,
+    20
+   ],
+   "bbox_old": [
+    147,
+    573,
+    355,
+    21
+   ],
+   "conf": 88.2,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    509,
+    463,
+    491,
+    73
+   ],
+   "bbox_old": [
+    502,
+    464,
+    492,
+    75
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    628,
+    516,
+    405,
+    58
+   ],
+   "bbox_old": [
+    622,
+    516,
+    406,
+    59
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    138,
+    567,
+    385,
+    30
+   ],
+   "bbox_old": [
+    131,
+    570,
+    386,
+    31
+   ],
+   "conf": 0.0,
+   "salience": 72,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 214,
+  "hidden_spans": 4,
+  "hidden_chars": 10,
+  "image_spans": 3,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 4,
+   "3": 4
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

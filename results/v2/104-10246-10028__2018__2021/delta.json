@@ -1,0 +1,801 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10246-10028.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310115248-05'00'",
+  "modDate": "D:20180310115248-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.597,
+   "inliers": 813,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 30
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.252,
+   "inliers": 828,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.692,
+   "inliers": 738,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 43,
+    "hide": 36
+   },
+   "revealed": 12,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.794,
+   "inliers": 1016,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 12
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.537,
+   "inliers": 1119,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [
+  0,
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "lawyer",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    836,
+    486,
+    88,
+    23
+   ],
+   "bbox_old": [
+    814,
+    464,
+    86,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his mother,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    361,
+    495,
+    160,
+    23
+   ],
+   "bbox_old": [
+    342,
+    470,
+    159,
+    23
+   ],
+   "conf": 92.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    381,
+    100,
+    901,
+    78
+   ],
+   "bbox_old": [
+    362,
+    80,
+    890,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1241,
+    875,
+    41,
+    624
+   ],
+   "bbox_old": [
+    1213,
+    848,
+    41,
+    612
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    1833,
+    1272,
+    274
+   ],
+   "bbox_old": [
+    -7,
+    1788,
+    1263,
+    280
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    1554,
+    466,
+    117
+   ],
+   "bbox_old": [
+    -7,
+    1517,
+    466,
+    117
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1220,
+    242,
+    62,
+    1226
+   ],
+   "bbox_old": [
+    1200,
+    224,
+    64,
+    1207
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    23,
+    1489,
+    1259,
+    620
+   ],
+   "bbox_old": [
+    -6,
+    1450,
+    1270,
+    611
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1157,
+    1590,
+    64,
+    141
+   ],
+   "bbox_old": [
+    1136,
+    1551,
+    64,
+    138
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "lawyer",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    638,
+    536,
+    78,
+    19
+   ],
+   "bbox_old": [
+    611,
+    510,
+    78,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Department of Commerce",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    297,
+    615,
+    277,
+    20
+   ],
+   "bbox_old": [
+    265,
+    581,
+    280,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tampa,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    207,
+    642,
+    74,
+    19
+   ],
+   "bbox_old": [
+    173,
+    606,
+    75,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1145,
+    686,
+    38,
+    16
+   ],
+   "bbox_old": [
+    1118,
+    668,
+    38,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dependent writer",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    355,
+    1573,
+    710,
+    28
+   ],
+   "bbox_old": [
+    312,
+    1531,
+    713,
+    36
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "publishing",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    545,
+    1602,
+    128,
+    21
+   ],
+   "bbox_old": [
+    504,
+    1562,
+    129,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tampa,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    216,
+    1634,
+    73,
+    20
+   ],
+   "bbox_old": [
+    171,
+    1590,
+    74,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "writing",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    584,
+    1754,
+    90,
+    19
+   ],
+   "bbox_old": [
+    541,
+    1712,
+    90,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "literary agent",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    220,
+    1785,
+    176,
+    20
+   ],
+   "bbox_old": [
+    173,
+    1739,
+    178,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1047,
+    9,
+    235,
+    225
+   ],
+   "bbox_old": [
+    1026,
+    -1,
+    238,
+    228
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    363,
+    112,
+    831,
+    70
+   ],
+   "bbox_old": [
+    337,
+    83,
+    837,
+    89
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    45,
+    1949,
+    1237,
+    152
+   ],
+   "bbox_old": [
+    -7,
+    1899,
+    1244,
+    159
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KURIOT in separate",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    933,
+    1424,
+    229,
+    20
+   ],
+   "bbox_old": [
+    931,
+    1407,
+    229,
+    19
+   ],
+   "conf": 94.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "correspondence to prepare new passports for both LIONION agents so may",
+   "chars": 70,
+   "words": 11,
+   "bbox_new": [
+    162,
+    1452,
+    1013,
+    31
+   ],
+   "bbox_old": [
+    158,
+    1433,
+    1015,
+    31
+   ],
+   "conf": 95.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "travel outside Mexico.",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    161,
+    1486,
+    276,
+    20
+   ],
+   "bbox_old": [
+    157,
+    1467,
+    276,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1243,
+    349,
+    39,
+    557
+   ],
+   "bbox_old": [
+    1216,
+    335,
+    44,
+    550
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1246,
+    1027,
+    36,
+    475
+   ],
+   "bbox_old": [
+    1213,
+    1004,
+    40,
+    466
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    555,
+    1423,
+    605,
+    395
+   ],
+   "bbox_old": [
+    524,
+    1387,
+    604,
+    390
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    20,
+    2013,
+    1262,
+    100
+   ],
+   "bbox_old": [
+    -7,
+    1958,
+    1251,
+    107
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 9,
+  "contents": "same",
+  "revealed_spans": 19,
+  "revealed_chars": 162,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 14,
+  "bands": {
+   "0": 8,
+   "1": 4,
+   "2": 14,
+   "3": 2
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

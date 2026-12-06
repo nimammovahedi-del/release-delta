@@ -1,0 +1,334 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.849,
+   "inliers": 4066,
+   "fit": 0.849,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 4620,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.962,
+   "inliers": 4462,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Assassination",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    856,
+    203,
+    156,
+    11
+   ],
+   "bbox_old": [
+    856,
+    203,
+    156,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(44 USC",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    856,
+    251,
+    79,
+    16
+   ],
+   "bbox_old": [
+    856,
+    251,
+    79,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "45652",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    963,
+    276,
+    58,
+    13
+   ],
+   "bbox_old": [
+    963,
+    276,
+    58,
+    13
+   ],
+   "conf": 89.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    756,
+    139,
+    95,
+    13
+   ],
+   "bbox_old": [
+    756,
+    139,
+    95,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    890,
+    214,
+    132,
+    12
+   ],
+   "bbox_old": [
+    890,
+    214,
+    132,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH I. BREEN, JR.,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    799,
+    352,
+    311,
+    23
+   ],
+   "bbox_old": [
+    799,
+    351,
+    311,
+    23
+   ],
+   "conf": 91.2,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    896,
+    200,
+    100,
+    14
+   ],
+   "bbox_old": [
+    897,
+    200,
+    101,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH I. BREEN, JR.,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    295,
+    395,
+    313,
+    42
+   ],
+   "bbox_old": [
+    295,
+    394,
+    313,
+    42
+   ],
+   "conf": 89.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BREEN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    688,
+    437,
+    76,
+    18
+   ],
+   "bbox_old": [
+    688,
+    436,
+    75,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    892,
+    208,
+    131,
+    16
+   ],
+   "bbox_old": [
+    893,
+    208,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 54,
+  "hidden_spans": 2,
+  "hidden_chars": 19,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 67,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10307-10067.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121500-05'00'",
+  "modDate": "D:20180310121500-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124808-05'00'",
+  "modDate": "D:20221207124808-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.905,
+   "inliers": 2941,
+   "fit": 0.905,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RELEASE JOHN F. RECORDS ACT OF 1992",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    242,
+    17,
+    876,
+    14
+   ],
+   "bbox_old": [
+    242,
+    17,
+    875,
+    14
+   ],
+   "conf": 93.9,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ellen F. Mawhinney",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    144,
+    530,
+    274,
+    24
+   ],
+   "bbox_old": [
+    144,
+    529,
+    273,
+    24
+   ],
+   "conf": 91.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Raymond J. Swider",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    144,
+    858,
+    259,
+    25
+   ],
+   "bbox_old": [
+    144,
+    857,
+    258,
+    25
+   ],
+   "conf": 91.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jack Stewart",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    145,
+    1136,
+    182,
+    19
+   ],
+   "bbox_old": [
+    145,
+    1135,
+    181,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 82,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 77,
+  "reason_labels": []
+ }
+}

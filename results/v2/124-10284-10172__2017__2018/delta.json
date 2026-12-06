@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10284-10172.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234240-04'00'",
+  "modDate": "D:20171028234240-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10284-10172.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180411084416-04'00'",
+  "modDate": "D:20180411084416-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.963,
+   "inliers": 3688,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 17
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "apacity",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    398,
+    724,
+    104,
+    24
+   ],
+   "bbox_old": [
+    397,
+    723,
+    104,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on 10/7/59 that he works for CIA in an und\u00e9reover capacity",
+   "chars": 58,
+   "words": 11,
+   "bbox_new": [
+    171,
+    840,
+    871,
+    33
+   ],
+   "bbox_old": [
+    170,
+    839,
+    871,
+    33
+   ],
+   "conf": 90.1,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\\This classified confidential to",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    291,
+    871,
+    705,
+    27
+   ],
+   "bbox_old": [
+    290,
+    870,
+    705,
+    27
+   ],
+   "conf": 93.2,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "protect tha identity is a CIA",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    169,
+    893,
+    828,
+    26
+   ],
+   "bbox_old": [
+    168,
+    892,
+    828,
+    26
+   ],
+   "conf": 89.2,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "source",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    172,
+    925,
+    87,
+    13
+   ],
+   "bbox_old": [
+    171,
+    924,
+    87,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 119,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 77,
+  "reason_labels": []
+ }
+}

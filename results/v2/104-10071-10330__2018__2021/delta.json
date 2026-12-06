@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10071-10330.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134118-04'00'",
+  "modDate": "D:20180315134118-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.495,
+   "inliers": 1303,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOND",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    217,
+    607,
+    49,
+    21
+   ],
+   "bbox_old": [
+    284,
+    601,
+    49,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "TO CIA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    608,
+    1200,
+    74,
+    19
+   ],
+   "bbox_old": [
+    673,
+    1191,
+    74,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Sackground",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    489,
+    1219,
+    116,
+    25
+   ],
+   "bbox_old": [
+    554,
+    1209,
+    117,
+    24
+   ],
+   "conf": 66.0,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 4,
+  "hidden_spans": 2,
+  "hidden_chars": 16,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-90147-10103.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315142309-04'00'",
+  "modDate": "D:20180315142309-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124938-05'00'",
+  "modDate": "D:20221207124938-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 4125,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 3653,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.889,
+   "inliers": 3042,
+   "fit": 0.889,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "esentatives. of the Us Se Governments",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    586,
+    818,
+    538,
+    32
+   ],
+   "bbox_old": [
+    585,
+    817,
+    538,
+    32
+   ],
+   "conf": 67.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and specifieally of",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    144,
+    853,
+    534,
+    35
+   ],
+   "bbox_old": [
+    144,
+    852,
+    533,
+    35
+   ],
+   "conf": 74.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "any",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    768,
+    903,
+    48,
+    24
+   ],
+   "bbox_old": [
+    767,
+    902,
+    48,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gibson to be contacted by",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    299,
+    922,
+    667,
+    42
+   ],
+   "bbox_old": [
+    299,
+    921,
+    666,
+    42
+   ],
+   "conf": 93.8,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "representetive, preferably in Canada,",
+   "chars": 37,
+   "words": 4,
+   "bbox_new": [
+    211,
+    948,
+    705,
+    41
+   ],
+   "bbox_old": [
+    211,
+    947,
+    704,
+    41
+   ],
+   "conf": 77.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gid. polinteer any on how this contact might be",
+   "chars": 47,
+   "words": 9,
+   "bbox_new": [
+    193,
+    971,
+    878,
+    44
+   ],
+   "bbox_old": [
+    193,
+    970,
+    877,
+    44
+   ],
+   "conf": 80.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 146,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

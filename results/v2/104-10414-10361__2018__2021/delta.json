@@ -1,0 +1,260 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10414-10361.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310124059-05'00'",
+  "modDate": "D:20180310124059-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.643,
+   "inliers": 1421,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.606,
+   "inliers": 1609,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.742,
+   "inliers": 938,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.722,
+   "inliers": 871,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 17
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.775,
+   "inliers": 914,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.437,
+   "inliers": 1003,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mother,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    159,
+    376,
+    86,
+    19
+   ],
+   "bbox_old": [
+    217,
+    375,
+    85,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dependent mother. would-be writer",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    300,
+    1231,
+    711,
+    22
+   ],
+   "bbox_old": [
+    354,
+    1226,
+    708,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "publishing",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    490,
+    1257,
+    127,
+    21
+   ],
+   "bbox_old": [
+    543,
+    1253,
+    126,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "writing",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    528,
+    1412,
+    88,
+    19
+   ],
+   "bbox_old": [
+    580,
+    1408,
+    87,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "literary",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    161,
+    1441,
+    101,
+    18
+   ],
+   "bbox_old": [
+    214,
+    1434,
+    100,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 33,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 25,
+  "reason_labels": []
+ }
+}

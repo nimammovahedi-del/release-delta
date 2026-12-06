@@ -1,0 +1,176 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103328-04'00'",
+  "modDate": "D:20171103103328-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.855,
+   "inliers": 4244,
+   "fit": 0.855,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.944,
+   "inliers": 3752,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    668,
+    780,
+    71,
+    16
+   ],
+   "bbox_old": [
+    668,
+    780,
+    71,
+    16
+   ],
+   "conf": 89.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "F. Kennedy of 1992 (44 USC",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    468,
+    1337,
+    616,
+    21
+   ],
+   "bbox_old": [
+    469,
+    1338,
+    616,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 1614 44 USC",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    160,
+    537,
+    867,
+    26
+   ],
+   "bbox_old": [
+    160,
+    537,
+    866,
+    26
+   ],
+   "conf": 83.4,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Ib(iii)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1057,
+    965,
+    30,
+    15
+   ],
+   "bbox_old": [
+    1057,
+    965,
+    30,
+    15
+   ],
+   "conf": 56.0,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 25,
+  "hidden_spans": 2,
+  "hidden_chars": 33,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

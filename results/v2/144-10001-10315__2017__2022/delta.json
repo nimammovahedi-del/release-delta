@@ -1,0 +1,360 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101050-04'00'",
+  "modDate": "D:20171103101050-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185037+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.871,
+   "inliers": 4614,
+   "fit": 0.871,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.868,
+   "inliers": 3268,
+   "fit": 0.868,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 35
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.892,
+   "inliers": 3251,
+   "fit": 0.892,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 29
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    629,
+    538,
+    69,
+    15
+   ],
+   "bbox_old": [
+    629,
+    537,
+    69,
+    15
+   ],
+   "conf": 93.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    119,
+    453,
+    104,
+    22
+   ],
+   "bbox_old": [
+    118,
+    452,
+    104,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "King of",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1018,
+    1123,
+    106,
+    24
+   ],
+   "bbox_old": [
+    1018,
+    1123,
+    106,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kings of Iran Your",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    122,
+    1152,
+    609,
+    24
+   ],
+   "bbox_old": [
+    121,
+    1152,
+    609,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "their majesties",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    824,
+    1213,
+    285,
+    24
+   ],
+   "bbox_old": [
+    824,
+    1213,
+    285,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "His",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    445,
+    216,
+    44,
+    19
+   ],
+   "bbox_old": [
+    444,
+    216,
+    43,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Iran; H.I",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    266,
+    278,
+    605,
+    22
+   ],
+   "bbox_old": [
+    265,
+    278,
+    604,
+    22
+   ],
+   "conf": 85.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the king of",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    267,
+    519,
+    165,
+    26
+   ],
+   "bbox_old": [
+    266,
+    519,
+    164,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "His Highness",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    205,
+    581,
+    180,
+    25
+   ],
+   "bbox_old": [
+    204,
+    580,
+    179,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "His",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    494,
+    982,
+    43,
+    19
+   ],
+   "bbox_old": [
+    493,
+    981,
+    43,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44USC2107(5)(g)(2)(D)",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    1033,
+    1132,
+    171,
+    16
+   ],
+   "bbox_old": [
+    1034,
+    1133,
+    172,
+    16
+   ],
+   "conf": 66.0,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 78,
+  "hidden_spans": 1,
+  "hidden_chars": 21,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 6,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

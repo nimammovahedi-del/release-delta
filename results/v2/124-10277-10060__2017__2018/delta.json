@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.855,
+   "inliers": 4225,
+   "fit": 0.855,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.97,
+   "inliers": 4609,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released the John",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    915,
+    155,
+    282,
+    12
+   ],
+   "bbox_old": [
+    915,
+    155,
+    281,
+    12
+   ],
+   "conf": 95.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Records",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1086,
+    205,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1085,
+    205,
+    84,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USC Note).",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    962,
+    254,
+    181,
+    16
+   ],
+   "bbox_old": [
+    962,
+    254,
+    180,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "45945",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    850,
+    263,
+    59,
+    12
+   ],
+   "bbox_old": [
+    851,
+    264,
+    59,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COSTELLO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    443,
+    947,
+    120,
+    18
+   ],
+   "bbox_old": [
+    442,
+    946,
+    119,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    896,
+    854,
+    100,
+    15
+   ],
+   "bbox_old": [
+    896,
+    854,
+    100,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": [
+   "JFK Act"
+  ]
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205244+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.867,
+   "inliers": 3812,
+   "fit": 0.867,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 19
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.872,
+   "inliers": 3279,
+   "fit": 0.872,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 14
+   },
+   "revealed": 9,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.888,
+   "inliers": 3378,
+   "fit": 0.888,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 6
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6878907",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    115,
+    41,
+    71,
+    22
+   ],
+   "bbox_old": [
+    114,
+    41,
+    70,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLISH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    309,
+    592,
+    87,
+    22
+   ],
+   "bbox_old": [
+    308,
+    592,
+    86,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLAND,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    54,
+    729,
+    97,
+    23
+   ],
+   "bbox_old": [
+    53,
+    729,
+    96,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Ord 4176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 104,
+   "words": 16,
+   "bbox_new": [
+    39,
+    1582,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    39,
+    1581,
+    1199,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    38,
+    1604,
+    333,
+    14
+   ],
+   "bbox_old": [
+    38,
+    1604,
+    332,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: Doc Ref ID: A4268733",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    42,
+    49,
+    538,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    537,
+    14
+   ],
+   "conf": 93.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish PLDX-19",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    179,
+    418,
+    298,
+    38
+   ],
+   "bbox_old": [
+    179,
+    418,
+    297,
+    38
+   ],
+   "conf": 89.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLISH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    491,
+    530,
+    74,
+    17
+   ],
+   "bbox_old": [
+    491,
+    530,
+    73,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York: Polish Mission to the UN",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    178,
+    607,
+    483,
+    18
+   ],
+   "bbox_old": [
+    178,
+    607,
+    482,
+    18
+   ],
+   "conf": 96.1,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Warsaw: Ministry of Foreign Affairs",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    178,
+    633,
+    494,
+    21
+   ],
+   "bbox_old": [
+    178,
+    633,
+    493,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WINIEWICZ",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    275,
+    710,
+    113,
+    17
+   ],
+   "bbox_old": [
+    275,
+    710,
+    112,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    175,
+    1420,
+    75,
+    17
+   ],
+   "bbox_old": [
+    174,
+    1419,
+    74,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order DECLASS. OF RECORDS CONC. THE ASSASSINATIONS",
+   "chars": 72,
+   "words": 10,
+   "bbox_new": [
+    139,
+    1583,
+    888,
+    15
+   ],
+   "bbox_old": [
+    138,
+    1583,
+    888,
+    15
+   ],
+   "conf": 94.8,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    38,
+    1605,
+    232,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1605,
+    231,
+    13
+   ],
+   "conf": 94.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    391,
+    688,
+    774,
+    50
+   ],
+   "bbox_old": [
+    391,
+    687,
+    773,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878907 Doc Ref ID: A4268733",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    49,
+    538,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    537,
+    14
+   ],
+   "conf": 91.7,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    175,
+    260,
+    74,
+    17
+   ],
+   "bbox_old": [
+    175,
+    260,
+    73,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LEWANDOWSKI",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    729,
+    492,
+    133,
+    17
+   ],
+   "bbox_old": [
+    729,
+    491,
+    133,
+    16
+   ],
+   "conf": 87.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF",
+   "chars": 82,
+   "words": 12,
+   "bbox_new": [
+    139,
+    1582,
+    922,
+    16
+   ],
+   "bbox_old": [
+    138,
+    1582,
+    922,
+    16
+   ],
+   "conf": 94.8,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    38,
+    1605,
+    333,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1605,
+    333,
+    13
+   ],
+   "conf": 94.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 522,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 6,
+   "3": 6
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

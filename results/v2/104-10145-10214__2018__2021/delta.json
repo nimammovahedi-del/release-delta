@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10145-10214.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093924-05'00'",
+  "modDate": "D:20180310093924-05'00'",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.493,
+   "inliers": 1394,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.832,
+   "inliers": 708,
+   "fit": 0.884,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.821,
+   "inliers": 689,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.786,
+   "inliers": 567,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.795,
+   "inliers": 646,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 7,
+   "match": 0.783,
+   "inliers": 584,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 24
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 8,
+   "match": 0.808,
+   "inliers": 662,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 9,
+   "match": 0.789,
+   "inliers": 796,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 10,
+   "match": 0.715,
+   "inliers": 506,
+   "fit": 0.897,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [
+  0,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    168,
+    85,
+    405,
+    159
+   ],
+   "bbox_old": [
+    152,
+    85,
+    408,
+    163
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "abroad under non-official cover.",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    500,
+    582,
+    479,
+    19
+   ],
+   "bbox_old": [
+    496,
+    643,
+    476,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 10,
+   "page_old": 9,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "CUAHISTORICAL",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    399,
+    83,
+    385,
+    52
+   ],
+   "bbox_old": [
+    393,
+    49,
+    386,
+    51
+   ],
+   "conf": 65.0,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 11,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 32,
+  "hidden_spans": 2,
+  "hidden_chars": 13,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

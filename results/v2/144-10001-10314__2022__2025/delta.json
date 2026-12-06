@@ -1,0 +1,369 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185040+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221310+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.923,
+   "inliers": 4637,
+   "fit": 0.923,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.762,
+   "inliers": 2819,
+   "fit": 0.762,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 16
+   },
+   "revealed": 9,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive Order OF CONC. OF SEN.",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    233,
+    1595,
+    995,
+    12
+   ],
+   "bbox_old": [
+    232,
+    1594,
+    994,
+    12
+   ],
+   "conf": 95.9,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, JR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    29,
+    1617,
+    333,
+    14
+   ],
+   "bbox_old": [
+    28,
+    1617,
+    333,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268846",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Iranian IRDG-1",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    184,
+    146,
+    321,
+    35
+   ],
+   "bbox_old": [
+    183,
+    145,
+    320,
+    35
+   ],
+   "conf": 84.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Teheran: Foreign Office,",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    186,
+    334,
+    423,
+    26
+   ],
+   "bbox_old": [
+    185,
+    333,
+    422,
+    26
+   ],
+   "conf": 95.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rio de Janeiro: Embassy((A))",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    186,
+    359,
+    486,
+    31
+   ],
+   "bbox_old": [
+    185,
+    358,
+    485,
+    31
+   ],
+   "conf": 94.4,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "court,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1098,
+    523,
+    86,
+    22
+   ],
+   "bbox_old": [
+    1098,
+    522,
+    86,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    467,
+    1260,
+    43,
+    18
+   ],
+   "bbox_old": [
+    467,
+    1260,
+    42,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Iranian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    189,
+    1336,
+    107,
+    20
+   ],
+   "bbox_old": [
+    189,
+    1335,
+    106,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1125,
+    1559,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1124,
+    1559,
+    95,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE DR.",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    21,
+    1581,
+    232,
+    13
+   ],
+   "bbox_old": [
+    21,
+    1580,
+    231,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    872,
+    432,
+    68,
+    14
+   ],
+   "bbox_old": [
+    872,
+    432,
+    69,
+    15
+   ],
+   "conf": 83.0,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 177,
+  "hidden_spans": 1,
+  "hidden_chars": 6,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 5,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ }
+}

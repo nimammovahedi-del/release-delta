@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130602-05'00'",
+  "modDate": "D:20221207130602-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230413103355-04'00'",
+  "modDate": "D:20230413103355-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 4417,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 4252,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HONG KONG",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    695,
+    807,
+    137,
+    20
+   ],
+   "bbox_old": [
+    695,
+    807,
+    137,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SPECIAL",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1094,
+    856,
+    104,
+    28
+   ],
+   "bbox_old": [
+    1093,
+    856,
+    104,
+    28
+   ],
+   "conf": 88.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRANCH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    406,
+    1106,
+    91,
+    19
+   ],
+   "bbox_old": [
+    406,
+    1106,
+    90,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SPECIAL",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    577,
+    1209,
+    107,
+    20
+   ],
+   "bbox_old": [
+    576,
+    1209,
+    106,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SPECIAL BRANCH.|",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    169,
+    575,
+    222,
+    20
+   ],
+   "bbox_old": [
+    168,
+    574,
+    222,
+    20
+   ],
+   "conf": 83.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRANCH]",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    607,
+    628,
+    92,
+    26
+   ],
+   "bbox_old": [
+    606,
+    627,
+    92,
+    26
+   ],
+   "conf": 84.0,
+   "salience": 26,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 52,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 6,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

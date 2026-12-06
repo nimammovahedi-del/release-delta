@@ -1,0 +1,415 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205334+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 3689,
+   "fit": 0.899,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.737,
+   "inliers": 2776,
+   "fit": 0.737,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 11
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    42,
+    49,
+    34,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    33,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    351,
+    587,
+    102,
+    20
+   ],
+   "bbox_old": [
+    350,
+    587,
+    101,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    66,
+    725,
+    98,
+    24
+   ],
+   "bbox_old": [
+    66,
+    724,
+    97,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    52,
+    1584,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    52,
+    1583,
+    1198,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR.",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    107,
+    1606,
+    176,
+    11
+   ],
+   "bbox_old": [
+    107,
+    1605,
+    175,
+    11
+   ],
+   "conf": 95.2,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268748",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    194,
+    14
+   ],
+   "conf": 92.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican MXDN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    180,
+    193,
+    291,
+    32
+   ],
+   "bbox_old": [
+    180,
+    193,
+    290,
+    32
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    183,
+    353,
+    106,
+    19
+   ],
+   "bbox_old": [
+    183,
+    353,
+    105,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR CARRILLO FLORES",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    185,
+    444,
+    643,
+    20
+   ],
+   "bbox_old": [
+    185,
+    444,
+    642,
+    20
+   ],
+   "conf": 88.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Mexico Ministry",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    185,
+    473,
+    511,
+    23
+   ],
+   "bbox_old": [
+    185,
+    473,
+    510,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    458,
+    1305,
+    45,
+    18
+   ],
+   "bbox_old": [
+    457,
+    1304,
+    45,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    183,
+    1413,
+    107,
+    20
+   ],
+   "bbox_old": [
+    182,
+    1412,
+    106,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    52,
+    1584,
+    1198,
+    16
+   ],
+   "bbox_old": [
+    52,
+    1583,
+    1198,
+    16
+   ],
+   "conf": 94.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. JR.",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    107,
+    1606,
+    277,
+    11
+   ],
+   "bbox_old": [
+    106,
+    1605,
+    276,
+    11
+   ],
+   "conf": 87.8,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 342,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 7,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

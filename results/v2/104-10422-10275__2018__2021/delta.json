@@ -1,0 +1,256 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10422-10275.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310124401-05'00'",
+  "modDate": "D:20180310124401-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.756,
+   "inliers": 1038,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.712,
+   "inliers": 846,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.716,
+   "inliers": 1292,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.465,
+   "inliers": 1089,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "James A.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    884,
+    218,
+    117,
+    18
+   ],
+   "bbox_old": [
+    943,
+    216,
+    116,
+    18
+   ],
+   "conf": 93.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John R. Lucy,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    784,
+    943,
+    194,
+    22
+   ],
+   "bbox_old": [
+    840,
+    933,
+    193,
+    23
+   ],
+   "conf": 92.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lucy",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    430,
+    1055,
+    58,
+    20
+   ],
+   "bbox_old": [
+    486,
+    1041,
+    57,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lucy",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    73,
+    1162,
+    58,
+    21
+   ],
+   "bbox_old": [
+    130,
+    1144,
+    57,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "bucy,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    215,
+    1291,
+    69,
+    21
+   ],
+   "bbox_old": [
+    270,
+    1273,
+    68,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lucy",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    504,
+    221,
+    56,
+    20
+   ],
+   "bbox_old": [
+    562,
+    217,
+    55,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 21,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125240-05'00'",
+  "modDate": "D:20221207125240-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230323122328-04'00'",
+  "modDate": "D:20230323122328-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4064,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the British what we give the Canadians",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    636,
+    519,
+    387,
+    26
+   ],
+   "bbox_old": [
+    635,
+    518,
+    387,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Canadians have already informed them of AM3.UG-",
+   "chars": 51,
+   "words": 8,
+   "bbox_new": [
+    397,
+    548,
+    545,
+    20
+   ],
+   "bbox_old": [
+    396,
+    547,
+    545,
+    20
+   ],
+   "conf": 90.2,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "other",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    836,
+    616,
+    51,
+    16
+   ],
+   "bbox_old": [
+    836,
+    615,
+    51,
+    16
+   ],
+   "conf": 63.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "-Latin American services 60 that the agents could oe arrested and",
+   "chars": 65,
+   "words": 11,
+   "bbox_new": [
+    326,
+    892,
+    668,
+    60
+   ],
+   "bbox_old": [
+    325,
+    891,
+    668,
+    60
+   ],
+   "conf": 90.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "terrogated once a recruitnient approach fails,",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    350,
+    931,
+    454,
+    20
+   ],
+   "bbox_old": [
+    349,
+    930,
+    454,
+    20
+   ],
+   "conf": 84.3,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 200,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

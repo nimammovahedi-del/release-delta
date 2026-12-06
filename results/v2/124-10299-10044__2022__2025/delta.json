@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.895,
+   "inliers": 567,
+   "fit": 0.895,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.919,
+   "inliers": 641,
+   "fit": 0.919,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "(44 USC",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    656,
+    1033,
+    75,
+    18
+   ],
+   "bbox_old": [
+    854,
+    1383,
+    104,
+    26
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gi 17 DEC",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    93,
+    818,
+    748,
+    58
+   ],
+   "bbox_old": [
+    59,
+    1084,
+    1029,
+    79
+   ],
+   "conf": 82.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(To THEARD|",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    90,
+    870,
+    361,
+    48
+   ],
+   "bbox_old": [
+    55,
+    1156,
+    497,
+    66
+   ],
+   "conf": 64.5,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    395,
+    832,
+    341,
+    26
+   ],
+   "bbox_old": [
+    475,
+    1104,
+    468,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    585,
+    514,
+    203,
+    22
+   ],
+   "bbox_old": [
+    738,
+    669,
+    280,
+    31
+   ],
+   "conf": 93.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK (g)(2)(D)",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    554,
+    1519,
+    203,
+    24
+   ],
+   "bbox_old": [
+    695,
+    2051,
+    280,
+    32
+   ],
+   "conf": 80.0,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 20,
+  "hidden_spans": 2,
+  "hidden_chars": 20,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121848-05'00'",
+  "modDate": "D:20221207121848-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230323122326-04'00'",
+  "modDate": "D:20230323122326-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4614,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3921,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gohn",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    586,
+    491,
+    48,
+    28
+   ],
+   "bbox_old": [
+    585,
+    490,
+    48,
+    28
+   ],
+   "conf": 86.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MENENDEZ)",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    824,
+    1130,
+    81,
+    15
+   ],
+   "bbox_old": [
+    824,
+    1130,
+    81,
+    15
+   ],
+   "conf": 79.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Robert",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    436,
+    513,
+    76,
+    30
+   ],
+   "bbox_old": [
+    435,
+    512,
+    75,
+    30
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(ECHEVARRIA)",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    720,
+    552,
+    126,
+    32
+   ],
+   "bbox_old": [
+    720,
+    552,
+    126,
+    32
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 21,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 29,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107142102-05'00'",
+  "modDate": "D:20171107142102-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.974,
+   "inliers": 2381,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.962,
+   "inliers": 2268,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.952,
+   "inliers": 2136,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIO CESAR CAPAZ,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    498,
+    830,
+    266,
+    23
+   ],
+   "bbox_old": [
+    497,
+    830,
+    265,
+    23
+   ],
+   "conf": 93.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOMINICK LA",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    498,
+    906,
+    164,
+    17
+   ],
+   "bbox_old": [
+    497,
+    906,
+    163,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY J. GRIMALDI, President,",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    506,
+    592,
+    462,
+    22
+   ],
+   "bbox_old": [
+    505,
+    592,
+    461,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Columbia Bank",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    175,
+    618,
+    195,
+    18
+   ],
+   "bbox_old": [
+    175,
+    618,
+    194,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOMINICK LA ROCA,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    508,
+    764,
+    251,
+    23
+   ],
+   "bbox_old": [
+    507,
+    764,
+    250,
+    22
+   ],
+   "conf": 94.3,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 77,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

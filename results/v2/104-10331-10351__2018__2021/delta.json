@@ -1,0 +1,129 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10331-10351.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310122243-05'00'",
+  "modDate": "D:20180310122243-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 3,
+   "new": 1,
+   "match": 0.799,
+   "inliers": 777,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 2,
+   "match": 0.783,
+   "inliers": 900,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 3,
+   "match": 0.808,
+   "inliers": 779,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  1,
+  2
+ ],
+ "unmatched_new_pages": [
+  0,
+  4,
+  5,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pakistan,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    706,
+    693,
+    125,
+    21
+   ],
+   "bbox_old": [
+    720,
+    687,
+    126,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 11,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,324 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20180322124526-04'00'",
+  "modDate": "D:20180322124625-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.95,
+   "inliers": 359,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.716,
+   "inliers": 390,
+   "fit": 0.716,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.637,
+   "inliers": 218,
+   "fit": 0.637,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.889,
+   "inliers": 427,
+   "fit": 0.889,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    797,
+    1115,
+    319,
+    81
+   ],
+   "bbox_old": [
+    761,
+    1107,
+    303,
+    77
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    825,
+    1023,
+    317,
+    50
+   ],
+   "bbox_old": [
+    851,
+    1053,
+    302,
+    48
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    133,
+    235,
+    891,
+    84
+   ],
+   "bbox_old": [
+    194,
+    263,
+    862,
+    82
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    130,
+    336,
+    897,
+    166
+   ],
+   "bbox_old": [
+    191,
+    361,
+    866,
+    161
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    130,
+    512,
+    949,
+    98
+   ],
+   "bbox_old": [
+    192,
+    531,
+    914,
+    95
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    570,
+    66,
+    314,
+    158
+   ],
+   "bbox_old": [
+    622,
+    106,
+    306,
+    156
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    751,
+    1243,
+    307,
+    33
+   ],
+   "bbox_old": [
+    776,
+    1237,
+    295,
+    36
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    745,
+    1271,
+    333,
+    42
+   ],
+   "bbox_old": [
+    770,
+    1264,
+    320,
+    45
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    519,
+    1438,
+    380,
+    112
+   ],
+   "bbox_old": [
+    549,
+    1418,
+    365,
+    112
+   ],
+   "conf": 0.0,
+   "salience": 78,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 0,
+  "hidden_spans": 8,
+  "hidden_chars": 0,
+  "image_spans": 9,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 1,
+   "3": 8
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

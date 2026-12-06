@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10113-10268.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093007-05'00'",
+  "modDate": "D:20180310093007-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.657,
+   "inliers": 1076,
+   "fit": 0.949,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 11
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bob Reynolds,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    651,
+    516,
+    163,
+    20
+   ],
+   "bbox_old": [
+    637,
+    504,
+    161,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Reynolds",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    895,
+    540,
+    98,
+    19
+   ],
+   "bbox_old": [
+    878,
+    529,
+    96,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Reynolds",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    434,
+    619,
+    100,
+    20
+   ],
+   "bbox_old": [
+    422,
+    606,
+    98,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Reynolds",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    372,
+    846,
+    100,
+    20
+   ],
+   "bbox_old": [
+    360,
+    833,
+    98,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Reynolds",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    721,
+    1069,
+    100,
+    20
+   ],
+   "bbox_old": [
+    705,
+    1057,
+    99,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 13,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

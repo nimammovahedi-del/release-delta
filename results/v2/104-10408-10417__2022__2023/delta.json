@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130523-05'00'",
+  "modDate": "D:20221207130523-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230323122617-04'00'",
+  "modDate": "D:20230323122617-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.998,
+   "inliers": 3888,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4294,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COMMONWEALTH: OF.",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    560,
+    170,
+    167,
+    16
+   ],
+   "bbox_old": [
+    559,
+    169,
+    167,
+    16
+   ],
+   "conf": 81.5,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cINTELLIGENCE ORGANISATION)",
+   "chars": 27,
+   "words": 2,
+   "bbox_new": [
+    658,
+    198,
+    280,
+    22
+   ],
+   "bbox_old": [
+    658,
+    197,
+    280,
+    22
+   ],
+   "conf": 83.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of thie Di",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    318,
+    242,
+    65,
+    32
+   ],
+   "bbox_old": [
+    317,
+    241,
+    65,
+    32
+   ],
+   "conf": 83.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(sec",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    296,
+    658,
+    51,
+    23
+   ],
+   "bbox_old": [
+    295,
+    658,
+    51,
+    23
+   ],
+   "conf": 68.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mini rial/",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    564,
+    1702,
+    147,
+    30
+   ],
+   "bbox_old": [
+    564,
+    1701,
+    147,
+    30
+   ],
+   "conf": 68.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cSpry",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    994,
+    783,
+    81,
+    48
+   ],
+   "bbox_old": [
+    994,
+    782,
+    81,
+    48
+   ],
+   "conf": 81.0,
+   "salience": 5,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 44,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 32,
+  "reason_labels": []
+ }
+}

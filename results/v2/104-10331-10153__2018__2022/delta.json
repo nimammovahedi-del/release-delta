@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10331-10153.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180411084157-04'00'",
+  "modDate": "D:20180411084157-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221122091950-05'00'",
+  "modDate": "D:20221122091950-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 3762,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 3738,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Teresa Wilcox",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    437,
+    617,
+    99,
+    15
+   ],
+   "bbox_old": [
+    436,
+    617,
+    99,
+    15
+   ],
+   "conf": 92.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MaryLou Cummings",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    438,
+    642,
+    139,
+    19
+   ],
+   "bbox_old": [
+    437,
+    642,
+    139,
+    19
+   ],
+   "conf": 80.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Barbara T. Blufer",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    438,
+    667,
+    123,
+    16
+   ],
+   "bbox_old": [
+    437,
+    667,
+    123,
+    16
+   ],
+   "conf": 90.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of i in Mexico",
+   "chars": 14,
+   "words": 4,
+   "bbox_new": [
+    437,
+    1136,
+    206,
+    37
+   ],
+   "bbox_old": [
+    437,
+    1136,
+    205,
+    37
+   ],
+   "conf": 84.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Steve White. ick",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    770,
+    581,
+    157,
+    47
+   ],
+   "bbox_old": [
+    769,
+    581,
+    157,
+    47
+   ],
+   "conf": 64.3,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 46,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ }
+}

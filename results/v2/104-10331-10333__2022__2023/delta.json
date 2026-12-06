@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123729-05'00'",
+  "modDate": "D:20221207123729-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090836-04'00'",
+  "modDate": "D:20230406090836-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3619,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4859,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Helsinki, Oslo,}",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    683,
+    291,
+    348,
+    31
+   ],
+   "bbox_old": [
+    682,
+    291,
+    347,
+    31
+   ],
+   "conf": 64.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Stockholm.",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    281,
+    324,
+    143,
+    22
+   ],
+   "bbox_old": [
+    281,
+    323,
+    143,
+    22
+   ],
+   "conf": 82.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bombay, Calcutta, Madras)",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    491,
+    749,
+    383,
+    31
+   ],
+   "bbox_old": [
+    491,
+    748,
+    382,
+    31
+   ],
+   "conf": 93.3,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Geneva, Copenhagen. Helsinki/",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    591,
+    774,
+    417,
+    28
+   ],
+   "bbox_old": [
+    591,
+    773,
+    416,
+    28
+   ],
+   "conf": 61.3,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018Stockholm!",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    600,
+    801,
+    152,
+    24
+   ],
+   "bbox_old": [
+    600,
+    800,
+    151,
+    24
+   ],
+   "conf": 60.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Zeitner, Rick",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    209,
+    1211,
+    157,
+    28
+   ],
+   "bbox_old": [
+    208,
+    1210,
+    157,
+    28
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 83,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

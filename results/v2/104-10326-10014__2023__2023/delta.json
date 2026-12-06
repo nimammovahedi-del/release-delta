@@ -1,0 +1,287 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163551-04'00'",
+  "modDate": "D:20230614163551-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163551-04'00'",
+  "modDate": "D:20230614163551-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.716,
+   "inliers": 775,
+   "fit": 0.776,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 29
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.731,
+   "inliers": 331,
+   "fit": 0.807,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 94,
+    "hide": 72
+   },
+   "revealed": 5,
+   "hidden": 3
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.365,
+   "inliers": 45,
+   "fit": 0.278,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ADDED",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    835,
+    1110,
+    62,
+    11
+   ],
+   "bbox_old": [
+    823,
+    1087,
+    61,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NOT",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    449,
+    1176,
+    37,
+    12
+   ],
+   "bbox_old": [
+    440,
+    1153,
+    36,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE LAST EIGHT MONTHS; HE FEELS GUILTY BUT",
+   "chars": 42,
+   "words": 8,
+   "bbox_new": [
+    400,
+    1372,
+    523,
+    16
+   ],
+   "bbox_old": [
+    390,
+    1350,
+    518,
+    16
+   ],
+   "conf": 95.8,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HIS SPOUSE). OWNER OF",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    662,
+    1415,
+    273,
+    16
+   ],
+   "bbox_old": [
+    650,
+    1393,
+    270,
+    16
+   ],
+   "conf": 95.2,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SMUGGLES MERCURY HAS GOOD CONNECTIONS",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    351,
+    1438,
+    547,
+    16
+   ],
+   "bbox_old": [
+    341,
+    1416,
+    542,
+    16
+   ],
+   "conf": 94.2,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OFF ALL",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    822,
+    1088,
+    87,
+    12
+   ],
+   "bbox_old": [
+    811,
+    1066,
+    87,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "C/O SPEAK",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    835,
+    1130,
+    113,
+    17
+   ],
+   "bbox_old": [
+    824,
+    1108,
+    112,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "BY: 219%",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    695,
+    1459,
+    92,
+    14
+   ],
+   "bbox_old": [
+    684,
+    1439,
+    91,
+    15
+   ],
+   "conf": 62.5,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 4,
+  "pages_matched": 3,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 105,
+  "hidden_spans": 3,
+  "hidden_chars": 24,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 66,
+  "reason_labels": []
+ }
+}

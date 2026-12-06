@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "157-10004-10280.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028235248-04'00'",
+  "modDate": "D:20171028235248-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "157-10004-10280.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310131514-05'00'",
+  "modDate": "D:20180310131514-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4982,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.947,
+   "inliers": 4014,
+   "fit": 0.947,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA source",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    247,
+    411,
+    149,
+    16
+   ],
+   "bbox_old": [
+    246,
+    410,
+    149,
+    16
+   ],
+   "conf": 87.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wire tapping OPS against Onassis Shipping",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    445,
+    616,
+    630,
+    21
+   ],
+   "bbox_old": [
+    445,
+    615,
+    629,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA source source",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    247,
+    1080,
+    613,
+    15
+   ],
+   "bbox_old": [
+    247,
+    1079,
+    612,
+    15
+   ],
+   "conf": 93.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John Joseph Frank",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    137,
+    1129,
+    261,
+    21
+   ],
+   "bbox_old": [
+    137,
+    1129,
+    261,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frank Trial.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    169,
+    1231,
+    178,
+    16
+   ],
+   "bbox_old": [
+    169,
+    1231,
+    178,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    203,
+    757,
+    129,
+    47
+   ],
+   "bbox_old": [
+    203,
+    757,
+    129,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 85,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

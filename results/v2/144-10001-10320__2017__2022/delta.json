@@ -1,0 +1,336 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101247-04'00'",
+  "modDate": "D:20171103101247-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185117+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.856,
+   "inliers": 4445,
+   "fit": 0.856,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.81,
+   "inliers": 2627,
+   "fit": 0.81,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 38
+   },
+   "revealed": 9,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.884,
+   "inliers": 3854,
+   "fit": 0.884,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLAND USC",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    204,
+    317,
+    744,
+    19
+   ],
+   "bbox_old": [
+    203,
+    316,
+    744,
+    19
+   ],
+   "conf": 86.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr; 1340",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    201,
+    437,
+    198,
+    25
+   ],
+   "bbox_old": [
+    200,
+    436,
+    198,
+    25
+   ],
+   "conf": 93.7,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[1 gr G]",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    481,
+    497,
+    111,
+    25
+   ],
+   "bbox_old": [
+    481,
+    496,
+    111,
+    25
+   ],
+   "conf": 85.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "gr G]",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    871,
+    647,
+    69,
+    25
+   ],
+   "bbox_old": [
+    871,
+    647,
+    68,
+    25
+   ],
+   "conf": 81.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Poland\u2019",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    661,
+    951,
+    93,
+    24
+   ],
+   "bbox_old": [
+    661,
+    951,
+    92,
+    24
+   ],
+   "conf": 58.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Council State,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    206,
+    1012,
+    251,
+    23
+   ],
+   "bbox_old": [
+    205,
+    1012,
+    251,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ministers; CYRANKIEWICZ,",
+   "chars": 24,
+   "words": 2,
+   "bbox_new": [
+    536,
+    1043,
+    676,
+    24
+   ],
+   "bbox_old": [
+    536,
+    1042,
+    675,
+    24
+   ],
+   "conf": 93.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Warsaw Polish",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    203,
+    1103,
+    715,
+    19
+   ],
+   "bbox_old": [
+    202,
+    1102,
+    714,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[1 gr G]",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    452,
+    1222,
+    111,
+    25
+   ],
+   "bbox_old": [
+    452,
+    1222,
+    110,
+    25
+   ],
+   "conf": 87.7,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44USC2107(5)(g)(2)(D)",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    1064,
+    294,
+    166,
+    21
+   ],
+   "bbox_old": [
+    1064,
+    295,
+    166,
+    21
+   ],
+   "conf": 56.0,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 94,
+  "hidden_spans": 1,
+  "hidden_chars": 21,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 6,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125002-05'00'",
+  "modDate": "D:20221207125002-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162756-04'00'",
+  "modDate": "D:20230614162756-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3555,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2900,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2548,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 32,
+   "words": 3,
+   "bbox_new": [
+    48,
+    34,
+    349,
+    12
+   ],
+   "bbox_old": [
+    48,
+    31,
+    349,
+    12
+   ],
+   "conf": 91.3,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "05-18-2023 BY:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    61,
+    56,
+    234,
+    19
+   ],
+   "bbox_old": [
+    61,
+    53,
+    234,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "foreign",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    970,
+    1041,
+    104,
+    22
+   ],
+   "bbox_old": [
+    969,
+    1038,
+    103,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Cuban",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    970,
+    1092,
+    134,
+    18
+   ],
+   "bbox_old": [
+    969,
+    1089,
+    133,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(within the Cuban Government",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    697,
+    1137,
+    406,
+    31
+   ],
+   "bbox_old": [
+    696,
+    1134,
+    405,
+    31
+   ],
+   "conf": 94.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban Delegation to the United",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    273,
+    315,
+    452,
+    31
+   ],
+   "bbox_old": [
+    273,
+    312,
+    451,
+    31
+   ],
+   "conf": 80.0,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 104,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 39,
+  "reason_labels": []
+ }
+}

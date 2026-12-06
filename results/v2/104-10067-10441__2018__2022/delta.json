@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10067-10441.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090803-05'00'",
+  "modDate": "D:20180310090803-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221122091900-05'00'",
+  "modDate": "D:20221122091900-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.993,
+   "inliers": 3369,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.995,
+   "inliers": 3409,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 3469,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERU SUOTO_(201-0329609); CONSUELO ESPERO",
+   "chars": 43,
+   "words": 4,
+   "bbox_new": [
+    262,
+    1449,
+    663,
+    25
+   ],
+   "bbox_old": [
+    261,
+    1448,
+    663,
+    24
+   ],
+   "conf": 84.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MANUEL ALONSO CALVILLO (201-0331599)3 AND",
+   "chars": 41,
+   "words": 5,
+   "bbox_new": [
+    277,
+    1477,
+    633,
+    25
+   ],
+   "bbox_old": [
+    276,
+    1476,
+    633,
+    24
+   ],
+   "conf": 86.4,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LFONSO RUDOLPH WICHTRICH",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    58,
+    1503,
+    371,
+    24
+   ],
+   "bbox_old": [
+    57,
+    1502,
+    371,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REBOLLAR 100, APT 6, TEL 277-54=313",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    497,
+    1530,
+    568,
+    31
+   ],
+   "bbox_old": [
+    496,
+    1530,
+    568,
+    31
+   ],
+   "conf": 82.7,
+   "salience": 84,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATION",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    891,
+    655,
+    104,
+    18
+   ],
+   "bbox_old": [
+    890,
+    654,
+    104,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 150,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 84,
+  "reason_labels": []
+ }
+}

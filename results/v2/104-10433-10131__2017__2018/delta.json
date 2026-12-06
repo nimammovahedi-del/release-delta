@@ -1,0 +1,187 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10433-10131.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028231916-04'00'",
+  "modDate": "D:20171028231916-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10433-10131.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315141829-04'00'",
+  "modDate": "D:20180315141829-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.546,
+   "inliers": 4264,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.659,
+   "inliers": 3158,
+   "fit": 0.734,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [
+  1
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kingston.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    886,
+    642,
+    121,
+    33
+   ],
+   "bbox_old": [
+    885,
+    642,
+    121,
+    33
+   ],
+   "conf": 72.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Ober,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    375,
+    967,
+    136,
+    21
+   ],
+   "bbox_old": [
+    375,
+    966,
+    135,
+    20
+   ],
+   "conf": 83.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KINGSTON",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    312,
+    1054,
+    133,
+    30
+   ],
+   "bbox_old": [
+    312,
+    1053,
+    132,
+    29
+   ],
+   "conf": 94.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KINGSTON",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    313,
+    1092,
+    126,
+    17
+   ],
+   "bbox_old": [
+    313,
+    1091,
+    125,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

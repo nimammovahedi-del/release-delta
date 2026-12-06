@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10072-10022.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134128-04'00'",
+  "modDate": "D:20180315134128-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221122091754-05'00'",
+  "modDate": "D:20221122091754-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.98,
+   "inliers": 3854,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2022",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    194,
+    17,
+    41,
+    14
+   ],
+   "bbox_old": [
+    194,
+    17,
+    40,
+    13
+   ],
+   "conf": 91.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    563,
+    17,
+    51,
+    14
+   ],
+   "bbox_old": [
+    562,
+    17,
+    50,
+    13
+   ],
+   "conf": 93.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(ADDIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    641,
+    389,
+    82,
+    38
+   ],
+   "bbox_old": [
+    640,
+    388,
+    81,
+    37
+   ],
+   "conf": 74.0,
+   "salience": 27,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 10,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 34,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,361 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.814,
+   "inliers": 1793,
+   "fit": 0.814,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.942,
+   "inliers": 1627,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.912,
+   "inliers": 1391,
+   "fit": 0.912,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 13
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 2645,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 2224,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    802,
+    1240,
+    420,
+    60
+   ],
+   "bbox_old": [
+    800,
+    1241,
+    420,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SALEM",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    587,
+    604,
+    78,
+    19
+   ],
+   "bbox_old": [
+    586,
+    605,
+    77,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES CARIOTA",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    480,
+    715,
+    195,
+    21
+   ],
+   "bbox_old": [
+    479,
+    716,
+    194,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CLAIRE MOTLEY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    494,
+    801,
+    196,
+    21
+   ],
+   "bbox_old": [
+    493,
+    802,
+    195,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    956,
+    645,
+    100,
+    15
+   ],
+   "bbox_old": [
+    955,
+    647,
+    100,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIE SHULMAN",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    506,
+    315,
+    213,
+    18
+   ],
+   "bbox_old": [
+    505,
+    316,
+    212,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHELLIE DAVIS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    508,
+    371,
+    207,
+    24
+   ],
+   "bbox_old": [
+    507,
+    372,
+    206,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HOMER D. BERNARD",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    507,
+    512,
+    242,
+    20
+   ],
+   "bbox_old": [
+    506,
+    513,
+    241,
+    20
+   ],
+   "conf": 92.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK CASE",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    506,
+    681,
+    151,
+    20
+   ],
+   "bbox_old": [
+    505,
+    682,
+    150,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES CUCCIO",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    505,
+    1107,
+    211,
+    19
+   ],
+   "bbox_old": [
+    504,
+    1107,
+    210,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 99,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 9,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "JFK Act"
+  ]
+ }
+}

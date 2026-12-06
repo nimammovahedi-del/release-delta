@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107085534-05'00'",
+  "modDate": "D:20171107085534-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.986,
+   "inliers": 2419,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.953,
+   "inliers": 1709,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 22
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE- DE PHILLIPS",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    159,
+    563,
+    920,
+    31
+   ],
+   "bbox_old": [
+    159,
+    563,
+    919,
+    31
+   ],
+   "conf": 87.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE PHILLIPS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    309,
+    665,
+    164,
+    18
+   ],
+   "bbox_old": [
+    308,
+    665,
+    163,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE PHILLIPS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    671,
+    720,
+    165,
+    19
+   ],
+   "bbox_old": [
+    670,
+    720,
+    164,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE PHILLIPS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    156,
+    785,
+    165,
+    19
+   ],
+   "bbox_old": [
+    156,
+    785,
+    164,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PHILLIPS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    304,
+    1012,
+    119,
+    17
+   ],
+   "bbox_old": [
+    303,
+    1012,
+    118,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE PHILLIPS'",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    151,
+    1110,
+    175,
+    18
+   ],
+   "bbox_old": [
+    151,
+    1110,
+    174,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1153,
+    553,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1153,
+    554,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 68,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

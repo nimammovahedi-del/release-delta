@@ -1,0 +1,507 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.7",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 10,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 19,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.303,
+   "inliers": 1049,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 3,
+   "match": 0.79,
+   "inliers": 689,
+   "fit": 0.939,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 15
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 4,
+   "match": 0.789,
+   "inliers": 918,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 5,
+   "match": 0.812,
+   "inliers": 1152,
+   "fit": 0.935,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  4
+ ],
+ "unmatched_new_pages": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    821,
+    545,
+    318,
+    81
+   ],
+   "bbox_old": [
+    812,
+    563,
+    306,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    292,
+    303,
+    107,
+    17
+   ],
+   "bbox_old": [
+    299,
+    335,
+    102,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    293,
+    427,
+    106,
+    17
+   ],
+   "bbox_old": [
+    301,
+    454,
+    102,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN's",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    807,
+    753,
+    135,
+    18
+   ],
+   "bbox_old": [
+    798,
+    766,
+    129,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    294,
+    829,
+    107,
+    18
+   ],
+   "bbox_old": [
+    305,
+    842,
+    103,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "between lawyer and client,",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    144,
+    879,
+    386,
+    21
+   ],
+   "bbox_old": [
+    161,
+    890,
+    371,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    507,
+    1128,
+    106,
+    17
+   ],
+   "bbox_old": [
+    512,
+    1130,
+    102,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    522,
+    1202,
+    106,
+    18
+   ],
+   "bbox_old": [
+    527,
+    1202,
+    102,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN AHSMANN's",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    370,
+    1102,
+    679,
+    19
+   ],
+   "bbox_old": [
+    380,
+    1102,
+    653,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    522,
+    1303,
+    107,
+    17
+   ],
+   "bbox_old": [
+    528,
+    1299,
+    103,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    764,
+    1377,
+    107,
+    18
+   ],
+   "bbox_old": [
+    761,
+    1369,
+    103,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    144,
+    975,
+    116,
+    21
+   ],
+   "bbox_old": [
+    166,
+    980,
+    111,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    143,
+    1001,
+    107,
+    18
+   ],
+   "bbox_old": [
+    165,
+    1005,
+    103,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    748,
+    1098,
+    106,
+    17
+   ],
+   "bbox_old": [
+    748,
+    1094,
+    102,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    145,
+    1152,
+    106,
+    17
+   ],
+   "bbox_old": [
+    168,
+    1151,
+    102,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    288,
+    489,
+    106,
+    17
+   ],
+   "bbox_old": [
+    298,
+    509,
+    101,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 19,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 137,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 13,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

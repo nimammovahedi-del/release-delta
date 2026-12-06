@@ -1,0 +1,221 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "179-40001-10277.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171029002612-04'00'",
+  "modDate": "D:20171029002612-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "179-40001-10277.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310134330-05'00'",
+  "modDate": "D:20180310134330-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4997,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.995,
+   "inliers": 4889,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.985,
+   "inliers": 4593,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Canberra",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    441,
+    1183,
+    152,
+    18
+   ],
+   "bbox_old": [
+    441,
+    1182,
+    152,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Canberra,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    568,
+    193,
+    159,
+    18
+   ],
+   "bbox_old": [
+    567,
+    193,
+    159,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Canberra",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    696,
+    363,
+    116,
+    16
+   ],
+   "bbox_old": [
+    695,
+    363,
+    116,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Canberra",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    452,
+    478,
+    117,
+    19
+   ],
+   "bbox_old": [
+    451,
+    478,
+    117,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Canberra",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    515,
+    623,
+    148,
+    18
+   ],
+   "bbox_old": [
+    514,
+    623,
+    148,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 7,
+  "reason_labels": []
+ }
+}

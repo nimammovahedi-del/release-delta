@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10290-10156.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310120354-05'00'",
+  "modDate": "D:20180310120354-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124830-05'00'",
+  "modDate": "D:20221207124830-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.973,
+   "inliers": 3292,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 15
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4048,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOND AMMA ADDI OERN ANKA ALGI",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    247,
+    552,
+    487,
+    35
+   ],
+   "bbox_old": [
+    247,
+    551,
+    487,
+    35
+   ],
+   "conf": 77.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LISB COPR LEOP FROB",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    390,
+    584,
+    491,
+    18
+   ],
+   "bbox_old": [
+    390,
+    583,
+    491,
+    18
+   ],
+   "conf": 84.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VIBE SAGO",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    462,
+    607,
+    275,
+    18
+   ],
+   "bbox_old": [
+    462,
+    606,
+    275,
+    18
+   ],
+   "conf": 82.5,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TEHE CNBR OBLO CATR PACY ROME",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    313,
+    628,
+    568,
+    21
+   ],
+   "bbox_old": [
+    313,
+    627,
+    568,
+    21
+   ],
+   "conf": 72.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO LIA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    833,
+    755,
+    91,
+    47
+   ],
+   "bbox_old": [
+    833,
+    754,
+    91,
+    47
+   ],
+   "conf": 79.5,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 92,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ }
+}

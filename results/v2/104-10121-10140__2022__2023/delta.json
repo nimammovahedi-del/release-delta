@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123832-05'00'",
+  "modDate": "D:20221207123832-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163122-04'00'",
+  "modDate": "D:20230614163122-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 3892,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Republic]",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    589,
+    773,
+    100,
+    20
+   ],
+   "bbox_old": [
+    588,
+    772,
+    100,
+    20
+   ],
+   "conf": 71.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Washington Base}",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    374,
+    893,
+    209,
+    30
+   ],
+   "bbox_old": [
+    373,
+    892,
+    209,
+    30
+   ],
+   "conf": 89.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(military officers assigned to the Inter-American Defense Board and attending",
+   "chars": 77,
+   "words": 10,
+   "bbox_new": [
+    206,
+    919,
+    982,
+    29
+   ],
+   "bbox_old": [
+    205,
+    918,
+    982,
+    29
+   ],
+   "conf": 95.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Inter-American Defense College}",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    218,
+    946,
+    441,
+    34
+   ],
+   "bbox_old": [
+    217,
+    945,
+    441,
+    34
+   ],
+   "conf": 91.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    576,
+    1002,
+    35,
+    16
+   ],
+   "bbox_old": [
+    575,
+    1001,
+    35,
+    16
+   ],
+   "conf": 97.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 112,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

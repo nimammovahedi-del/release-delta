@@ -1,0 +1,304 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10256-10060.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310115358-05'00'",
+  "modDate": "D:20180310115358-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.59,
+   "inliers": 906,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.689,
+   "inliers": 691,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.769,
+   "inliers": 584,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 12
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.634,
+   "inliers": 1234,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Theodore John ROUSSOS",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    372,
+    153,
+    337,
+    26
+   ],
+   "bbox_old": [
+    344,
+    126,
+    336,
+    26
+   ],
+   "conf": 85.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wheaton,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    466,
+    283,
+    123,
+    24
+   ],
+   "bbox_old": [
+    439,
+    257,
+    122,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROUSSOS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    467,
+    308,
+    109,
+    19
+   ],
+   "bbox_old": [
+    440,
+    282,
+    108,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROUSSOS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    884,
+    484,
+    106,
+    18
+   ],
+   "bbox_old": [
+    859,
+    455,
+    105,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    919,
+    1158,
+    45,
+    17
+   ],
+   "bbox_old": [
+    901,
+    1129,
+    44,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Ted ROUSSOS.",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    182,
+    1174,
+    250,
+    25
+   ],
+   "bbox_old": [
+    167,
+    1149,
+    249,
+    26
+   ],
+   "conf": 92.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROUSSOS,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    344,
+    207,
+    107,
+    18
+   ],
+   "bbox_old": [
+    308,
+    176,
+    107,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROUSSOS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    794,
+    392,
+    101,
+    20
+   ],
+   "bbox_old": [
+    761,
+    362,
+    101,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 66,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 45,
+  "reason_labels": []
+ }
+}

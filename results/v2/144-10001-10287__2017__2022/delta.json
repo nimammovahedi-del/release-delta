@@ -1,0 +1,378 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101845-04'00'",
+  "modDate": "D:20171103101845-04'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184922+00'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.866,
+   "inliers": 4956,
+   "fit": 0.866,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.913,
+   "inliers": 3821,
+   "fit": 0.913,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.973,
+   "inliers": 3747,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.967,
+   "inliers": 3568,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.961,
+   "inliers": 3124,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 20
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.965,
+   "inliers": 3369,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "initiate",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1020,
+    1220,
+    85,
+    17
+   ],
+   "bbox_old": [
+    1019,
+    1219,
+    84,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    913,
+    97,
+    69,
+    16
+   ],
+   "bbox_old": [
+    913,
+    96,
+    69,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "SC2107(5)(g)(2)(D)",
+   "chars": 18,
+   "words": 1,
+   "bbox_new": [
+    1085,
+    66,
+    142,
+    16
+   ],
+   "bbox_old": [
+    1086,
+    66,
+    143,
+    16
+   ],
+   "conf": 57.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1064,
+    592,
+    45,
+    18
+   ],
+   "bbox_old": [
+    1064,
+    592,
+    44,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "paramilitary",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    141,
+    623,
+    149,
+    24
+   ],
+   "bbox_old": [
+    140,
+    623,
+    149,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    629,
+    76,
+    526,
+    85
+   ],
+   "bbox_old": [
+    629,
+    76,
+    525,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    959,
+    73,
+    70,
+    16
+   ],
+   "bbox_old": [
+    959,
+    73,
+    69,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "diplomatic or",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    251,
+    976,
+    142,
+    24
+   ],
+   "bbox_old": [
+    250,
+    975,
+    142,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and para military",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    345,
+    1382,
+    212,
+    26
+   ],
+   "bbox_old": [
+    344,
+    1382,
+    212,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    962,
+    59,
+    42,
+    15
+   ],
+   "bbox_old": [
+    962,
+    58,
+    42,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 65,
+  "hidden_spans": 1,
+  "hidden_chars": 18,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

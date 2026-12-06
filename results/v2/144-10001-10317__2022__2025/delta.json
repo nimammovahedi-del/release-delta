@@ -1,0 +1,527 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185040+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221322+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.907,
+   "inliers": 4361,
+   "fit": 0.907,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.894,
+   "inliers": 3653,
+   "fit": 0.894,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 16
+   },
+   "revealed": 8,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.902,
+   "inliers": 3990,
+   "fit": 0.902,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    32,
+    13
+   ],
+   "conf": 78.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITALIAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    307,
+    593,
+    102,
+    21
+   ],
+   "bbox_old": [
+    307,
+    592,
+    102,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to Executive Order DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN",
+   "chars": 90,
+   "words": 14,
+   "bbox_new": [
+    21,
+    1590,
+    1192,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1590,
+    1192,
+    14
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    21,
+    1612,
+    288,
+    13
+   ],
+   "bbox_old": [
+    20,
+    1612,
+    288,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268852",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 93.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian ITDP",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    198,
+    179,
+    290,
+    34
+   ],
+   "bbox_old": [
+    197,
+    178,
+    290,
+    34
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITALIAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    200,
+    367,
+    105,
+    19
+   ],
+   "bbox_old": [
+    199,
+    366,
+    105,
+    19
+   ],
+   "conf": 84.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: FENOALTEA",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    199,
+    428,
+    398,
+    24
+   ],
+   "bbox_old": [
+    198,
+    427,
+    398,
+    24
+   ],
+   "conf": 89.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome: Foreign",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    198,
+    458,
+    278,
+    24
+   ],
+   "bbox_old": [
+    197,
+    457,
+    278,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    204,
+    1384,
+    107,
+    20
+   ],
+   "bbox_old": [
+    204,
+    1383,
+    106,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to Executive Order DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN",
+   "chars": 90,
+   "words": 14,
+   "bbox_new": [
+    40,
+    1589,
+    1192,
+    14
+   ],
+   "bbox_old": [
+    40,
+    1588,
+    1191,
+    14
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE REV. MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    142,
+    1611,
+    186,
+    13
+   ],
+   "bbox_old": [
+    142,
+    1610,
+    185,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "2107(5)(g)(2)",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    690,
+    308,
+    120,
+    20
+   ],
+   "bbox_old": [
+    690,
+    308,
+    121,
+    20
+   ],
+   "conf": 65.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268852",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    203,
+    168,
+    106,
+    20
+   ],
+   "bbox_old": [
+    202,
+    167,
+    106,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN",
+   "chars": 106,
+   "words": 16,
+   "bbox_new": [
+    40,
+    1588,
+    1192,
+    16
+   ],
+   "bbox_old": [
+    40,
+    1587,
+    1191,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    40,
+    1611,
+    333,
+    13
+   ],
+   "bbox_old": [
+    40,
+    1610,
+    332,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    307,
+    174,
+    670,
+    50
+   ],
+   "bbox_old": [
+    306,
+    173,
+    670,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 448,
+  "hidden_spans": 2,
+  "hidden_chars": 13,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 5,
+   "3": 5
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

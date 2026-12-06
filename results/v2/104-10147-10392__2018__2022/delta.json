@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10147-10392.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310094027-05'00'",
+  "modDate": "D:20180310094027-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221129094054-05'00'",
+  "modDate": "D:20221129094054-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.999,
+   "inliers": 3965,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 3593,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.954,
+   "inliers": 3052,
+   "fit": 0.954,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    14,
+    954,
+    22
+   ],
+   "bbox_old": [
+    180,
+    13,
+    953,
+    22
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an activ\u00e9 agent s\u00e9rving",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    243,
+    751,
+    343,
+    28
+   ],
+   "bbox_old": [
+    243,
+    751,
+    342,
+    28
+   ],
+   "conf": 78.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "resident in Europe and involved in sensitive current",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    230,
+    616,
+    783,
+    38
+   ],
+   "bbox_old": [
+    230,
+    615,
+    782,
+    38
+   ],
+   "conf": 87.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018operations. For this reason, we do not wish to make his",
+   "chars": 56,
+   "words": 11,
+   "bbox_new": [
+    215,
+    639,
+    856,
+    39
+   ],
+   "bbox_old": [
+    215,
+    638,
+    855,
+    39
+   ],
+   "conf": 92.5,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "whole file available to the HSCA, given our",
+   "chars": 43,
+   "words": 8,
+   "bbox_new": [
+    227,
+    670,
+    649,
+    32
+   ],
+   "bbox_old": [
+    227,
+    669,
+    648,
+    31
+   ],
+   "conf": 95.2,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "sources: and methods in this",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    395,
+    701,
+    403,
+    23
+   ],
+   "bbox_old": [
+    395,
+    700,
+    402,
+    23
+   ],
+   "conf": 89.4,
+   "salience": 18,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 202,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ }
+}

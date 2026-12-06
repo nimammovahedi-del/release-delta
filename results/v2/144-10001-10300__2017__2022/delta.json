@@ -1,0 +1,298 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101643-04'00'",
+  "modDate": "D:20171103101643-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185041+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 4795,
+   "fit": 0.929,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.764,
+   "inliers": 2785,
+   "fit": 0.764,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 20
+   },
+   "revealed": 7,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "USC 2017 Note)",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    1065,
+    1603,
+    149,
+    19
+   ],
+   "bbox_old": [
+    1066,
+    1604,
+    150,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    233,
+    202,
+    83,
+    19
+   ],
+   "bbox_old": [
+    232,
+    201,
+    83,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR ROA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    199,
+    447,
+    243,
+    18
+   ],
+   "bbox_old": [
+    198,
+    446,
+    242,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO [Accra: Cuban Embassy]((A))",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    199,
+    475,
+    615,
+    27
+   ],
+   "bbox_old": [
+    198,
+    474,
+    615,
+    27
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "7453",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    337,
+    506,
+    56,
+    21
+   ],
+   "bbox_old": [
+    336,
+    505,
+    56,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "consulates.",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    444,
+    655,
+    159,
+    25
+   ],
+   "bbox_old": [
+    443,
+    655,
+    158,
+    25
+   ],
+   "conf": 87.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "This is a circular message sent also to the Cuban missions",
+   "chars": 58,
+   "words": 11,
+   "bbox_new": [
+    292,
+    719,
+    874,
+    27
+   ],
+   "bbox_old": [
+    291,
+    719,
+    873,
+    27
+   ],
+   "conf": 92.1,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    430,
+    1288,
+    61,
+    37
+   ],
+   "bbox_old": [
+    429,
+    1288,
+    60,
+    37
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "02-2017 under the John",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    253,
+    1587,
+    219,
+    16
+   ],
+   "bbox_old": [
+    254,
+    1588,
+    219,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 104,
+  "hidden_spans": 2,
+  "hidden_chars": 36,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

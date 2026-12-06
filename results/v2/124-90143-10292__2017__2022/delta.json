@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106143931-05'00'",
+  "modDate": "D:20171106143931-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.993,
+   "inliers": 1725,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.987,
+   "inliers": 2152,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "eleased under the John",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    532,
+    1036,
+    171,
+    13
+   ],
+   "bbox_old": [
+    530,
+    1036,
+    170,
+    13
+   ],
+   "conf": 85.8,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Act of 1992 (44 USC",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    594,
+    1075,
+    152,
+    17
+   ],
+   "bbox_old": [
+    592,
+    1075,
+    151,
+    17
+   ],
+   "conf": 92.2,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Note). 64578",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    561,
+    1095,
+    187,
+    17
+   ],
+   "bbox_old": [
+    559,
+    1095,
+    186,
+    17
+   ],
+   "conf": 85.5,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FALLON LEY,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    517,
+    471,
+    172,
+    20
+   ],
+   "bbox_old": [
+    515,
+    472,
+    171,
+    19
+   ],
+   "conf": 89.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENLEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1008,
+    496,
+    76,
+    16
+   ],
+   "bbox_old": [
+    1005,
+    497,
+    75,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENLEY's",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1022,
+    620,
+    97,
+    16
+   ],
+   "bbox_old": [
+    1019,
+    621,
+    96,
+    15
+   ],
+   "conf": 82.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1088,
+    448,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1086,
+    450,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 78,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

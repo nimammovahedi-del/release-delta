@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103155917-04'00'",
+  "modDate": "D:20171103155917-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.957,
+   "inliers": 2371,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 2109,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"LUIS DE JESUS SIERRA",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    324,
+    548,
+    317,
+    19
+   ],
+   "bbox_old": [
+    324,
+    548,
+    316,
+    19
+   ],
+   "conf": 94.8,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LUIS DE",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    715,
+    826,
+    105,
+    18
+   ],
+   "bbox_old": [
+    714,
+    826,
+    104,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOPEZ,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    171,
+    851,
+    87,
+    23
+   ],
+   "bbox_old": [
+    171,
+    851,
+    86,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SIERRA LOPEZ",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    321,
+    900,
+    181,
+    19
+   ],
+   "bbox_old": [
+    320,
+    900,
+    180,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 46,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

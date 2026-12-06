@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161555-04'00'",
+  "modDate": "D:20230614161555-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034930-04'00'",
+  "modDate": "D:20250318034930-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3547,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.963,
+   "inliers": 3290,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "AUTHORITY FROM",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    1048,
+    25,
+    153,
+    12
+   ],
+   "bbox_old": [
+    1048,
+    26,
+    153,
+    12
+   ],
+   "conf": 95.5,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FRI AUTOMATIC DECLASSIFICATION GUIDE",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    863,
+    47,
+    391,
+    11
+   ],
+   "bbox_old": [
+    863,
+    48,
+    391,
+    11
+   ],
+   "conf": 89.2,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DATE 06-12-2023 BY:",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    863,
+    69,
+    258,
+    11
+   ],
+   "bbox_old": [
+    863,
+    70,
+    258,
+    11
+   ],
+   "conf": 91.3,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "EBI ONLY",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    863,
+    90,
+    218,
+    12
+   ],
+   "bbox_old": [
+    863,
+    91,
+    218,
+    12
+   ],
+   "conf": 87.0,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 4,
+  "hidden_chars": 77,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 4
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

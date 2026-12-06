@@ -1,0 +1,250 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10220-10314.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310112514-05'00'",
+  "modDate": "D:20180310112514-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.92,
+   "inliers": 2574,
+   "fit": 0.92,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 7
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.972,
+   "inliers": 2389,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRAY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    311,
+    632,
+    48,
+    16
+   ],
+   "bbox_old": [
+    310,
+    632,
+    47,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAT",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    926,
+    691,
+    45,
+    15
+   ],
+   "bbox_old": [
+    925,
+    691,
+    44,
+    14
+   ],
+   "conf": 82.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PUBLICATION",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    225,
+    741,
+    130,
+    26
+   ],
+   "bbox_old": [
+    224,
+    741,
+    129,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCISCAN MONASTERY",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    342,
+    993,
+    240,
+    21
+   ],
+   "bbox_old": [
+    341,
+    993,
+    239,
+    20
+   ],
+   "conf": 70.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    877,
+    42,
+    318,
+    80
+   ],
+   "bbox_old": [
+    876,
+    42,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "104-10220-10314",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    21,
+    18,
+    201,
+    19
+   ],
+   "bbox_old": [
+    21,
+    18,
+    200,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUINCENA,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    410,
+    389,
+    105,
+    22
+   ],
+   "bbox_old": [
+    409,
+    389,
+    104,
+    22
+   ],
+   "conf": 80.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 62,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 6,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

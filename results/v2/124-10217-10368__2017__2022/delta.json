@@ -1,0 +1,598 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett Packard MFP",
+  "creationDate": "D:20171101190112-04'00'",
+  "modDate": "D:20171101190131-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.967,
+   "inliers": 281,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 45,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.891,
+   "inliers": 231,
+   "fit": 0.891,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 59,
+    "hide": 5
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.962,
+   "inliers": 246,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 58,
+    "hide": 1
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OSI",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    332,
+    526,
+    39,
+    18
+   ],
+   "bbox_old": [
+    388,
+    415,
+    28,
+    13
+   ],
+   "conf": 87.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATUS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    183,
+    1076,
+    92,
+    18
+   ],
+   "bbox_old": [
+    279,
+    808,
+    66,
+    12
+   ],
+   "conf": 62.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    412,
+    21,
+    631,
+    122
+   ],
+   "bbox_old": [
+    446,
+    56,
+    451,
+    91
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1116,
+    23,
+    157,
+    121
+   ],
+   "bbox_old": [
+    949,
+    63,
+    111,
+    86
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    775,
+    1343,
+    492,
+    60
+   ],
+   "bbox_old": [
+    706,
+    997,
+    350,
+    43
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THAT DR. BEEN",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    192,
+    348,
+    343,
+    20
+   ],
+   "bbox_old": [
+    295,
+    288,
+    246,
+    17
+   ],
+   "conf": 85.7,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILITARY",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    73,
+    400,
+    116,
+    20
+   ],
+   "bbox_old": [
+    209,
+    324,
+    83,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THIS WILL OFF A",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    117,
+    449,
+    406,
+    20
+   ],
+   "bbox_old": [
+    240,
+    359,
+    291,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILITARY",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    104,
+    601,
+    116,
+    20
+   ],
+   "bbox_old": [
+    230,
+    467,
+    83,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE US.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    90,
+    653,
+    94,
+    18
+   ],
+   "bbox_old": [
+    219,
+    504,
+    67,
+    13
+   ],
+   "conf": 85.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE HOSPITAL, HE BECOME",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    91,
+    750,
+    404,
+    23
+   ],
+   "bbox_old": [
+    219,
+    574,
+    290,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BE AND REPROCUSSIVE",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    121,
+    797,
+    390,
+    24
+   ],
+   "bbox_old": [
+    240,
+    607,
+    280,
+    20
+   ],
+   "conf": 93.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VIOLENT.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    48,
+    854,
+    109,
+    18
+   ],
+   "bbox_old": [
+    187,
+    647,
+    78,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIAMI FEB 73",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    49,
+    1101,
+    264,
+    21
+   ],
+   "bbox_old": [
+    186,
+    824,
+    189,
+    17
+   ],
+   "conf": 86.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1131,
+    303,
+    97,
+    682
+   ],
+   "bbox_old": [
+    966,
+    263,
+    73,
+    489
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EVAL NO",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    99,
+    472,
+    266,
+    20
+   ],
+   "bbox_old": [
+    223,
+    374,
+    193,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTHORITY:,",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    250,
+    572,
+    139,
+    19
+   ],
+   "bbox_old": [
+    332,
+    447,
+    100,
+    15
+   ],
+   "conf": 70.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(source: Ae SCI 6 942 ScI 6 902",
+   "chars": 31,
+   "words": 8,
+   "bbox_new": [
+    82,
+    606,
+    599,
+    56
+   ],
+   "bbox_old": [
+    209,
+    469,
+    433,
+    46
+   ],
+   "conf": 79.8,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DUE TO SOURCE",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    219,
+    722,
+    193,
+    25
+   ],
+   "bbox_old": [
+    308,
+    554,
+    139,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BEGAN 4 78). THE EVENT IN THaT",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    160,
+    907,
+    858,
+    43
+   ],
+   "bbox_old": [
+    264,
+    686,
+    617,
+    37
+   ],
+   "conf": 88.1,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BY ORLA",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    145,
+    874,
+    164,
+    19
+   ],
+   "bbox_old": [
+    254,
+    662,
+    118,
+    14
+   ],
+   "conf": 85.5,
+   "salience": 34,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 21,
+  "revealed_chars": 221,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 15,
+   "3": 2
+  },
+  "top_salience": 85,
+  "reason_labels": []
+ }
+}
