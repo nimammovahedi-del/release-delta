@@ -1,0 +1,293 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123716-05'00'",
+  "modDate": "D:20221207123716-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.749,
+   "inliers": 759,
+   "fit": 0.92,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.751,
+   "inliers": 819,
+   "fit": 0.871,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 17
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.66,
+   "inliers": 663,
+   "fit": 0.927,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.682,
+   "inliers": 1162,
+   "fit": 0.734,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 4,
+   "match": 0.413,
+   "inliers": 995,
+   "fit": 0.792,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eric L.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    327,
+    386,
+    106,
+    25
+   ],
+   "bbox_old": [
+    337,
+    409,
+    105,
+    27
+   ],
+   "conf": 76.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "M. Palmer:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    664,
+    1287,
+    142,
+    21
+   ],
+   "bbox_old": [
+    622,
+    1329,
+    141,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    546,
+    288,
+    108,
+    33
+   ],
+   "bbox_old": [
+    557,
+    304,
+    106,
+    36
+   ],
+   "conf": 87.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    696,
+    333,
+    368,
+    119
+   ],
+   "bbox_old": [
+    696,
+    345,
+    365,
+    130
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    136,
+    689,
+    321,
+    81
+   ],
+   "bbox_old": [
+    136,
+    690,
+    318,
+    90
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ginda Cipriani",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    469,
+    421,
+    228,
+    31
+   ],
+   "bbox_old": [
+    482,
+    454,
+    225,
+    38
+   ],
+   "conf": 76.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SECRET",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    594,
+    1461,
+    88,
+    16
+   ],
+   "bbox_old": [
+    570,
+    1537,
+    88,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 37,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

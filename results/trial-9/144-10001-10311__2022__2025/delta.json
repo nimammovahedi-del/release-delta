@@ -1,0 +1,417 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185039+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221256+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.894,
+   "inliers": 4353,
+   "fit": 0.894,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.805,
+   "inliers": 2755,
+   "fit": 0.805,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 16
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    32,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    32,
+    14
+   ],
+   "conf": 79.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONESIAN SUKARO",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    308,
+    592,
+    792,
+    22
+   ],
+   "bbox_old": [
+    307,
+    591,
+    792,
+    22
+   ],
+   "conf": 93.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1135,
+    1601,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1135,
+    1601,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    31,
+    1622,
+    40,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1621,
+    39,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268841",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    192,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indonesian TADY",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    165,
+    153,
+    285,
+    37
+   ],
+   "bbox_old": [
+    164,
+    152,
+    285,
+    37
+   ],
+   "conf": 91.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONESIAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    167,
+    315,
+    151,
+    19
+   ],
+   "bbox_old": [
+    166,
+    314,
+    151,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Djakarta: DEPARLU",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    166,
+    405,
+    333,
+    25
+   ],
+   "bbox_old": [
+    165,
+    404,
+    333,
+    25
+   ],
+   "conf": 89.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington; INDONESIA",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    165,
+    436,
+    395,
+    25
+   ],
+   "bbox_old": [
+    164,
+    435,
+    395,
+    25
+   ],
+   "conf": 84.3,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    446,
+    1272,
+    43,
+    18
+   ],
+   "bbox_old": [
+    445,
+    1272,
+    43,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indonesian",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    173,
+    1355,
+    152,
+    36
+   ],
+   "bbox_old": [
+    172,
+    1355,
+    152,
+    36
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK,",
+   "chars": 93,
+   "words": 14,
+   "bbox_new": [
+    135,
+    1587,
+    1043,
+    16
+   ],
+   "bbox_old": [
+    134,
+    1587,
+    1043,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1609,
+    332,
+    14
+   ],
+   "bbox_old": [
+    34,
+    1609,
+    332,
+    14
+   ],
+   "conf": 91.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1195,
+    1588,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1195,
+    1588,
+    38,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 249,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 5,
+   "2": 5,
+   "3": 2
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}
