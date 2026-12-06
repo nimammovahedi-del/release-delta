@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103164756-04'00'",
+  "modDate": "D:20171103164756-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 2499,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2584,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.986,
+   "inliers": 1951,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.946,
+   "inliers": 2026,
+   "fit": 0.946,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Percy Roberts,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    801,
+    718,
+    205,
+    21
+   ],
+   "bbox_old": [
+    800,
+    718,
+    204,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1168,
+    716,
+    69,
+    20
+   ],
+   "bbox_old": [
+    1168,
+    717,
+    69,
+    21
+   ],
+   "conf": 74.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VIOLA CLEO FULLER",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    711,
+    924,
+    256,
+    18
+   ],
+   "bbox_old": [
+    710,
+    924,
+    255,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARTIN LANCER",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    712,
+    1098,
+    196,
+    19
+   ],
+   "bbox_old": [
+    711,
+    1098,
+    195,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 30,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ }
+}

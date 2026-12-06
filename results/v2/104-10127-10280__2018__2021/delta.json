@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10127-10280.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093449-05'00'",
+  "modDate": "D:20180310093449-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.79,
+   "inliers": 660,
+   "fit": 0.949,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.808,
+   "inliers": 706,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.828,
+   "inliers": 1276,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0,
+  4,
+  5,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "twenty",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    207,
+    1228,
+    88,
+    20
+   ],
+   "bbox_old": [
+    272,
+    1256,
+    88,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    506,
+    1411,
+    227,
+    45
+   ],
+   "bbox_old": [
+    572,
+    1441,
+    229,
+    45
+   ],
+   "conf": 95.3,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Do Not Reproduce",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    523,
+    1449,
+    191,
+    25
+   ],
+   "bbox_old": [
+    589,
+    1479,
+    192,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rome).",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    831,
+    364,
+    85,
+    22
+   ],
+   "bbox_old": [
+    896,
+    403,
+    84,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 7,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 35,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

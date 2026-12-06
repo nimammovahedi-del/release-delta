@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125337-05'00'",
+  "modDate": "D:20221207125337-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925150005-04'00'",
+  "modDate": "D:20250925150005-04'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.546,
+   "inliers": 426,
+   "fit": 0.702,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.766,
+   "inliers": 709,
+   "fit": 0.928,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 47
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.51,
+   "inliers": 604,
+   "fit": 0.919,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.675,
+   "inliers": 823,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    782,
+    1406,
+    272,
+    99
+   ],
+   "bbox_old": [
+    544,
+    1087,
+    224,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Consulted",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    541,
+    1066,
+    100,
+    18
+   ],
+   "bbox_old": [
+    346,
+    797,
+    82,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    268,
+    2120,
+    147,
+    15
+   ],
+   "bbox_old": [
+    161,
+    1663,
+    118,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKADZ YEKNRZ YEKODO",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    282,
+    283,
+    502,
+    39
+   ],
+   "bbox_old": [
+    175,
+    170,
+    402,
+    36
+   ],
+   "conf": 85.7,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKAAH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    280,
+    358,
+    108,
+    23
+   ],
+   "bbox_old": [
+    173,
+    232,
+    86,
+    19
+   ],
+   "conf": 82.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    268,
+    2120,
+    147,
+    15
+   ],
+   "bbox_old": [
+    154,
+    1666,
+    118,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 50,
+  "hidden_spans": 1,
+  "hidden_chars": 9,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

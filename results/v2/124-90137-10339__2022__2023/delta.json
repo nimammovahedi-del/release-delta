@@ -1,0 +1,171 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124928-05'00'",
+  "modDate": "D:20221207124928-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161857-04'00'",
+  "modDate": "D:20230614161857-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3539,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.994,
+   "inliers": 3700,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 2804,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dominican Republic Intelligence service]",
+   "chars": 40,
+   "words": 4,
+   "bbox_new": [
+    403,
+    521,
+    603,
+    30
+   ],
+   "bbox_old": [
+    403,
+    519,
+    602,
+    30
+   ],
+   "conf": 91.2,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(fhe Dominican Intelligence service!",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    331,
+    534,
+    526,
+    46
+   ],
+   "bbox_old": [
+    331,
+    532,
+    525,
+    46
+   ],
+   "conf": 76.8,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dominican Intelligence service",
+   "chars": 30,
+   "words": 3,
+   "bbox_new": [
+    205,
+    820,
+    452,
+    21
+   ],
+   "bbox_old": [
+    204,
+    818,
+    452,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 106,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 22,
+  "reason_labels": []
+ }
+}

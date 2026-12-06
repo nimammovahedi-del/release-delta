@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125321-05'00'",
+  "modDate": "D:20221207125321-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034937-04'00'",
+  "modDate": "D:20250318034937-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.983,
+   "inliers": 4248,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 4951,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A OFFICIAL (C) IN: THE GENERAL CONFEDERATION.OF VIETNAM",
+   "chars": 55,
+   "words": 8,
+   "bbox_new": [
+    229,
+    600,
+    840,
+    24
+   ],
+   "bbox_old": [
+    228,
+    600,
+    840,
+    24
+   ],
+   "conf": 82.6,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "_ON 29 AUGUST BUI BO, GENERAL SECRETARY, KHANH HOA",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    251,
+    723,
+    821,
+    44
+   ],
+   "bbox_old": [
+    250,
+    723,
+    821,
+    44
+   ],
+   "conf": 84.1,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GENERAL CONFEDERATION OF VIETNAMESE LABOR (CYTC), AND MEMBER",
+   "chars": 60,
+   "words": 8,
+   "bbox_new": [
+    289,
+    761,
+    904,
+    43
+   ],
+   "bbox_old": [
+    288,
+    761,
+    904,
+    43
+   ],
+   "conf": 86.5,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF THE PROVINCIAL COMMITTEE, REPORTED To CVTC HEADQUARTERS THAT",
+   "chars": 63,
+   "words": 9,
+   "bbox_new": [
+    153,
+    817,
+    949,
+    45
+   ],
+   "bbox_old": [
+    152,
+    817,
+    949,
+    45
+   ],
+   "conf": 93.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BO ALSO SAID THAT",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    258,
+    1122,
+    253,
+    32
+   ],
+   "bbox_old": [
+    257,
+    1122,
+    253,
+    32
+   ],
+   "conf": 93.8,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 245,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 1,
+   "3": 4
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ }
+}

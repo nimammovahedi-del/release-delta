@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10149-10035.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310094036-05'00'",
+  "modDate": "D:20180310094036-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.763,
+   "inliers": 1043,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.678,
+   "inliers": 981,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.61,
+   "inliers": 1057,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  4
+ ],
+ "unmatched_new_pages": [
+  0,
+  4
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"Camp Perry\"",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    519,
+    1057,
+    149,
+    22
+   ],
+   "bbox_old": [
+    583,
+    1055,
+    148,
+    22
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    179,
+    1319,
+    82,
+    26
+   ],
+   "bbox_old": [
+    242,
+    1309,
+    82,
+    26
+   ],
+   "conf": 71.0,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 12,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

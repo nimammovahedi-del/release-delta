@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107161559-05'00'",
+  "modDate": "D:20171107161559-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 2396,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.965,
+   "inliers": 2208,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 2251,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 2188,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.992,
+   "inliers": 2553,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MORRIS LITBERG, Lee Tuttle,",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    626,
+    526,
+    479,
+    22
+   ],
+   "bbox_old": [
+    625,
+    526,
+    478,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LITBERG's",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    159,
+    626,
+    134,
+    19
+   ],
+   "bbox_old": [
+    159,
+    626,
+    133,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LITBERG",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    628,
+    754,
+    106,
+    18
+   ],
+   "bbox_old": [
+    627,
+    754,
+    105,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

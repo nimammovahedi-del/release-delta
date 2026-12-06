@@ -1,0 +1,441 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184920+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221240+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 4168,
+   "fit": 0.899,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.826,
+   "inliers": 3025,
+   "fit": 0.826,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 24
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    308,
+    591,
+    132,
+    21
+   ],
+   "bbox_old": [
+    307,
+    590,
+    131,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 75,
+   "words": 12,
+   "bbox_new": [
+    126,
+    1598,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    125,
+    1597,
+    1098,
+    15
+   ],
+   "conf": 94.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    25,
+    1619,
+    40,
+    13
+   ],
+   "bbox_old": [
+    24,
+    1618,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268805",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian BLDY",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    202,
+    161,
+    287,
+    21
+   ],
+   "bbox_old": [
+    201,
+    161,
+    287,
+    21
+   ],
+   "conf": 94.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    204,
+    315,
+    136,
+    20
+   ],
+   "bbox_old": [
+    203,
+    315,
+    136,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Rio de Janeiro: Ministry",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    204,
+    405,
+    559,
+    26
+   ],
+   "bbox_old": [
+    203,
+    405,
+    559,
+    26
+   ],
+   "conf": 93.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: UN",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    204,
+    436,
+    257,
+    20
+   ],
+   "bbox_old": [
+    203,
+    436,
+    256,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    689,
+    681,
+    137,
+    20
+   ],
+   "bbox_old": [
+    688,
+    681,
+    136,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "da Manha",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    976,
+    712,
+    117,
+    19
+   ],
+   "bbox_old": [
+    975,
+    712,
+    117,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazil",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    326,
+    892,
+    88,
+    20
+   ],
+   "bbox_old": [
+    326,
+    891,
+    87,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    206,
+    1360,
+    137,
+    21
+   ],
+   "bbox_old": [
+    206,
+    1359,
+    136,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES.",
+   "chars": 88,
+   "words": 13,
+   "bbox_new": [
+    134,
+    1576,
+    986,
+    16
+   ],
+   "bbox_old": [
+    134,
+    1575,
+    985,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    33,
+    1598,
+    40,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1597,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1193,
+    1577,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1192,
+    1576,
+    38,
+    10
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 269,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 8,
+   "2": 1,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

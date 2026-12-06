@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10145-10086.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310140518-05'00'",
+  "modDate": "D:20180310140518-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.69,
+   "inliers": 1228,
+   "fit": 0.875,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    747,
+    1550,
+    171,
+    28
+   ],
+   "bbox_old": [
+    803,
+    1547,
+    170,
+    28
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Oo Not Reproduce",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    763,
+    1576,
+    189,
+    28
+   ],
+   "bbox_old": [
+    819,
+    1573,
+    189,
+    29
+   ],
+   "conf": 84.7,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 30,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

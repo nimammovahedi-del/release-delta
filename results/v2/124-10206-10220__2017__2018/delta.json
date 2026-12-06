@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108081115-05'00'",
+  "modDate": "D:20171108081115-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.944,
+   "inliers": 2379,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 2416,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.99,
+   "inliers": 2024,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.926,
+   "inliers": 2415,
+   "fit": 0.926,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "45966",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    60,
+    1620,
+    59,
+    12
+   ],
+   "bbox_old": [
+    61,
+    1621,
+    59,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES CUCCIA,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    300,
+    636,
+    222,
+    22
+   ],
+   "bbox_old": [
+    299,
+    636,
+    221,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SANTIAGO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    293,
+    415,
+    118,
+    18
+   ],
+   "bbox_old": [
+    292,
+    415,
+    117,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REY",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    293,
+    514,
+    43,
+    18
+   ],
+   "bbox_old": [
+    292,
+    514,
+    42,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 26,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10290-10270.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310120402-05'00'",
+  "modDate": "D:20180310120402-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122952-04'00'",
+  "modDate": "D:20221014122952-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 3682,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.966,
+   "inliers": 3274,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 3931,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2022",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    194,
+    17,
+    41,
+    14
+   ],
+   "bbox_old": [
+    193,
+    16,
+    41,
+    14
+   ],
+   "conf": 88.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    576,
+    1116,
+    479,
+    59
+   ],
+   "bbox_old": [
+    576,
+    1116,
+    479,
+    58
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAURA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    700,
+    911,
+    72,
+    18
+   ],
+   "bbox_old": [
+    699,
+    911,
+    72,
+    18
+   ],
+   "conf": 58.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    120,
+    708,
+    275,
+    38
+   ],
+   "bbox_old": [
+    119,
+    708,
+    274,
+    38
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    409,
+    1149,
+    230,
+    32
+   ],
+   "bbox_old": [
+    408,
+    1149,
+    229,
+    32
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    473,
+    1247,
+    262,
+    32
+   ],
+   "bbox_old": [
+    472,
+    1247,
+    261,
+    32
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RENE VALLEJO ORTIZ",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    824,
+    581,
+    225,
+    17
+   ],
+   "bbox_old": [
+    823,
+    580,
+    224,
+    17
+   ],
+   "conf": 93.7,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 23,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

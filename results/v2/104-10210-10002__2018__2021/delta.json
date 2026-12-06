@@ -1,0 +1,164 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10210-10002.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310110439-05'00'",
+  "modDate": "D:20180310110439-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.957,
+   "inliers": 2017,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    363,
+    1059,
+    40,
+    11
+   ],
+   "bbox_old": [
+    362,
+    1056,
+    39,
+    11
+   ],
+   "conf": 60.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEA",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    409,
+    1060,
+    76,
+    49
+   ],
+   "bbox_old": [
+    408,
+    1057,
+    75,
+    48
+   ],
+   "conf": 67.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "L, Peterson",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    442,
+    1168,
+    134,
+    15
+   ],
+   "bbox_old": [
+    441,
+    1165,
+    133,
+    15
+   ],
+   "conf": 85.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    769,
+    12,
+    318,
+    85
+   ],
+   "bbox_old": [
+    767,
+    10,
+    317,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 3,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

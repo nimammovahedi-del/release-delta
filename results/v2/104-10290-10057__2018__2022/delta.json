@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10290-10057.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315141524-04'00'",
+  "modDate": "D:20180315141524-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123438-04'00'",
+  "modDate": "D:20221014123438-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 3238,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3954,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3935,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 3959,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMMA ADDI ANKA ALGT",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    265,
+    569,
+    415,
+    20
+   ],
+   "bbox_old": [
+    265,
+    569,
+    414,
+    20
+   ],
+   "conf": 72.2,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COPE NASO",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    407,
+    594,
+    131,
+    17
+   ],
+   "bbox_old": [
+    407,
+    594,
+    130,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAVA KAHI TPLI HBID",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    122,
+    615,
+    632,
+    20
+   ],
+   "bbox_old": [
+    122,
+    614,
+    631,
+    20
+   ],
+   "conf": 90.2,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CYRU OSLO MOGA",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    193,
+    639,
+    416,
+    20
+   ],
+   "bbox_old": [
+    193,
+    639,
+    415,
+    20
+   ],
+   "conf": 88.7,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 61,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

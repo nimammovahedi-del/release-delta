@@ -1,0 +1,199 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.86,
+   "inliers": 4486,
+   "fit": 0.86,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.956,
+   "inliers": 4553,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 4716,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.993,
+   "inliers": 4752,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.994,
+   "inliers": 4745,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.994,
+   "inliers": 4748,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.995,
+   "inliers": 4730,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.994,
+   "inliers": 4774,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.989,
+   "inliers": 4682,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992 (44 USC",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    350,
+    1304,
+    152,
+    17
+   ],
+   "bbox_old": [
+    351,
+    1305,
+    153,
+    17
+   ],
+   "conf": 86.6,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 9,
+  "pages_new": 9,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 19,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 66,
+  "reason_labels": []
+ }
+}

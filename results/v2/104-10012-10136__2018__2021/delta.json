@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10012-10136.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085214-05'00'",
+  "modDate": "D:20180310085214-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.376,
+   "inliers": 473,
+   "fit": 0.892,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 40
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.257,
+   "inliers": 367,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.233,
+   "inliers": 296,
+   "fit": 0.955,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 38
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.309,
+   "inliers": 499,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    656,
+    31,
+    333,
+    106
+   ],
+   "bbox_old": [
+    717,
+    92,
+    331,
+    105
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    689,
+    1391,
+    518,
+    161
+   ],
+   "bbox_old": [
+    751,
+    1443,
+    520,
+    163
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Australian security",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    329,
+    634,
+    274,
+    23
+   ],
+   "bbox_old": [
+    393,
+    685,
+    272,
+    23
+   ],
+   "conf": 91.7,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    674,
+    47,
+    327,
+    58
+   ],
+   "bbox_old": [
+    735,
+    72,
+    326,
+    57
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    840,
+    1378,
+    360,
+    123
+   ],
+   "bbox_old": [
+    905,
+    1389,
+    358,
+    121
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 23,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

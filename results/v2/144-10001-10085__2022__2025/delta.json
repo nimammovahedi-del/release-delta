@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205010+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.928,
+   "inliers": 4185,
+   "fit": 0.928,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 20
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.912,
+   "inliers": 3843,
+   "fit": 0.912,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878900 Doc Ref ID: A42",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    82,
+    48,
+    446,
+    14
+   ],
+   "bbox_old": [
+    82,
+    48,
+    445,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1178,
+    1589,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1177,
+    1589,
+    39,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    18,
+    1611,
+    288,
+    13
+   ],
+   "bbox_old": [
+    18,
+    1611,
+    287,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 16002",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    471,
+    1301,
+    369,
+    22
+   ],
+   "bbox_old": [
+    471,
+    1300,
+    368,
+    21
+   ],
+   "conf": 81.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUVY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    334,
+    1367,
+    60,
+    19
+   ],
+   "bbox_old": [
+    334,
+    1366,
+    59,
+    18
+   ],
+   "conf": 60.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. SEN.",
+   "chars": 93,
+   "words": 14,
+   "bbox_new": [
+    117,
+    1600,
+    1099,
+    15
+   ],
+   "bbox_old": [
+    117,
+    1599,
+    1098,
+    15
+   ],
+   "conf": 94.7,
+   "salience": 78,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 146,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

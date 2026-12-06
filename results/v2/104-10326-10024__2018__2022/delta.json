@@ -1,0 +1,168 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10326-10024.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121905-05'00'",
+  "modDate": "D:20180310121905-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123656-05'00'",
+  "modDate": "D:20221207123656-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.905,
+   "inliers": 3114,
+   "fit": 0.905,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MXO LA/MXSTB, LADORECORD,",
+   "chars": 28,
+   "words": 3,
+   "bbox_new": [
+    144,
+    314,
+    631,
+    28
+   ],
+   "bbox_old": [
+    143,
+    313,
+    630,
+    28
+   ],
+   "conf": 80.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MXO LA/MXG",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    348,
+    534,
+    223,
+    20
+   ],
+   "bbox_old": [
+    347,
+    534,
+    222,
+    20
+   ],
+   "conf": 83.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORIG: 458 (LUCE)",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    82,
+    1025,
+    632,
+    38
+   ],
+   "bbox_old": [
+    82,
+    1024,
+    631,
+    38
+   ],
+   "conf": 92.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(LUCE)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    201,
+    1058,
+    77,
+    16
+   ],
+   "bbox_old": [
+    201,
+    1057,
+    76,
+    16
+   ],
+   "conf": 76.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 63,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

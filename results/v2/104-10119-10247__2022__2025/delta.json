@@ -1,0 +1,143 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121708-05'00'",
+  "modDate": "D:20221207121708-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034757-04'00'",
+  "modDate": "D:20250318034757-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.999,
+   "inliers": 4011,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "feonsultent of the AEO, particularly",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    529,
+    570,
+    458,
+    43
+   ],
+   "bbox_old": [
+    529,
+    570,
+    457,
+    43
+   ],
+   "conf": 89.4,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the Joint Atomic Intelligence Committee; composed of",
+   "chars": 55,
+   "words": 8,
+   "bbox_new": [
+    74,
+    604,
+    798,
+    23
+   ],
+   "bbox_old": [
+    74,
+    603,
+    797,
+    23
+   ],
+   "conf": 91.2,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "State, NSA, Joint. Chiofs, and the Armed",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    75,
+    631,
+    500,
+    23
+   ],
+   "bbox_old": [
+    75,
+    630,
+    499,
+    23
+   ],
+   "conf": 88.4,
+   "salience": 85,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 131,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 85,
+  "reason_labels": []
+ }
+}

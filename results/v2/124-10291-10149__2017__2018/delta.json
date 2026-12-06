@@ -1,0 +1,135 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10291-10149.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234317-04'00'",
+  "modDate": "D:20171028234317-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10291-10149.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180322091537-04'00'",
+  "modDate": "D:20180322091537-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.994,
+   "inliers": 4945,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.985,
+   "inliers": 4697,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA NOW HAS OPERATIONAL INTEREST",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    476,
+    708,
+    480,
+    25
+   ],
+   "bbox_old": [
+    475,
+    707,
+    480,
+    25
+   ],
+   "conf": 88.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IN BOTH CONTE AGUERO AND",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    147,
+    724,
+    359,
+    41
+   ],
+   "bbox_old": [
+    146,
+    723,
+    359,
+    41
+   ],
+   "conf": 90.0,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 56,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

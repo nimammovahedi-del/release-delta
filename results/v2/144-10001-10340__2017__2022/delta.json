@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094653-04'00'",
+  "modDate": "D:20171103094653-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185239+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.859,
+   "inliers": 4575,
+   "fit": 0.859,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.831,
+   "inliers": 3035,
+   "fit": 0.831,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 17
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    727,
+    491,
+    49,
+    19
+   ],
+   "bbox_old": [
+    726,
+    491,
+    49,
+    19
+   ],
+   "conf": 89.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THAI",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    186,
+    411,
+    61,
+    19
+   ],
+   "bbox_old": [
+    186,
+    411,
+    60,
+    18
+   ],
+   "conf": 85.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 62",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    185,
+    516,
+    169,
+    25
+   ],
+   "bbox_old": [
+    185,
+    515,
+    168,
+    25
+   ],
+   "conf": 92.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thai Tahi",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    689,
+    684,
+    420,
+    25
+   ],
+   "bbox_old": [
+    689,
+    683,
+    419,
+    25
+   ],
+   "conf": 90.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    682,
+    824,
+    474,
+    199
+   ],
+   "bbox_old": [
+    681,
+    823,
+    474,
+    199
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 26,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

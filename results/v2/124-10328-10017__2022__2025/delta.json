@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.89,
+   "inliers": 598,
+   "fit": 0.89,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.93,
+   "inliers": 874,
+   "fit": 0.93,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "(44 USC",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    661,
+    1032,
+    76,
+    19
+   ],
+   "bbox_old": [
+    848,
+    1383,
+    104,
+    26
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(New York:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    226,
+    271,
+    126,
+    18
+   ],
+   "bbox_old": [
+    251,
+    333,
+    173,
+    25
+   ],
+   "conf": 93.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jerusalem:",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    227,
+    296,
+    140,
+    18
+   ],
+   "bbox_old": [
+    252,
+    367,
+    192,
+    25
+   ],
+   "conf": 82.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEMROSH",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    398,
+    306,
+    105,
+    41
+   ],
+   "bbox_old": [
+    487,
+    383,
+    144,
+    57
+   ],
+   "conf": 91.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ASBENNAHUM",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    419,
+    1051,
+    103,
+    17
+   ],
+   "bbox_old": [
+    511,
+    1407,
+    141,
+    23
+   ],
+   "conf": 55.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "evoskin",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    419,
+    1099,
+    102,
+    18
+   ],
+   "bbox_old": [
+    510,
+    1473,
+    140,
+    25
+   ],
+   "conf": 90.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    576,
+    1301,
+    203,
+    22
+   ],
+   "bbox_old": [
+    726,
+    1754,
+    280,
+    31
+   ],
+   "conf": 93.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 34,
+  "hidden_spans": 1,
+  "hidden_chars": 7,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205035+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.902,
+   "inliers": 3815,
+   "fit": 0.902,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 28
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.924,
+   "inliers": 3840,
+   "fit": 0.924,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 20
+   },
+   "revealed": 6,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.94,
+   "inliers": 4081,
+   "fit": 0.94,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878908",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    48,
+    144,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    143,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PORTUGUESE",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    339,
+    590,
+    148,
+    21
+   ],
+   "bbox_old": [
+    339,
+    589,
+    147,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PORTUGAL,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    54,
+    727,
+    117,
+    21
+   ],
+   "bbox_old": [
+    54,
+    726,
+    116,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    29,
+    1607,
+    40,
+    13
+   ],
+   "bbox_old": [
+    29,
+    1606,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1133,
+    1586,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1133,
+    1586,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Portuguese PODH",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    224,
+    203,
+    289,
+    22
+   ],
+   "bbox_old": [
+    223,
+    202,
+    289,
+    22
+   ],
+   "conf": 80.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PORTUGUESE",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    225,
+    336,
+    151,
+    47
+   ],
+   "bbox_old": [
+    224,
+    335,
+    151,
+    47
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Havana: [M]",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    224,
+    412,
+    239,
+    32
+   ],
+   "bbox_old": [
+    223,
+    411,
+    239,
+    32
+   ],
+   "conf": 90.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign Ministry",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    421,
+    445,
+    237,
+    25
+   ],
+   "bbox_old": [
+    420,
+    444,
+    237,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Portuguese",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    218,
+    1420,
+    149,
+    23
+   ],
+   "bbox_old": [
+    218,
+    1419,
+    148,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    29,
+    1608,
+    134,
+    13
+   ],
+   "bbox_old": [
+    29,
+    1607,
+    133,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    960,
+    471,
+    71,
+    15
+   ],
+   "bbox_old": [
+    961,
+    471,
+    72,
+    16
+   ],
+   "conf": 92.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe D: 6878908 Doc Ref ID: A4268721",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    42,
+    33,
+    536,
+    31
+   ],
+   "bbox_old": [
+    42,
+    33,
+    535,
+    31
+   ],
+   "conf": 85.7,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Portuguese",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    239,
+    180,
+    150,
+    45
+   ],
+   "bbox_old": [
+    239,
+    180,
+    149,
+    44
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    502,
+    1388,
+    40,
+    19
+   ],
+   "bbox_old": [
+    501,
+    1388,
+    40,
+    19
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    85,
+    1609,
+    78,
+    10
+   ],
+   "bbox_old": [
+    84,
+    1609,
+    78,
+    10
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    989,
+    812,
+    72,
+    16
+   ],
+   "bbox_old": [
+    990,
+    813,
+    72,
+    16
+   ],
+   "conf": 87.5,
+   "salience": 69,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 148,
+  "hidden_spans": 2,
+  "hidden_chars": 12,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 9,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

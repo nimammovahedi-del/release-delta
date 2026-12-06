@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171104102122-04'00'",
+  "modDate": "D:20171104102122-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 2421,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.917,
+   "inliers": 1264,
+   "fit": 0.917,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.942,
+   "inliers": 1604,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RICHARD MORRISON,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    421,
+    497,
+    297,
+    23
+   ],
+   "bbox_old": [
+    418,
+    494,
+    295,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY M, POLICARE,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    417,
+    698,
+    298,
+    24
+   ],
+   "bbox_old": [
+    415,
+    694,
+    296,
+    23
+   ],
+   "conf": 86.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK EDWARD LOBIANCO",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    306,
+    1074,
+    317,
+    20
+   ],
+   "bbox_old": [
+    304,
+    1068,
+    315,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1180,
+    1060,
+    85,
+    21
+   ],
+   "bbox_old": [
+    1175,
+    1055,
+    85,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHARON HAMMOND,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    403,
+    795,
+    222,
+    25
+   ],
+   "bbox_old": [
+    401,
+    790,
+    220,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE FENTRISS,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    293,
+    994,
+    237,
+    24
+   ],
+   "bbox_old": [
+    291,
+    988,
+    235,
+    23
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 89,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

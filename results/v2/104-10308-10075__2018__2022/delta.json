@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10308-10075.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121518-05'00'",
+  "modDate": "D:20180310121518-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125154-05'00'",
+  "modDate": "D:20221207125154-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.965,
+   "inliers": 3418,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 10
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3678,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.982,
+   "inliers": 3539,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gena, RDINAS)",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    303,
+    321,
+    210,
+    43
+   ],
+   "bbox_old": [
+    302,
+    320,
+    210,
+    43
+   ],
+   "conf": 77.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "QOsE (NENA",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    108,
+    421,
+    995,
+    50
+   ],
+   "bbox_old": [
+    107,
+    420,
+    995,
+    50
+   ],
+   "conf": 82.5,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NODNIGUE)",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    337,
+    727,
+    141,
+    37
+   ],
+   "bbox_old": [
+    337,
+    727,
+    141,
+    37
+   ],
+   "conf": 64.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    823,
+    365,
+    246,
+    52
+   ],
+   "bbox_old": [
+    823,
+    364,
+    246,
+    52
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    650,
+    418,
+    249,
+    48
+   ],
+   "bbox_old": [
+    650,
+    417,
+    249,
+    48
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CLOLETA)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    475,
+    1385,
+    115,
+    41
+   ],
+   "bbox_old": [
+    474,
+    1385,
+    114,
+    40
+   ],
+   "conf": 88.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

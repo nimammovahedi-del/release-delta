@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10183-10376.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310103542-05'00'",
+  "modDate": "D:20180310103542-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121735-05'00'",
+  "modDate": "D:20221207121735-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.946,
+   "inliers": 3650,
+   "fit": 0.946,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.977,
+   "inliers": 3609,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2022 RELEASE U",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    194,
+    17,
+    153,
+    14
+   ],
+   "bbox_old": [
+    194,
+    17,
+    152,
+    14
+   ],
+   "conf": 80.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    350,
+    17,
+    51,
+    14
+   ],
+   "bbox_old": [
+    350,
+    17,
+    50,
+    14
+   ],
+   "conf": 90.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JE PRESIDENT KENNEDY ASSASSINA\u2019",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    433,
+    17,
+    417,
+    14
+   ],
+   "bbox_old": [
+    433,
+    17,
+    416,
+    14
+   ],
+   "conf": 84.8,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TION RECORDS ACT OF 1992",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    850,
+    17,
+    268,
+    14
+   ],
+   "bbox_old": [
+    850,
+    17,
+    268,
+    14
+   ],
+   "conf": 92.4,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELEGALDE,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    567,
+    510,
+    99,
+    31
+   ],
+   "bbox_old": [
+    566,
+    510,
+    98,
+    31
+   ],
+   "conf": 62.0,
+   "salience": 23,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 83,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

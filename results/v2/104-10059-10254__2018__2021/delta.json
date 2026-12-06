@@ -1,0 +1,421 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10059-10254.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090208-05'00'",
+  "modDate": "D:20180310090208-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.383,
+   "inliers": 859,
+   "fit": 0.921,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 20
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.269,
+   "inliers": 901,
+   "fit": 0.518,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.719,
+   "inliers": 794,
+   "fit": 0.892,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 28
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.74,
+   "inliers": 1153,
+   "fit": 0.958,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  2
+ ],
+ "unmatched_new_pages": [
+  0,
+  3
+ ],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "These documents involve requests for",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    500,
+    1024,
+    543,
+    28
+   ],
+   "bbox_old": [
+    576,
+    995,
+    543,
+    34
+   ],
+   "conf": 95.4,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "State travel orders while Mr. Hunt was assigned to",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    212,
+    1046,
+    754,
+    31
+   ],
+   "bbox_old": [
+    289,
+    1018,
+    753,
+    39
+   ],
+   "conf": 95.9,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Uruguay under State cover, a State cable regarding",
+   "chars": 50,
+   "words": 8,
+   "bbox_new": [
+    211,
+    1071,
+    755,
+    33
+   ],
+   "bbox_old": [
+    288,
+    1042,
+    754,
+    41
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Hunt's extension of assignment to Uruguay, a memo of",
+   "chars": 56,
+   "words": 10,
+   "bbox_new": [
+    210,
+    1096,
+    848,
+    31
+   ],
+   "bbox_old": [
+    288,
+    1066,
+    847,
+    40
+   ],
+   "conf": 95.4,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "resignation from the Foreign Service following assign-",
+   "chars": 54,
+   "words": 7,
+   "bbox_new": [
+    211,
+    1121,
+    814,
+    33
+   ],
+   "bbox_old": [
+    289,
+    1092,
+    813,
+    42
+   ],
+   "conf": 95.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ment to Uruguay, and a memorandum requesting appointment",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    210,
+    1149,
+    846,
+    30
+   ],
+   "bbox_old": [
+    288,
+    1119,
+    845,
+    39
+   ],
+   "conf": 94.6,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the Foreign Service for assignment to Spain.",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    211,
+    1171,
+    705,
+    32
+   ],
+   "bbox_old": [
+    289,
+    1143,
+    704,
+    39
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The index card shows",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    739,
+    1304,
+    300,
+    22
+   ],
+   "bbox_old": [
+    817,
+    1273,
+    300,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "military cover",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    450,
+    1325,
+    211,
+    24
+   ],
+   "bbox_old": [
+    529,
+    1298,
+    210,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "military, State, and non-official cover",
+   "chars": 39,
+   "words": 5,
+   "bbox_new": [
+    207,
+    1397,
+    589,
+    26
+   ],
+   "bbox_old": [
+    288,
+    1368,
+    587,
+    31
+   ],
+   "conf": 95.8,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Latta",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    807,
+    505,
+    135,
+    19
+   ],
+   "bbox_old": [
+    860,
+    479,
+    135,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1400,
+    417,
+    131
+   ],
+   "bbox_old": [
+    67,
+    1377,
+    415,
+    134
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "14-09000,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    -44,
+    22,
+    106,
+    37
+   ],
+   "bbox_old": [
+    3,
+    4,
+    106,
+    37
+   ],
+   "conf": 81.0,
+   "salience": 63,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 4,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 431,
+  "hidden_spans": 1,
+  "hidden_chars": 9,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 7,
+   "3": 2
+  },
+  "top_salience": 85,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925144651-04'00'",
+  "modDate": "D:20250925144651-04'00'",
+  "page_count": 69,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.429,
+   "inliers": 484,
+   "fit": 0.793,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 4,
+   "match": 0.715,
+   "inliers": 647,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 16,
+   "match": 0.554,
+   "inliers": 806,
+   "fit": 0.832,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 17,
+   "match": 0.793,
+   "inliers": 643,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 18,
+   "match": 0.466,
+   "inliers": 758,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 55,
+   "match": 0.787,
+   "inliers": 523,
+   "fit": 0.94,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    562,
+    1047,
+    292,
+    55
+   ],
+   "bbox_old": [
+    554,
+    1070,
+    320,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRS [JFK Law",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    949,
+    688,
+    87,
+    33
+   ],
+   "bbox_old": [
+    987,
+    684,
+    95,
+    36
+   ],
+   "conf": 87.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 16,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr, JUAN SANTONI",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    576,
+    1025,
+    219,
+    17
+   ],
+   "bbox_old": [
+    576,
+    1052,
+    240,
+    20
+   ],
+   "conf": 74.7,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 18,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lew",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1041,
+    1038,
+    24,
+    35
+   ],
+   "bbox_old": [
+    1088,
+    1068,
+    26,
+    38
+   ],
+   "conf": 77.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 55,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Law 11(a)]",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    1021,
+    860,
+    67,
+    14
+   ],
+   "bbox_old": [
+    1071,
+    867,
+    73,
+    15
+   ],
+   "conf": 89.5,
+   "salience": 18,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 69,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 38,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

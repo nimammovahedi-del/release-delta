@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123658-05'00'",
+  "modDate": "D:20221207123658-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163554-04'00'",
+  "modDate": "D:20230614163554-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4913,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 4851,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 4942,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO CITY.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    284,
+    495,
+    144,
+    13
+   ],
+   "bbox_old": [
+    283,
+    495,
+    143,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO?",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    709,
+    770,
+    88,
+    30
+   ],
+   "bbox_old": [
+    708,
+    770,
+    87,
+    30
+   ],
+   "conf": 66.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILLS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    642,
+    264,
+    56,
+    33
+   ],
+   "bbox_old": [
+    642,
+    264,
+    56,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(WELLMSC,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    306,
+    664,
+    102,
+    19
+   ],
+   "bbox_old": [
+    306,
+    664,
+    102,
+    19
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 33,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

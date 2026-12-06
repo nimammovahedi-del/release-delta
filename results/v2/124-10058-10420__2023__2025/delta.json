@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162448-04'00'",
+  "modDate": "D:20230614162448-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034220-04'00'",
+  "modDate": "D:20250318034220-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 1965,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.95,
+   "inliers": 2347,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 16
+   },
+   "revealed": 3,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "comes from a tisur on the Cuban Embassy, London, operated",
+   "chars": 57,
+   "words": 10,
+   "bbox_new": [
+    238,
+    700,
+    860,
+    22
+   ],
+   "bbox_old": [
+    237,
+    699,
+    859,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 91,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "y British Security. MI-5 and British",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    163,
+    725,
+    663,
+    26
+   ],
+   "bbox_old": [
+    162,
+    724,
+    662,
+    26
+   ],
+   "conf": 91.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Service,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    149,
+    753,
+    113,
+    21
+   ],
+   "bbox_old": [
+    148,
+    752,
+    112,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DECLASSIFICATION AUTHORITY FROM",
+   "chars": 31,
+   "words": 3,
+   "bbox_new": [
+    4,
+    10,
+    339,
+    11
+   ],
+   "bbox_old": [
+    5,
+    11,
+    338,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DATE 06-12-2023",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    4,
+    53,
+    162,
+    11
+   ],
+   "bbox_old": [
+    5,
+    54,
+    162,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "BY: F54M93K42",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    234,
+    53,
+    140,
+    11
+   ],
+   "bbox_old": [
+    234,
+    54,
+    140,
+    11
+   ],
+   "conf": 88.5,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FBI INFORMATION ONLY",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    4,
+    75,
+    219,
+    11
+   ],
+   "bbox_old": [
+    5,
+    76,
+    218,
+    11
+   ],
+   "conf": 79.3,
+   "salience": 60,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 93,
+  "hidden_spans": 4,
+  "hidden_chars": 79,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 4
+  },
+  "top_salience": 91,
+  "reason_labels": []
+ }
+}

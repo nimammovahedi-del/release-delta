@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.822,
+   "inliers": 2050,
+   "fit": 0.822,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 1964,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    802,
+    1160,
+    318,
+    81
+   ],
+   "bbox_old": [
+    800,
+    1160,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JUDITH A.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    314,
+    675,
+    131,
+    20
+   ],
+   "bbox_old": [
+    313,
+    676,
+    130,
+    19
+   ],
+   "conf": 93.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC KINZIE,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    254,
+    700,
+    146,
+    24
+   ],
+   "bbox_old": [
+    253,
+    701,
+    145,
+    23
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAMUEL",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    315,
+    827,
+    90,
+    18
+   ],
+   "bbox_old": [
+    314,
+    827,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILLER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    254,
+    853,
+    90,
+    18
+   ],
+   "bbox_old": [
+    253,
+    853,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 31,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106073823-05'00'",
+  "modDate": "D:20171106073823-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1834,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 2001,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1632,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.968,
+   "inliers": 1698,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "sassination",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    1044,
+    411,
+    79,
+    13
+   ],
+   "bbox_old": [
+    1034,
+    410,
+    78,
+    12
+   ],
+   "conf": 62.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRENALDO GONZALEZ",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    389,
+    1080,
+    254,
+    18
+   ],
+   "bbox_old": [
+    385,
+    1073,
+    251,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLOS FERRER,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    326,
+    1204,
+    208,
+    24
+   ],
+   "bbox_old": [
+    322,
+    1196,
+    206,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1198,
+    1077,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1188,
+    1071,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 31,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 45,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

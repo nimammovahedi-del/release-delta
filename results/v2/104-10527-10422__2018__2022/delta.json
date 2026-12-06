@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10527-10422.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310125937-05'00'",
+  "modDate": "D:20180310125937-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221129093950-05'00'",
+  "modDate": "D:20221129093950-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 3991,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNDER THE",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    336,
+    17,
+    108,
+    14
+   ],
+   "bbox_old": [
+    335,
+    17,
+    107,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KENN",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    645,
+    17,
+    50,
+    14
+   ],
+   "bbox_old": [
+    644,
+    17,
+    49,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EDY ASSASSINATION ACT OF 1992",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    698,
+    6,
+    420,
+    25
+   ],
+   "bbox_old": [
+    697,
+    6,
+    419,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 42,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

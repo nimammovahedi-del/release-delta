@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106141927-05'00'",
+  "modDate": "D:20171106141927-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1768,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1859,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.989,
+   "inliers": 2024,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    674,
+    1122,
+    318,
+    80
+   ],
+   "bbox_old": [
+    672,
+    1122,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES R.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    147,
+    819,
+    144,
+    18
+   ],
+   "bbox_old": [
+    146,
+    820,
+    143,
+    17
+   ],
+   "conf": 86.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SILCOCK,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    146,
+    836,
+    114,
+    35
+   ],
+   "bbox_old": [
+    145,
+    837,
+    113,
+    34
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1099,
+    716,
+    134,
+    108
+   ],
+   "bbox_old": [
+    1097,
+    717,
+    133,
+    107
+   ],
+   "conf": 0.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    947,
+    779,
+    86,
+    13
+   ],
+   "bbox_old": [
+    946,
+    781,
+    86,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

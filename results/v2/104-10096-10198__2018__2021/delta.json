@@ -1,0 +1,396 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10096-10198.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092004-05'00'",
+  "modDate": "D:20180310092004-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.462,
+   "inliers": 186,
+   "fit": 0.743,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 17
+   },
+   "revealed": 4,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.696,
+   "inliers": 372,
+   "fit": 0.809,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 19
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John \u2018Sy Hunt,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    715,
+    821,
+    189,
+    57
+   ],
+   "bbox_old": [
+    723,
+    876,
+    192,
+    71
+   ],
+   "conf": 69.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    329,
+    27,
+    560,
+    79
+   ],
+   "bbox_old": [
+    395,
+    54,
+    563,
+    122
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    799,
+    115,
+    334,
+    105
+   ],
+   "bbox_old": [
+    855,
+    178,
+    339,
+    130
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    321,
+    1476,
+    547,
+    54
+   ],
+   "bbox_old": [
+    282,
+    1500,
+    549,
+    95
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JUN 1976",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    880,
+    208,
+    93,
+    27
+   ],
+   "bbox_old": [
+    937,
+    285,
+    92,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    933,
+    0,
+    212,
+    89
+   ],
+   "bbox_old": [
+    998,
+    74,
+    217,
+    105
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    832,
+    86,
+    334,
+    110
+   ],
+   "bbox_old": [
+    889,
+    152,
+    339,
+    135
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JUN 1976",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    881,
+    213,
+    90,
+    25
+   ],
+   "bbox_old": [
+    953,
+    205,
+    90,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "30 JUN 1976",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    949,
+    473,
+    140,
+    33
+   ],
+   "bbox_old": [
+    1022,
+    466,
+    140,
+    33
+   ],
+   "conf": 78.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John Hunt,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    713,
+    843,
+    188,
+    22
+   ],
+   "bbox_old": [
+    787,
+    837,
+    188,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    341,
+    22,
+    552,
+    68
+   ],
+   "bbox_old": [
+    411,
+    14,
+    552,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    307,
+    1474,
+    551,
+    49
+   ],
+   "bbox_old": [
+    383,
+    1470,
+    553,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    321,
+    45,
+    538,
+    53
+   ],
+   "bbox_old": [
+    391,
+    37,
+    538,
+    53
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 29,
+  "hidden_spans": 4,
+  "hidden_chars": 8,
+  "image_spans": 8,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 7,
+   "3": 4
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

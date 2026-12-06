@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107165155-05'00'",
+  "modDate": "D:20171107165155-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 2488,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.968,
+   "inliers": 2317,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.968,
+   "inliers": 2138,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOWELL WILLIAMSON",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    602,
+    549,
+    254,
+    18
+   ],
+   "bbox_old": [
+    601,
+    549,
+    253,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOWELL WILLIAMSON",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    694,
+    726,
+    252,
+    18
+   ],
+   "bbox_old": [
+    693,
+    726,
+    251,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAMSON,",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    258,
+    1182,
+    161,
+    21
+   ],
+   "bbox_old": [
+    258,
+    1182,
+    160,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BEN SWIFT",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    668,
+    1256,
+    133,
+    17
+   ],
+   "bbox_old": [
+    667,
+    1256,
+    132,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1158,
+    1179,
+    63,
+    12
+   ],
+   "bbox_old": [
+    1158,
+    1180,
+    63,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 54,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

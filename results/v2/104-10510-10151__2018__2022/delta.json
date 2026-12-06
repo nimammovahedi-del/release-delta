@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10510-10151.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310125828-05'00'",
+  "modDate": "D:20180310125828-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130243-05'00'",
+  "modDate": "D:20221207130243-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 3646,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.966,
+   "inliers": 3544,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SSINATION RECORDS ACT OF 1992",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    806,
+    17,
+    312,
+    14
+   ],
+   "bbox_old": [
+    806,
+    16,
+    312,
+    14
+   ],
+   "conf": 88.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OLINA Quintana,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    430,
+    351,
+    173,
+    17
+   ],
+   "bbox_old": [
+    430,
+    351,
+    172,
+    17
+   ],
+   "conf": 79.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\\Garcta Lines,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    720,
+    785,
+    167,
+    25
+   ],
+   "bbox_old": [
+    720,
+    785,
+    167,
+    25
+   ],
+   "conf": 75.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(MOLINA",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    877,
+    931,
+    71,
+    14
+   ],
+   "bbox_old": [
+    876,
+    931,
+    71,
+    14
+   ],
+   "conf": 90.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Philip G, ELMARD",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    716,
+    1191,
+    193,
+    17
+   ],
+   "bbox_old": [
+    715,
+    1191,
+    192,
+    17
+   ],
+   "conf": 89.7,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 67,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

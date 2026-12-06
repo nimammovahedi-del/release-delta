@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10247-10026.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028220749-04'00'",
+  "modDate": "D:20171028220749-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10247-10026.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315141442-04'00'",
+  "modDate": "D:20180315141442-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 4366,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARISD",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    311,
+    286,
+    61,
+    24
+   ],
+   "bbox_old": [
+    310,
+    285,
+    61,
+    24
+   ],
+   "conf": 87.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(ROME)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    495,
+    420,
+    66,
+    33
+   ],
+   "bbox_old": [
+    495,
+    419,
+    66,
+    33
+   ],
+   "conf": 65.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "20-4",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    520,
+    449,
+    41,
+    21
+   ],
+   "bbox_old": [
+    520,
+    448,
+    41,
+    21
+   ],
+   "conf": 72.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(OME",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    847,
+    936,
+    51,
+    22
+   ],
+   "bbox_old": [
+    847,
+    935,
+    50,
+    22
+   ],
+   "conf": 58.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(MADRID",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    454,
+    1121,
+    76,
+    20
+   ],
+   "bbox_old": [
+    454,
+    1120,
+    76,
+    20
+   ],
+   "conf": 62.0,
+   "salience": 18,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 22,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 27,
+  "reason_labels": []
+ }
+}

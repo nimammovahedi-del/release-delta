@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121758-05'00'",
+  "modDate": "D:20221207121758-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161450-04'00'",
+  "modDate": "D:20230614161450-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3907,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mary",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    313,
+    754,
+    61,
+    20
+   ],
+   "bbox_old": [
+    313,
+    754,
+    60,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[BOSTON, M. Davia]",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    738,
+    408,
+    263,
+    57
+   ],
+   "bbox_old": [
+    737,
+    407,
+    262,
+    57
+   ],
+   "conf": 72.7,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KOLARIK, George T.",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    744,
+    733,
+    290,
+    35
+   ],
+   "bbox_old": [
+    743,
+    732,
+    289,
+    35
+   ],
+   "conf": 88.3,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "|KIDWELL, Donald",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    746,
+    845,
+    229,
+    25
+   ],
+   "bbox_old": [
+    746,
+    845,
+    228,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    185,
+    1003,
+    335,
+    29
+   ],
+   "bbox_old": [
+    185,
+    1003,
+    334,
+    29
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 52,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ }
+}

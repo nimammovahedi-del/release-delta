@@ -1,0 +1,227 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103141343-04'00'",
+  "modDate": "D:20171103141343-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 1543,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.944,
+   "inliers": 1252,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 12
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992 (44 2107 Note].",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    706,
+    442,
+    181,
+    17
+   ],
+   "bbox_old": [
+    704,
+    443,
+    180,
+    16
+   ],
+   "conf": 88.2,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NORMA MAE BRIDGES BRIDGES.",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    388,
+    838,
+    648,
+    22
+   ],
+   "bbox_old": [
+    387,
+    839,
+    646,
+    22
+   ],
+   "conf": 94.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NORMA MAE",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    389,
+    893,
+    133,
+    18
+   ],
+   "bbox_old": [
+    388,
+    894,
+    132,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRIDGES",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    572,
+    992,
+    103,
+    18
+   ],
+   "bbox_old": [
+    570,
+    993,
+    102,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRIDGES",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    875,
+    1041,
+    104,
+    18
+   ],
+   "bbox_old": [
+    873,
+    1042,
+    103,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRIDGES",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    437,
+    1193,
+    104,
+    18
+   ],
+   "bbox_old": [
+    436,
+    1193,
+    103,
+    17
+   ],
+   "conf": 86.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 75,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123719-05'00'",
+  "modDate": "D:20221207123719-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.727,
+   "inliers": 1277,
+   "fit": 0.885,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 26
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.588,
+   "inliers": 1139,
+   "fit": 0.745,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 22
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Warrenton)",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    458,
+    679,
+    148,
+    22
+   ],
+   "bbox_old": [
+    471,
+    703,
+    147,
+    23
+   ],
+   "conf": 86.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018@l\u00e9arly illustrates the purpose behind the",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    139,
+    331,
+    634,
+    32
+   ],
+   "bbox_old": [
+    170,
+    339,
+    630,
+    32
+   ],
+   "conf": 87.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "statutory obligation to protect intelligence methods from",
+   "chars": 57,
+   "words": 7,
+   "bbox_new": [
+    144,
+    364,
+    864,
+    43
+   ],
+   "bbox_old": [
+    175,
+    372,
+    859,
+    44
+   ],
+   "conf": 90.1,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and inappropriate disclosure.",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    321,
+    385,
+    433,
+    35
+   ],
+   "bbox_old": [
+    351,
+    393,
+    430,
+    35
+   ],
+   "conf": 93.3,
+   "salience": 21,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 129,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ }
+}

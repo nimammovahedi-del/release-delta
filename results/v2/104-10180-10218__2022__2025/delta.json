@@ -1,0 +1,191 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121744-05'00'",
+  "modDate": "D:20221207121744-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034846-04'00'",
+  "modDate": "D:20250318034846-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3742,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "end\u2019",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    876,
+    603,
+    36,
+    14
+   ],
+   "bbox_old": [
+    875,
+    602,
+    36,
+    14
+   ],
+   "conf": 76.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Service,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    340,
+    623,
+    77,
+    13
+   ],
+   "bbox_old": [
+    340,
+    622,
+    76,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and Engineering",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    614,
+    761,
+    167,
+    16
+   ],
+   "bbox_old": [
+    613,
+    760,
+    167,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2 Baltimore 15.",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    455,
+    780,
+    224,
+    16
+   ],
+   "bbox_old": [
+    454,
+    779,
+    223,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Goverts",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    322,
+    935,
+    79,
+    22
+   ],
+   "bbox_old": [
+    321,
+    934,
+    79,
+    22
+   ],
+   "conf": 73.0,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 15,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 19,
+  "reason_labels": []
+ }
+}

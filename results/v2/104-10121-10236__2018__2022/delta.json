@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10121-10236.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093240-05'00'",
+  "modDate": "D:20180310093240-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130500-05'00'",
+  "modDate": "D:20221207130500-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.997,
+   "inliers": 3960,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.949,
+   "inliers": 3571,
+   "fit": 0.949,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.947,
+   "inliers": 3552,
+   "fit": 0.947,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Christian,",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    181,
+    838,
+    124,
+    30
+   ],
+   "bbox_old": [
+    181,
+    837,
+    124,
+    30
+   ],
+   "conf": 62.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAIR, Janes",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    37,
+    1359,
+    137,
+    22
+   ],
+   "bbox_old": [
+    37,
+    1358,
+    136,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    14,
+    899,
+    244,
+    67
+   ],
+   "bbox_old": [
+    14,
+    898,
+    243,
+    67
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Melvin Dale]",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    152,
+    1297,
+    152,
+    40
+   ],
+   "bbox_old": [
+    152,
+    1297,
+    151,
+    40
+   ],
+   "conf": 83.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Roger W.|",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    155,
+    844,
+    98,
+    21
+   ],
+   "bbox_old": [
+    155,
+    843,
+    97,
+    21
+   ],
+   "conf": 83.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    29,
+    1084,
+    297,
+    53
+   ],
+   "bbox_old": [
+    29,
+    1083,
+    296,
+    53
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

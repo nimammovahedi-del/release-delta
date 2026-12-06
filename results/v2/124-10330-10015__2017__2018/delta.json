@@ -1,0 +1,249 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "SESMALLWOOD",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106100044-05'00'",
+  "modDate": "D:20171106100044-05'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.974,
+   "inliers": 2362,
+   "fit": 0.974,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 2708,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.971,
+   "inliers": 2278,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.945,
+   "inliers": 2531,
+   "fit": 0.945,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.981,
+   "inliers": 2965,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.994,
+   "inliers": 2138,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.995,
+   "inliers": 2404,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RICHARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    862,
+    1054,
+    105,
+    19
+   ],
+   "bbox_old": [
+    861,
+    1054,
+    104,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLBORG",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    94,
+    1082,
+    119,
+    19
+   ],
+   "bbox_old": [
+    94,
+    1082,
+    118,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLBORG",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    592,
+    1130,
+    119,
+    19
+   ],
+   "bbox_old": [
+    591,
+    1130,
+    118,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAITHBY HUSTED,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    238,
+    483,
+    266,
+    24
+   ],
+   "bbox_old": [
+    238,
+    483,
+    265,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 38,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

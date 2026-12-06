@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106162841-05'00'",
+  "modDate": "D:20171106162841-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.985,
+   "inliers": 2416,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.958,
+   "inliers": 2251,
+   "fit": 0.958,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.961,
+   "inliers": 2320,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GONZALES",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    484,
+    906,
+    119,
+    18
+   ],
+   "bbox_old": [
+    483,
+    906,
+    118,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GONZALES\"",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    288,
+    1007,
+    127,
+    18
+   ],
+   "bbox_old": [
+    287,
+    1007,
+    126,
+    18
+   ],
+   "conf": 78.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GONZALES",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    94,
+    1108,
+    116,
+    18
+   ],
+   "bbox_old": [
+    94,
+    1108,
+    115,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GONZALES",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    394,
+    1147,
+    118,
+    28
+   ],
+   "bbox_old": [
+    393,
+    1147,
+    117,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GONZALES",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    591,
+    312,
+    119,
+    18
+   ],
+   "bbox_old": [
+    590,
+    312,
+    118,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 41,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 29,
+  "reason_labels": []
+ }
+}

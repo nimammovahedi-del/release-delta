@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10215-10008.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310111108-05'00'",
+  "modDate": "D:20180310111108-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014121945-04'00'",
+  "modDate": "D:20221014121945-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 3734,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PI F. IN RECORDS ACT OF 1992",
+   "chars": 28,
+   "words": 7,
+   "bbox_new": [
+    447,
+    12,
+    679,
+    28
+   ],
+   "bbox_old": [
+    446,
+    11,
+    679,
+    28
+   ],
+   "conf": 87.6,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chiocca",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    641,
+    997,
+    86,
+    18
+   ],
+   "bbox_old": [
+    641,
+    997,
+    85,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "S J. FLORES",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    915,
+    1237,
+    135,
+    20
+   ],
+   "bbox_old": [
+    915,
+    1237,
+    134,
+    20
+   ],
+   "conf": 68.7,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 39,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,233 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103143346-04'00'",
+  "modDate": "D:20171103143346-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.956,
+   "inliers": 2412,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 1995,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 1999,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.982,
+   "inliers": 2137,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN LEITH",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    551,
+    274,
+    149,
+    19
+   ],
+   "bbox_old": [
+    550,
+    274,
+    148,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN HLIVJAK",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    547,
+    573,
+    179,
+    19
+   ],
+   "bbox_old": [
+    546,
+    573,
+    178,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1153,
+    267,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1153,
+    268,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK LA CROIX",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    374,
+    346,
+    208,
+    18
+   ],
+   "bbox_old": [
+    373,
+    346,
+    207,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1153,
+    341,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1153,
+    342,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 36,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

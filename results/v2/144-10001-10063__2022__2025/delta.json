@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200205+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.888,
+   "inliers": 3938,
+   "fit": 0.888,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 22
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.824,
+   "inliers": 2999,
+   "fit": 0.824,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dag ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    43,
+    48,
+    64,
+    18
+   ],
+   "bbox_old": [
+    42,
+    48,
+    64,
+    18
+   ],
+   "conf": 79.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    35,
+    1579,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    34,
+    1578,
+    1199,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. JR",
+   "chars": 24,
+   "words": 6,
+   "bbox_new": [
+    35,
+    1601,
+    326,
+    14
+   ],
+   "bbox_old": [
+    34,
+    1601,
+    326,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878881 Doc Ref ID: A4268692",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    42,
+    539,
+    21
+   ],
+   "bbox_old": [
+    41,
+    41,
+    539,
+    21
+   ],
+   "conf": 94.9,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian ITDP",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    180,
+    178,
+    287,
+    18
+   ],
+   "bbox_old": [
+    179,
+    177,
+    287,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Cairo:",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    180,
+    390,
+    146,
+    19
+   ],
+   "bbox_old": [
+    179,
+    389,
+    146,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome: Foreign Ministry",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    177,
+    421,
+    394,
+    24
+   ],
+   "bbox_old": [
+    176,
+    420,
+    394,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Signed:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    254,
+    512,
+    102,
+    23
+   ],
+   "bbox_old": [
+    253,
+    511,
+    102,
+    23
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITDB 50113",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    454,
+    1295,
+    146,
+    20
+   ],
+   "bbox_old": [
+    453,
+    1295,
+    146,
+    20
+   ],
+   "conf": 91.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    180,
+    1342,
+    103,
+    20
+   ],
+   "bbox_old": [
+    179,
+    1342,
+    103,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive RECORDS THE OF PRES. SEN.",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    260,
+    1583,
+    963,
+    12
+   ],
+   "bbox_old": [
+    259,
+    1583,
+    963,
+    12
+   ],
+   "conf": 95.2,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    24,
+    1605,
+    332,
+    14
+   ],
+   "bbox_old": [
+    23,
+    1605,
+    332,
+    14
+   ],
+   "conf": 92.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 279,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 3,
+   "3": 4
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

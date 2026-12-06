@@ -1,0 +1,391 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200113+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.881,
+   "inliers": 4635,
+   "fit": 0.881,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.86,
+   "inliers": 3619,
+   "fit": 0.86,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 14
+   },
+   "revealed": 8,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID:",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    43,
+    49,
+    443,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    443,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    35,
+    1586,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    34,
+    1585,
+    1199,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1608,
+    333,
+    14
+   ],
+   "bbox_old": [
+    34,
+    1608,
+    333,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "08-05-2022 under the John F. Kennedy Records Act of 1992",
+   "chars": 56,
+   "words": 10,
+   "bbox_new": [
+    346,
+    1316,
+    689,
+    19
+   ],
+   "bbox_old": [
+    346,
+    1317,
+    690,
+    18
+   ],
+   "conf": 95.1,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878860 Doc Ref ID: A4268683",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    43,
+    49,
+    537,
+    14
+   ],
+   "bbox_old": [
+    43,
+    48,
+    536,
+    14
+   ],
+   "conf": 94.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR [Mexico-City]: FERNANDO",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    187,
+    478,
+    423,
+    25
+   ],
+   "bbox_old": [
+    187,
+    477,
+    422,
+    25
+   ],
+   "conf": 90.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Secretary of the Navy",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    339,
+    510,
+    316,
+    24
+   ],
+   "bbox_old": [
+    339,
+    509,
+    315,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MXNB 50101",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    460,
+    1276,
+    149,
+    20
+   ],
+   "bbox_old": [
+    460,
+    1275,
+    148,
+    20
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican MXNY",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    187,
+    1335,
+    288,
+    33
+   ],
+   "bbox_old": [
+    187,
+    1334,
+    288,
+    33
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to OF PRES. JFK,",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    27,
+    1593,
+    1144,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1592,
+    1143,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE DR. MLK, JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    27,
+    1615,
+    333,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1614,
+    333,
+    13
+   ],
+   "conf": 94.3,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1188,
+    1593,
+    32,
+    11
+   ],
+   "bbox_old": [
+    1187,
+    1592,
+    31,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ion Records Act of 1992",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    799,
+    1601,
+    217,
+    15
+   ],
+   "bbox_old": [
+    800,
+    1601,
+    216,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 310,
+  "hidden_spans": 2,
+  "hidden_chars": 79,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 5,
+   "3": 5
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ }
+}

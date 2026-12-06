@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105092725-05'00'",
+  "modDate": "D:20171105092725-05'00'",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.971,
+   "inliers": 2295,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.995,
+   "inliers": 2622,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 1971,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.995,
+   "inliers": 1908,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.996,
+   "inliers": 1799,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 2021,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.995,
+   "inliers": 1891,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.965,
+   "inliers": 2162,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARTIN BERGMAN",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    517,
+    1144,
+    210,
+    18
+   ],
+   "bbox_old": [
+    516,
+    1144,
+    209,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1158,
+    837,
+    61,
+    35
+   ],
+   "bbox_old": [
+    1158,
+    838,
+    62,
+    35
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 14,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

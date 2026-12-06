@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10128-10363.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093511-05'00'",
+  "modDate": "D:20180310093511-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121614-05'00'",
+  "modDate": "D:20221207121614-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.986,
+   "inliers": 3705,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.992,
+   "inliers": 3780,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.964,
+   "inliers": 3105,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.982,
+   "inliers": 3869,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{George A.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    411,
+    899,
+    143,
+    36
+   ],
+   "bbox_old": [
+    411,
+    898,
+    142,
+    36
+   ],
+   "conf": 80.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "W. Yaciw./",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    923,
+    632,
+    129,
+    41
+   ],
+   "bbox_old": [
+    923,
+    632,
+    129,
+    41
+   ],
+   "conf": 68.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Kenneth A.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    802,
+    855,
+    152,
+    38
+   ],
+   "bbox_old": [
+    801,
+    855,
+    152,
+    38
+   ],
+   "conf": 81.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Aloyaius J. James 4",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    402,
+    289,
+    380,
+    40
+   ],
+   "bbox_old": [
+    401,
+    288,
+    380,
+    40
+   ],
+   "conf": 75.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    606,
+    942,
+    283,
+    50
+   ],
+   "bbox_old": [
+    605,
+    942,
+    283,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

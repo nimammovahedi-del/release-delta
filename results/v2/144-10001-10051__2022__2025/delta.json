@@ -1,0 +1,295 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200200+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.939,
+   "inliers": 4658,
+   "fit": 0.939,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.838,
+   "inliers": 3679,
+   "fit": 0.838,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 16
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    42,
+    38,
+    65,
+    24
+   ],
+   "bbox_old": [
+    41,
+    37,
+    65,
+    24
+   ],
+   "conf": 88.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    31,
+    1597,
+    288,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1596,
+    287,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "2107(5) (g) (2) (D) (4)",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    854,
+    521,
+    230,
+    16
+   ],
+   "bbox_old": [
+    854,
+    522,
+    230,
+    17
+   ],
+   "conf": 91.4,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe Ref",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    42,
+    45,
+    406,
+    28
+   ],
+   "bbox_old": [
+    42,
+    44,
+    406,
+    28
+   ],
+   "conf": 75.5,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CURA",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    423,
+    180,
+    61,
+    32
+   ],
+   "bbox_old": [
+    423,
+    180,
+    61,
+    32
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CURS 50601",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    929,
+    612,
+    148,
+    19
+   ],
+   "bbox_old": [
+    928,
+    612,
+    147,
+    19
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "21252",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    390,
+    638,
+    73,
+    19
+   ],
+   "bbox_old": [
+    390,
+    637,
+    73,
+    19
+   ],
+   "conf": 86.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK, JR.",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    35,
+    1609,
+    333,
+    14
+   ],
+   "bbox_old": [
+    34,
+    1609,
+    333,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "2107(5) (g) (2) (D) (4)",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    197,
+    912,
+    230,
+    17
+   ],
+   "bbox_old": [
+    197,
+    912,
+    230,
+    17
+   ],
+   "conf": 90.6,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 40,
+  "hidden_spans": 2,
+  "hidden_chars": 46,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,328 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10310-10147.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121639-05'00'",
+  "modDate": "D:20180310121639-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.646,
+   "inliers": 948,
+   "fit": 0.868,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 26
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.778,
+   "inliers": 1274,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.465,
+   "inliers": 481,
+   "fit": 0.81,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 39
+   },
+   "revealed": 1,
+   "hidden": 4
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.719,
+   "inliers": 589,
+   "fit": 0.931,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Central Intelligence Agency (CIA)",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    247,
+    537,
+    554,
+    30
+   ],
+   "bbox_old": [
+    258,
+    554,
+    557,
+    42
+   ],
+   "conf": 95.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    80,
+    1409,
+    1202,
+    209
+   ],
+   "bbox_old": [
+    67,
+    1424,
+    1212,
+    235
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Central Intelligence Agency (CIA)",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    314,
+    554,
+    520,
+    37
+   ],
+   "bbox_old": [
+    324,
+    540,
+    497,
+    51
+   ],
+   "conf": 86.8,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "[ie is being representatives",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    630,
+    569,
+    616,
+    51
+   ],
+   "bbox_old": [
+    627,
+    572,
+    591,
+    42
+   ],
+   "conf": 90.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "of CIA and Special Agents of our New York Office",
+   "chars": 48,
+   "words": 10,
+   "bbox_new": [
+    249,
+    603,
+    762,
+    41
+   ],
+   "bbox_old": [
+    263,
+    608,
+    728,
+    23
+   ],
+   "conf": 95.8,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "THIS DOCUMENT HAS BEEN APPROVED",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    159,
+    1483,
+    493,
+    31
+   ],
+   "bbox_old": [
+    150,
+    1440,
+    468,
+    23
+   ],
+   "conf": 82.6,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FOR AS 9?",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    177,
+    1513,
+    276,
+    26
+   ],
+   "bbox_old": [
+    166,
+    1464,
+    262,
+    20
+   ],
+   "conf": 81.3,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    67,
+    29,
+    81,
+    1451
+   ],
+   "bbox_old": [
+    31,
+    48,
+    109,
+    1402
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "[from Yuri",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    260,
+    381,
+    154,
+    40
+   ],
+   "bbox_old": [
+    225,
+    390,
+    146,
+    38
+   ],
+   "conf": 88.0,
+   "salience": 69,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 70,
+  "hidden_spans": 6,
+  "hidden_chars": 126,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 4
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ }
+}

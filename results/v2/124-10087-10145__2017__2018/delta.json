@@ -1,0 +1,675 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "producer": "PDFlib+PDI 8.0.1p1 (JDK 1.6/Win64)",
+  "creationDate": "D:20171103142047-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.966,
+   "inliers": 819,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.944,
+   "inliers": 869,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 17
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.859,
+   "inliers": 726,
+   "fit": 0.859,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.941,
+   "inliers": 834,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.872,
+   "inliers": 933,
+   "fit": 0.872,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 12
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT MURRAY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    840,
+    780,
+    195,
+    16
+   ],
+   "bbox_old": [
+    823,
+    758,
+    184,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    159,
+    807,
+    164,
+    16
+   ],
+   "bbox_old": [
+    176,
+    783,
+    155,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sulphur Springs,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    161,
+    880,
+    236,
+    22
+   ],
+   "bbox_old": [
+    178,
+    852,
+    224,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    658,
+    905,
+    165,
+    16
+   ],
+   "bbox_old": [
+    650,
+    875,
+    156,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    720,
+    1079,
+    165,
+    17
+   ],
+   "bbox_old": [
+    708,
+    1039,
+    156,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    886,
+    1203,
+    165,
+    15
+   ],
+   "bbox_old": [
+    865,
+    1155,
+    156,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1071,
+    755,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1043,
+    735,
+    81,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE,",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    145,
+    398,
+    177,
+    19
+   ],
+   "bbox_old": [
+    173,
+    390,
+    169,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    615,
+    460,
+    164,
+    19
+   ],
+   "bbox_old": [
+    619,
+    461,
+    156,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    437,
+    538,
+    164,
+    19
+   ],
+   "bbox_old": [
+    447,
+    530,
+    156,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1054,
+    370,
+    84,
+    16
+   ],
+   "bbox_old": [
+    1039,
+    390,
+    80,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT MURRAY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    841,
+    786,
+    196,
+    17
+   ],
+   "bbox_old": [
+    824,
+    767,
+    185,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    161,
+    818,
+    166,
+    18
+   ],
+   "bbox_old": [
+    178,
+    790,
+    158,
+    18
+   ],
+   "conf": 85.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    661,
+    912,
+    166,
+    19
+   ],
+   "bbox_old": [
+    651,
+    884,
+    157,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    724,
+    1088,
+    166,
+    18
+   ],
+   "bbox_old": [
+    709,
+    1049,
+    157,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    892,
+    1210,
+    165,
+    18
+   ],
+   "bbox_old": [
+    866,
+    1166,
+    156,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1095,
+    763,
+    84,
+    14
+   ],
+   "bbox_old": [
+    1066,
+    750,
+    80,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1115,
+    1198,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1079,
+    1158,
+    81,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE,",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    147,
+    419,
+    179,
+    19
+   ],
+   "bbox_old": [
+    171,
+    410,
+    171,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    617,
+    485,
+    165,
+    18
+   ],
+   "bbox_old": [
+    617,
+    481,
+    157,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VANDERSLICE",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    438,
+    563,
+    166,
+    18
+   ],
+   "bbox_old": [
+    445,
+    551,
+    158,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1091,
+    391,
+    84,
+    16
+   ],
+   "bbox_old": [
+    1070,
+    403,
+    80,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1091,
+    485,
+    84,
+    14
+   ],
+   "bbox_old": [
+    1068,
+    491,
+    80,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 198,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 15,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 38,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

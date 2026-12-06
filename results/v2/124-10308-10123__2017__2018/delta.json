@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107181047-05'00'",
+  "modDate": "D:20171107181047-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 2441,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.964,
+   "inliers": 2404,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE VYDRA,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    565,
+    625,
+    190,
+    23
+   ],
+   "bbox_old": [
+    564,
+    625,
+    189,
+    22
+   ],
+   "conf": 92.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VYDRA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    627,
+    656,
+    70,
+    17
+   ],
+   "bbox_old": [
+    626,
+    656,
+    69,
+    16
+   ],
+   "conf": 84.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VYDRA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    506,
+    717,
+    70,
+    17
+   ],
+   "bbox_old": [
+    505,
+    717,
+    69,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VYDRA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    460,
+    928,
+    71,
+    17
+   ],
+   "bbox_old": [
+    459,
+    928,
+    70,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VYDRA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    218,
+    1199,
+    71,
+    17
+   ],
+   "bbox_old": [
+    217,
+    1199,
+    70,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 33,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

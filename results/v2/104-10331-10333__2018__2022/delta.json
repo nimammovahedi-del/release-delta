@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10331-10333.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310122232-05'00'",
+  "modDate": "D:20180310122232-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123729-05'00'",
+  "modDate": "D:20221207123729-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.915,
+   "inliers": 3162,
+   "fit": 0.915,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.964,
+   "inliers": 3717,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.996,
+   "inliers": 3978,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.98,
+   "inliers": 3789,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brussels The Hague,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    189,
+    298,
+    481,
+    25
+   ],
+   "bbox_old": [
+    188,
+    297,
+    481,
+    25
+   ],
+   "conf": 90.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rome",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    189,
+    324,
+    59,
+    17
+   ],
+   "bbox_old": [
+    188,
+    323,
+    59,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Brussels,",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    352,
+    779,
+    128,
+    20
+   ],
+   "bbox_old": [
+    351,
+    779,
+    128,
+    20
+   ],
+   "conf": 82.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brasko, Alexander",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    208,
+    538,
+    221,
+    28
+   ],
+   "bbox_old": [
+    208,
+    538,
+    220,
+    28
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    175,
+    791,
+    250,
+    93
+   ],
+   "bbox_old": [
+    175,
+    790,
+    249,
+    92
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 36,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

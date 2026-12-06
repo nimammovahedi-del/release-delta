@@ -1,0 +1,1029 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett Packard MFP",
+  "creationDate": "D:20171101160847-04'00'",
+  "modDate": "D:20171101160847-04'00'",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.24,
+   "inliers": 355,
+   "fit": 0.887,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 51,
+    "hide": 0
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 6,
+   "match": 0.405,
+   "inliers": 302,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 53,
+    "hide": 6
+   },
+   "revealed": 25,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1073,
+    141,
+    49,
+    12
+   ],
+   "bbox_old": [
+    929,
+    156,
+    35,
+    8
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AGENCY:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    238,
+    166,
+    88,
+    14
+   ],
+   "bbox_old": [
+    326,
+    170,
+    63,
+    10
+   ],
+   "conf": 69.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORD",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    191,
+    76,
+    15
+   ],
+   "bbox_old": [
+    266,
+    187,
+    54,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORD SERIES: HQ",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    172,
+    241,
+    214,
+    18
+   ],
+   "bbox_old": [
+    279,
+    223,
+    154,
+    13
+   ],
+   "conf": 93.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AGENCY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    108,
+    291,
+    79,
+    15
+   ],
+   "bbox_old": [
+    232,
+    259,
+    57,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORIGINATOR:",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    199,
+    379,
+    126,
+    15
+   ],
+   "bbox_old": [
+    298,
+    323,
+    91,
+    11
+   ],
+   "conf": 84.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TITLE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    265,
+    479,
+    52,
+    15
+   ],
+   "bbox_old": [
+    345,
+    395,
+    37,
+    10
+   ],
+   "conf": 94.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGES: 6",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    258,
+    603,
+    115,
+    16
+   ],
+   "bbox_old": [
+    340,
+    484,
+    82,
+    11
+   ],
+   "conf": 86.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SUBJECTS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    229,
+    654,
+    88,
+    15
+   ],
+   "bbox_old": [
+    319,
+    521,
+    63,
+    11
+   ],
+   "conf": 92.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOCUMENT TYPE:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    159,
+    724,
+    168,
+    14
+   ],
+   "bbox_old": [
+    269,
+    571,
+    121,
+    10
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RESTRICTION:",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    184,
+    769,
+    125,
+    29
+   ],
+   "bbox_old": [
+    287,
+    603,
+    90,
+    21
+   ],
+   "conf": 70.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATUS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    246,
+    799,
+    69,
+    14
+   ],
+   "bbox_old": [
+    331,
+    625,
+    49,
+    10
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COMMENTS REFERRED 2",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    198,
+    924,
+    412,
+    14
+   ],
+   "bbox_old": [
+    296,
+    714,
+    296,
+    11
+   ],
+   "conf": 94.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "vol",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    49,
+    1584,
+    23,
+    13
+   ],
+   "bbox_old": [
+    188,
+    1186,
+    16,
+    9
+   ],
+   "conf": 67.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SECRETARIA DE ARMADAS",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    251,
+    264,
+    789,
+    34
+   ],
+   "bbox_old": [
+    396,
+    188,
+    456,
+    27
+   ],
+   "conf": 90.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POR LA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    582,
+    344,
+    109,
+    45
+   ],
+   "bbox_old": [
+    587,
+    237,
+    63,
+    27
+   ],
+   "conf": 88.5,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de abril",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    835,
+    435,
+    122,
+    21
+   ],
+   "bbox_old": [
+    732,
+    292,
+    70,
+    13
+   ],
+   "conf": 83.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "hemos acuilatar y",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    730,
+    647,
+    375,
+    23
+   ],
+   "bbox_old": [
+    670,
+    414,
+    217,
+    16
+   ],
+   "conf": 72.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nos y em alguna forma henos",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    559,
+    671,
+    592,
+    28
+   ],
+   "bbox_old": [
+    571,
+    426,
+    342,
+    21
+   ],
+   "conf": 87.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "por el ing seresante viaje que nizo",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    670,
+    691,
+    512,
+    37
+   ],
+   "bbox_old": [
+    635,
+    439,
+    296,
+    26
+   ],
+   "conf": 90.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Europa, en 1969, para e esta. operaci\u00e9n.",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    233,
+    718,
+    775,
+    46
+   ],
+   "bbox_old": [
+    381,
+    450,
+    448,
+    34
+   ],
+   "conf": 86.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Deseo informarie ends, ya s\u00e9 han inpai",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    344,
+    772,
+    675,
+    33
+   ],
+   "bbox_old": [
+    445,
+    483,
+    390,
+    25
+   ],
+   "conf": 82.3,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "eciones, confirmadas, de que nos despa",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    298,
+    797,
+    682,
+    33
+   ],
+   "bbox_old": [
+    418,
+    497,
+    394,
+    25
+   ],
+   "conf": 82.3,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dos ejemplares de dichos Fusiles cuales",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    285,
+    816,
+    682,
+    43
+   ],
+   "bbox_old": [
+    411,
+    508,
+    394,
+    31
+   ],
+   "conf": 88.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IN para dar nuestra conformidad; a dentro de las",
+   "chars": 48,
+   "words": 9,
+   "bbox_new": [
+    125,
+    838,
+    890,
+    45
+   ],
+   "bbox_old": [
+    318,
+    519,
+    515,
+    34
+   ],
+   "conf": 86.9,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "horas por avi\u00e9ne",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    205,
+    880,
+    245,
+    27
+   ],
+   "bbox_old": [
+    364,
+    544,
+    142,
+    18
+   ],
+   "conf": 84.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sobre este\u2019 parti sus prontas noticias",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    343,
+    964,
+    826,
+    32
+   ],
+   "bbox_old": [
+    443,
+    594,
+    478,
+    26
+   ],
+   "conf": 87.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "para decisi\u00e9n final",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    205,
+    999,
+    292,
+    27
+   ],
+   "bbox_old": [
+    363,
+    613,
+    169,
+    18
+   ],
+   "conf": 83.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ate ejemplares que envian,",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    524,
+    1020,
+    674,
+    35
+   ],
+   "bbox_old": [
+    547,
+    628,
+    390,
+    26
+   ],
+   "conf": 82.5,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nuestro 6",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    924,
+    1094,
+    232,
+    17
+   ],
+   "bbox_old": [
+    778,
+    675,
+    134,
+    12
+   ],
+   "conf": 79.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "las mayores de nuestro",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    440,
+    1117,
+    701,
+    27
+   ],
+   "bbox_old": [
+    498,
+    684,
+    405,
+    22
+   ],
+   "conf": 85.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a de cue vulnerada lo",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    331,
+    1143,
+    716,
+    29
+   ],
+   "bbox_old": [
+    434,
+    698,
+    414,
+    23
+   ],
+   "conf": 92.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nos en el capitulo a",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    456,
+    1169,
+    529,
+    25
+   ],
+   "bbox_old": [
+    507,
+    714,
+    306,
+    19
+   ],
+   "conf": 86.6,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Usted gabe que forma de traba, as mi norte y mi",
+   "chars": 47,
+   "words": 11,
+   "bbox_new": [
+    269,
+    1191,
+    826,
+    36
+   ],
+   "bbox_old": [
+    398,
+    725,
+    478,
+    28
+   ],
+   "conf": 90.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "En espera de",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    346,
+    1264,
+    187,
+    24
+   ],
+   "bbox_old": [
+    442,
+    768,
+    108,
+    15
+   ],
+   "conf": 84.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PLlose,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    742,
+    1434,
+    103,
+    23
+   ],
+   "bbox_old": [
+    670,
+    871,
+    59,
+    14
+   ],
+   "conf": 57.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Arts",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    819,
+    1489,
+    53,
+    14
+   ],
+   "bbox_old": [
+    714,
+    903,
+    30,
+    8
+   ],
+   "conf": 62.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    269,
+    6,
+    645,
+    213
+   ],
+   "bbox_old": [
+    407,
+    39,
+    374,
+    129
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1623,
+    1273,
+    97
+   ],
+   "bbox_old": [
+    237,
+    974,
+    738,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 7,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 30,
+  "revealed_chars": 604,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 9,
+   "1": 16,
+   "2": 14,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

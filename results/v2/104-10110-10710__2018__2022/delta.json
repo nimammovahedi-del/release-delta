@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10110-10710.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092920-05'00'",
+  "modDate": "D:20180310092920-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130228-05'00'",
+  "modDate": "D:20221207130228-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.995,
+   "inliers": 4130,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4247,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.981,
+   "inliers": 3211,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4293,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "race SPEED II, #199",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    658,
+    1141,
+    268,
+    22
+   ],
+   "bbox_old": [
+    658,
+    1140,
+    267,
+    22
+   ],
+   "conf": 82.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018whe",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1055,
+    1198,
+    47,
+    20
+   ],
+   "bbox_old": [
+    1054,
+    1197,
+    46,
+    20
+   ],
+   "conf": 79.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in October 1956 was issued an operational approval for use as a mem-",
+   "chars": 68,
+   "words": 13,
+   "bbox_new": [
+    229,
+    1223,
+    891,
+    29
+   ],
+   "bbox_old": [
+    228,
+    1222,
+    890,
+    29
+   ],
+   "conf": 91.9,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ber of the LIPSTICK Team in Mexico under Thie",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    228,
+    1253,
+    872,
+    23
+   ],
+   "bbox_old": [
+    227,
+    1252,
+    872,
+    23
+   ],
+   "conf": 92.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "approval was cancelled in a memorandum dated November",
+   "chars": 53,
+   "words": 8,
+   "bbox_new": [
+    230,
+    1282,
+    894,
+    24
+   ],
+   "bbox_old": [
+    229,
+    1281,
+    893,
+    24
+   ],
+   "conf": 95.1,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 185,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

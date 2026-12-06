@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125317-05'00'",
+  "modDate": "D:20221207125317-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090758-04'00'",
+  "modDate": "D:20230406090758-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4993,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 4249,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4 EUROPEAN BUSINESSMAN (B) FROM 4 GOVERNMENT",
+   "chars": 44,
+   "words": 7,
+   "bbox_new": [
+    321,
+    1010,
+    656,
+    20
+   ],
+   "bbox_old": [
+    320,
+    1009,
+    656,
+    20
+   ],
+   "conf": 90.3,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OFFICIAL WHO WAS PRESENT AT THE CABINET MEETING.",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    320,
+    1060,
+    714,
+    20
+   ],
+   "bbox_old": [
+    319,
+    1059,
+    714,
+    20
+   ],
+   "conf": 95.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(SOURCE",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    800,
+    1212,
+    101,
+    19
+   ],
+   "bbox_old": [
+    800,
+    1211,
+    101,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE SUB-SOURCE FROM",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    575,
+    1263,
+    282,
+    20
+   ],
+   "bbox_old": [
+    574,
+    1262,
+    282,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 45,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 118,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,299 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10145-10229.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093925-05'00'",
+  "modDate": "D:20180310093925-05'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.723,
+   "inliers": 499,
+   "fit": 0.911,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.792,
+   "inliers": 561,
+   "fit": 0.913,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.758,
+   "inliers": 609,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 6,
+   "match": 0.729,
+   "inliers": 604,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 7,
+   "match": 0.766,
+   "inliers": 573,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  6
+ ],
+ "unmatched_new_pages": [
+  0,
+  1,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "both",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    976,
+    1183,
+    61,
+    17
+   ],
+   "bbox_old": [
+    1033,
+    1223,
+    61,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "unilat\u00e9rally by CIA as well as jointly with the",
+   "chars": 47,
+   "words": 9,
+   "bbox_new": [
+    326,
+    1234,
+    726,
+    28
+   ],
+   "bbox_old": [
+    382,
+    1271,
+    726,
+    31
+   ],
+   "conf": 95.1,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican authorities.",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    325,
+    1290,
+    304,
+    20
+   ],
+   "bbox_old": [
+    381,
+    1327,
+    304,
+    21
+   ],
+   "conf": 95.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "authorities",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    748,
+    135,
+    163,
+    18
+   ],
+   "bbox_old": [
+    808,
+    176,
+    162,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "share the telephone operations with us;",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    335,
+    173,
+    589,
+    36
+   ],
+   "bbox_old": [
+    397,
+    211,
+    586,
+    38
+   ],
+   "conf": 95.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "it is against Mexican law for them to",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    335,
+    226,
+    561,
+    34
+   ],
+   "bbox_old": [
+    397,
+    263,
+    558,
+    36
+   ],
+   "conf": 95.8,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "engaged in this activity.",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    334,
+    289,
+    375,
+    23
+   ],
+   "bbox_old": [
+    396,
+    326,
+    373,
+    24
+   ],
+   "conf": 95.2,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 8,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 168,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

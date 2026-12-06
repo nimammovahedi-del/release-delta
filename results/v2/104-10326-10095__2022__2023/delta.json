@@ -1,0 +1,627 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123712-05'00'",
+  "modDate": "D:20221207123712-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163606-04'00'",
+  "modDate": "D:20230614163606-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.993,
+   "inliers": 3801,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 0
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4284,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.931,
+   "inliers": 1867,
+   "fit": 0.931,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 0
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXI",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    830,
+    435,
+    50,
+    13
+   ],
+   "bbox_old": [
+    829,
+    435,
+    49,
+    13
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO CITY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    187,
+    523,
+    138,
+    14
+   ],
+   "bbox_old": [
+    187,
+    522,
+    137,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MACHO\u2019S ON BARRILACO",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    525,
+    977,
+    251,
+    14
+   ],
+   "bbox_old": [
+    524,
+    977,
+    250,
+    14
+   ],
+   "conf": 91.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PASEO DE LA REFORMA.",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    514,
+    999,
+    245,
+    14
+   ],
+   "bbox_old": [
+    513,
+    999,
+    244,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "57; 5-F",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    501,
+    1042,
+    86,
+    16
+   ],
+   "bbox_old": [
+    500,
+    1042,
+    85,
+    16
+   ],
+   "conf": 92.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHNNY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    775,
+    1172,
+    76,
+    14
+   ],
+   "bbox_old": [
+    774,
+    1172,
+    75,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROCKETS RESTAURANT, POLANCO (58, 5-A).",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    120,
+    1192,
+    474,
+    18
+   ],
+   "bbox_old": [
+    120,
+    1191,
+    473,
+    18
+   ],
+   "conf": 90.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((SHULIPIN)),",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    627,
+    1391,
+    154,
+    18
+   ],
+   "bbox_old": [
+    626,
+    1391,
+    153,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHULIPIN MEXICO",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    648,
+    1414,
+    251,
+    15
+   ],
+   "bbox_old": [
+    647,
+    1414,
+    250,
+    15
+   ],
+   "conf": 93.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CITY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    119,
+    1436,
+    49,
+    15
+   ],
+   "bbox_old": [
+    119,
+    1435,
+    48,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((ZHILTSOV))",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    551,
+    396,
+    139,
+    17
+   ],
+   "bbox_old": [
+    551,
+    396,
+    139,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SINCE IT IS A MEXICAN HOLIDAY,",
+   "chars": 30,
+   "words": 6,
+   "bbox_new": [
+    175,
+    1197,
+    373,
+    17
+   ],
+   "bbox_old": [
+    174,
+    1196,
+    373,
+    17
+   ],
+   "conf": 95.8,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LIAISON",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    124,
+    1308,
+    88,
+    14
+   ],
+   "bbox_old": [
+    123,
+    1307,
+    88,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATION WITH",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    477,
+    1330,
+    150,
+    14
+   ],
+   "bbox_old": [
+    476,
+    1329,
+    150,
+    14
+   ],
+   "conf": 94.5,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETWEEN STATION AND CISN HQS.",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    123,
+    1419,
+    361,
+    17
+   ],
+   "bbox_old": [
+    122,
+    1418,
+    361,
+    17
+   ],
+   "conf": 93.4,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TECAMACHALCO AREA VIA EJERCITO NACIONAL .TO AVENDIDA",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    168,
+    291,
+    642,
+    14
+   ],
+   "bbox_old": [
+    168,
+    290,
+    641,
+    14
+   ],
+   "conf": 87.3,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONSCRIPTO. CONSCRIPTO,",
+   "chars": 23,
+   "words": 2,
+   "bbox_new": [
+    130,
+    313,
+    536,
+    16
+   ],
+   "bbox_old": [
+    130,
+    312,
+    535,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLANCO LIVERPOOL POLANCO.",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    130,
+    335,
+    764,
+    14
+   ],
+   "bbox_old": [
+    130,
+    334,
+    763,
+    14
+   ],
+   "conf": 92.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REFORMA VIA JULIO VERNE, MACHO\u2019S",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    243,
+    357,
+    502,
+    16
+   ],
+   "bbox_old": [
+    243,
+    356,
+    501,
+    16
+   ],
+   "conf": 92.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SIERRA NEVADA",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    319,
+    379,
+    163,
+    13
+   ],
+   "bbox_old": [
+    319,
+    378,
+    162,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VIA..REFORMA, PALMAS, AVENIDA DE LAS",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    129,
+    401,
+    768,
+    16
+   ],
+   "bbox_old": [
+    129,
+    400,
+    767,
+    16
+   ],
+   "conf": 91.2,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FUENTES.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    129,
+    423,
+    96,
+    13
+   ],
+   "bbox_old": [
+    129,
+    423,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 21,
+  "revealed_chars": 411,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 13,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

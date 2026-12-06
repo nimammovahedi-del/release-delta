@@ -1,0 +1,537 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185240+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221245+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.89,
+   "inliers": 4477,
+   "fit": 0.89,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.636,
+   "inliers": 1583,
+   "fit": 0.636,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 31,
+    "hide": 28
+   },
+   "revealed": 16,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    307,
+    591,
+    43,
+    20
+   ],
+   "bbox_old": [
+    307,
+    591,
+    43,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    229,
+    1594,
+    995,
+    11
+   ],
+   "bbox_old": [
+    229,
+    1593,
+    994,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE REV. DR. MLK,",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    127,
+    1615,
+    186,
+    14
+   ],
+   "bbox_old": [
+    127,
+    1614,
+    186,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269351",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    192,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South) KODCC-39/2",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    210,
+    180,
+    378,
+    25
+   ],
+   "bbox_old": [
+    209,
+    180,
+    378,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    212,
+    335,
+    45,
+    18
+   ],
+   "bbox_old": [
+    211,
+    335,
+    45,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul:",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    212,
+    396,
+    147,
+    19
+   ],
+   "bbox_old": [
+    211,
+    396,
+    147,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington: AAACC((A))",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    211,
+    424,
+    405,
+    26
+   ],
+   "bbox_old": [
+    210,
+    424,
+    405,
+    26
+   ],
+   "conf": 93.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    487,
+    519,
+    45,
+    18
+   ],
+   "bbox_old": [
+    486,
+    519,
+    45,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Korean",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    215,
+    547,
+    102,
+    24
+   ],
+   "bbox_old": [
+    214,
+    547,
+    102,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{Korean",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    216,
+    668,
+    101,
+    25
+   ],
+   "bbox_old": [
+    215,
+    668,
+    101,
+    25
+   ],
+   "conf": 80.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    926,
+    732,
+    44,
+    18
+   ],
+   "bbox_old": [
+    926,
+    731,
+    44,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KIM UN YONG SIN",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    503,
+    823,
+    660,
+    19
+   ],
+   "bbox_old": [
+    502,
+    822,
+    660,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHIK SU.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    214,
+    854,
+    116,
+    20
+   ],
+   "bbox_old": [
+    213,
+    854,
+    116,
+    20
+   ],
+   "conf": 89.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK CIA,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    641,
+    930,
+    113,
+    20
+   ],
+   "bbox_old": [
+    641,
+    929,
+    113,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 11472",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    491,
+    1321,
+    448,
+    21
+   ],
+   "bbox_old": [
+    491,
+    1320,
+    448,
+    21
+   ],
+   "conf": 87.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    215,
+    1381,
+    208,
+    25
+   ],
+   "bbox_old": [
+    214,
+    1380,
+    208,
+    25
+   ],
+   "conf": 75.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, JR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    25,
+    1598,
+    333,
+    13
+   ],
+   "bbox_old": [
+    24,
+    1597,
+    333,
+    13
+   ],
+   "conf": 94.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1185,
+    1576,
+    40,
+    11
+   ],
+   "bbox_old": [
+    1185,
+    1575,
+    39,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 176,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 7,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ }
+}

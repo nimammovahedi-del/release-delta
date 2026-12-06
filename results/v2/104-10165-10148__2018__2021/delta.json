@@ -1,0 +1,154 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10165-10148.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134814-04'00'",
+  "modDate": "D:20180315134814-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 1968,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.989,
+   "inliers": 1893,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992 [44 USC Note].",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    872,
+    64,
+    184,
+    17
+   ],
+   "bbox_old": [
+    871,
+    64,
+    183,
+    17
+   ],
+   "conf": 83.8,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    172,
+    242,
+    300,
+    48
+   ],
+   "bbox_old": [
+    172,
+    241,
+    299,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "104-10165-10148",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    21,
+    18,
+    200,
+    19
+   ],
+   "bbox_old": [
+    21,
+    18,
+    199,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 26,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 33,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

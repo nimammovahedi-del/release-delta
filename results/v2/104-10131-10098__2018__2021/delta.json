@@ -1,0 +1,94 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10131-10098.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093611-05'00'",
+  "modDate": "D:20180310093611-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.668,
+   "inliers": 1027,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Alfonso.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    578,
+    568,
+    92,
+    17
+   ],
+   "bbox_old": [
+    554,
+    536,
+    92,
+    18
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 8,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10092-10057.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028183509-04'00'",
+  "modDate": "D:20171028183509-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10092-10057.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091847-05'00'",
+  "modDate": "D:20180310091847-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.989,
+   "inliers": 4182,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EMBASSY",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    877,
+    360,
+    98,
+    20
+   ],
+   "bbox_old": [
+    877,
+    360,
+    97,
+    19
+   ],
+   "conf": 71.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO-BRAZIL",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    847,
+    399,
+    126,
+    29
+   ],
+   "bbox_old": [
+    847,
+    399,
+    126,
+    28
+   ],
+   "conf": 85.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN BRAZILIAN",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    152,
+    474,
+    443,
+    36
+   ],
+   "bbox_old": [
+    151,
+    473,
+    443,
+    36
+   ],
+   "conf": 87.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    147,
+    663,
+    121,
+    22
+   ],
+   "bbox_old": [
+    146,
+    662,
+    121,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 44,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

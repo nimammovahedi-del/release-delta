@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10145-10056.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093915-05'00'",
+  "modDate": "D:20180310093915-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.771,
+   "inliers": 815,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.828,
+   "inliers": 755,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Caracas.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    858,
+    1016,
+    115,
+    17
+   ],
+   "bbox_old": [
+    922,
+    1084,
+    114,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Venezuela.",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    866,
+    1117,
+    141,
+    17
+   ],
+   "bbox_old": [
+    929,
+    1185,
+    140,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "RETURN YO GIA",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    828,
+    5,
+    178,
+    29
+   ],
+   "bbox_old": [
+    897,
+    84,
+    177,
+    29
+   ],
+   "conf": 85.3,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Us\u00e9 Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    807,
+    31,
+    224,
+    32
+   ],
+   "bbox_old": [
+    876,
+    109,
+    223,
+    31
+   ],
+   "conf": 84.0,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Do Not Reproduca",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    825,
+    58,
+    190,
+    27
+   ],
+   "bbox_old": [
+    894,
+    136,
+    190,
+    26
+   ],
+   "conf": 80.7,
+   "salience": 63,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 48,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 1,
+   "3": 2
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

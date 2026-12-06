@@ -1,0 +1,705 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.8,
+   "inliers": 1589,
+   "fit": 0.8,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.962,
+   "inliers": 2005,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 18
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.865,
+   "inliers": 1234,
+   "fit": 0.865,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 19
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.899,
+   "inliers": 1511,
+   "fit": 0.899,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 24
+   },
+   "revealed": 15,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    792,
+    408,
+    319,
+    80
+   ],
+   "bbox_old": [
+    790,
+    409,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "United",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    969,
+    838,
+    91,
+    18
+   ],
+   "bbox_old": [
+    967,
+    838,
+    90,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CMUN) has been quite receptive",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    291,
+    860,
+    455,
+    23
+   ],
+   "bbox_old": [
+    290,
+    860,
+    454,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the CMUN.\\",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    157,
+    1113,
+    129,
+    21
+   ],
+   "bbox_old": [
+    156,
+    1113,
+    128,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an enemy diplomatic",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    579,
+    698,
+    286,
+    22
+   ],
+   "bbox_old": [
+    578,
+    699,
+    285,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "operations involving military personnel visiting C",
+   "chars": 50,
+   "words": 6,
+   "bbox_new": [
+    158,
+    821,
+    754,
+    24
+   ],
+   "bbox_old": [
+    158,
+    821,
+    752,
+    24
+   ],
+   "conf": 94.2,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "born serviceman into CMUN and offering a document for sale",
+   "chars": 58,
+   "words": 10,
+   "bbox_new": [
+    157,
+    871,
+    876,
+    22
+   ],
+   "bbox_old": [
+    157,
+    871,
+    874,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the two top",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    780,
+    946,
+    163,
+    21
+   ],
+   "bbox_old": [
+    778,
+    946,
+    162,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fficers at the CMUN persona non",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    176,
+    973,
+    465,
+    20
+   ],
+   "bbox_old": [
+    175,
+    973,
+    464,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at the CMUN was very nervous and susp cious.)",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    159,
+    992,
+    672,
+    28
+   ],
+   "bbox_old": [
+    159,
+    992,
+    670,
+    28
+   ],
+   "conf": 94.8,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Cuban",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    677,
+    626,
+    122,
+    19
+   ],
+   "bbox_old": [
+    675,
+    627,
+    121,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    947,
+    655,
+    74,
+    18
+   ],
+   "bbox_old": [
+    945,
+    656,
+    73,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(walking in to the",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    155,
+    702,
+    218,
+    42
+   ],
+   "bbox_old": [
+    154,
+    703,
+    217,
+    41
+   ],
+   "conf": 95.8,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "document for sa",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    168,
+    740,
+    202,
+    18
+   ],
+   "bbox_old": [
+    167,
+    741,
+    201,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "birth or",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    167,
+    684,
+    97,
+    18
+   ],
+   "bbox_old": [
+    166,
+    685,
+    96,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "uban Mission to the United",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    404,
+    709,
+    332,
+    21
+   ],
+   "bbox_old": [
+    403,
+    710,
+    331,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(the acceptance of our",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    588,
+    766,
+    266,
+    24
+   ],
+   "bbox_old": [
+    587,
+    767,
+    265,
+    23
+   ],
+   "conf": 95.8,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the as a credible espionage",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    206,
+    796,
+    423,
+    23
+   ],
+   "bbox_old": [
+    205,
+    797,
+    422,
+    22
+   ],
+   "conf": 94.4,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EEIs",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    250,
+    825,
+    59,
+    18
+   ],
+   "bbox_old": [
+    249,
+    826,
+    58,
+    17
+   ],
+   "conf": 72.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MO in handling USAF",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    401,
+    852,
+    265,
+    23
+   ],
+   "bbox_old": [
+    400,
+    852,
+    264,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "degree of _cooperation between the CubIS and the Soviet Intelligence",
+   "chars": 68,
+   "words": 10,
+   "bbox_new": [
+    250,
+    880,
+    846,
+    25
+   ],
+   "bbox_old": [
+    249,
+    880,
+    844,
+    25
+   ],
+   "conf": 90.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "persona non grata action",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    260,
+    1024,
+    309,
+    22
+   ],
+   "bbox_old": [
+    259,
+    1024,
+    308,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "officials.",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    410,
+    1051,
+    110,
+    19
+   ],
+   "bbox_old": [
+    409,
+    1051,
+    109,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018ions",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    328,
+    1072,
+    51,
+    27
+   ],
+   "bbox_old": [
+    327,
+    1072,
+    50,
+    26
+   ],
+   "conf": 68.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "any walk-in to the CMUN",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    312,
+    1109,
+    314,
+    23
+   ],
+   "bbox_old": [
+    311,
+    1109,
+    313,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 456,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 9,
+   "1": 7,
+   "2": 6,
+   "3": 3
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

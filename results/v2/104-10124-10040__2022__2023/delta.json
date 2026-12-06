@@ -1,0 +1,525 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121614-05'00'",
+  "modDate": "D:20221207121614-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230420085936-04'00'",
+  "modDate": "D:20230420085936-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4160,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.992,
+   "inliers": 4374,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 4607,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 4710,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.999,
+   "inliers": 3711,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Colonel Dale D. Brannon, Major",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    704,
+    551,
+    367,
+    25
+   ],
+   "bbox_old": [
+    704,
+    551,
+    366,
+    25
+   ],
+   "conf": 83.8,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Robert Crans and Major Bennie A.",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    194,
+    574,
+    443,
+    22
+   ],
+   "bbox_old": [
+    193,
+    573,
+    443,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Col. Brannon and Major Crans",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    449,
+    651,
+    354,
+    23
+   ],
+   "bbox_old": [
+    449,
+    650,
+    353,
+    23
+   ],
+   "conf": 92.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Major Bennie Shupe,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    754,
+    951,
+    248,
+    30
+   ],
+   "bbox_old": [
+    753,
+    950,
+    247,
+    30
+   ],
+   "conf": 82.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Hajor",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    251,
+    1056,
+    64,
+    21
+   ],
+   "bbox_old": [
+    250,
+    1056,
+    64,
+    21
+   ],
+   "conf": 55.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Major Shupe,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    164,
+    675,
+    149,
+    24
+   ],
+   "bbox_old": [
+    164,
+    674,
+    148,
+    24
+   ],
+   "conf": 91.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brannon, as Commander of the",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    615,
+    1037,
+    357,
+    23
+   ],
+   "bbox_old": [
+    615,
+    1036,
+    357,
+    23
+   ],
+   "conf": 95.6,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Air Support Operations in",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    157,
+    1056,
+    319,
+    23
+   ],
+   "bbox_old": [
+    157,
+    1055,
+    318,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brannon and Major Robert Crans)",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    537,
+    1107,
+    390,
+    37
+   ],
+   "bbox_old": [
+    537,
+    1106,
+    390,
+    37
+   ],
+   "conf": 95.2,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "@r\u00e9nnon",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1008,
+    429,
+    96,
+    37
+   ],
+   "bbox_old": [
+    1007,
+    429,
+    96,
+    37
+   ],
+   "conf": 79.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brannon and Captain",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    412,
+    758,
+    243,
+    24
+   ],
+   "bbox_old": [
+    412,
+    757,
+    242,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "@rannonts",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    884,
+    680,
+    113,
+    40
+   ],
+   "bbox_old": [
+    884,
+    680,
+    113,
+    40
+   ],
+   "conf": 80.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Crans and Shupe,) fyles)",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    393,
+    267,
+    645,
+    34
+   ],
+   "bbox_old": [
+    392,
+    266,
+    645,
+    34
+   ],
+   "conf": 77.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "are being returned to duty",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    697,
+    323,
+    329,
+    22
+   ],
+   "bbox_old": [
+    696,
+    322,
+    329,
+    22
+   ],
+   "conf": 95.6,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with the Air Force from the Agency.)",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    276,
+    340,
+    456,
+    46
+   ],
+   "bbox_old": [
+    276,
+    339,
+    455,
+    46
+   ],
+   "conf": 95.6,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Brannon!",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    605,
+    436,
+    100,
+    41
+   ],
+   "bbox_old": [
+    604,
+    435,
+    100,
+    41
+   ],
+   "conf": 88.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 209,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 9,
+   "1": 3,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

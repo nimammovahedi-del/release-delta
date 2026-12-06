@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103140914-04'00'",
+  "modDate": "D:20171103140914-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.957,
+   "inliers": 2386,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.994,
+   "inliers": 2712,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.943,
+   "inliers": 2506,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.966,
+   "inliers": 3047,
+   "fit": 0.966,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "45808",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    60,
+    1620,
+    59,
+    12
+   ],
+   "bbox_old": [
+    61,
+    1621,
+    59,
+    12
+   ],
+   "conf": 76.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VON HORN FOREMAN,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    274,
+    797,
+    253,
+    21
+   ],
+   "bbox_old": [
+    273,
+    797,
+    252,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EDWARD LIGHTCAP,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    355,
+    994,
+    236,
+    23
+   ],
+   "bbox_old": [
+    354,
+    994,
+    235,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 33,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103727-04'00'",
+  "modDate": "D:20171103103727-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.842,
+   "inliers": 4453,
+   "fit": 0.842,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.856,
+   "inliers": 3828,
+   "fit": 0.856,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.953,
+   "inliers": 4728,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUBA, ACTIVITY",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    52,
+    772,
+    373,
+    24
+   ],
+   "bbox_old": [
+    51,
+    772,
+    373,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598253",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    43,
+    48,
+    142,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    143,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign Ministry",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    454,
+    398,
+    229,
+    25
+   ],
+   "bbox_old": [
+    453,
+    397,
+    229,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban Embassy((A))",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    438,
+    429,
+    254,
+    25
+   ],
+   "bbox_old": [
+    437,
+    428,
+    254,
+    25
+   ],
+   "conf": 91.5,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "g Nr:",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    286,
+    459,
+    69,
+    22
+   ],
+   "bbox_old": [
+    285,
+    458,
+    69,
+    22
+   ],
+   "conf": 89.5,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    818,
+    1038,
+    83,
+    18
+   ],
+   "bbox_old": [
+    818,
+    1037,
+    83,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    472,
+    1240,
+    59,
+    19
+   ],
+   "bbox_old": [
+    472,
+    1239,
+    58,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 63,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

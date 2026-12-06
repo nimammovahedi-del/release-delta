@@ -1,0 +1,393 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185038+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221235+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.904,
+   "inliers": 4241,
+   "fit": 0.904,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.642,
+   "inliers": 1895,
+   "fit": 0.642,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 11
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TAMGANYIKA",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    307,
+    593,
+    148,
+    22
+   ],
+   "bbox_old": [
+    306,
+    592,
+    148,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive Order DECLASS. OF RECORDS CONC. ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 78,
+   "words": 12,
+   "bbox_new": [
+    229,
+    1609,
+    995,
+    13
+   ],
+   "bbox_old": [
+    229,
+    1609,
+    995,
+    13
+   ],
+   "conf": 95.2,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1631,
+    326,
+    13
+   ],
+   "bbox_old": [
+    24,
+    1631,
+    326,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268831",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    192,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French FRDBT",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    174,
+    140,
+    305,
+    17
+   ],
+   "bbox_old": [
+    174,
+    139,
+    304,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TANGANYIKA",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    175,
+    316,
+    152,
+    16
+   ],
+   "bbox_old": [
+    175,
+    315,
+    151,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Dar es Salaam: BOURDEILLE",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    176,
+    400,
+    456,
+    18
+   ],
+   "bbox_old": [
+    176,
+    399,
+    455,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Paris: The Department",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    175,
+    429,
+    396,
+    20
+   ],
+   "bbox_old": [
+    175,
+    428,
+    395,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NYERERE",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    437,
+    573,
+    105,
+    16
+   ],
+   "bbox_old": [
+    437,
+    572,
+    104,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    623,
+    1327,
+    41,
+    15
+   ],
+   "bbox_old": [
+    623,
+    1327,
+    40,
+    15
+   ],
+   "conf": 89.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    179,
+    1385,
+    90,
+    16
+   ],
+   "bbox_old": [
+    179,
+    1385,
+    89,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive OF SEN.",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    227,
+    1579,
+    995,
+    12
+   ],
+   "bbox_old": [
+    227,
+    1579,
+    995,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, JR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    23,
+    1601,
+    333,
+    14
+   ],
+   "bbox_old": [
+    23,
+    1601,
+    332,
+    14
+   ],
+   "conf": 92.5,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 267,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 6,
+   "2": 3,
+   "3": 3
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

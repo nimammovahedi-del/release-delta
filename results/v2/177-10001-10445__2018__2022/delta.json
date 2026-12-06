@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "177-10001-10445.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310134013-05'00'",
+  "modDate": "D:20180310134013-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125339-05'00'",
+  "modDate": "D:20221207125339-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 4899,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.972,
+   "inliers": 4055,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador Mann knew of this from",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    625,
+    791,
+    457,
+    23
+   ],
+   "bbox_old": [
+    625,
+    791,
+    457,
+    23
+   ],
+   "conf": 89.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as did certain selected people in State",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    271,
+    823,
+    474,
+    35
+   ],
+   "bbox_old": [
+    270,
+    823,
+    474,
+    35
+   ],
+   "conf": 95.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "did not know of Mann's knowledge of the operation and",
+   "chars": 53,
+   "words": 10,
+   "bbox_new": [
+    416,
+    847,
+    678,
+    28
+   ],
+   "bbox_old": [
+    416,
+    847,
+    678,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201clooked upon the operation as an arrangement between and",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    171,
+    875,
+    951,
+    40
+   ],
+   "bbox_old": [
+    170,
+    875,
+    951,
+    40
+   ],
+   "conf": 92.1,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "I said the President should not mention this but I wanted",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    407,
+    935,
+    706,
+    25
+   ],
+   "bbox_old": [
+    407,
+    935,
+    706,
+    25
+   ],
+   "conf": 94.3,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "him to know about it",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    187,
+    973,
+    252,
+    20
+   ],
+   "bbox_old": [
+    186,
+    973,
+    252,
+    20
+   ],
+   "conf": 95.8,
+   "salience": 22,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 258,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 53,
+  "reason_labels": []
+ }
+}

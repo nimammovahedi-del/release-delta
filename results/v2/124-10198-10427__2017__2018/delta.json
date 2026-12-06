@@ -1,0 +1,395 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107125856-05'00'",
+  "modDate": "D:20171107125856-05'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.976,
+   "inliers": 1757,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2086,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.988,
+   "inliers": 1740,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.983,
+   "inliers": 2072,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.962,
+   "inliers": 2386,
+   "fit": 0.962,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.912,
+   "inliers": 2790,
+   "fit": 0.912,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 1772,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    849,
+    1237,
+    89,
+    18
+   ],
+   "bbox_old": [
+    848,
+    1237,
+    88,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1091,
+    1108,
+    86,
+    29
+   ],
+   "bbox_old": [
+    1091,
+    1109,
+    86,
+    30
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DORIS C. McDONALD.",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    672,
+    647,
+    264,
+    24
+   ],
+   "bbox_old": [
+    671,
+    647,
+    263,
+    24
+   ],
+   "conf": 93.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1090,
+    647,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1090,
+    648,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK J. FALSONE,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    326,
+    1061,
+    251,
+    41
+   ],
+   "bbox_old": [
+    325,
+    1061,
+    250,
+    41
+   ],
+   "conf": 91.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HARVEY GORDON,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    342,
+    1301,
+    205,
+    23
+   ],
+   "bbox_old": [
+    342,
+    1301,
+    204,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTONIO ARIAS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    342,
+    1352,
+    206,
+    26
+   ],
+   "bbox_old": [
+    342,
+    1352,
+    205,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1090,
+    621,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1090,
+    622,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLOS ALVAREZ,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    344,
+    232,
+    219,
+    23
+   ],
+   "bbox_old": [
+    343,
+    232,
+    218,
+    23
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1088,
+    222,
+    63,
+    12
+   ],
+   "bbox_old": [
+    1088,
+    223,
+    63,
+    12
+   ],
+   "conf": 86.0,
+   "salience": 64,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 84,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 64,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

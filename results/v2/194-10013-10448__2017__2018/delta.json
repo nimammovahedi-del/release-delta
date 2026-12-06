@@ -1,0 +1,109 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20171101172047-04'00'",
+  "modDate": "D:20171101172047-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Adobe Acrobat 11.0.16",
+  "producer": "Adobe Acrobat 11.0.16 Image Conversion Plug-in",
+  "creationDate": "D:20180404155824-04'00'",
+  "modDate": "D:20180404160021-04'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.339,
+   "inliers": 926,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.548,
+   "inliers": 493,
+   "fit": 0.587,
+   "status": "poor-fit"
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.647,
+   "inliers": 427,
+   "fit": 0.599,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.661,
+   "inliers": 369,
+   "fit": 0.564,
+   "status": "poor-fit"
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.653,
+   "inliers": 234,
+   "fit": 0.298,
+   "status": "poor-fit"
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.573,
+   "inliers": 306,
+   "fit": 0.271,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "different",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ }
+}

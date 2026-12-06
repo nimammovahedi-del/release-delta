@@ -1,0 +1,296 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125341-05'00'",
+  "modDate": "D:20221207125341-05'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.417,
+   "inliers": 409,
+   "fit": 0.902,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.769,
+   "inliers": 660,
+   "fit": 0.788,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 71,
+    "hide": 72
+   },
+   "revealed": 2,
+   "hidden": 3
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.757,
+   "inliers": 415,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.778,
+   "inliers": 404,
+   "fit": 0.94,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 17
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 4,
+   "match": 0.771,
+   "inliers": 604,
+   "fit": 0.926,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  6
+ ],
+ "unmatched_new_pages": [
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    14,
+    23,
+    1602,
+    542
+   ],
+   "bbox_old": [
+    53,
+    80,
+    1122,
+    408
+   ],
+   "conf": 0.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    748,
+    82,
+    236,
+    55
+   ],
+   "bbox_old": [
+    574,
+    135,
+    164,
+    42
+   ],
+   "conf": 0.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1145,
+    52,
+    359,
+    64
+   ],
+   "bbox_old": [
+    850,
+    122,
+    248,
+    51
+   ],
+   "conf": 0.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1540,
+    1023,
+    87,
+    493
+   ],
+   "bbox_old": [
+    1106,
+    810,
+    65,
+    351
+   ],
+   "conf": 0.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1076,
+    1971,
+    542,
+    166
+   ],
+   "bbox_old": [
+    773,
+    1481,
+    382,
+    125
+   ],
+   "conf": 0.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    536,
+    98,
+    463,
+    40
+   ],
+   "bbox_old": [
+    427,
+    129,
+    326,
+    33
+   ],
+   "conf": 0.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    529,
+    2038,
+    500,
+    43
+   ],
+   "bbox_old": [
+    412,
+    1531,
+    349,
+    32
+   ],
+   "conf": 0.0,
+   "salience": 40,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 6,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 0,
+  "image_spans": 7,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 4,
+   "3": 3
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ }
+}

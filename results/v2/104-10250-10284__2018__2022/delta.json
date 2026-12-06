@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10250-10284_1.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310175107-05'00'",
+  "modDate": "D:20180310175107-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014121948-04'00'",
+  "modDate": "D:20221014121948-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 4994,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 3859,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Subgeot\u2019s Official Personnel Pile",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    649,
+    979,
+    409,
+    24
+   ],
+   "bbox_old": [
+    649,
+    978,
+    409,
+    24
+   ],
+   "conf": 85.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ree\u00e9ived through CSC cut-out and",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    650,
+    1004,
+    397,
+    21
+   ],
+   "bbox_old": [
+    650,
+    1003,
+    397,
+    21
+   ],
+   "conf": 92.2,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the fice of.",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    801,
+    1029,
+    197,
+    24
+   ],
+   "bbox_old": [
+    801,
+    1028,
+    197,
+    24
+   ],
+   "conf": 86.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on S",
+   "chars": 4,
+   "words": 2,
+   "bbox_new": [
+    776,
+    1054,
+    98,
+    23
+   ],
+   "bbox_old": [
+    776,
+    1053,
+    98,
+    23
+   ],
+   "conf": 87.5,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 65,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

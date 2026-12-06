@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10179-10005.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310102317-05'00'",
+  "modDate": "D:20180310102317-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122726-04'00'",
+  "modDate": "D:20221014122726-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.98,
+   "inliers": 3522,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.973,
+   "inliers": 3305,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.978,
+   "inliers": 3226,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4122,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FERNANDEZ HERNANDEZ]",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    478,
+    916,
+    237,
+    34
+   ],
+   "bbox_old": [
+    478,
+    915,
+    236,
+    34
+   ],
+   "conf": 93.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "/SARAH EMELINE HERNANDEZ CATA Y",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    501,
+    987,
+    357,
+    26
+   ],
+   "bbox_old": [
+    501,
+    986,
+    356,
+    26
+   ],
+   "conf": 85.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FERNANDEZ",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    531,
+    309,
+    106,
+    17
+   ],
+   "bbox_old": [
+    530,
+    308,
+    105,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMB HAVA LEITAO DA",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    667,
+    801,
+    212,
+    17
+   ],
+   "bbox_old": [
+    667,
+    800,
+    212,
+    17
+   ],
+   "conf": 91.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF FOREIGN",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    874,
+    538,
+    120,
+    15
+   ],
+   "bbox_old": [
+    873,
+    538,
+    119,
+    15
+   ],
+   "conf": 74.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 88,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

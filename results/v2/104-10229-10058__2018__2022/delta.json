@@ -1,0 +1,220 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10229-10058.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310114858-05'00'",
+  "modDate": "D:20180310114858-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122841-04'00'",
+  "modDate": "D:20221014122841-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 4031,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3990,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4198,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "T OF 1992)",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    1028,
+    13,
+    98,
+    21
+   ],
+   "bbox_old": [
+    1027,
+    12,
+    98,
+    21
+   ],
+   "conf": 83.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ION RECORDS AC",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    863,
+    17,
+    164,
+    14
+   ],
+   "bbox_old": [
+    862,
+    16,
+    164,
+    14
+   ],
+   "conf": 92.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ER THE PRESIDENT JOHN F. KENNEDY ASSASSINAT",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    377,
+    17,
+    484,
+    14
+   ],
+   "bbox_old": [
+    376,
+    16,
+    483,
+    14
+   ],
+   "conf": 92.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UND",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    336,
+    17,
+    39,
+    14
+   ],
+   "bbox_old": [
+    335,
+    17,
+    38,
+    14
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(2022 RELEASE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    186,
+    13,
+    143,
+    29
+   ],
+   "bbox_old": [
+    185,
+    13,
+    142,
+    29
+   ],
+   "conf": 87.5,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 83,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ }
+}

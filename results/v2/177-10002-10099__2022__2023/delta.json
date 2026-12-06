@@ -1,0 +1,261 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125342-05'00'",
+  "modDate": "D:20221207125342-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090822-04'00'",
+  "modDate": "D:20230406090822-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4987,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 3744,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(The Brit-",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    809,
+    348,
+    136,
+    20
+   ],
+   "bbox_old": [
+    808,
+    347,
+    136,
+    20
+   ],
+   "conf": 89.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ish Intelligence liaison officer here in Washington",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    223,
+    359,
+    722,
+    36
+   ],
+   "bbox_old": [
+    222,
+    358,
+    722,
+    36
+   ],
+   "conf": 95.6,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "often provides CIA with copies of reports such as",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    222,
+    384,
+    693,
+    32
+   ],
+   "bbox_old": [
+    221,
+    383,
+    693,
+    32
+   ],
+   "conf": 95.8,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "this which, for one reason or another, the British",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    222,
+    409,
+    708,
+    32
+   ],
+   "bbox_old": [
+    221,
+    408,
+    708,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Intelligence apparatus would like us to know about):",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    221,
+    433,
+    732,
+    35
+   ],
+   "bbox_old": [
+    220,
+    432,
+    732,
+    35
+   ],
+   "conf": 96.0,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 202,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 81,
+  "reason_labels": []
+ }
+}

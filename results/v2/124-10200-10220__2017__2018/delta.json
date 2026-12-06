@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107134044-05'00'",
+  "modDate": "D:20171107134044-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.975,
+   "inliers": 1400,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2085,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.914,
+   "inliers": 1634,
+   "fit": 0.914,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MONDELLO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    341,
+    724,
+    119,
+    18
+   ],
+   "bbox_old": [
+    340,
+    724,
+    118,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAM",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    552,
+    700,
+    45,
+    17
+   ],
+   "bbox_old": [
+    551,
+    700,
+    44,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PORCEL",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    340,
+    801,
+    88,
+    17
+   ],
+   "bbox_old": [
+    339,
+    801,
+    87,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GUILLERMO",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    551,
+    775,
+    135,
+    18
+   ],
+   "bbox_old": [
+    550,
+    775,
+    134,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RUDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    547,
+    1152,
+    62,
+    17
+   ],
+   "bbox_old": [
+    546,
+    1152,
+    61,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1086,
+    597,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1086,
+    598,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 30,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 34,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

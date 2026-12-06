@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10123-10138.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093327-05'00'",
+  "modDate": "D:20180310093327-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.698,
+   "inliers": 930,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.7,
+   "inliers": 913,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John Meier, Michael Merhige, II,",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    525,
+    209,
+    647,
+    26
+   ],
+   "bbox_old": [
+    518,
+    199,
+    643,
+    32
+   ],
+   "conf": 93.8,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ecuador",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    591,
+    264,
+    108,
+    20
+   ],
+   "bbox_old": [
+    583,
+    255,
+    107,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Maheu",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    654,
+    291,
+    78,
+    18
+   ],
+   "bbox_old": [
+    646,
+    282,
+    77,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": []
+ }
+}

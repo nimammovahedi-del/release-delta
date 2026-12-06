@@ -1,0 +1,611 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221308+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.925,
+   "inliers": 4583,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.904,
+   "inliers": 3981,
+   "fit": 0.904,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 8
+   },
+   "revealed": 8,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.971,
+   "inliers": 4831,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.942,
+   "inliers": 4201,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 98,
+   "words": 15,
+   "bbox_new": [
+    143,
+    1595,
+    1099,
+    16
+   ],
+   "bbox_old": [
+    143,
+    1595,
+    1099,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    42,
+    1617,
+    40,
+    13
+   ],
+   "bbox_old": [
+    42,
+    1617,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269356",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    193,
+    175,
+    290,
+    36
+   ],
+   "bbox_old": [
+    192,
+    174,
+    290,
+    36
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    214,
+    212,
+    97,
+    25
+   ],
+   "bbox_old": [
+    213,
+    211,
+    97,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul: [Foreign",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    196,
+    395,
+    302,
+    26
+   ],
+   "bbox_old": [
+    195,
+    394,
+    302,
+    26
+   ],
+   "conf": 94.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington: [All Chiefs]",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    195,
+    425,
+    557,
+    27
+   ],
+   "bbox_old": [
+    194,
+    424,
+    557,
+    27
+   ],
+   "conf": 88.8,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    195,
+    1380,
+    209,
+    24
+   ],
+   "bbox_old": [
+    195,
+    1380,
+    208,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to OF JFK, SEN.",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    237,
+    1568,
+    995,
+    14
+   ],
+   "bbox_old": [
+    237,
+    1567,
+    994,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    33,
+    1590,
+    133,
+    13
+   ],
+   "bbox_old": [
+    33,
+    1589,
+    132,
+    13
+   ],
+   "conf": 95.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    597,
+    284,
+    68,
+    15
+   ],
+   "bbox_old": [
+    598,
+    284,
+    69,
+    16
+   ],
+   "conf": 89.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID: A4269356",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    41,
+    40,
+    540,
+    23
+   ],
+   "bbox_old": [
+    41,
+    40,
+    539,
+    23
+   ],
+   "conf": 90.8,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    184,
+    180,
+    209,
+    24
+   ],
+   "bbox_old": [
+    184,
+    180,
+    208,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS PRES. JFK,",
+   "chars": 99,
+   "words": 14,
+   "bbox_new": [
+    33,
+    1567,
+    1142,
+    16
+   ],
+   "bbox_old": [
+    32,
+    1566,
+    1141,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1589,
+    332,
+    14
+   ],
+   "bbox_old": [
+    32,
+    1588,
+    331,
+    14
+   ],
+   "conf": 90.6,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    411,
+    181,
+    548,
+    41
+   ],
+   "bbox_old": [
+    411,
+    180,
+    548,
+    41
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6879014 Doc Ref ID: A4269356",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    115,
+    49,
+    466,
+    14
+   ],
+   "bbox_old": [
+    114,
+    48,
+    466,
+    14
+   ],
+   "conf": 93.6,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    182,
+    176,
+    211,
+    24
+   ],
+   "bbox_old": [
+    181,
+    175,
+    211,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 103,
+   "words": 15,
+   "bbox_new": [
+    33,
+    1567,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    33,
+    1566,
+    1198,
+    16
+   ],
+   "conf": 95.2,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1590,
+    332,
+    13
+   ],
+   "bbox_old": [
+    33,
+    1589,
+    331,
+    13
+   ],
+   "conf": 92.6,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    395,
+    153,
+    561,
+    40
+   ],
+   "bbox_old": [
+    394,
+    152,
+    561,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 561,
+  "hidden_spans": 3,
+  "hidden_chars": 6,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 9,
+   "2": 3,
+   "3": 8
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

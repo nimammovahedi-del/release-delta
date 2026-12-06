@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108131810-05'00'",
+  "modDate": "D:20171108131810-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 2282,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.995,
+   "inliers": 2056,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 1880,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.97,
+   "inliers": 1781,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.995,
+   "inliers": 1827,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERBERT LEE RAY,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    571,
+    272,
+    237,
+    21
+   ],
+   "bbox_old": [
+    570,
+    272,
+    236,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAY",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    526,
+    322,
+    45,
+    17
+   ],
+   "bbox_old": [
+    525,
+    322,
+    44,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAY",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    859,
+    345,
+    45,
+    17
+   ],
+   "bbox_old": [
+    858,
+    345,
+    44,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY JOHN WISE,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    436,
+    792,
+    268,
+    25
+   ],
+   "bbox_old": [
+    435,
+    792,
+    267,
+    25
+   ],
+   "conf": 94.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1182,
+    273,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1182,
+    274,
+    85,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

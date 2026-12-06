@@ -1,0 +1,223 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145629-04'00'",
+  "modDate": "D:20250925145629-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.881,
+   "inliers": 497,
+   "fit": 0.881,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.827,
+   "inliers": 816,
+   "fit": 0.827,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 20
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rel",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    850,
+    253,
+    17,
+    11
+   ],
+   "bbox_old": [
+    870,
+    197,
+    18,
+    12
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kenne",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    827,
+    269,
+    43,
+    13
+   ],
+   "bbox_old": [
+    845,
+    214,
+    47,
+    14
+   ],
+   "conf": 78.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "the Jot y",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    979,
+    222,
+    138,
+    13
+   ],
+   "bbox_old": [
+    1013,
+    164,
+    151,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "lan",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    293,
+    196,
+    47,
+    28
+   ],
+   "bbox_old": [
+    259,
+    134,
+    51,
+    30
+   ],
+   "conf": 68.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Caracas: Foreign Ministry",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    250,
+    371,
+    357,
+    22
+   ],
+   "bbox_old": [
+    212,
+    326,
+    391,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Venezuelan",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    173,
+    1313,
+    157,
+    52
+   ],
+   "bbox_old": [
+    127,
+    1361,
+    172,
+    57
+   ],
+   "conf": 71.0,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 25,
+  "hidden_spans": 1,
+  "hidden_chars": 9,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

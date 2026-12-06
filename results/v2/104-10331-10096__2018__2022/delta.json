@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10331-10096.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310122055-05'00'",
+  "modDate": "D:20180310122055-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123721-05'00'",
+  "modDate": "D:20221207123721-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.965,
+   "inliers": 3601,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3869,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3998,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.982,
+   "inliers": 4087,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{2022 THE RECORDS ACT OF 1992",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    186,
+    13,
+    932,
+    21
+   ],
+   "bbox_old": [
+    185,
+    12,
+    932,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "high-ranking Mexican officials in a Joint",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    454,
+    1018,
+    619,
+    22
+   ],
+   "bbox_old": [
+    454,
+    1017,
+    618,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Telephone Tap Operation Against Foreign Embassies in",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    227,
+    1044,
+    786,
+    23
+   ],
+   "bbox_old": [
+    226,
+    1043,
+    785,
+    23
+   ],
+   "conf": 95.9,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico City 30 years ago (Attachment A);",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    225,
+    1071,
+    602,
+    22
+   ],
+   "bbox_old": [
+    224,
+    1070,
+    601,
+    22
+   ],
+   "conf": 95.6,
+   "salience": 55,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 162,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 68,
+  "reason_labels": []
+ }
+}

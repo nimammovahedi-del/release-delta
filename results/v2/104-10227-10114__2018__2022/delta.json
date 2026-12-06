@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10227-10114.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310114537-05'00'",
+  "modDate": "D:20180310114537-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122759-04'00'",
+  "modDate": "D:20221014122759-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 3562,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4363,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1992",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1078,
+    17,
+    40,
+    14
+   ],
+   "bbox_old": [
+    1077,
+    16,
+    39,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Noel",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    535,
+    612,
+    78,
+    16
+   ],
+   "bbox_old": [
+    534,
+    611,
+    77,
+    16
+   ],
+   "conf": 75.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Carr",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    435,
+    650,
+    80,
+    16
+   ],
+   "bbox_old": [
+    434,
+    649,
+    79,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Hoe)",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    542,
+    673,
+    79,
+    15
+   ],
+   "bbox_old": [
+    541,
+    673,
+    78,
+    15
+   ],
+   "conf": 83.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr, Carr",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    774,
+    759,
+    81,
+    16
+   ],
+   "bbox_old": [
+    773,
+    759,
+    80,
+    16
+   ],
+   "conf": 81.5,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

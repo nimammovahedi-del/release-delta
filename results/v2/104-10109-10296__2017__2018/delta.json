@@ -1,0 +1,193 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10109-10296.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028185401-04'00'",
+  "modDate": "D:20171028185401-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10109-10296.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134406-04'00'",
+  "modDate": "D:20180315134406-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.941,
+   "inliers": 4176,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MONTEVIDEO",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    192,
+    180,
+    153,
+    20
+   ],
+   "bbox_old": [
+    191,
+    179,
+    152,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BUEN RIOD)",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    820,
+    500,
+    147,
+    32
+   ],
+   "bbox_old": [
+    820,
+    500,
+    147,
+    32
+   ],
+   "conf": 84.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(BUEN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    340,
+    613,
+    71,
+    24
+   ],
+   "bbox_old": [
+    339,
+    612,
+    70,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(MONT)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1023,
+    433,
+    78,
+    19
+   ],
+   "bbox_old": [
+    1023,
+    433,
+    78,
+    19
+   ],
+   "conf": 55.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RIOD:",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    441,
+    738,
+    70,
+    34
+   ],
+   "bbox_old": [
+    440,
+    737,
+    70,
+    34
+   ],
+   "conf": 71.0,
+   "salience": 21,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 36,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 31,
+  "reason_labels": []
+ }
+}

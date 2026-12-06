@@ -1,0 +1,163 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.781,
+   "inliers": 1742,
+   "fit": 0.781,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.957,
+   "inliers": 2302,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2132,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Date",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    779,
+    478,
+    31,
+    11
+   ],
+   "bbox_old": [
+    777,
+    479,
+    30,
+    10
+   ],
+   "conf": 55.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Records",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1125,
+    190,
+    84,
+    13
+   ],
+   "bbox_old": [
+    1124,
+    192,
+    84,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1087,
+    215,
+    133,
+    12
+   ],
+   "bbox_old": [
+    1086,
+    217,
+    133,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 73,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 18,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 73,
+  "reason_labels": []
+ }
+}

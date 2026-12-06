@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107105907-05'00'",
+  "modDate": "D:20171107105907-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1614,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 1798,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.946,
+   "inliers": 1672,
+   "fit": 0.946,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    656,
+    1067,
+    319,
+    80
+   ],
+   "bbox_old": [
+    654,
+    1067,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NATHANIEL",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    196,
+    406,
+    135,
+    19
+   ],
+   "bbox_old": [
+    195,
+    407,
+    134,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LEWIS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    136,
+    432,
+    73,
+    17
+   ],
+   "bbox_old": [
+    135,
+    433,
+    72,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN REED",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    197,
+    482,
+    134,
+    18
+   ],
+   "bbox_old": [
+    196,
+    483,
+    133,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CLYDE MIKEAL",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    198,
+    531,
+    179,
+    18
+   ],
+   "bbox_old": [
+    197,
+    532,
+    178,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    351,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    353,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 35,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

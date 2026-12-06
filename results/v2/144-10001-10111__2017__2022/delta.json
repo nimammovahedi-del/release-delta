@@ -1,0 +1,478 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103356-04'00'",
+  "modDate": "D:20171103103356-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.83,
+   "inliers": 4463,
+   "fit": 0.83,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.899,
+   "inliers": 3951,
+   "fit": 0.899,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 12
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.895,
+   "inliers": 3338,
+   "fit": 0.895,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAMBODIA, DIPLOMATIC ACTIVITY",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    63,
+    723,
+    433,
+    24
+   ],
+   "bbox_old": [
+    63,
+    722,
+    432,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ID: 6598230",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    81,
+    43,
+    105,
+    19
+   ],
+   "bbox_old": [
+    82,
+    44,
+    105,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "lo(iiiy",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1062,
+    455,
+    29,
+    15
+   ],
+   "bbox_old": [
+    1063,
+    456,
+    30,
+    15
+   ],
+   "conf": 56.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cambodian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    192,
+    68,
+    135,
+    48
+   ],
+   "bbox_old": [
+    191,
+    67,
+    135,
+    48
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Phnom Penh: MINAFERES",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    190,
+    301,
+    386,
+    30
+   ],
+   "bbox_old": [
+    189,
+    300,
+    386,
+    30
+   ],
+   "conf": 91.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: MISSIONCAM",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    190,
+    333,
+    373,
+    21
+   ],
+   "bbox_old": [
+    189,
+    332,
+    373,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    188,
+    364,
+    103,
+    24
+   ],
+   "bbox_old": [
+    187,
+    363,
+    103,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cambodian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    181,
+    1320,
+    135,
+    35
+   ],
+   "bbox_old": [
+    180,
+    1320,
+    135,
+    35
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released on",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    97,
+    1592,
+    112,
+    14
+   ],
+   "bbox_old": [
+    97,
+    1593,
+    113,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cambodian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    187,
+    68,
+    138,
+    34
+   ],
+   "bbox_old": [
+    186,
+    67,
+    138,
+    34
+   ],
+   "conf": 95.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Please communicate\u2019 the Royal statement the",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    260,
+    598,
+    853,
+    25
+   ],
+   "bbox_old": [
+    260,
+    598,
+    852,
+    25
+   ],
+   "conf": 95.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "State Department and protest energetically the",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    185,
+    629,
+    795,
+    26
+   ],
+   "bbox_old": [
+    185,
+    629,
+    794,
+    26
+   ],
+   "conf": 95.8,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cbarbarous declaration\" used by that Ambassador [sic]",
+   "chars": 53,
+   "words": 7,
+   "bbox_new": [
+    185,
+    657,
+    779,
+    27
+   ],
+   "bbox_old": [
+    185,
+    657,
+    778,
+    27
+   ],
+   "conf": 95.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "calling attention the consequences which may this grave",
+   "chars": 55,
+   "words": 8,
+   "bbox_new": [
+    184,
+    688,
+    1038,
+    35
+   ],
+   "bbox_old": [
+    184,
+    688,
+    1037,
+    35
+   ],
+   "conf": 95.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "insult to Cambodia\u2018s honor and dignity, for which",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    185,
+    719,
+    723,
+    28
+   ],
+   "bbox_old": [
+    185,
+    719,
+    722,
+    28
+   ],
+   "conf": 93.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "States Government [XM/G] the sole responsibility.",
+   "chars": 49,
+   "words": 6,
+   "bbox_new": [
+    185,
+    750,
+    721,
+    28
+   ],
+   "bbox_old": [
+    185,
+    750,
+    720,
+    28
+   ],
+   "conf": 93.0,
+   "salience": 55,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 405,
+  "hidden_spans": 3,
+  "hidden_chars": 29,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 10,
+   "3": 2
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

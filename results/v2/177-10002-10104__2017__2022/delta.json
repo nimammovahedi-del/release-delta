@@ -1,0 +1,1040 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "page_count": 19,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20221214095823-05'00'",
+  "modDate": "D:20221214095840-05'00'",
+  "page_count": 20,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.371,
+   "inliers": 512,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.697,
+   "inliers": 1202,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 6
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.816,
+   "inliers": 25,
+   "fit": 0.818,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 32,
+    "hide": 9
+   },
+   "revealed": 26,
+   "hidden": 2
+  },
+  {
+   "old": 7,
+   "new": 10,
+   "match": 0.4,
+   "inliers": 35,
+   "fit": 0.427,
+   "status": "poor-fit"
+  },
+  {
+   "old": 8,
+   "new": 12,
+   "match": 0.8,
+   "inliers": 25,
+   "fit": 0.16,
+   "status": "poor-fit"
+  },
+  {
+   "old": 9,
+   "new": 13,
+   "match": 0.8,
+   "inliers": 188,
+   "fit": 0.0,
+   "status": "poor-fit"
+  },
+  {
+   "old": 16,
+   "new": 18,
+   "match": 0.8,
+   "inliers": 6,
+   "fit": 0.148,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  3,
+  4,
+  6,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  17,
+  18
+ ],
+ "unmatched_new_pages": [
+  1,
+  2,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  14,
+  15,
+  16,
+  17,
+  19
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "All redactions coded 5g2D.",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    882,
+    533,
+    270,
+    24
+   ],
+   "bbox_old": [
+    868,
+    518,
+    271,
+    26
+   ],
+   "conf": 94.2,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CODEWORD MATERIAL",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    542,
+    381,
+    242,
+    19
+   ],
+   "bbox_old": [
+    528,
+    366,
+    242,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "This publication is to be seen only by US personnel",
+   "chars": 51,
+   "words": 10,
+   "bbox_new": [
+    427,
+    889,
+    537,
+    24
+   ],
+   "bbox_old": [
+    412,
+    877,
+    537,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "specifically indoctrinated and authorized to receive",
+   "chars": 52,
+   "words": 6,
+   "bbox_new": [
+    380,
+    913,
+    585,
+    24
+   ],
+   "bbox_old": [
+    365,
+    901,
+    585,
+    24
+   ],
+   "conf": 90.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "special intelligence information in accordance with the",
+   "chars": 55,
+   "words": 7,
+   "bbox_new": [
+    380,
+    939,
+    585,
+    23
+   ],
+   "bbox_old": [
+    365,
+    927,
+    585,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "security regulations provided therefor. It contains in-",
+   "chars": 55,
+   "words": 7,
+   "bbox_new": [
+    379,
+    965,
+    586,
+    23
+   ],
+   "bbox_old": [
+    364,
+    953,
+    586,
+    23
+   ],
+   "conf": 93.1,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "formation within the meaning of Title 18, USC, Section 798.",
+   "chars": 59,
+   "words": 10,
+   "bbox_new": [
+    379,
+    991,
+    589,
+    23
+   ],
+   "bbox_old": [
+    364,
+    979,
+    589,
+    23
+   ],
+   "conf": 95.1,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    228,
+    319,
+    237,
+    229
+   ],
+   "bbox_old": [
+    213,
+    303,
+    238,
+    230
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    996,
+    1323,
+    131,
+    112
+   ],
+   "bbox_old": [
+    981,
+    1312,
+    131,
+    112
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    432,
+    207,
+    273,
+    28
+   ],
+   "bbox_old": [
+    429,
+    192,
+    271,
+    30
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    61,
+    277,
+    101,
+    550
+   ],
+   "bbox_old": [
+    55,
+    258,
+    106,
+    551
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    164,
+    297,
+    1017,
+    45
+   ],
+   "bbox_old": [
+    163,
+    279,
+    1012,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    254,
+    347,
+    794,
+    44
+   ],
+   "bbox_old": [
+    251,
+    330,
+    790,
+    51
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    179,
+    398,
+    859,
+    39
+   ],
+   "bbox_old": [
+    177,
+    381,
+    854,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    178,
+    443,
+    940,
+    48
+   ],
+   "bbox_old": [
+    175,
+    426,
+    935,
+    57
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    179,
+    501,
+    837,
+    41
+   ],
+   "bbox_old": [
+    175,
+    484,
+    832,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    544,
+    890,
+    58
+   ],
+   "bbox_old": [
+    176,
+    527,
+    885,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    588,
+    840,
+    49
+   ],
+   "bbox_old": [
+    175,
+    571,
+    835,
+    58
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    644,
+    870,
+    47
+   ],
+   "bbox_old": [
+    175,
+    627,
+    866,
+    57
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    690,
+    972,
+    110
+   ],
+   "bbox_old": [
+    173,
+    673,
+    969,
+    123
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    796,
+    824,
+    54
+   ],
+   "bbox_old": [
+    173,
+    779,
+    820,
+    65
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    839,
+    901,
+    64
+   ],
+   "bbox_old": [
+    172,
+    822,
+    897,
+    76
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    168,
+    894,
+    966,
+    100
+   ],
+   "bbox_old": [
+    159,
+    877,
+    963,
+    114
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    984,
+    858,
+    67
+   ],
+   "bbox_old": [
+    170,
+    968,
+    855,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    406,
+    1037,
+    672,
+    54
+   ],
+   "bbox_old": [
+    394,
+    1025,
+    671,
+    64
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    1051,
+    223,
+    44
+   ],
+   "bbox_old": [
+    170,
+    1035,
+    221,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    181,
+    1099,
+    854,
+    43
+   ],
+   "bbox_old": [
+    170,
+    1084,
+    851,
+    56
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    181,
+    1153,
+    916,
+    39
+   ],
+   "bbox_old": [
+    169,
+    1138,
+    913,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    178,
+    1208,
+    950,
+    35
+   ],
+   "bbox_old": [
+    166,
+    1193,
+    947,
+    51
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    181,
+    1250,
+    946,
+    46
+   ],
+   "bbox_old": [
+    168,
+    1235,
+    944,
+    62
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    181,
+    1292,
+    988,
+    54
+   ],
+   "bbox_old": [
+    167,
+    1278,
+    986,
+    71
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    182,
+    1351,
+    904,
+    49
+   ],
+   "bbox_old": [
+    168,
+    1337,
+    902,
+    65
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    183,
+    1406,
+    945,
+    39
+   ],
+   "bbox_old": [
+    168,
+    1393,
+    943,
+    56
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    182,
+    1460,
+    901,
+    66
+   ],
+   "bbox_old": [
+    166,
+    1447,
+    899,
+    83
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    442,
+    1547,
+    268,
+    32
+   ],
+   "bbox_old": [
+    424,
+    1540,
+    267,
+    37
+   ],
+   "conf": 0.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    39,
+    49,
+    378
+   ],
+   "bbox_old": [
+    1,
+    21,
+    53,
+    377
+   ],
+   "conf": 0.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1106,
+    259,
+    97,
+    1286
+   ],
+   "bbox_old": [
+    1088,
+    249,
+    109,
+    1303
+   ],
+   "conf": 0.0,
+   "salience": 24,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 19,
+  "pages_new": 20,
+  "pages_matched": 7,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "different",
+  "revealed_spans": 32,
+  "revealed_chars": 217,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 30,
+  "bands": {
+   "0": 3,
+   "1": 34,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 27,
+  "reason_labels": []
+ }
+}

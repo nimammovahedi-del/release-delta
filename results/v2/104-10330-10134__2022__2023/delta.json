@@ -1,0 +1,277 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123719-05'00'",
+  "modDate": "D:20221207123719-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090836-04'00'",
+  "modDate": "D:20230406090836-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.999,
+   "inliers": 4766,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.986,
+   "inliers": 3827,
+   "fit": 0.986,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dutch",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    394,
+    573,
+    75,
+    17
+   ],
+   "bbox_old": [
+    393,
+    572,
+    74,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dutch",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    741,
+    648,
+    75,
+    17
+   ],
+   "bbox_old": [
+    740,
+    647,
+    75,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "official Dutch",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    580,
+    501,
+    211,
+    18
+   ],
+   "bbox_old": [
+    579,
+    501,
+    211,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dutch technical",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    141,
+    528,
+    224,
+    18
+   ],
+   "bbox_old": [
+    141,
+    527,
+    223,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of liaison exchange.",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    625,
+    581,
+    298,
+    21
+   ],
+   "bbox_old": [
+    624,
+    581,
+    298,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "liaison",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1022,
+    634,
+    102,
+    17
+   ],
+   "bbox_old": [
+    1022,
+    634,
+    102,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "unilateral (i.e.,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    837,
+    714,
+    251,
+    20
+   ],
+   "bbox_old": [
+    836,
+    714,
+    251,
+    20
+   ],
+   "conf": 82.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Station)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    142,
+    740,
+    113,
+    20
+   ],
+   "bbox_old": [
+    142,
+    739,
+    112,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 8,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 14,
+  "reason_labels": []
+ }
+}

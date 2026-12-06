@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125705-05'00'",
+  "modDate": "D:20221207125705-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034159-04'00'",
+  "modDate": "D:20250318034159-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.997,
+   "inliers": 4267,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BUENAVENTURA",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    853,
+    659,
+    147,
+    38
+   ],
+   "bbox_old": [
+    853,
+    659,
+    147,
+    38
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(DELLUNDE) Y PUYANS, CREDIT",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    350,
+    706,
+    696,
+    33
+   ],
+   "bbox_old": [
+    349,
+    706,
+    696,
+    33
+   ],
+   "conf": 88.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MANAGER ROME HILTON",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    224,
+    747,
+    230,
+    22
+   ],
+   "bbox_old": [
+    223,
+    747,
+    230,
+    22
+   ],
+   "conf": 91.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENTURA DELLUNDE,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    426,
+    916,
+    238,
+    24
+   ],
+   "bbox_old": [
+    425,
+    916,
+    238,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HILTON HOTEL ROME, FORNER VP CUBAN RAILROADS,",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    217,
+    945,
+    809,
+    44
+   ],
+   "bbox_old": [
+    216,
+    945,
+    809,
+    44
+   ],
+   "conf": 87.9,
+   "salience": 84,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 120,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 84,
+  "reason_labels": []
+ }
+}

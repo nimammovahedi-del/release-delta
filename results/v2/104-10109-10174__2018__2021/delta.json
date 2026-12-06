@@ -1,0 +1,266 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10109-10174.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092830-05'00'",
+  "modDate": "D:20180310092830-05'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.115,
+   "inliers": 5,
+   "fit": 0.115,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.925,
+   "inliers": 586,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 18
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 636,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.95,
+   "inliers": 572,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 20
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.938,
+   "inliers": 625,
+   "fit": 0.938,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 22
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.877,
+   "inliers": 609,
+   "fit": 0.877,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.826,
+   "inliers": 1058,
+   "fit": 0.826,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid Station.",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    84,
+    966,
+    241,
+    20
+   ],
+   "bbox_old": [
+    169,
+    982,
+    242,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1628,
+    483,
+    17
+   ],
+   "bbox_old": [
+    56,
+    1624,
+    487,
+    18
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    3,
+    1597,
+    1175,
+    48
+   ],
+   "bbox_old": [
+    97,
+    1593,
+    1175,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    5,
+    1595,
+    1223,
+    63
+   ],
+   "bbox_old": [
+    71,
+    1546,
+    1201,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "SECRET",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    527,
+    1523,
+    108,
+    42
+   ],
+   "bbox_old": [
+    585,
+    1491,
+    106,
+    38
+   ],
+   "conf": 71.0,
+   "salience": 54,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 15,
+  "hidden_spans": 1,
+  "hidden_chars": 6,
+  "image_spans": 3,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ }
+}

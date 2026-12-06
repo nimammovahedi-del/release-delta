@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925150020-04'00'",
+  "modDate": "D:20250925150020-04'00'",
+  "page_count": 7,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.362,
+   "inliers": 199,
+   "fit": 0.765,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 24
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.351,
+   "inliers": 37,
+   "fit": 0.391,
+   "status": "poor-fit"
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.65,
+   "inliers": 225,
+   "fit": 0.822,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 42,
+    "hide": 33
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.624,
+   "inliers": 174,
+   "fit": 0.896,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 31,
+    "hide": 42
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.429,
+   "inliers": 211,
+   "fit": 0.867,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 72,
+    "hide": 95
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.655,
+   "inliers": 246,
+   "fit": 0.825,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 32
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1557,
+    2203,
+    219,
+    34
+   ],
+   "bbox_old": [
+    756,
+    1124,
+    117,
+    19
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1557,
+    2241,
+    295,
+    35
+   ],
+   "bbox_old": [
+    756,
+    1145,
+    158,
+    19
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1557,
+    2279,
+    260,
+    40
+   ],
+   "bbox_old": [
+    756,
+    1165,
+    139,
+    22
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1557,
+    2356,
+    287,
+    34
+   ],
+   "bbox_old": [
+    757,
+    1208,
+    154,
+    19
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EMDY WS E-26 3/0/X/T85-63",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    407,
+    834,
+    776,
+    68
+   ],
+   "bbox_old": [
+    174,
+    399,
+    403,
+    40
+   ],
+   "conf": 80.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR WASHINGTON: EURCOM 22 NOV",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    270,
+    1020,
+    886,
+    68
+   ],
+   "bbox_old": [
+    102,
+    496,
+    461,
+    40
+   ],
+   "conf": 90.4,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO BRUSSELS:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    267,
+    1126,
+    367,
+    67
+   ],
+   "bbox_old": [
+    100,
+    551,
+    191,
+    37
+   ],
+   "conf": 87.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    717,
+    1229,
+    223,
+    43
+   ],
+   "bbox_old": [
+    334,
+    608,
+    116,
+    23
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    78,
+    3072,
+    196,
+    45
+   ],
+   "bbox_old": [
+    -4,
+    1569,
+    102,
+    24
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    79,
+    3126,
+    294,
+    37
+   ],
+   "bbox_old": [
+    -3,
+    1597,
+    153,
+    20
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    259,
+    3101,
+    309,
+    45
+   ],
+   "bbox_old": [
+    123,
+    1613,
+    161,
+    28
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    43,
+    2968,
+    330,
+    186
+   ],
+   "bbox_old": [
+    10,
+    1549,
+    176,
+    105
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VAN DYK",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1114,
+    1743,
+    197,
+    50
+   ],
+   "bbox_old": [
+    546,
+    889,
+    102,
+    26
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 6,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 72,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 9,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 11,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

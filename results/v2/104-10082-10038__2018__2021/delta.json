@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10082-10038.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091453-05'00'",
+  "modDate": "D:20180310091453-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.768,
+   "inliers": 1146,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.716,
+   "inliers": 1084,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.774,
+   "inliers": 1252,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.796,
+   "inliers": 1582,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "70 CIA",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    995,
+    54,
+    80,
+    27
+   ],
+   "bbox_old": [
+    1066,
+    91,
+    80,
+    27
+   ],
+   "conf": 80.5,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "pg Not ony",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    878,
+    78,
+    211,
+    58
+   ],
+   "bbox_old": [
+    949,
+    114,
+    211,
+    58
+   ],
+   "conf": 71.7,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"Camp Perry\"",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    517,
+    566,
+    147,
+    22
+   ],
+   "bbox_old": [
+    582,
+    598,
+    147,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Switzerland",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    816,
+    857,
+    138,
+    17
+   ],
+   "bbox_old": [
+    879,
+    878,
+    137,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    371,
+    10,
+    355,
+    59
+   ],
+   "bbox_old": [
+    448,
+    42,
+    356,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 12,
+  "hidden_spans": 2,
+  "hidden_chars": 16,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 63,
+  "reason_labels": []
+ }
+}

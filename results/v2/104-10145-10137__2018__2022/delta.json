@@ -1,0 +1,210 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10145-10137.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093918-05'00'",
+  "modDate": "D:20180310093918-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122255-04'00'",
+  "modDate": "D:20221014122255-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.998,
+   "inliers": 3599,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.97,
+   "inliers": 3203,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3837,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4188,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of a foreign government in a way that would",
+   "chars": 43,
+   "words": 9,
+   "bbox_new": [
+    596,
+    662,
+    540,
+    23
+   ],
+   "bbox_old": [
+    595,
+    662,
+    539,
+    23
+   ],
+   "conf": 95.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "be politically embarrassing to that government were it to become known.",
+   "chars": 71,
+   "words": 11,
+   "bbox_new": [
+    240,
+    687,
+    893,
+    24
+   ],
+   "bbox_old": [
+    240,
+    686,
+    892,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Liaison relationships are part of the story, as are illegal joint",
+   "chars": 65,
+   "words": 11,
+   "bbox_new": [
+    239,
+    712,
+    823,
+    24
+   ],
+   "bbox_old": [
+    239,
+    711,
+    822,
+    24
+   ],
+   "conf": 95.9,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "operations and undeclared unilateral",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    239,
+    738,
+    453,
+    23
+   ],
+   "bbox_old": [
+    239,
+    737,
+    452,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 24,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 215,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10100-10310.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180411083318-04'00'",
+  "modDate": "D:20180411083318-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221115091809-05'00'",
+  "modDate": "D:20221115091809-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.979,
+   "inliers": 3035,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 3758,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE LA",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    420,
+    766,
+    61,
+    25
+   ],
+   "bbox_old": [
+    419,
+    765,
+    61,
+    25
+   ],
+   "conf": 90.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "/ox La",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    685,
+    999,
+    70,
+    52
+   ],
+   "bbox_old": [
+    684,
+    998,
+    70,
+    52
+   ],
+   "conf": 77.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    157,
+    172,
+    225,
+    67
+   ],
+   "bbox_old": [
+    156,
+    171,
+    224,
+    67
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ked",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    787,
+    530,
+    38,
+    31
+   ],
+   "bbox_old": [
+    787,
+    530,
+    38,
+    31
+   ],
+   "conf": 76.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Antonio Abasolo",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    735,
+    1041,
+    188,
+    15
+   ],
+   "bbox_old": [
+    734,
+    1041,
+    188,
+    15
+   ],
+   "conf": 79.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of a",
+   "chars": 4,
+   "words": 2,
+   "bbox_new": [
+    563,
+    1061,
+    47,
+    14
+   ],
+   "bbox_old": [
+    562,
+    1060,
+    47,
+    14
+   ],
+   "conf": 88.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 20,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10015-10359.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085332-05'00'",
+  "modDate": "D:20180310085332-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.288,
+   "inliers": 1092,
+   "fit": 0.846,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.51,
+   "inliers": 330,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.53,
+   "inliers": 326,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.55,
+   "inliers": 450,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.489,
+   "inliers": 455,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 15
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A HISTORICAL REVIEW PROGRAM",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    694,
+    155,
+    441,
+    37
+   ],
+   "bbox_old": [
+    747,
+    162,
+    439,
+    38
+   ],
+   "conf": 92.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1995",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    994,
+    198,
+    62,
+    31
+   ],
+   "bbox_old": [
+    1045,
+    206,
+    61,
+    31
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    696,
+    1336,
+    432,
+    152
+   ],
+   "bbox_old": [
+    751,
+    1357,
+    429,
+    154
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018the involved.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    235,
+    881,
+    441,
+    31
+   ],
+   "bbox_old": [
+    302,
+    884,
+    436,
+    35
+   ],
+   "conf": 87.0,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 27,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

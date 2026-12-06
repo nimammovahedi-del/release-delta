@@ -1,0 +1,1171 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205253+00'00'",
+  "page_count": 8,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.859,
+   "inliers": 3755,
+   "fit": 0.859,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 19
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.859,
+   "inliers": 3595,
+   "fit": 0.859,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 21
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.951,
+   "inliers": 4536,
+   "fit": 0.951,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 7
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.957,
+   "inliers": 4579,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.955,
+   "inliers": 4665,
+   "fit": 0.955,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.96,
+   "inliers": 4591,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.963,
+   "inliers": 4630,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.872,
+   "inliers": 3517,
+   "fit": 0.872,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 9
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: Doc",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    42,
+    48,
+    377,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    376,
+    14
+   ],
+   "conf": 93.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "U.S.-UAR: KAMEL SENDS CAIRO HIS",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    354,
+    581,
+    455,
+    24
+   ],
+   "bbox_old": [
+    353,
+    580,
+    455,
+    24
+   ],
+   "conf": 92.6,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EGYPT,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    68,
+    717,
+    82,
+    24
+   ],
+   "bbox_old": [
+    68,
+    716,
+    81,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EGYPT,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    68,
+    732,
+    82,
+    32
+   ],
+   "bbox_old": [
+    68,
+    731,
+    81,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    37,
+    1593,
+    40,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1593,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK,",
+   "chars": 102,
+   "words": 15,
+   "bbox_new": [
+    37,
+    1571,
+    1143,
+    15
+   ],
+   "bbox_old": [
+    37,
+    1571,
+    1143,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878911 Doc Ref",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    42,
+    40,
+    414,
+    23
+   ],
+   "bbox_old": [
+    42,
+    40,
+    413,
+    23
+   ],
+   "conf": 87.4,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR UADD",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    196,
+    188,
+    289,
+    19
+   ],
+   "bbox_old": [
+    196,
+    188,
+    288,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KAMEL CAIRO HIS",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    360,
+    325,
+    314,
+    43
+   ],
+   "bbox_old": [
+    360,
+    325,
+    313,
+    43
+   ],
+   "conf": 93.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: Ambassador",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    194,
+    428,
+    407,
+    24
+   ],
+   "bbox_old": [
+    194,
+    428,
+    406,
+    24
+   ],
+   "conf": 95.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Cairo; KHARGIA",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    194,
+    458,
+    287,
+    20
+   ],
+   "bbox_old": [
+    194,
+    458,
+    286,
+    20
+   ],
+   "conf": 90.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    176,
+    1410,
+    53,
+    42
+   ],
+   "bbox_old": [
+    175,
+    1409,
+    52,
+    42
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    37,
+    1571,
+    1199,
+    15
+   ],
+   "bbox_old": [
+    37,
+    1570,
+    1199,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1593,
+    332,
+    14
+   ],
+   "bbox_old": [
+    37,
+    1592,
+    331,
+    14
+   ],
+   "conf": 90.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878911",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    42,
+    142,
+    21
+   ],
+   "bbox_old": [
+    42,
+    42,
+    141,
+    20
+   ],
+   "conf": 84.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268737",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    25
+   ],
+   "bbox_old": [
+    386,
+    49,
+    194,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    204,
+    187,
+    47,
+    17
+   ],
+   "bbox_old": [
+    204,
+    187,
+    46,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    37,
+    1571,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    36,
+    1571,
+    1199,
+    16
+   ],
+   "conf": 94.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1593,
+    332,
+    14
+   ],
+   "bbox_old": [
+    36,
+    1593,
+    332,
+    14
+   ],
+   "conf": 92.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    503,
+    180,
+    72,
+    15
+   ],
+   "bbox_old": [
+    504,
+    181,
+    72,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    42,
+    42,
+    65,
+    21
+   ],
+   "bbox_old": [
+    42,
+    42,
+    65,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    216,
+    163,
+    45,
+    18
+   ],
+   "bbox_old": [
+    216,
+    163,
+    45,
+    17
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK,",
+   "chars": 102,
+   "words": 15,
+   "bbox_new": [
+    37,
+    1571,
+    1143,
+    16
+   ],
+   "bbox_old": [
+    36,
+    1571,
+    1143,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1593,
+    332,
+    14
+   ],
+   "bbox_old": [
+    36,
+    1593,
+    332,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1197,
+    1572,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1197,
+    1572,
+    39,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: Doc Ref ID: A4268737",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    42,
+    44,
+    539,
+    19
+   ],
+   "bbox_old": [
+    41,
+    43,
+    539,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    39,
+    1540,
+    1198,
+    16
+   ],
+   "bbox_old": [
+    39,
+    1539,
+    1197,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    38,
+    1562,
+    333,
+    14
+   ],
+   "bbox_old": [
+    38,
+    1561,
+    332,
+    14
+   ],
+   "conf": 94.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878911 Doc Ref ID: A4268737",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    40,
+    539,
+    22
+   ],
+   "bbox_old": [
+    41,
+    39,
+    539,
+    22
+   ],
+   "conf": 93.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    194,
+    164,
+    48,
+    23
+   ],
+   "bbox_old": [
+    193,
+    163,
+    48,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    37,
+    1571,
+    1199,
+    15
+   ],
+   "bbox_old": [
+    37,
+    1570,
+    1198,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK,",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    37,
+    1593,
+    287,
+    14
+   ],
+   "bbox_old": [
+    37,
+    1593,
+    287,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878911 Doc Ref ID: A4268737",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    39,
+    539,
+    23
+   ],
+   "bbox_old": [
+    41,
+    38,
+    539,
+    23
+   ],
+   "conf": 92.9,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    203,
+    171,
+    46,
+    18
+   ],
+   "bbox_old": [
+    202,
+    170,
+    46,
+    18
+   ],
+   "conf": 79.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    37,
+    1572,
+    1199,
+    15
+   ],
+   "bbox_old": [
+    37,
+    1571,
+    1198,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1594,
+    332,
+    14
+   ],
+   "bbox_old": [
+    37,
+    1593,
+    331,
+    14
+   ],
+   "conf": 90.3,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID: A4268737",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    42,
+    49,
+    539,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    538,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    188,
+    188,
+    48,
+    18
+   ],
+   "bbox_old": [
+    188,
+    187,
+    47,
+    18
+   ],
+   "conf": 86.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    461,
+    1398,
+    45,
+    18
+   ],
+   "bbox_old": [
+    460,
+    1397,
+    44,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES",
+   "chars": 96,
+   "words": 14,
+   "bbox_new": [
+    37,
+    1571,
+    1078,
+    16
+   ],
+   "bbox_old": [
+    36,
+    1570,
+    1077,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1140,
+    1572,
+    96,
+    13
+   ],
+   "bbox_old": [
+    1139,
+    1572,
+    96,
+    13
+   ],
+   "conf": 93.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1593,
+    332,
+    14
+   ],
+   "bbox_old": [
+    36,
+    1592,
+    331,
+    14
+   ],
+   "conf": 92.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 40,
+  "revealed_chars": 1380,
+  "hidden_spans": 1,
+  "hidden_chars": 6,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 17,
+   "2": 8,
+   "3": 16
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

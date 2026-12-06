@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10119-10442.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093133-05'00'",
+  "modDate": "D:20180310093133-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122112-04'00'",
+  "modDate": "D:20221014122112-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.98,
+   "inliers": 3535,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 14
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3790,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.994,
+   "inliers": 3705,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4310,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CT OF 1992",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    1015,
+    17,
+    103,
+    14
+   ],
+   "bbox_old": [
+    1015,
+    16,
+    103,
+    14
+   ],
+   "conf": 82.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNDER THE PRESIDENT F. RECORDS A\\",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    336,
+    17,
+    678,
+    14
+   ],
+   "bbox_old": [
+    335,
+    16,
+    678,
+    14
+   ],
+   "conf": 91.5,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "cITY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    317,
+    481,
+    62,
+    19
+   ],
+   "bbox_old": [
+    317,
+    481,
+    62,
+    19
+   ],
+   "conf": 73.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(GUAT",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    972,
+    370,
+    74,
+    31
+   ],
+   "bbox_old": [
+    972,
+    370,
+    73,
+    30
+   ],
+   "conf": 69.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DEA",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    59,
+    540,
+    46,
+    21
+   ],
+   "bbox_old": [
+    58,
+    539,
+    46,
+    21
+   ],
+   "conf": 87.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 51,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 73,
+  "reason_labels": []
+ }
+}

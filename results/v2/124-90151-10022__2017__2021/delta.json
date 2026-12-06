@@ -1,0 +1,217 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103151337-04'00'",
+  "modDate": "D:20171103151337-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.891,
+   "inliers": 1746,
+   "fit": 0.891,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.979,
+   "inliers": 2044,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 14
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.972,
+   "inliers": 1419,
+   "fit": 0.972,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    28,
+    18,
+    318,
+    80
+   ],
+   "bbox_old": [
+    29,
+    20,
+    316,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Runnion,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    882,
+    970,
+    123,
+    35
+   ],
+   "bbox_old": [
+    880,
+    971,
+    122,
+    34
+   ],
+   "conf": 62.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    234,
+    352,
+    311,
+    43
+   ],
+   "bbox_old": [
+    233,
+    353,
+    310,
+    43
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Y RUNNION",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    324,
+    248,
+    137,
+    18
+   ],
+   "bbox_old": [
+    323,
+    250,
+    136,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "unnion",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1051,
+    553,
+    89,
+    17
+   ],
+   "bbox_old": [
+    1049,
+    554,
+    89,
+    17
+   ],
+   "conf": 80.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 9,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

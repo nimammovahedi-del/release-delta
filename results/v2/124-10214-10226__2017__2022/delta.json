@@ -1,0 +1,459 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.806,
+   "inliers": 1704,
+   "fit": 0.806,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1930,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.952,
+   "inliers": 1839,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.968,
+   "inliers": 1842,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.95,
+   "inliers": 1893,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.963,
+   "inliers": 1930,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.984,
+   "inliers": 1921,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    362,
+    885,
+    101,
+    21
+   ],
+   "bbox_old": [
+    361,
+    885,
+    100,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMAS O'DONNELL,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    288,
+    1233,
+    298,
+    23
+   ],
+   "bbox_old": [
+    287,
+    1233,
+    297,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOROTHY SEWEITZER,",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    287,
+    1284,
+    345,
+    21
+   ],
+   "bbox_old": [
+    286,
+    1284,
+    344,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CELLINI,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    435,
+    816,
+    116,
+    22
+   ],
+   "bbox_old": [
+    434,
+    817,
+    115,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALFRED CHARLES ZAPPA,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    284,
+    1265,
+    314,
+    22
+   ],
+   "bbox_old": [
+    283,
+    1265,
+    313,
+    21
+   ],
+   "conf": 93.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    710,
+    286,
+    177,
+    20
+   ],
+   "bbox_old": [
+    708,
+    287,
+    176,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE MESSER",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    289,
+    486,
+    183,
+    36
+   ],
+   "bbox_old": [
+    288,
+    487,
+    182,
+    35
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED E. ANDERSON,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    292,
+    790,
+    253,
+    22
+   ],
+   "bbox_old": [
+    291,
+    791,
+    252,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KELLEY,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    582,
+    1113,
+    102,
+    20
+   ],
+   "bbox_old": [
+    581,
+    1113,
+    101,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED E. ANDERSON,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    285,
+    606,
+    253,
+    22
+   ],
+   "bbox_old": [
+    284,
+    607,
+    252,
+    22
+   ],
+   "conf": 91.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    166,
+    833,
+    177,
+    22
+   ],
+   "bbox_old": [
+    166,
+    834,
+    176,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    832,
+    1026,
+    177,
+    22
+   ],
+   "bbox_old": [
+    830,
+    1026,
+    176,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALFRED ZAPPA",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    506,
+    1002,
+    301,
+    19
+   ],
+   "bbox_old": [
+    505,
+    1002,
+    300,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 173,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 13,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,681 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.872,
+   "inliers": 4155,
+   "fit": 0.872,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.977,
+   "inliers": 4803,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.976,
+   "inliers": 4768,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.944,
+   "inliers": 4006,
+   "fit": 0.944,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 17
+   },
+   "revealed": 9,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.98,
+   "inliers": 4715,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.961,
+   "inliers": 4673,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "feleased under the John",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    846,
+    150,
+    282,
+    12
+   ],
+   "bbox_old": [
+    845,
+    149,
+    281,
+    12
+   ],
+   "conf": 92.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ase#: NU",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    856,
+    273,
+    85,
+    15
+   ],
+   "bbox_old": [
+    855,
+    272,
+    84,
+    15
+   ],
+   "conf": 82.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "J, SHARKEY,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    733,
+    848,
+    161,
+    25
+   ],
+   "bbox_old": [
+    732,
+    848,
+    161,
+    25
+   ],
+   "conf": 92.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVIS;",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    414,
+    1125,
+    178,
+    24
+   ],
+   "bbox_old": [
+    414,
+    1124,
+    178,
+    24
+   ],
+   "conf": 89.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1006,
+    1199,
+    88,
+    18
+   ],
+   "bbox_old": [
+    1006,
+    1198,
+    88,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    159,
+    1277,
+    89,
+    18
+   ],
+   "bbox_old": [
+    159,
+    1277,
+    89,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    352,
+    283,
+    89,
+    18
+   ],
+   "bbox_old": [
+    351,
+    283,
+    88,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    433,
+    88,
+    18
+   ],
+   "bbox_old": [
+    154,
+    433,
+    87,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    533,
+    89,
+    18
+   ],
+   "bbox_old": [
+    155,
+    533,
+    88,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    609,
+    88,
+    18
+   ],
+   "bbox_old": [
+    155,
+    609,
+    87,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    154,
+    785,
+    89,
+    18
+   ],
+   "bbox_old": [
+    154,
+    785,
+    88,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVIS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    487,
+    961,
+    165,
+    18
+   ],
+   "bbox_old": [
+    486,
+    961,
+    164,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    911,
+    1036,
+    88,
+    18
+   ],
+   "bbox_old": [
+    910,
+    1036,
+    87,
+    18
+   ],
+   "conf": 85.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    502,
+    1112,
+    89,
+    18
+   ],
+   "bbox_old": [
+    501,
+    1112,
+    88,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    1238,
+    88,
+    18
+   ],
+   "bbox_old": [
+    155,
+    1237,
+    87,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    147,
+    235,
+    88,
+    27
+   ],
+   "bbox_old": [
+    147,
+    234,
+    88,
+    27
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    464,
+    336,
+    88,
+    18
+   ],
+   "bbox_old": [
+    464,
+    335,
+    88,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVIS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    327,
+    512,
+    89,
+    18
+   ],
+   "bbox_old": [
+    327,
+    511,
+    89,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    899,
+    144,
+    130,
+    16
+   ],
+   "bbox_old": [
+    900,
+    145,
+    130,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER J, SHARKEY,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    250,
+    932,
+    269,
+    23
+   ],
+   "bbox_old": [
+    249,
+    932,
+    268,
+    23
+   ],
+   "conf": 83.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHESTER STUPAK,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    252,
+    1033,
+    222,
+    23
+   ],
+   "bbox_old": [
+    251,
+    1033,
+    221,
+    23
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 9,
+  "pages_new": 9,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 19,
+  "revealed_chars": 168,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 19,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 34,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

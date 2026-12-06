@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10282-10334.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234229-04'00'",
+  "modDate": "D:20171028234229-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10282-10334.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130741-05'00'",
+  "modDate": "D:20180310130741-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.975,
+   "inliers": 4188,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Legat, Mexico,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    753,
+    720,
+    207,
+    22
+   ],
+   "bbox_old": [
+    752,
+    719,
+    206,
+    22
+   ],
+   "conf": 93.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City Station of",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    559,
+    869,
+    224,
+    22
+   ],
+   "bbox_old": [
+    559,
+    869,
+    223,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "available to Legat, Mexico, will continue alert to fund",
+   "chars": 55,
+   "words": 9,
+   "bbox_new": [
+    170,
+    892,
+    914,
+    26
+   ],
+   "bbox_old": [
+    170,
+    891,
+    913,
+    26
+   ],
+   "conf": 95.1,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "movement from the New China News Agency to the United States",
+   "chars": 60,
+   "words": 11,
+   "bbox_new": [
+    168,
+    917,
+    901,
+    23
+   ],
+   "bbox_old": [
+    168,
+    916,
+    900,
+    23
+   ],
+   "conf": 95.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and ex-MEX-1",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    171,
+    996,
+    176,
+    18
+   ],
+   "bbox_old": [
+    171,
+    996,
+    175,
+    18
+   ],
+   "conf": 88.5,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 156,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 81,
+  "reason_labels": []
+ }
+}

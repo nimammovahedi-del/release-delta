@@ -1,0 +1,190 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10075-10095.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091201-05'00'",
+  "modDate": "D:20180310091201-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.582,
+   "inliers": 409,
+   "fit": 0.863,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 59,
+    "hide": 66
+   },
+   "revealed": 3,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMBARS-53",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    743,
+    1251,
+    140,
+    20
+   ],
+   "bbox_old": [
+    759,
+    1221,
+    139,
+    20
+   ],
+   "conf": 74.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ISSUING",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    750,
+    1596,
+    40,
+    8
+   ],
+   "bbox_old": [
+    766,
+    1565,
+    39,
+    8
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1508,
+    80,
+    109
+   ],
+   "bbox_old": [
+    11,
+    1485,
+    81,
+    110
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10075-10095",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    0,
+    29,
+    103,
+    25
+   ],
+   "bbox_old": [
+    12,
+    7,
+    104,
+    24
+   ],
+   "conf": 66.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Produce",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    747,
+    502,
+    80,
+    39
+   ],
+   "bbox_old": [
+    762,
+    481,
+    80,
+    39
+   ],
+   "conf": 95.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 16,
+  "hidden_spans": 2,
+  "hidden_chars": 22,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163446-04'00'",
+  "modDate": "D:20230614163446-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318131841-04'00'",
+  "modDate": "D:20250318131841-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 2132,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.983,
+   "inliers": 2587,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1796,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "repre-",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    957,
+    679,
+    87,
+    18
+   ],
+   "bbox_old": [
+    955,
+    678,
+    86,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "sentat",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    117,
+    698,
+    86,
+    15
+   ],
+   "bbox_old": [
+    116,
+    697,
+    85,
+    15
+   ],
+   "conf": 88.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HEREIN IS UNCLASSIFIED",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    5,
+    32,
+    238,
+    12
+   ],
+   "bbox_old": [
+    5,
+    32,
+    238,
+    12
+   ],
+   "conf": 95.7,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DATE 2023 ADG",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    5,
+    46,
+    349,
+    28
+   ],
+   "bbox_old": [
+    5,
+    46,
+    349,
+    28
+   ],
+   "conf": 92.3,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "four representative",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    261,
+    1005,
+    280,
+    45
+   ],
+   "bbox_old": [
+    260,
+    1004,
+    279,
+    45
+   ],
+   "conf": 95.5,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 35,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

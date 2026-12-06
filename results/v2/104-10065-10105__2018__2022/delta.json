@@ -1,0 +1,144 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10065-10105.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090537-05'00'",
+  "modDate": "D:20180310090537-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123615-05'00'",
+  "modDate": "D:20221207123615-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 3492,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARACAS.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    522,
+    417,
+    110,
+    19
+   ],
+   "bbox_old": [
+    522,
+    416,
+    109,
+    19
+   ],
+   "conf": 58.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2022 UNDER PRESIDENT JOHN F. KENNEDY",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    194,
+    17,
+    541,
+    14
+   ],
+   "bbox_old": [
+    194,
+    16,
+    540,
+    14
+   ],
+   "conf": 89.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(AMORD),",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    867,
+    836,
+    109,
+    24
+   ],
+   "bbox_old": [
+    867,
+    836,
+    108,
+    24
+   ],
+   "conf": 77.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 52,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

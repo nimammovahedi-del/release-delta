@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10219-10284.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028211509-04'00'",
+  "modDate": "D:20171028211509-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10219-10284.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315140817-04'00'",
+  "modDate": "D:20180315140817-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.879,
+   "inliers": 2433,
+   "fit": 0.879,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 44,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.899,
+   "inliers": 1441,
+   "fit": 0.899,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VALI\u00a5",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    554,
+    287,
+    59,
+    16
+   ],
+   "bbox_old": [
+    554,
+    287,
+    59,
+    16
+   ],
+   "conf": 70.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "aD Is",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    531,
+    328,
+    238,
+    17
+   ],
+   "bbox_old": [
+    531,
+    328,
+    238,
+    17
+   ],
+   "conf": 62.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COMMENT: LOCATE, FY AND",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    171,
+    561,
+    641,
+    33
+   ],
+   "bbox_old": [
+    171,
+    561,
+    641,
+    33
+   ],
+   "conf": 65.8,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 28,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 32,
+  "reason_labels": []
+ }
+}

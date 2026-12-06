@@ -1,0 +1,455 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184918+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205538+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.92,
+   "inliers": 4382,
+   "fit": 0.92,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 15
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.916,
+   "inliers": 3588,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 14
+   },
+   "revealed": 7,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.69,
+   "inliers": 2072,
+   "fit": 0.69,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1130,
+    1594,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1129,
+    1594,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    27,
+    1615,
+    40,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1614,
+    39,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe Ref ID: A4268791",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    38,
+    192,
+    24
+   ],
+   "bbox_old": [
+    386,
+    37,
+    192,
+    24
+   ],
+   "conf": 88.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRDBT",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    361,
+    195,
+    77,
+    38
+   ],
+   "bbox_old": [
+    360,
+    194,
+    77,
+    38
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR .BEAUSSE",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    135,
+    467,
+    382,
+    17
+   ],
+   "bbox_old": [
+    134,
+    466,
+    382,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Paris: The Department",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    135,
+    495,
+    412,
+    22
+   ],
+   "bbox_old": [
+    134,
+    494,
+    412,
+    22
+   ],
+   "conf": 90.8,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    140,
+    1455,
+    92,
+    17
+   ],
+   "bbox_old": [
+    140,
+    1455,
+    92,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Order CONC. THE ASSASSINATIONS OF PRES. SEN.",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    217,
+    1585,
+    996,
+    12
+   ],
+   "bbox_old": [
+    217,
+    1584,
+    995,
+    12
+   ],
+   "conf": 94.9,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, UR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    14,
+    1607,
+    332,
+    14
+   ],
+   "bbox_old": [
+    14,
+    1606,
+    332,
+    14
+   ],
+   "conf": 88.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    581,
+    364,
+    496,
+    73
+   ],
+   "bbox_old": [
+    581,
+    363,
+    496,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268791",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    192,
+    13
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    135,
+    172,
+    91,
+    17
+   ],
+   "bbox_old": [
+    135,
+    172,
+    90,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "59121 11422",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    582,
+    1392,
+    540,
+    22
+   ],
+   "bbox_old": [
+    581,
+    1391,
+    540,
+    22
+   ],
+   "conf": 75.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF JFK, SEN.",
+   "chars": 101,
+   "words": 15,
+   "bbox_new": [
+    14,
+    1584,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    13,
+    1583,
+    1199,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    14,
+    1606,
+    332,
+    14
+   ],
+   "bbox_old": [
+    13,
+    1605,
+    332,
+    14
+   ],
+   "conf": 92.7,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 297,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 2,
+   "3": 5
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,489 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185117+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221424+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.891,
+   "inliers": 4235,
+   "fit": 0.891,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.751,
+   "inliers": 2201,
+   "fit": 0.751,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 25
+   },
+   "revealed": 13,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    33,
+    14
+   ],
+   "conf": 81.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    443,
+    593,
+    42,
+    21
+   ],
+   "bbox_old": [
+    442,
+    592,
+    42,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1178,
+    1599,
+    32,
+    11
+   ],
+   "bbox_old": [
+    1177,
+    1599,
+    31,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    18,
+    1621,
+    231,
+    13
+   ],
+   "bbox_old": [
+    18,
+    1620,
+    230,
+    13
+   ],
+   "conf": 95.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269346",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK SEOUL",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    330,
+    401,
+    255,
+    18
+   ],
+   "bbox_old": [
+    329,
+    400,
+    255,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul: Vice Foreign Minister",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    193,
+    460,
+    498,
+    24
+   ],
+   "bbox_old": [
+    192,
+    459,
+    498,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington; Ambassador",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    191,
+    491,
+    409,
+    24
+   ],
+   "bbox_old": [
+    190,
+    490,
+    409,
+    24
+   ],
+   "conf": 85.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK's",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    467,
+    580,
+    71,
+    22
+   ],
+   "bbox_old": [
+    466,
+    579,
+    71,
+    22
+   ],
+   "conf": 77.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo 6",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    662,
+    673,
+    209,
+    25
+   ],
+   "bbox_old": [
+    661,
+    673,
+    209,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    470,
+    1261,
+    42,
+    18
+   ],
+   "bbox_old": [
+    470,
+    1261,
+    41,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    197,
+    1322,
+    285,
+    19
+   ],
+   "bbox_old": [
+    197,
+    1321,
+    284,
+    19
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    217,
+    1350,
+    95,
+    25
+   ],
+   "bbox_old": [
+    217,
+    1349,
+    94,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    54,
+    1601,
+    133,
+    14
+   ],
+   "bbox_old": [
+    54,
+    1600,
+    132,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF CONC. JFK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    650,
+    1580,
+    547,
+    14
+   ],
+   "bbox_old": [
+    650,
+    1579,
+    546,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REV. DR. MLK, JR.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    200,
+    1601,
+    186,
+    14
+   ],
+   "bbox_old": [
+    200,
+    1600,
+    185,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1214,
+    1580,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1213,
+    1579,
+    38,
+    10
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 14,
+  "revealed_chars": 173,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 8,
+   "2": 6,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

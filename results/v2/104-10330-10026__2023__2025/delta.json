@@ -1,0 +1,895 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163609-04'00'",
+  "modDate": "D:20230614163609-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318131659-04'00'",
+  "modDate": "D:20250318131659-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4733,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4627,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.991,
+   "inliers": 4211,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 0
+   },
+   "revealed": 13,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 4218,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 0
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brussels",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    296,
+    701,
+    120,
+    18
+   ],
+   "bbox_old": [
+    295,
+    700,
+    120,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Helsinki",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    297,
+    839,
+    119,
+    19
+   ],
+   "bbox_old": [
+    296,
+    838,
+    119,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Luxembourg",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    297,
+    1172,
+    151,
+    22
+   ],
+   "bbox_old": [
+    296,
+    1171,
+    151,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The Hague",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    298,
+    1283,
+    135,
+    22
+   ],
+   "bbox_old": [
+    297,
+    1283,
+    135,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Oslo",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    300,
+    286,
+    60,
+    19
+   ],
+   "bbox_old": [
+    299,
+    285,
+    60,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    299,
+    398,
+    92,
+    18
+   ],
+   "bbox_old": [
+    298,
+    397,
+    92,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Stockholm",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    301,
+    563,
+    137,
+    19
+   ],
+   "bbox_old": [
+    300,
+    563,
+    137,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Geneva",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    301,
+    702,
+    90,
+    17
+   ],
+   "bbox_old": [
+    301,
+    702,
+    90,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Prague",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    603,
+    1032,
+    89,
+    21
+   ],
+   "bbox_old": [
+    603,
+    1032,
+    89,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Czech",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    543,
+    1222,
+    74,
+    19
+   ],
+   "bbox_old": [
+    543,
+    1222,
+    74,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Prague",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1001,
+    342,
+    91,
+    21
+   ],
+   "bbox_old": [
+    1001,
+    342,
+    91,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Australia",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    334,
+    703,
+    139,
+    18
+   ],
+   "bbox_old": [
+    334,
+    703,
+    139,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    275,
+    786,
+    75,
+    22
+   ],
+   "bbox_old": [
+    275,
+    786,
+    75,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo.",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    654,
+    842,
+    83,
+    22
+   ],
+   "bbox_old": [
+    654,
+    842,
+    83,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japan",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    683,
+    871,
+    74,
+    21
+   ],
+   "bbox_old": [
+    683,
+    871,
+    74,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "India",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    849,
+    1007,
+    74,
+    18
+   ],
+   "bbox_old": [
+    849,
+    1007,
+    74,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "India",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    789,
+    1034,
+    73,
+    19
+   ],
+   "bbox_old": [
+    789,
+    1034,
+    73,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indian",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    670,
+    1063,
+    87,
+    17
+   ],
+   "bbox_old": [
+    670,
+    1063,
+    87,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indian",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    201,
+    1147,
+    89,
+    18
+   ],
+   "bbox_old": [
+    201,
+    1147,
+    89,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    865,
+    1285,
+    105,
+    17
+   ],
+   "bbox_old": [
+    865,
+    1285,
+    105,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia Libyan Libya",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    353,
+    1312,
+    679,
+    22
+   ],
+   "bbox_old": [
+    353,
+    1312,
+    679,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia Tunisian",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    140,
+    1340,
+    708,
+    19
+   ],
+   "bbox_old": [
+    140,
+    1340,
+    708,
+    19
+   ],
+   "conf": 86.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Libya.",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    925,
+    1368,
+    88,
+    23
+   ],
+   "bbox_old": [
+    925,
+    1368,
+    88,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    588,
+    336,
+    119,
+    20
+   ],
+   "bbox_old": [
+    588,
+    335,
+    119,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Libya, north African",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    512,
+    392,
+    301,
+    23
+   ],
+   "bbox_old": [
+    512,
+    391,
+    301,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Morocco",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    842,
+    477,
+    107,
+    16
+   ],
+   "bbox_old": [
+    842,
+    476,
+    107,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Morocco",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    315,
+    503,
+    107,
+    16
+   ],
+   "bbox_old": [
+    315,
+    502,
+    107,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Morocco,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    330,
+    530,
+    118,
+    21
+   ],
+   "bbox_old": [
+    330,
+    529,
+    118,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Morocco",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    300,
+    641,
+    106,
+    18
+   ],
+   "bbox_old": [
+    300,
+    641,
+    106,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "western Sahara north African",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    512,
+    723,
+    575,
+    19
+   ],
+   "bbox_old": [
+    512,
+    723,
+    575,
+    19
+   ],
+   "conf": 95.8,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    784,
+    282,
+    105,
+    18
+   ],
+   "bbox_old": [
+    784,
+    281,
+    105,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    905,
+    308,
+    105,
+    21
+   ],
+   "bbox_old": [
+    905,
+    307,
+    105,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 68,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 29,
+   "1": 3,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 23,
+  "reason_labels": []
+ }
+}

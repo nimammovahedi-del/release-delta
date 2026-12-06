@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10308-10173.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121540-05'00'",
+  "modDate": "D:20180310121540-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.646,
+   "inliers": 922,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.505,
+   "inliers": 973,
+   "fit": 0.888,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 27
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    548,
+    176,
+    224,
+    28
+   ],
+   "bbox_old": [
+    548,
+    181,
+    226,
+    28
+   ],
+   "conf": 95.7,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Not Reproduce",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    603,
+    202,
+    153,
+    25
+   ],
+   "bbox_old": [
+    604,
+    207,
+    154,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VASQUEZ",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    284,
+    300,
+    101,
+    23
+   ],
+   "bbox_old": [
+    283,
+    306,
+    101,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VASQUEZ,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    823,
+    351,
+    113,
+    29
+   ],
+   "bbox_old": [
+    827,
+    353,
+    114,
+    29
+   ],
+   "conf": 71.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VASQUEZ,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    930,
+    605,
+    129,
+    34
+   ],
+   "bbox_old": [
+    935,
+    604,
+    130,
+    34
+   ],
+   "conf": 55.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VASQUEZ,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    407,
+    855,
+    114,
+    27
+   ],
+   "bbox_old": [
+    411,
+    854,
+    114,
+    27
+   ],
+   "conf": 88.0,
+   "salience": 31,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 31,
+  "hidden_spans": 2,
+  "hidden_chars": 32,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

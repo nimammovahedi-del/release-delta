@@ -1,0 +1,323 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.764,
+   "inliers": 1471,
+   "fit": 0.764,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2064,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.922,
+   "inliers": 1274,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 2023,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2202,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 2105,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 2080,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.997,
+   "inliers": 1857,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.996,
+   "inliers": 1851,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.997,
+   "inliers": 1871,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.995,
+   "inliers": 2163,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    683,
+    1095,
+    318,
+    80
+   ],
+   "bbox_old": [
+    681,
+    1095,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "under the John",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    842,
+    133,
+    173,
+    13
+   ],
+   "bbox_old": [
+    841,
+    136,
+    173,
+    13
+   ],
+   "conf": 94.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "of 1992",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    917,
+    209,
+    82,
+    12
+   ],
+   "bbox_old": [
+    916,
+    211,
+    82,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAMLETO BATTISTI LORA,",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    453,
+    617,
+    327,
+    23
+   ],
+   "bbox_old": [
+    452,
+    618,
+    326,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MANUEL MENENDEZ,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    451,
+    790,
+    238,
+    23
+   ],
+   "bbox_old": [
+    450,
+    790,
+    237,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 11,
+  "pages_new": 11,
+  "pages_matched": 11,
+  "pages_ok": 11,
+  "ocr_pages": 22,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 38,
+  "hidden_spans": 2,
+  "hidden_chars": 21,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

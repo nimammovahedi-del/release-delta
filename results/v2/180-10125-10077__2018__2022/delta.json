@@ -1,0 +1,435 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.961,
+   "inliers": 1391,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.987,
+   "inliers": 1357,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.985,
+   "inliers": 1445,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 2674,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.971,
+   "inliers": 1362,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 2090,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.992,
+   "inliers": 1967,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "129-22-1805",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    56,
+    942,
+    121,
+    13
+   ],
+   "bbox_old": [
+    56,
+    942,
+    120,
+    12
+   ],
+   "conf": 71.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "13\u20ac-28-8924",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    56,
+    1133,
+    120,
+    13
+   ],
+   "bbox_old": [
+    56,
+    1132,
+    119,
+    12
+   ],
+   "conf": 83.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    995,
+    22,
+    318,
+    86
+   ],
+   "bbox_old": [
+    993,
+    23,
+    317,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "058-44-6772",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    49,
+    327,
+    122,
+    15
+   ],
+   "bbox_old": [
+    49,
+    328,
+    121,
+    14
+   ],
+   "conf": 71.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "579-22-9353",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    49,
+    405,
+    122,
+    13
+   ],
+   "bbox_old": [
+    49,
+    406,
+    121,
+    12
+   ],
+   "conf": 70.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "577-76-1080",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    50,
+    670,
+    121,
+    12
+   ],
+   "bbox_old": [
+    50,
+    670,
+    120,
+    11
+   ],
+   "conf": 82.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "132-24-7659",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    50,
+    324,
+    120,
+    13
+   ],
+   "bbox_old": [
+    50,
+    325,
+    119,
+    12
+   ],
+   "conf": 77.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "579-24-3862",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    48,
+    362,
+    121,
+    13
+   ],
+   "bbox_old": [
+    48,
+    363,
+    120,
+    12
+   ],
+   "conf": 85.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "403-36-7980",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    48,
+    399,
+    121,
+    13
+   ],
+   "bbox_old": [
+    48,
+    400,
+    120,
+    12
+   ],
+   "conf": 73.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "101-22-5012",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    48,
+    1007,
+    120,
+    13
+   ],
+   "bbox_old": [
+    48,
+    1007,
+    119,
+    12
+   ],
+   "conf": 77.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "272-42-7056",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    702,
+    623,
+    123,
+    13
+   ],
+   "bbox_old": [
+    701,
+    623,
+    122,
+    12
+   ],
+   "conf": 89.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "174-32-6125",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    707,
+    1002,
+    121,
+    13
+   ],
+   "bbox_old": [
+    706,
+    1002,
+    120,
+    12
+   ],
+   "conf": 80.0,
+   "salience": 24,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 121,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 11,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

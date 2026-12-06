@@ -1,0 +1,164 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10182-10303.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310103406-05'00'",
+  "modDate": "D:20180310103406-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.959,
+   "inliers": 950,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ennedy Assassination",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    390,
+    102,
+    209,
+    23
+   ],
+   "bbox_old": [
+    237,
+    20,
+    162,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ecords Act of",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    392,
+    129,
+    230,
+    19
+   ],
+   "bbox_old": [
+    239,
+    41,
+    178,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992 (44 USC 210? Note}.",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    388,
+    156,
+    244,
+    23
+   ],
+   "bbox_old": [
+    235,
+    62,
+    189,
+    21
+   ],
+   "conf": 84.4,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "65987",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    77,
+    2137,
+    72,
+    21
+   ],
+   "bbox_old": [
+    -31,
+    1615,
+    56,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 56,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

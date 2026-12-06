@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106154011-05'00'",
+  "modDate": "D:20171106154011-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 2335,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 2128,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.951,
+   "inliers": 2018,
+   "fit": 0.951,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.996,
+   "inliers": 2086,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAWRENCE BERK,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    371,
+    424,
+    205,
+    21
+   ],
+   "bbox_old": [
+    370,
+    424,
+    204,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1101,
+    300,
+    87,
+    18
+   ],
+   "bbox_old": [
+    1101,
+    300,
+    88,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MORRIS LOUIS COEN,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    367,
+    780,
+    267,
+    23
+   ],
+   "bbox_old": [
+    366,
+    780,
+    266,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAWRENCE BERK,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    368,
+    822,
+    205,
+    28
+   ],
+   "bbox_old": [
+    367,
+    822,
+    204,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARMEN J. MILANO,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    368,
+    1205,
+    251,
+    23
+   ],
+   "bbox_old": [
+    367,
+    1205,
+    250,
+    23
+   ],
+   "conf": 95.7,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 63,
+  "hidden_spans": 1,
+  "hidden_chars": 5,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

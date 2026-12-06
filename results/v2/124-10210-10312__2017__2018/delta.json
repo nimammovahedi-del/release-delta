@@ -1,0 +1,207 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107083317-05'00'",
+  "modDate": "D:20171107083317-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.948,
+   "inliers": 2367,
+   "fit": 0.948,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.963,
+   "inliers": 1922,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.95,
+   "inliers": 1722,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.964,
+   "inliers": 1910,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND Le ROLLING. ROLLING",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    331,
+    710,
+    707,
+    21
+   ],
+   "bbox_old": [
+    330,
+    710,
+    706,
+    21
+   ],
+   "conf": 94.8,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROLLING",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    847,
+    861,
+    102,
+    20
+   ],
+   "bbox_old": [
+    846,
+    861,
+    101,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROLLING",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    569,
+    616,
+    106,
+    19
+   ],
+   "bbox_old": [
+    568,
+    616,
+    105,
+    19
+   ],
+   "conf": 75.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROLLING",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    737,
+    965,
+    105,
+    19
+   ],
+   "bbox_old": [
+    736,
+    965,
+    104,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 48,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,677 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.771,
+   "inliers": 1662,
+   "fit": 0.771,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.946,
+   "inliers": 518,
+   "fit": 0.946,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 62,
+    "hide": 67
+   },
+   "revealed": 24,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    918,
+    1001,
+    318,
+    81
+   ],
+   "bbox_old": [
+    916,
+    1001,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3 arrived af D",
+   "chars": 14,
+   "words": 4,
+   "bbox_new": [
+    396,
+    643,
+    550,
+    20
+   ],
+   "bbox_old": [
+    395,
+    644,
+    549,
+    20
+   ],
+   "conf": 75.8,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "af Comp Three",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    311,
+    664,
+    310,
+    25
+   ],
+   "bbox_old": [
+    310,
+    665,
+    309,
+    25
+   ],
+   "conf": 76.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cow",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    633,
+    744,
+    50,
+    17
+   ],
+   "bbox_old": [
+    631,
+    745,
+    49,
+    17
+   ],
+   "conf": 77.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John 7",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    558,
+    892,
+    76,
+    19
+   ],
+   "bbox_old": [
+    557,
+    893,
+    75,
+    18
+   ],
+   "conf": 66.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "/sodeos and change",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    529,
+    922,
+    531,
+    40
+   ],
+   "bbox_old": [
+    528,
+    923,
+    530,
+    40
+   ],
+   "conf": 68.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "af Bunny",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    591,
+    958,
+    95,
+    21
+   ],
+   "bbox_old": [
+    590,
+    959,
+    94,
+    20
+   ],
+   "conf": 68.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Goud ov",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    768,
+    986,
+    102,
+    25
+   ],
+   "bbox_old": [
+    766,
+    987,
+    101,
+    24
+   ],
+   "conf": 64.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "men who 20",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    539,
+    1042,
+    260,
+    23
+   ],
+   "bbox_old": [
+    538,
+    1043,
+    259,
+    22
+   ],
+   "conf": 82.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "30 ta ok E",
+   "chars": 10,
+   "words": 4,
+   "bbox_new": [
+    433,
+    1048,
+    417,
+    41
+   ],
+   "bbox_old": [
+    432,
+    1049,
+    416,
+    40
+   ],
+   "conf": 74.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Leen fer",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    456,
+    1365,
+    323,
+    51
+   ],
+   "bbox_old": [
+    455,
+    1365,
+    322,
+    51
+   ],
+   "conf": 55.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "be woret in",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    288,
+    1394,
+    538,
+    41
+   ],
+   "bbox_old": [
+    287,
+    1394,
+    536,
+    41
+   ],
+   "conf": 64.7,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chen ern\u00e9les for papers oad s",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    354,
+    1488,
+    645,
+    46
+   ],
+   "bbox_old": [
+    353,
+    1488,
+    643,
+    46
+   ],
+   "conf": 71.7,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mond and",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    392,
+    1536,
+    491,
+    24
+   ],
+   "bbox_old": [
+    391,
+    1536,
+    489,
+    24
+   ],
+   "conf": 83.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "lop Cops.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    555,
+    1613,
+    384,
+    45
+   ],
+   "bbox_old": [
+    554,
+    1613,
+    383,
+    45
+   ],
+   "conf": 63.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    7,
+    162,
+    112
+   ],
+   "bbox_old": [
+    0,
+    8,
+    161,
+    112
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    131,
+    395,
+    162
+   ],
+   "bbox_old": [
+    0,
+    132,
+    394,
+    162
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    635,
+    167,
+    488,
+    105
+   ],
+   "bbox_old": [
+    633,
+    167,
+    487,
+    105
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1057,
+    395,
+    152,
+    92
+   ],
+   "bbox_old": [
+    1055,
+    396,
+    151,
+    92
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1059,
+    488,
+    120,
+    101
+   ],
+   "bbox_old": [
+    1057,
+    489,
+    119,
+    101
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    331,
+    491,
+    297,
+    42
+   ],
+   "bbox_old": [
+    330,
+    492,
+    296,
+    42
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    791,
+    499,
+    213,
+    39
+   ],
+   "bbox_old": [
+    789,
+    500,
+    212,
+    39
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1064,
+    1040,
+    117,
+    148
+   ],
+   "bbox_old": [
+    1062,
+    1041,
+    116,
+    147
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1066,
+    1190,
+    114,
+    109
+   ],
+   "bbox_old": [
+    1064,
+    1191,
+    113,
+    108
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1085,
+    1732,
+    105,
+    70
+   ],
+   "bbox_old": [
+    1082,
+    1732,
+    104,
+    69
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 76,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 11,
+  "bands": {
+   "0": 9,
+   "1": 4,
+   "2": 12,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

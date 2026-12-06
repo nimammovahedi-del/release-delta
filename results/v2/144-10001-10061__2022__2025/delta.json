@@ -1,0 +1,247 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200136+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.885,
+   "inliers": 4038,
+   "fit": 0.885,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 19
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.909,
+   "inliers": 4033,
+   "fit": 0.909,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878875 Doc Ref ID: A4268",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    82,
+    48,
+    467,
+    14
+   ],
+   "bbox_old": [
+    81,
+    47,
+    467,
+    14
+   ],
+   "conf": 91.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive JFK, SEN.",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    233,
+    1594,
+    995,
+    14
+   ],
+   "bbox_old": [
+    233,
+    1593,
+    994,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    29,
+    1616,
+    333,
+    13
+   ],
+   "bbox_old": [
+    29,
+    1615,
+    332,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878875 Doc Ref ID;",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    42,
+    37,
+    444,
+    31
+   ],
+   "bbox_old": [
+    41,
+    36,
+    444,
+    31
+   ],
+   "conf": 89.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant JFK,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    130,
+    1595,
+    1042,
+    15
+   ],
+   "bbox_old": [
+    130,
+    1594,
+    1041,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK, JR.",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    29,
+    1616,
+    333,
+    14
+   ],
+   "bbox_old": [
+    29,
+    1615,
+    332,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1189,
+    1595,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1188,
+    1594,
+    38,
+    10
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 133,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ }
+}

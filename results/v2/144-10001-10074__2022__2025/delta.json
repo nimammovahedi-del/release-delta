@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204942+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.9,
+   "inliers": 3991,
+   "fit": 0.9,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 26
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.786,
+   "inliers": 3058,
+   "fit": 0.786,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 14
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe ID: 6878893",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    27,
+    144,
+    47
+   ],
+   "bbox_old": [
+    42,
+    26,
+    144,
+    47
+   ],
+   "conf": 93.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TURKEY,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    53,
+    726,
+    97,
+    24
+   ],
+   "bbox_old": [
+    52,
+    725,
+    97,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 89,
+   "words": 14,
+   "bbox_new": [
+    138,
+    1594,
+    1098,
+    16
+   ],
+   "bbox_old": [
+    137,
+    1593,
+    1097,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    37,
+    1616,
+    231,
+    14
+   ],
+   "bbox_old": [
+    36,
+    1615,
+    230,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ref ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    426,
+    49,
+    60,
+    14
+   ],
+   "bbox_old": [
+    426,
+    48,
+    59,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish TUDN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    210,
+    255,
+    289,
+    38
+   ],
+   "bbox_old": [
+    210,
+    254,
+    288,
+    38
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Khartoum:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    213,
+    467,
+    188,
+    30
+   ],
+   "bbox_old": [
+    213,
+    466,
+    187,
+    30
+   ],
+   "conf": 90.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Ankara: Foreign",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    212,
+    509,
+    298,
+    24
+   ],
+   "bbox_old": [
+    212,
+    508,
+    297,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TUDB 00117 0950Z",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    477,
+    1286,
+    441,
+    23
+   ],
+   "bbox_old": [
+    476,
+    1286,
+    441,
+    23
+   ],
+   "conf": 85.3,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    206,
+    1354,
+    105,
+    38
+   ],
+   "bbox_old": [
+    205,
+    1354,
+    104,
+    38
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 98,
+   "words": 15,
+   "bbox_new": [
+    138,
+    1592,
+    1098,
+    16
+   ],
+   "bbox_old": [
+    137,
+    1592,
+    1098,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1615,
+    332,
+    13
+   ],
+   "bbox_old": [
+    36,
+    1615,
+    331,
+    13
+   ],
+   "conf": 91.7,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 305,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 3,
+   "3": 3
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

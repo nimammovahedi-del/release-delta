@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145553-04'00'",
+  "modDate": "D:20250925145553-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.604,
+   "inliers": 420,
+   "fit": 0.828,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.419,
+   "inliers": 590,
+   "fit": 0.891,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 26
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    664,
+    1106,
+    255,
+    55
+   ],
+   "bbox_old": [
+    679,
+    1140,
+    282,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    805,
+    245,
+    290,
+    74
+   ],
+   "bbox_old": [
+    837,
+    195,
+    320,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guatemalan Embassy in Port-au-Prince\u2019",
+   "chars": 37,
+   "words": 4,
+   "bbox_new": [
+    172,
+    551,
+    491,
+    21
+   ],
+   "bbox_old": [
+    156,
+    526,
+    542,
+    28
+   ],
+   "conf": 90.8,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    323,
+    575,
+    96,
+    19
+   ],
+   "bbox_old": [
+    323,
+    555,
+    106,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    57,
+    1570,
+    146,
+    15
+   ],
+   "bbox_old": [
+    36,
+    1650,
+    161,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 49,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

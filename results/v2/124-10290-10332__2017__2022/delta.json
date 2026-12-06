@@ -1,0 +1,362 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.807,
+   "inliers": 1734,
+   "fit": 0.807,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2783,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.982,
+   "inliers": 2090,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.957,
+   "inliers": 2983,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.908,
+   "inliers": 2548,
+   "fit": 0.908,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 17
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    660,
+    1201,
+    608,
+    40
+   ],
+   "bbox_old": [
+    658,
+    1201,
+    607,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1002,
+    229,
+    132,
+    12
+   ],
+   "bbox_old": [
+    1001,
+    231,
+    132,
+    12
+   ],
+   "conf": 95.3,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    501,
+    749,
+    130,
+    16
+   ],
+   "bbox_old": [
+    501,
+    751,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHEPARD,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    696,
+    1097,
+    97,
+    31
+   ],
+   "bbox_old": [
+    695,
+    1097,
+    96,
+    30
+   ],
+   "conf": 62.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARION",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    675,
+    458,
+    78,
+    17
+   ],
+   "bbox_old": [
+    675,
+    459,
+    78,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARION",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    667,
+    859,
+    78,
+    17
+   ],
+   "bbox_old": [
+    666,
+    859,
+    77,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mrs.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    588,
+    1061,
+    49,
+    18
+   ],
+   "bbox_old": [
+    588,
+    1061,
+    48,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cFRANK PULKA,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    250,
+    1184,
+    158,
+    22
+   ],
+   "bbox_old": [
+    250,
+    1184,
+    157,
+    21
+   ],
+   "conf": 85.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK PULKA",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    749,
+    1240,
+    139,
+    18
+   ],
+   "bbox_old": [
+    748,
+    1240,
+    138,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6 (4)",
+   "chars": 13,
+   "words": 4,
+   "bbox_new": [
+    1002,
+    838,
+    186,
+    18
+   ],
+   "bbox_old": [
+    1002,
+    839,
+    186,
+    18
+   ],
+   "conf": 91.8,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 44,
+  "hidden_spans": 1,
+  "hidden_chars": 11,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": [
+   "JFK Act 6",
+   "JFK Act 6 (4)"
+  ]
+ }
+}

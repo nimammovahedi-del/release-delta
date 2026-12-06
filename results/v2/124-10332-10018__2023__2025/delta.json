@@ -1,0 +1,219 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161559-04'00'",
+  "modDate": "D:20230614161559-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034921-04'00'",
+  "modDate": "D:20250318034921-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3584,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.979,
+   "inliers": 3179,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3598,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA still has an",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    809,
+    619,
+    237,
+    24
+   ],
+   "bbox_old": [
+    808,
+    619,
+    236,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "operational interest in,subject's son, whom he identified",
+   "chars": 57,
+   "words": 7,
+   "bbox_new": [
+    191,
+    643,
+    856,
+    29
+   ],
+   "bbox_old": [
+    190,
+    642,
+    855,
+    29
+   ],
+   "conf": 94.4,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as SANTIAGO ALVAREZ.",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    189,
+    676,
+    297,
+    24
+   ],
+   "bbox_old": [
+    188,
+    675,
+    296,
+    24
+   ],
+   "conf": 95.3,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "AUTOMATIC",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    48,
+    33,
+    99,
+    11
+   ],
+   "bbox_old": [
+    48,
+    33,
+    99,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "06-13-2023 BY: F54M93K42",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    61,
+    54,
+    313,
+    11
+   ],
+   "bbox_old": [
+    61,
+    54,
+    313,
+    11
+   ],
+   "conf": 91.0,
+   "salience": 69,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 93,
+  "hidden_spans": 2,
+  "hidden_chars": 33,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

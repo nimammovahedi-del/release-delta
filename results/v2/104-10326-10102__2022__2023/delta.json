@@ -1,0 +1,397 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123713-05'00'",
+  "modDate": "D:20221207123713-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163607-04'00'",
+  "modDate": "D:20230614163607-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.981,
+   "inliers": 4114,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3250,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM SIS",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    624,
+    805,
+    98,
+    13
+   ],
+   "bbox_old": [
+    623,
+    805,
+    98,
+    13
+   ],
+   "conf": 90.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO BRITISH GOVERNMENT",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    369,
+    1041,
+    265,
+    14
+   ],
+   "bbox_old": [
+    368,
+    1041,
+    264,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM BRITISH EMBASSY, MOSCOW TO FOREIGN OFFICE",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    268,
+    1084,
+    579,
+    16
+   ],
+   "bbox_old": [
+    267,
+    1084,
+    578,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SIS FCO",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    217,
+    1149,
+    429,
+    14
+   ],
+   "bbox_old": [
+    217,
+    1149,
+    428,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRITISH 30 YEAR RULE.",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    178,
+    1215,
+    262,
+    14
+   ],
+   "bbox_old": [
+    178,
+    1215,
+    261,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM SIS STATION WASHINGTON TO CIA",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    369,
+    339,
+    427,
+    14
+   ],
+   "bbox_old": [
+    369,
+    338,
+    426,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM SIS STATION WASHINGTON TO CIA",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    369,
+    449,
+    427,
+    14
+   ],
+   "bbox_old": [
+    368,
+    448,
+    426,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM SIS STATION WASHINGTON TO CIA",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    368,
+    559,
+    427,
+    14
+   ],
+   "bbox_old": [
+    367,
+    558,
+    426,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    756,
+    729,
+    37,
+    17
+   ],
+   "bbox_old": [
+    755,
+    728,
+    37,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRITISH INFORMATION CONCERNS THE SECURITY SERVICE WHO",
+   "chars": 53,
+   "words": 7,
+   "bbox_new": [
+    177,
+    754,
+    666,
+    14
+   ],
+   "bbox_old": [
+    177,
+    753,
+    666,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAVE BEEN INFORMED.",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    176,
+    776,
+    236,
+    13
+   ],
+   "bbox_old": [
+    176,
+    775,
+    235,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(LEWIS, (BROWN);",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    344,
+    1097,
+    506,
+    18
+   ],
+   "bbox_old": [
+    343,
+    1097,
+    506,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(INCE);",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    254,
+    1118,
+    80,
+    18
+   ],
+   "bbox_old": [
+    253,
+    1118,
+    80,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 300,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 6,
+   "2": 1,
+   "3": 5
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

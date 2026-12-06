@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10112-10271.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134418-04'00'",
+  "modDate": "D:20180315134418-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121639-05'00'",
+  "modDate": "D:20221207121639-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.994,
+   "inliers": 3386,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 2979,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 3488,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(CORDERO de Haranjo,)",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    741,
+    286,
+    242,
+    23
+   ],
+   "bbox_old": [
+    740,
+    286,
+    241,
+    23
+   ],
+   "conf": 81.3,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Costa",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    774,
+    309,
+    70,
+    26
+   ],
+   "bbox_old": [
+    773,
+    309,
+    69,
+    26
+   ],
+   "conf": 83.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(President of the Costa Rican Commmist",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    285,
+    532,
+    485,
+    34
+   ],
+   "bbox_old": [
+    284,
+    531,
+    484,
+    34
+   ],
+   "conf": 94.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFD #1, Box 243; Telephone:",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    615,
+    814,
+    339,
+    27
+   ],
+   "bbox_old": [
+    614,
+    814,
+    338,
+    27
+   ],
+   "conf": 82.6,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mead, Colorado,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    208,
+    846,
+    192,
+    24
+   ],
+   "bbox_old": [
+    207,
+    846,
+    192,
+    24
+   ],
+   "conf": 75.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Garry",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    808,
+    271,
+    85,
+    44
+   ],
+   "bbox_old": [
+    807,
+    270,
+    85,
+    44
+   ],
+   "conf": 75.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 101,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

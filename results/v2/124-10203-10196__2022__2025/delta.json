@@ -1,0 +1,287 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925144542-04'00'",
+  "modDate": "D:20250925144542-04'00'",
+  "page_count": 12,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.591,
+   "inliers": 950,
+   "fit": 0.792,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 23
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 4,
+   "match": 0.435,
+   "inliers": 536,
+   "fit": 0.71,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 26
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [
+  0,
+  1,
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    268,
+    2120,
+    147,
+    15
+   ],
+   "bbox_old": [
+    173,
+    1644,
+    118,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u2018JFK Act 5 (g)(2)",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    1407,
+    345,
+    148,
+    39
+   ],
+   "bbox_old": [
+    1091,
+    219,
+    119,
+    32
+   ],
+   "conf": 81.2,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOEY AMBROGIO,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    272,
+    568,
+    260,
+    31
+   ],
+   "bbox_old": [
+    176,
+    399,
+    209,
+    25
+   ],
+   "conf": 86.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMBROGIO'S",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    1238,
+    723,
+    189,
+    23
+   ],
+   "bbox_old": [
+    954,
+    522,
+    152,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMBROGIO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    898,
+    756,
+    151,
+    22
+   ],
+   "bbox_old": [
+    680,
+    549,
+    121,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMBROGIO'S",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    328,
+    852,
+    189,
+    24
+   ],
+   "bbox_old": [
+    221,
+    627,
+    152,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    268,
+    2120,
+    147,
+    15
+   ],
+   "bbox_old": [
+    169,
+    1649,
+    118,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u2018JFK Act 5 (g)(2)(D)",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    1409,
+    474,
+    175,
+    34
+   ],
+   "bbox_old": [
+    1093,
+    323,
+    142,
+    28
+   ],
+   "conf": 81.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 12,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 66,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 6,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": [
+   "\u2018JFK Act 5 (g)(2)",
+   "\u2018JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185340+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221348+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.971,
+   "inliers": 4901,
+   "fit": 0.971,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.885,
+   "inliers": 3609,
+   "fit": 0.885,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Rel",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    386,
+    48,
+    70,
+    14
+   ],
+   "bbox_old": [
+    386,
+    47,
+    69,
+    14
+   ],
+   "conf": 65.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1131,
+    1602,
+    95,
+    12
+   ],
+   "bbox_old": [
+    1130,
+    1601,
+    95,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1623,
+    333,
+    13
+   ],
+   "bbox_old": [
+    26,
+    1622,
+    332,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269388",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 03452",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    477,
+    1264,
+    371,
+    20
+   ],
+   "bbox_old": [
+    477,
+    1264,
+    370,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 98,
+   "words": 15,
+   "bbox_new": [
+    132,
+    1585,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    132,
+    1584,
+    1097,
+    14
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, SR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    31,
+    1607,
+    332,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1606,
+    331,
+    13
+   ],
+   "conf": 76.5,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 174,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

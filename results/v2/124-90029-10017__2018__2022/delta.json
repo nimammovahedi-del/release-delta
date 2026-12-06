@@ -1,0 +1,1179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.772,
+   "inliers": 1546,
+   "fit": 0.772,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.779,
+   "inliers": 431,
+   "fit": 0.779,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 16
+   },
+   "revealed": 32,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.064,
+   "inliers": 11,
+   "fit": 0.064,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.942,
+   "inliers": 1561,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 4
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    870,
+    1003,
+    322,
+    80
+   ],
+   "bbox_old": [
+    868,
+    1004,
+    321,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "result of the interrogation of returned",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    396,
+    497,
+    583,
+    24
+   ],
+   "bbox_old": [
+    395,
+    498,
+    582,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "prisoners of war, has that individual",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    166,
+    523,
+    887,
+    24
+   ],
+   "bbox_old": [
+    165,
+    524,
+    885,
+    23
+   ],
+   "conf": 86.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "apparently cooperated with the Communists and is considered",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    167,
+    546,
+    887,
+    25
+   ],
+   "bbox_old": [
+    166,
+    547,
+    885,
+    24
+   ],
+   "conf": 91.1,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a.security riske Subject was a Private First assigned",
+   "chars": 53,
+   "words": 8,
+   "bbox_new": [
+    167,
+    573,
+    903,
+    23
+   ],
+   "bbox_old": [
+    166,
+    574,
+    901,
+    22
+   ],
+   "conf": 91.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Serial Number RA~18323089 and according to records,",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    168,
+    598,
+    840,
+    25
+   ],
+   "bbox_old": [
+    167,
+    599,
+    838,
+    24
+   ],
+   "conf": 91.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his hone is 4943 \"Reiger Street, Dallas, (U)",
+   "chars": 44,
+   "words": 8,
+   "bbox_new": [
+    168,
+    611,
+    921,
+    67
+   ],
+   "bbox_old": [
+    167,
+    611,
+    919,
+    66
+   ],
+   "conf": 83.9,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "There is attached for your information one",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    321,
+    656,
+    629,
+    38
+   ],
+   "bbox_old": [
+    320,
+    656,
+    628,
+    37
+   ],
+   "conf": 94.1,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Photostat of an extract from Weekly Summary of Donestic",
+   "chars": 55,
+   "words": 9,
+   "bbox_new": [
+    170,
+    695,
+    854,
+    24
+   ],
+   "bbox_old": [
+    169,
+    695,
+    852,
+    23
+   ],
+   "conf": 88.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Intelligence dated 28;.1953, prepared by Ge2, Fort",
+   "chars": 50,
+   "words": 7,
+   "bbox_new": [
+    169,
+    721,
+    827,
+    25
+   ],
+   "bbox_old": [
+    168,
+    721,
+    825,
+    24
+   ],
+   "conf": 82.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "San Houston, Texas; which contains \u2018infornation",
+   "chars": 47,
+   "words": 6,
+   "bbox_new": [
+    168,
+    747,
+    691,
+    24
+   ],
+   "bbox_old": [
+    167,
+    747,
+    690,
+    23
+   ],
+   "conf": 89.2,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "subject.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    170,
+    773,
+    114,
+    25
+   ],
+   "bbox_old": [
+    169,
+    773,
+    113,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bufiles reflect that Ge2 has advised that during",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    319,
+    817,
+    722,
+    29
+   ],
+   "bbox_old": [
+    318,
+    817,
+    721,
+    28
+   ],
+   "conf": 92.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the interrogation of \u2018David W. U. S. Army Serial",
+   "chars": 48,
+   "words": 9,
+   "bbox_new": [
+    170,
+    843,
+    825,
+    31
+   ],
+   "bbox_old": [
+    169,
+    843,
+    823,
+    30
+   ],
+   "conf": 89.7,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "he under the heading \"Number of",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    425,
+    867,
+    572,
+    27
+   ],
+   "bbox_old": [
+    424,
+    867,
+    571,
+    26
+   ],
+   "conf": 93.8,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Progressives\u201d the nane Thonas Peasner and.stated in reference",
+   "chars": 61,
+   "words": 8,
+   "bbox_new": [
+    167,
+    884,
+    918,
+    38
+   ],
+   "bbox_old": [
+    166,
+    884,
+    916,
+    37
+   ],
+   "conf": 87.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to subject \"He worked for own benefit.",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    169,
+    920,
+    568,
+    25
+   ],
+   "bbox_old": [
+    168,
+    920,
+    567,
+    24
+   ],
+   "conf": 88.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "also advised that",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    380,
+    972,
+    255,
+    29
+   ],
+   "bbox_old": [
+    379,
+    972,
+    254,
+    28
+   ],
+   "conf": 94.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018Sertal Number bas questioned as to the identity",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    161,
+    991,
+    865,
+    29
+   ],
+   "bbox_old": [
+    160,
+    991,
+    863,
+    28
+   ],
+   "conf": 88.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of \"any American whe in a pro-Connunist manner before",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    172,
+    1014,
+    884,
+    31
+   ],
+   "bbox_old": [
+    171,
+    1014,
+    882,
+    31
+   ],
+   "conf": 90.8,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "He listed Thomas Peasner and stated \"Heard",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    333,
+    1043,
+    633,
+    25
+   ],
+   "bbox_old": [
+    332,
+    1043,
+    632,
+    24
+   ],
+   "conf": 94.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his father has been run out of few states, one",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    171,
+    1069,
+    720,
+    26
+   ],
+   "bbox_old": [
+    170,
+    1069,
+    719,
+    26
+   ],
+   "conf": 94.1,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "home for such things as Geneva Convention.",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    260,
+    1097,
+    628,
+    23
+   ],
+   "bbox_old": [
+    259,
+    1097,
+    627,
+    23
+   ],
+   "conf": 93.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "name Peasner, appeared",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    381,
+    1146,
+    555,
+    22
+   ],
+   "bbox_old": [
+    380,
+    1146,
+    554,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "address book of Francis J, Mosnicka,- Route 2, Tomah,",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    169,
+    1171,
+    780,
+    23
+   ],
+   "bbox_old": [
+    168,
+    1171,
+    779,
+    23
+   ],
+   "conf": 86.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Visconsin, also a@ returned prisoner of wor. A security",
+   "chars": 55,
+   "words": 9,
+   "bbox_new": [
+    171,
+    1196,
+    826,
+    28
+   ],
+   "bbox_old": [
+    170,
+    1196,
+    825,
+    28
+   ],
+   "conf": 85.2,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "investigation, ts, presently being conducted concerning",
+   "chars": 55,
+   "words": 6,
+   "bbox_new": [
+    173,
+    1218,
+    794,
+    29
+   ],
+   "bbox_old": [
+    172,
+    1218,
+    793,
+    29
+   ],
+   "conf": 90.5,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mosnicha due to \u2018hits collaboration with the enemy while",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    169,
+    1238,
+    812,
+    31
+   ],
+   "bbox_old": [
+    168,
+    1238,
+    811,
+    31
+   ],
+   "conf": 91.4,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "held as a prisoner. In this address book, Peasner",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    171,
+    1267,
+    751,
+    28
+   ],
+   "bbox_old": [
+    170,
+    1267,
+    750,
+    28
+   ],
+   "conf": 88.1,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a8 Route 25 Lancaster,",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    440,
+    1278,
+    480,
+    44
+   ],
+   "bbox_old": [
+    439,
+    1278,
+    479,
+    44
+   ],
+   "conf": 78.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "these two addresses do no with the address.",
+   "chars": 43,
+   "words": 8,
+   "bbox_new": [
+    171,
+    1340,
+    814,
+    25
+   ],
+   "bbox_old": [
+    170,
+    1340,
+    813,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tshed by the Army.",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    234,
+    1371,
+    264,
+    22
+   ],
+   "bbox_old": [
+    233,
+    1371,
+    263,
+    22
+   ],
+   "conf": 90.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "or 4616 Gaston Avenue feras. It is noted that",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    172,
+    1313,
+    826,
+    29
+   ],
+   "bbox_old": [
+    171,
+    1313,
+    825,
+    29
+   ],
+   "conf": 87.6,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chinese as a le. Speaker at thig comp and was",
+   "chars": 45,
+   "words": 10,
+   "bbox_new": [
+    170,
+    235,
+    779,
+    31
+   ],
+   "bbox_old": [
+    169,
+    236,
+    777,
+    30
+   ],
+   "conf": 85.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "one of the",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    172,
+    262,
+    144,
+    22
+   ],
+   "bbox_old": [
+    171,
+    263,
+    143,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and who",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    168,
+    286,
+    104,
+    18
+   ],
+   "bbox_old": [
+    167,
+    287,
+    103,
+    17
+   ],
+   "conf": 93.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hiroshi H. Miyanura, Arny Serial Number 38584192,",
+   "chars": 49,
+   "words": 7,
+   "bbox_new": [
+    318,
+    337,
+    735,
+    29
+   ],
+   "bbox_old": [
+    317,
+    338,
+    733,
+    28
+   ],
+   "conf": 79.1,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised that he had Peasner had studied",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    165,
+    362,
+    754,
+    23
+   ],
+   "bbox_old": [
+    164,
+    363,
+    752,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "prior to his capture. He alleged thet Peasner",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    165,
+    387,
+    695,
+    26
+   ],
+   "bbox_old": [
+    164,
+    388,
+    693,
+    25
+   ],
+   "conf": 91.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "made recordings for which he was paid Chinese",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    166,
+    412,
+    676,
+    35
+   ],
+   "bbox_old": [
+    165,
+    413,
+    674,
+    34
+   ],
+   "conf": 92.9,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018George J. a returned prisoner of war,",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    308,
+    462,
+    743,
+    29
+   ],
+   "bbox_old": [
+    307,
+    463,
+    741,
+    28
+   ],
+   "conf": 91.1,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised Thomas Reasmer, or Peasmer, possibly identical",
+   "chars": 54,
+   "words": 7,
+   "bbox_new": [
+    164,
+    486,
+    813,
+    27
+   ],
+   "bbox_old": [
+    163,
+    487,
+    811,
+    26
+   ],
+   "conf": 90.9,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with the subject, wag prisoner of war in Camp 5",
+   "chars": 47,
+   "words": 10,
+   "bbox_new": [
+    165,
+    511,
+    890,
+    29
+   ],
+   "bbox_old": [
+    164,
+    512,
+    888,
+    28
+   ],
+   "conf": 92.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "who attempted to indoctrinate other prisoners to",
+   "chars": 48,
+   "words": 7,
+   "bbox_new": [
+    166,
+    537,
+    858,
+    29
+   ],
+   "bbox_old": [
+    165,
+    538,
+    856,
+    28
+   ],
+   "conf": 95.6,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the propaganda program.",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    272,
+    562,
+    492,
+    26
+   ],
+   "bbox_old": [
+    271,
+    563,
+    491,
+    25
+   ],
+   "conf": 81.3,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 41,
+  "revealed_chars": 1785,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 4,
+   "1": 4,
+   "2": 32,
+   "3": 5
+  },
+  "top_salience": 88,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205204+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.854,
+   "inliers": 3861,
+   "fit": 0.854,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 23
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.855,
+   "inliers": 3231,
+   "fit": 0.855,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 24
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID: A4268739",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    42,
+    48,
+    539,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    538,
+    14
+   ],
+   "conf": 94.4,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZIL,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    55,
+    723,
+    97,
+    23
+   ],
+   "bbox_old": [
+    55,
+    722,
+    96,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    22,
+    1586,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    22,
+    1585,
+    1199,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    22,
+    1608,
+    332,
+    14
+   ],
+   "bbox_old": [
+    22,
+    1607,
+    332,
+    14
+   ],
+   "conf": 92.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian BLDQ",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    188,
+    261,
+    289,
+    23
+   ],
+   "bbox_old": [
+    188,
+    261,
+    288,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Mexico City: PIOCORREA",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    188,
+    474,
+    409,
+    23
+   ],
+   "bbox_old": [
+    188,
+    474,
+    408,
+    22
+   ],
+   "conf": 92.2,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rio de Janeiro; Foreign",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    188,
+    504,
+    424,
+    23
+   ],
+   "bbox_old": [
+    188,
+    504,
+    423,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "telegram",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    416,
+    1259,
+    122,
+    24
+   ],
+   "bbox_old": [
+    415,
+    1258,
+    122,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    466,
+    1354,
+    42,
+    18
+   ],
+   "bbox_old": [
+    465,
+    1353,
+    42,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    189,
+    1393,
+    136,
+    20
+   ],
+   "bbox_old": [
+    188,
+    1392,
+    136,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1058,
+    1587,
+    50,
+    11
+   ],
+   "bbox_old": [
+    1058,
+    1586,
+    50,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    123,
+    1608,
+    32,
+    11
+   ],
+   "bbox_old": [
+    122,
+    1608,
+    32,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 241,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

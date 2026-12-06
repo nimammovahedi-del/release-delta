@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103102521-04'00'",
+  "modDate": "D:20171103102521-04'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.878,
+   "inliers": 4299,
+   "fit": 0.878,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.929,
+   "inliers": 4253,
+   "fit": 0.929,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.983,
+   "inliers": 4958,
+   "fit": 0.983,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.953,
+   "inliers": 4499,
+   "fit": 0.953,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    678,
+    665,
+    82,
+    19
+   ],
+   "bbox_old": [
+    678,
+    665,
+    82,
+    19
+   ],
+   "conf": 77.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DIPLOMATIC ACTIVITY",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    307,
+    723,
+    283,
+    21
+   ],
+   "bbox_old": [
+    307,
+    722,
+    283,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598193",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    49,
+    143,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    144,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    810,
+    487,
+    401,
+    66
+   ],
+   "bbox_old": [
+    810,
+    486,
+    400,
+    66
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4 USC 21",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    735,
+    666,
+    103,
+    18
+   ],
+   "bbox_old": [
+    734,
+    665,
+    103,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ID: 6598193",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    82,
+    48,
+    103,
+    15
+   ],
+   "bbox_old": [
+    82,
+    49,
+    104,
+    14
+   ],
+   "conf": 94.5,
+   "salience": 75,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 33,
+  "hidden_spans": 2,
+  "hidden_chars": 26,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

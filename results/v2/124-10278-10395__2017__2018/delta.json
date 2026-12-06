@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107115520-05'00'",
+  "modDate": "D:20171107115520-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.668,
+   "inliers": 1761,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.703,
+   "inliers": 1943,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.564,
+   "inliers": 1962,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.683,
+   "inliers": 2182,
+   "fit": 0.963,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.754,
+   "inliers": 1938,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  5,
+  6,
+  7
+ ],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EVELIO ALPIZAR PEREZ",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    724,
+    712,
+    299,
+    32
+   ],
+   "bbox_old": [
+    720,
+    708,
+    297,
+    31
+   ],
+   "conf": 91.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALPIZAR",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    646,
+    922,
+    104,
+    19
+   ],
+   "bbox_old": [
+    642,
+    916,
+    103,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1178,
+    717,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1173,
+    714,
+    85,
+    13
+   ],
+   "conf": 93.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EVELIO ALPIZAR PEREZ",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    729,
+    719,
+    300,
+    25
+   ],
+   "bbox_old": [
+    725,
+    715,
+    298,
+    24
+   ],
+   "conf": 92.7,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALPIZAR",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    654,
+    924,
+    104,
+    21
+   ],
+   "bbox_old": [
+    650,
+    918,
+    103,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 8,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 54,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

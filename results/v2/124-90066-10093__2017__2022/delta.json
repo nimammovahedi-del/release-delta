@@ -1,0 +1,541 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.837,
+   "inliers": 1733,
+   "fit": 0.837,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.932,
+   "inliers": 1929,
+   "fit": 0.932,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.959,
+   "inliers": 2179,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.994,
+   "inliers": 2440,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.955,
+   "inliers": 2543,
+   "fit": 0.955,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.997,
+   "inliers": 2330,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.996,
+   "inliers": 2442,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.995,
+   "inliers": 2555,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.976,
+   "inliers": 1950,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.998,
+   "inliers": 1926,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.998,
+   "inliers": 2041,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEYMOUR POLLACK",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    496,
+    621,
+    228,
+    19
+   ],
+   "bbox_old": [
+    495,
+    622,
+    227,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLLACK. POLLACK,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    164,
+    647,
+    266,
+    21
+   ],
+   "bbox_old": [
+    163,
+    648,
+    265,
+    21
+   ],
+   "conf": 82.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLLACK,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    589,
+    722,
+    114,
+    21
+   ],
+   "bbox_old": [
+    588,
+    723,
+    113,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YVONNE SPENCE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    225,
+    1100,
+    197,
+    18
+   ],
+   "bbox_old": [
+    224,
+    1100,
+    196,
+    17
+   ],
+   "conf": 87.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAM CURATOLA",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    225,
+    1402,
+    183,
+    19
+   ],
+   "bbox_old": [
+    224,
+    1402,
+    182,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    572,
+    1211,
+    132,
+    16
+   ],
+   "bbox_old": [
+    572,
+    1212,
+    131,
+    16
+   ],
+   "conf": 91.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEYMOUR POLLACK",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    330,
+    576,
+    229,
+    19
+   ],
+   "bbox_old": [
+    329,
+    577,
+    228,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    911,
+    604,
+    131,
+    16
+   ],
+   "bbox_old": [
+    910,
+    606,
+    131,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HELEN RICCIO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    327,
+    764,
+    181,
+    19
+   ],
+   "bbox_old": [
+    326,
+    765,
+    180,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    847,
+    672,
+    131,
+    16
+   ],
+   "bbox_old": [
+    846,
+    674,
+    131,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANGELO",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    922,
+    1160,
+    90,
+    18
+   ],
+   "bbox_old": [
+    920,
+    1160,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE CARLO,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    164,
+    1172,
+    133,
+    20
+   ],
+   "bbox_old": [
+    163,
+    1172,
+    132,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE CARLO",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    163,
+    1222,
+    121,
+    20
+   ],
+   "bbox_old": [
+    163,
+    1222,
+    120,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    895,
+    1300,
+    131,
+    16
+   ],
+   "bbox_old": [
+    894,
+    1301,
+    131,
+    16
+   ],
+   "conf": 87.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 11,
+  "pages_new": 11,
+  "pages_matched": 11,
+  "pages_ok": 11,
+  "ocr_pages": 22,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 115,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

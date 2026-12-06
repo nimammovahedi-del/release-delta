@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10113-10274.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093009-05'00'",
+  "modDate": "D:20180310093009-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.724,
+   "inliers": 1039,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.784,
+   "inliers": 1133,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tom Flores,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    835,
+    564,
+    136,
+    20
+   ],
+   "bbox_old": [
+    818,
+    588,
+    134,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    440,
+    743,
+    74,
+    16
+   ],
+   "bbox_old": [
+    427,
+    765,
+    73,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    391,
+    328,
+    78,
+    20
+   ],
+   "bbox_old": [
+    393,
+    350,
+    77,
+    20
+   ],
+   "conf": 60.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    493,
+    453,
+    75,
+    16
+   ],
+   "bbox_old": [
+    493,
+    475,
+    74,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 15,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103838-04'00'",
+  "modDate": "D:20171103103838-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184549+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.858,
+   "inliers": 4632,
+   "fit": 0.858,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.836,
+   "inliers": 3610,
+   "fit": 0.836,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 26
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.93,
+   "inliers": 4497,
+   "fit": 0.93,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released on 11",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    57,
+    1312,
+    141,
+    16
+   ],
+   "bbox_old": [
+    57,
+    1313,
+    141,
+    15
+   ],
+   "conf": 95.7,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MINREX,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    182,
+    403,
+    108,
+    23
+   ],
+   "bbox_old": [
+    182,
+    402,
+    108,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Havana: MINREX",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    185,
+    460,
+    291,
+    19
+   ],
+   "bbox_old": [
+    185,
+    460,
+    291,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Circular [Warsaw: Cuban",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    183,
+    487,
+    427,
+    24
+   ],
+   "bbox_old": [
+    183,
+    487,
+    427,
+    24
+   ],
+   "conf": 93.5,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 7482",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    182,
+    518,
+    201,
+    23
+   ],
+   "bbox_old": [
+    182,
+    518,
+    201,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MINREX",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    260,
+    580,
+    94,
+    18
+   ],
+   "bbox_old": [
+    260,
+    580,
+    94,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MINREX,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    397,
+    732,
+    105,
+    23
+   ],
+   "bbox_old": [
+    397,
+    732,
+    105,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    811,
+    1105,
+    84,
+    19
+   ],
+   "bbox_old": [
+    810,
+    1104,
+    83,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    405,
+    1312,
+    62,
+    18
+   ],
+   "bbox_old": [
+    404,
+    1312,
+    62,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((A)) Sam",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    192,
+    702,
+    136,
+    25
+   ],
+   "bbox_old": [
+    191,
+    701,
+    135,
+    25
+   ],
+   "conf": 77.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "text sent to Cuban Embassy",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    707,
+    735,
+    391,
+    22
+   ],
+   "bbox_old": [
+    706,
+    734,
+    391,
+    22
+   ],
+   "conf": 95.6,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2107(5) (g) (2) (D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    915,
+    827,
+    192,
+    17
+   ],
+   "bbox_old": [
+    914,
+    826,
+    192,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 27,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 130,
+  "hidden_spans": 1,
+  "hidden_chars": 14,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

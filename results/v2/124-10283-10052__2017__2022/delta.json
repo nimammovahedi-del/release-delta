@@ -1,0 +1,647 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.866,
+   "inliers": 1864,
+   "fit": 0.866,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2589,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.941,
+   "inliers": 1987,
+   "fit": 0.941,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 10
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.936,
+   "inliers": 2029,
+   "fit": 0.936,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 14
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.979,
+   "inliers": 2645,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.87,
+   "inliers": 2036,
+   "fit": 0.87,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 2370,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.995,
+   "inliers": 2478,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.997,
+   "inliers": 2374,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.997,
+   "inliers": 2361,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    649,
+    1220,
+    608,
+    40
+   ],
+   "bbox_old": [
+    647,
+    1220,
+    607,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    143,
+    813,
+    164,
+    18
+   ],
+   "bbox_old": [
+    143,
+    814,
+    163,
+    17
+   ],
+   "conf": 90.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    295,
+    889,
+    176,
+    20
+   ],
+   "bbox_old": [
+    294,
+    889,
+    175,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    144,
+    989,
+    100,
+    21
+   ],
+   "bbox_old": [
+    144,
+    989,
+    99,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    918,
+    1063,
+    98,
+    17
+   ],
+   "bbox_old": [
+    916,
+    1063,
+    97,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    297,
+    1340,
+    88,
+    18
+   ],
+   "bbox_old": [
+    296,
+    1340,
+    87,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    774,
+    441,
+    102,
+    19
+   ],
+   "bbox_old": [
+    772,
+    442,
+    101,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    591,
+    542,
+    166,
+    19
+   ],
+   "bbox_old": [
+    590,
+    543,
+    165,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    427,
+    644,
+    88,
+    18
+   ],
+   "bbox_old": [
+    426,
+    645,
+    87,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    291,
+    771,
+    88,
+    18
+   ],
+   "bbox_old": [
+    290,
+    772,
+    87,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    291,
+    896,
+    89,
+    18
+   ],
+   "bbox_old": [
+    290,
+    896,
+    88,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    447,
+    1194,
+    177,
+    22
+   ],
+   "bbox_old": [
+    446,
+    1194,
+    176,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    901,
+    988,
+    131,
+    16
+   ],
+   "bbox_old": [
+    900,
+    989,
+    131,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN JOSEFOV,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    460,
+    935,
+    191,
+    22
+   ],
+   "bbox_old": [
+    459,
+    935,
+    190,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    914,
+    883,
+    130,
+    16
+   ],
+   "bbox_old": [
+    913,
+    884,
+    130,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES WEATHERHOLT,",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    433,
+    324,
+    298,
+    22
+   ],
+   "bbox_old": [
+    432,
+    325,
+    297,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OLIVER FRANCHI,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    451,
+    750,
+    222,
+    22
+   ],
+   "bbox_old": [
+    450,
+    751,
+    221,
+    21
+   ],
+   "conf": 86.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018EDWARD C. WILLIAMS,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    428,
+    825,
+    291,
+    24
+   ],
+   "bbox_old": [
+    427,
+    825,
+    290,
+    23
+   ],
+   "conf": 81.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "T, MEAD MC LISTER,",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    450,
+    976,
+    269,
+    22
+   ],
+   "bbox_old": [
+    449,
+    976,
+    268,
+    21
+   ],
+   "conf": 88.5,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 10,
+  "pages_matched": 10,
+  "pages_ok": 10,
+  "ocr_pages": 20,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 177,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 17,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ }
+}

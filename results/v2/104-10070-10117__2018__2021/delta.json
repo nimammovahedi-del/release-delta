@@ -1,0 +1,213 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10070-10117.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310090842-05'00'",
+  "modDate": "D:20180310090842-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.448,
+   "inliers": 1217,
+   "fit": 0.862,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 21
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 4,
+   "match": 0.255,
+   "inliers": 1050,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 5,
+   "match": 0.36,
+   "inliers": 1265,
+   "fit": 0.911,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.397,
+   "inliers": 1918,
+   "fit": 0.776,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  4
+ ],
+ "unmatched_new_pages": [
+  0,
+  1,
+  3
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1109,
+    1147,
+    127,
+    333
+   ],
+   "bbox_old": [
+    1112,
+    1136,
+    128,
+    331
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    309,
+    1495,
+    955,
+    155
+   ],
+   "bbox_old": [
+    307,
+    1478,
+    961,
+    157
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    330,
+    1603,
+    937,
+    36
+   ],
+   "bbox_old": [
+    332,
+    1593,
+    939,
+    38
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    503,
+    1582,
+    772,
+    75
+   ],
+   "bbox_old": [
+    500,
+    1557,
+    772,
+    76
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 4,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 4
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

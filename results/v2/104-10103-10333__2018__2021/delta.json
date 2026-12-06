@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10103-10333.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134346-04'00'",
+  "modDate": "D:20180315134346-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.383,
+   "inliers": 728,
+   "fit": 0.905,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 25
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.567,
+   "inliers": 761,
+   "fit": 0.866,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 14
+   },
+   "revealed": 2,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAB TAY",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    399,
+    1469,
+    103,
+    26
+   ],
+   "bbox_old": [
+    463,
+    1496,
+    103,
+    26
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Cily",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    613,
+    504,
+    223,
+    30
+   ],
+   "bbox_old": [
+    682,
+    537,
+    225,
+    30
+   ],
+   "conf": 83.3,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Not Reproduce",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    666,
+    527,
+    152,
+    44
+   ],
+   "bbox_old": [
+    735,
+    560,
+    154,
+    44
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TOTA,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    361,
+    190,
+    71,
+    21
+   ],
+   "bbox_old": [
+    428,
+    221,
+    71,
+    21
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BARCELONA,",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    679,
+    617,
+    147,
+    22
+   ],
+   "bbox_old": [
+    746,
+    650,
+    147,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "{Background Use Only",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    816,
+    92,
+    225,
+    26
+   ],
+   "bbox_old": [
+    887,
+    126,
+    227,
+    26
+   ],
+   "conf": 91.7,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "(Do Not",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    809,
+    118,
+    100,
+    27
+   ],
+   "bbox_old": [
+    880,
+    152,
+    101,
+    27
+   ],
+   "conf": 78.5,
+   "salience": 61,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 22,
+  "hidden_spans": 4,
+  "hidden_chars": 59,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

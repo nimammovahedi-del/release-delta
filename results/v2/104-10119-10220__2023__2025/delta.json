@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614155417-04'00'",
+  "modDate": "D:20230614155417-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034636-04'00'",
+  "modDate": "D:20250318034636-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4056,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his cover employment has b",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    210,
+    903,
+    392,
+    30
+   ],
+   "bbox_old": [
+    209,
+    902,
+    392,
+    30
+   ],
+   "conf": 93.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to a",
+   "chars": 4,
+   "words": 2,
+   "bbox_new": [
+    211,
+    932,
+    209,
+    21
+   ],
+   "bbox_old": [
+    210,
+    931,
+    209,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "been employed in t",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    209,
+    953,
+    270,
+    28
+   ],
+   "bbox_old": [
+    208,
+    952,
+    270,
+    28
+   ],
+   "conf": 93.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "legal",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    787,
+    919,
+    68,
+    24
+   ],
+   "bbox_old": [
+    787,
+    919,
+    68,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ne Las",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    876,
+    947,
+    90,
+    23
+   ],
+   "bbox_old": [
+    876,
+    947,
+    90,
+    23
+   ],
+   "conf": 61.5,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "capacity to",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    544,
+    965,
+    206,
+    24
+   ],
+   "bbox_old": [
+    544,
+    965,
+    206,
+    24
+   ],
+   "conf": 90.0,
+   "salience": 9,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 44,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 18,
+  "reason_labels": []
+ }
+}

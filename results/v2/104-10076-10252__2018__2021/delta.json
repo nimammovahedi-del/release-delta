@@ -1,0 +1,439 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10076-10252.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091233-05'00'",
+  "modDate": "D:20180310091233-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.277,
+   "inliers": 473,
+   "fit": 0.648,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 44
+   },
+   "revealed": 2,
+   "hidden": 7
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.405,
+   "inliers": 618,
+   "fit": 0.544,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.383,
+   "inliers": 374,
+   "fit": 0.53,
+   "status": "poor-fit"
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.231,
+   "inliers": 608,
+   "fit": 0.699,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 34
+   },
+   "revealed": 0,
+   "hidden": 5
+  }
+ ],
+ "unmatched_old_pages": [
+  2
+ ],
+ "unmatched_new_pages": [
+  0,
+  3
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AMWEE-1",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    378,
+    625,
+    104,
+    19
+   ],
+   "bbox_old": [
+    400,
+    661,
+    103,
+    19
+   ],
+   "conf": 81.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wh 65924 2",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    23,
+    1605,
+    341,
+    50
+   ],
+   "bbox_old": [
+    41,
+    1638,
+    340,
+    51
+   ],
+   "conf": 74.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Background Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    723,
+    553,
+    227,
+    31
+   ],
+   "bbox_old": [
+    746,
+    593,
+    227,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1,
+    528,
+    134
+   ],
+   "bbox_old": [
+    24,
+    32,
+    529,
+    138
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    163,
+    377,
+    267
+   ],
+   "bbox_old": [
+    23,
+    195,
+    378,
+    270
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    986,
+    1126,
+    277,
+    301
+   ],
+   "bbox_old": [
+    1002,
+    1166,
+    277,
+    301
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1187,
+    722,
+    348
+   ],
+   "bbox_old": [
+    19,
+    1221,
+    721,
+    351
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    504,
+    1502,
+    760,
+    93
+   ],
+   "bbox_old": [
+    521,
+    1538,
+    757,
+    96
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    126,
+    1534,
+    438,
+    62
+   ],
+   "bbox_old": [
+    144,
+    1568,
+    436,
+    64
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    0,
+    880,
+    131
+   ],
+   "bbox_old": [
+    2,
+    31,
+    884,
+    131
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    40,
+    241,
+    440,
+    270
+   ],
+   "bbox_old": [
+    44,
+    273,
+    443,
+    270
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1134,
+    958,
+    145,
+    475
+   ],
+   "bbox_old": [
+    1139,
+    984,
+    143,
+    469
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    528,
+    1515,
+    752,
+    96
+   ],
+   "bbox_old": [
+    538,
+    1533,
+    745,
+    100
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1528,
+    439,
+    79
+   ],
+   "bbox_old": [
+    11,
+    1552,
+    438,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 4,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 17,
+  "hidden_spans": 12,
+  "hidden_chars": 19,
+  "image_spans": 11,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 12
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ }
+}

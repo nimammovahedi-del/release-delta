@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185240+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221419+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 4460,
+   "fit": 0.916,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.734,
+   "inliers": 1994,
+   "fit": 0.734,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 27
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe Ret",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    386,
+    49,
+    69,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    69,
+    13
+   ],
+   "conf": 65.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    307,
+    596,
+    43,
+    20
+   ],
+   "bbox_old": [
+    307,
+    596,
+    43,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 94,
+   "words": 14,
+   "bbox_new": [
+    128,
+    1595,
+    1099,
+    16
+   ],
+   "bbox_old": [
+    127,
+    1594,
+    1099,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1618,
+    326,
+    13
+   ],
+   "bbox_old": [
+    26,
+    1618,
+    326,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269349",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    192,
+    381,
+    46,
+    18
+   ],
+   "bbox_old": [
+    191,
+    380,
+    46,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul: Minister",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    192,
+    441,
+    498,
+    19
+   ],
+   "bbox_old": [
+    191,
+    440,
+    498,
+    19
+   ],
+   "conf": 95.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: to UN,",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    191,
+    471,
+    541,
+    24
+   ],
+   "bbox_old": [
+    190,
+    470,
+    541,
+    24
+   ],
+   "conf": 95.4,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    283,
+    501,
+    104,
+    24
+   ],
+   "bbox_old": [
+    282,
+    500,
+    104,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SIN SU,",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    331,
+    777,
+    175,
+    24
+   ],
+   "bbox_old": [
+    330,
+    776,
+    174,
+    24
+   ],
+   "conf": 85.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1115,
+    809,
+    55,
+    19
+   ],
+   "bbox_old": [
+    1114,
+    808,
+    55,
+    19
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    469,
+    1256,
+    42,
+    18
+   ],
+   "bbox_old": [
+    468,
+    1255,
+    41,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    196,
+    1317,
+    287,
+    18
+   ],
+   "bbox_old": [
+    196,
+    1316,
+    286,
+    18
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    213,
+    1345,
+    98,
+    25
+   ],
+   "bbox_old": [
+    213,
+    1344,
+    97,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN",
+   "chars": 90,
+   "words": 14,
+   "bbox_new": [
+    120,
+    1581,
+    1092,
+    15
+   ],
+   "bbox_old": [
+    120,
+    1580,
+    1091,
+    15
+   ],
+   "conf": 95.1,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1603,
+    332,
+    13
+   ],
+   "bbox_old": [
+    20,
+    1602,
+    331,
+    13
+   ],
+   "conf": 95.1,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 331,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 8,
+   "2": 1,
+   "3": 4
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

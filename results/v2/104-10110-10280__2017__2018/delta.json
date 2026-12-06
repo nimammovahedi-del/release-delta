@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10110-10280.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028185433-04'00'",
+  "modDate": "D:20171028185433-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10110-10280.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134409-04'00'",
+  "modDate": "D:20180315134409-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.977,
+   "inliers": 4449,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.934,
+   "inliers": 4077,
+   "fit": 0.934,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 45
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.975,
+   "inliers": 4428,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Recruit",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    770,
+    366,
+    88,
+    18
+   ],
+   "bbox_old": [
+    770,
+    365,
+    88,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018Agent in Place in",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    466,
+    396,
+    216,
+    25
+   ],
+   "bbox_old": [
+    465,
+    395,
+    216,
+    25
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Recrult Agent In Place In",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    643,
+    342,
+    316,
+    31
+   ],
+   "bbox_old": [
+    643,
+    342,
+    315,
+    31
+   ],
+   "conf": 89.2,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "was",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    928,
+    650,
+    38,
+    14
+   ],
+   "bbox_old": [
+    928,
+    649,
+    38,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 16,
+  "reason_labels": []
+ }
+}

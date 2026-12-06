@@ -1,0 +1,346 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094254-04'00'",
+  "modDate": "D:20171103094254-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185343+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.874,
+   "inliers": 4762,
+   "fit": 0.874,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.783,
+   "inliers": 2581,
+   "fit": 0.783,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 27
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "USC Note)",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1007,
+    1344,
+    150,
+    18
+   ],
+   "bbox_old": [
+    1008,
+    1345,
+    151,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vietnamese",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    178,
+    169,
+    153,
+    50
+   ],
+   "bbox_old": [
+    177,
+    168,
+    153,
+    50
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(south)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    228,
+    211,
+    103,
+    28
+   ],
+   "bbox_old": [
+    228,
+    210,
+    103,
+    28
+   ],
+   "conf": 94.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    885,
+    338,
+    83,
+    19
+   ],
+   "bbox_old": [
+    885,
+    338,
+    82,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: TRAN CHANH THANH",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    181,
+    400,
+    503,
+    23
+   ],
+   "bbox_old": [
+    180,
+    399,
+    503,
+    23
+   ],
+   "conf": 93.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Saigon: SECRETAE",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    181,
+    431,
+    319,
+    24
+   ],
+   "bbox_old": [
+    180,
+    430,
+    319,
+    24
+   ],
+   "conf": 93.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 106/TU/SVBAME",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    180,
+    459,
+    335,
+    26
+   ],
+   "bbox_old": [
+    179,
+    458,
+    335,
+    26
+   ],
+   "conf": 91.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tunisia, Tunistia",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    258,
+    612,
+    542,
+    28
+   ],
+   "bbox_old": [
+    257,
+    611,
+    542,
+    28
+   ],
+   "conf": 86.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LADGHAM,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1074,
+    708,
+    115,
+    23
+   ],
+   "bbox_old": [
+    1074,
+    708,
+    114,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "President DE GAULLE",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    715,
+    948,
+    283,
+    20
+   ],
+   "bbox_old": [
+    715,
+    948,
+    282,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vietnamese (Souzh)",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    179,
+    1380,
+    273,
+    26
+   ],
+   "bbox_old": [
+    178,
+    1380,
+    273,
+    26
+   ],
+   "conf": 81.0,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 149,
+  "hidden_spans": 1,
+  "hidden_chars": 9,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

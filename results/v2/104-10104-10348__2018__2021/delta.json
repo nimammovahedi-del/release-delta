@@ -1,0 +1,506 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10104-10348.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092646-05'00'",
+  "modDate": "D:20180310092646-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.267,
+   "inliers": 435,
+   "fit": 0.76,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.512,
+   "inliers": 641,
+   "fit": 0.87,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 16
+   },
+   "revealed": 4,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.286,
+   "inliers": 601,
+   "fit": 0.6,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 11
+   },
+   "revealed": 6,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    172,
+    5,
+    200,
+    70
+   ],
+   "bbox_old": [
+    447,
+    181,
+    201,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    289,
+    59,
+    430,
+    703
+   ],
+   "bbox_old": [
+    565,
+    229,
+    443,
+    711
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    743,
+    111,
+    242,
+    81
+   ],
+   "bbox_old": [
+    1020,
+    276,
+    242,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "providing financial cover for",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    240,
+    1108,
+    369,
+    21
+   ],
+   "bbox_old": [
+    225,
+    1089,
+    368,
+    21
+   ],
+   "conf": 95.5,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that he had a loose",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    913,
+    1321,
+    239,
+    20
+   ],
+   "bbox_old": [
+    896,
+    1304,
+    239,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "attitude towards morals and his sister, Virginia, was reported to be grossly",
+   "chars": 76,
+   "words": 12,
+   "bbox_new": [
+    199,
+    1334,
+    968,
+    37
+   ],
+   "bbox_old": [
+    183,
+    1315,
+    968,
+    40
+   ],
+   "conf": 95.2,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "immoral.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    199,
+    1359,
+    96,
+    17
+   ],
+   "bbox_old": [
+    183,
+    1340,
+    95,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1214,
+    1265,
+    59,
+    134
+   ],
+   "bbox_old": [
+    1198,
+    1249,
+    60,
+    134
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    242,
+    1526,
+    1031,
+    124
+   ],
+   "bbox_old": [
+    224,
+    1507,
+    1032,
+    128
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mentioned, namely SHAW, nee HELIS and nee MONTELEONE were, referred",
+   "chars": 67,
+   "words": 10,
+   "bbox_new": [
+    266,
+    398,
+    841,
+    34
+   ],
+   "bbox_old": [
+    253,
+    381,
+    844,
+    35
+   ],
+   "conf": 89.0,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to in.terms indicating gross immorality with overtones suggesting",
+   "chars": 65,
+   "words": 8,
+   "bbox_new": [
+    268,
+    432,
+    827,
+    26
+   ],
+   "bbox_old": [
+    255,
+    416,
+    829,
+    27
+   ],
+   "conf": 93.2,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "sexual deviation. The rumor appeared to be to the they",
+   "chars": 54,
+   "words": 10,
+   "bbox_new": [
+    269,
+    460,
+    851,
+    23
+   ],
+   "bbox_old": [
+    256,
+    444,
+    853,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "were among the prominent members of a cult whose immorality was",
+   "chars": 63,
+   "words": 11,
+   "bbox_new": [
+    267,
+    486,
+    801,
+    22
+   ],
+   "bbox_old": [
+    254,
+    470,
+    803,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "generally known but to some extent at least, tacitly accepted by",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    268,
+    511,
+    814,
+    22
+   ],
+   "bbox_old": [
+    255,
+    496,
+    816,
+    23
+   ],
+   "conf": 95.2,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "New Orleans society.\"",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    266,
+    534,
+    266,
+    22
+   ],
+   "bbox_old": [
+    253,
+    519,
+    266,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1217,
+    1287,
+    56,
+    116
+   ],
+   "bbox_old": [
+    1198,
+    1278,
+    57,
+    116
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    20,
+    1545,
+    1253,
+    105
+   ],
+   "bbox_old": [
+    6,
+    1531,
+    1246,
+    109
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 4,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 439,
+  "hidden_spans": 5,
+  "hidden_chars": 0,
+  "image_spans": 7,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 7,
+   "3": 6
+  },
+  "top_salience": 77,
+  "reason_labels": []
+ }
+}

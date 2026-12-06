@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10053-10348.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315142050-04'00'",
+  "modDate": "D:20180315142050-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221129094102-05'00'",
+  "modDate": "D:20221129094102-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 4728,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.968,
+   "inliers": 4097,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOB PORTER, CIA,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    551,
+    415,
+    238,
+    32
+   ],
+   "bbox_old": [
+    550,
+    414,
+    238,
+    32
+   ],
+   "conf": 92.3,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PHIL ERICKSON, CIA, stockhoin",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    551,
+    548,
+    437,
+    23
+   ],
+   "bbox_old": [
+    550,
+    547,
+    437,
+    23
+   ],
+   "conf": 84.0,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "eden,)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    142,
+    573,
+    71,
+    22
+   ],
+   "bbox_old": [
+    142,
+    572,
+    70,
+    22
+   ],
+   "conf": 87.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    551,
+    748,
+    74,
+    18
+   ],
+   "bbox_old": [
+    550,
+    748,
+    73,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 50,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 60,
+  "reason_labels": []
+ }
+}

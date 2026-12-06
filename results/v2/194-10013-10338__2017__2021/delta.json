@@ -1,0 +1,337 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Manager 5.0.21 #S1500",
+  "producer": "Adobe PDF Scan Library 3.1",
+  "creationDate": "D:20171102074939-04'00'",
+  "modDate": "D:20171102074939-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.618,
+   "inliers": 602,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.644,
+   "inliers": 752,
+   "fit": 0.934,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.543,
+   "inliers": 516,
+   "fit": 0.821,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 22
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    860,
+    497,
+    318,
+    80
+   ],
+   "bbox_old": [
+    844,
+    532,
+    308,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "PULLEY, Ingrid",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    279,
+    336,
+    175,
+    19
+   ],
+   "bbox_old": [
+    356,
+    416,
+    168,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "20 January 1934,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    367,
+    359,
+    197,
+    21
+   ],
+   "bbox_old": [
+    441,
+    438,
+    189,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "PULLEY, Ingrid",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    74,
+    155,
+    175,
+    23
+   ],
+   "bbox_old": [
+    184,
+    252,
+    167,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "20 January 1934",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    150,
+    177,
+    187,
+    22
+   ],
+   "bbox_old": [
+    257,
+    272,
+    179,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Arthur Lee Jr., Magnolia Court,",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    513,
+    479,
+    435,
+    22
+   ],
+   "bbox_old": [
+    607,
+    562,
+    417,
+    25
+   ],
+   "conf": 93.2,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Clarksdale,",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    71,
+    500,
+    134,
+    18
+   ],
+   "bbox_old": [
+    184,
+    589,
+    128,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Martha Lee, 411 Prince Street, Clarksdale,",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    270,
+    549,
+    527,
+    24
+   ],
+   "bbox_old": [
+    375,
+    632,
+    505,
+    27
+   ],
+   "conf": 94.7,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Arthur Arthur Lee",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    70,
+    573,
+    867,
+    24
+   ],
+   "bbox_old": [
+    184,
+    654,
+    830,
+    30
+   ],
+   "conf": 95.7,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Arthur",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    370,
+    775,
+    75,
+    15
+   ],
+   "bbox_old": [
+    472,
+    855,
+    71,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 149,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

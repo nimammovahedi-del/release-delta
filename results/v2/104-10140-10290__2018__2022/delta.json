@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10140-10290.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093748-05'00'",
+  "modDate": "D:20180310093748-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122232-04'00'",
+  "modDate": "D:20221014122232-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.979,
+   "inliers": 4040,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4168,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4229,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.992,
+   "inliers": 3962,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(2022 UNDER THE PRESIDENT JOHN F. KENNEDY 1992]",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    186,
+    14,
+    940,
+    20
+   ],
+   "bbox_old": [
+    185,
+    13,
+    940,
+    20
+   ],
+   "conf": 89.1,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Breen",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    401,
+    616,
+    72,
+    20
+   ],
+   "bbox_old": [
+    400,
+    615,
+    72,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Robert Hashima",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    297,
+    800,
+    210,
+    49
+   ],
+   "bbox_old": [
+    296,
+    799,
+    210,
+    49
+   ],
+   "conf": 93.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Bob",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    303,
+    908,
+    44,
+    39
+   ],
+   "bbox_old": [
+    302,
+    907,
+    44,
+    39
+   ],
+   "conf": 84.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Deering Davidson",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    298,
+    290,
+    207,
+    46
+   ],
+   "bbox_old": [
+    298,
+    289,
+    207,
+    46
+   ],
+   "conf": 94.5,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 77,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 79,
+  "reason_labels": []
+ }
+}

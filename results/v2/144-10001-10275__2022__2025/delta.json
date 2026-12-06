@@ -1,0 +1,597 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205659+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.881,
+   "inliers": 4576,
+   "fit": 0.881,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.65,
+   "inliers": 2686,
+   "fit": 0.65,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 20
+   },
+   "revealed": 7,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.704,
+   "inliers": 2637,
+   "fit": 0.704,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 8
+   },
+   "revealed": 7,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878956 Doc",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    43,
+    49,
+    376,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    376,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    52,
+    593,
+    147,
+    21
+   ],
+   "bbox_old": [
+    51,
+    592,
+    147,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to JFK, SEN.",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    20,
+    1599,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    20,
+    1598,
+    1198,
+    16
+   ],
+   "conf": 95.8,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    20,
+    1621,
+    186,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1620,
+    186,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID: A4268780",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    42,
+    45,
+    539,
+    26
+   ],
+   "bbox_old": [
+    41,
+    44,
+    538,
+    26
+   ],
+   "conf": 91.6,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKAAH",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    160,
+    196,
+    82,
+    19
+   ],
+   "bbox_old": [
+    159,
+    196,
+    81,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKANA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    159,
+    272,
+    83,
+    19
+   ],
+   "bbox_old": [
+    158,
+    272,
+    82,
+    19
+   ],
+   "conf": 75.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARACAS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    170,
+    1284,
+    103,
+    18
+   ],
+   "bbox_old": [
+    170,
+    1284,
+    102,
+    18
+   ],
+   "conf": 86.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BARQUISIMETO",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    170,
+    1360,
+    180,
+    19
+   ],
+   "bbox_old": [
+    170,
+    1360,
+    179,
+    19
+   ],
+   "conf": 88.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF PRES.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1021,
+    1604,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1021,
+    1604,
+    85,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    19,
+    1626,
+    41,
+    14
+   ],
+   "bbox_old": [
+    19,
+    1625,
+    40,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "the John F. Kennedy Records Act of 1992",
+   "chars": 39,
+   "words": 8,
+   "bbox_new": [
+    454,
+    1626,
+    519,
+    19
+   ],
+   "bbox_old": [
+    455,
+    1627,
+    519,
+    19
+   ],
+   "conf": 95.1,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    490,
+    423,
+    369,
+    176
+   ],
+   "bbox_old": [
+    489,
+    422,
+    369,
+    176
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268780",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "yENEZUELAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    39,
+    151,
+    144,
+    20
+   ],
+   "bbox_old": [
+    39,
+    150,
+    144,
+    20
+   ],
+   "conf": 57.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARACAS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    95,
+    332,
+    103,
+    19
+   ],
+   "bbox_old": [
+    95,
+    331,
+    103,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BARQUISIMETO",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    95,
+    407,
+    180,
+    19
+   ],
+   "bbox_old": [
+    95,
+    406,
+    180,
+    19
+   ],
+   "conf": 87.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE KCS, 2i5gZ",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    449,
+    1439,
+    360,
+    27
+   ],
+   "bbox_old": [
+    448,
+    1438,
+    359,
+    27
+   ],
+   "conf": 81.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES.",
+   "chars": 97,
+   "words": 14,
+   "bbox_new": [
+    21,
+    1581,
+    1087,
+    16
+   ],
+   "bbox_old": [
+    20,
+    1580,
+    1086,
+    16
+   ],
+   "conf": 94.8,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    21,
+    1603,
+    333,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1603,
+    333,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    186,
+    25,
+    758,
+    128
+   ],
+   "bbox_old": [
+    186,
+    24,
+    758,
+    128
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 322,
+  "hidden_spans": 3,
+  "hidden_chars": 39,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 12,
+   "2": 3,
+   "3": 5
+  },
+  "top_salience": 83,
+  "reason_labels": []
+ }
+}

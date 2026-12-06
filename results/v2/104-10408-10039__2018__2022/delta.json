@@ -1,0 +1,234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10408-10039.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310123820-05'00'",
+  "modDate": "D:20180310123820-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122104-04'00'",
+  "modDate": "D:20221014122104-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.998,
+   "inliers": 3575,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.991,
+   "inliers": 3411,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 3570,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.984,
+   "inliers": 3725,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dean",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    402,
+    1236,
+    63,
+    22
+   ],
+   "bbox_old": [
+    401,
+    1236,
+    63,
+    22
+   ],
+   "conf": 71.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Dean",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    444,
+    1391,
+    66,
+    25
+   ],
+   "bbox_old": [
+    443,
+    1391,
+    66,
+    25
+   ],
+   "conf": 76.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cHorace",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    279,
+    1698,
+    106,
+    22
+   ],
+   "bbox_old": [
+    278,
+    1698,
+    106,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Horace Speed,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    533,
+    1479,
+    200,
+    24
+   ],
+   "bbox_old": [
+    532,
+    1479,
+    200,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico City Station",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    476,
+    887,
+    294,
+    24
+   ],
+   "bbox_old": [
+    476,
+    886,
+    293,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ }
+}

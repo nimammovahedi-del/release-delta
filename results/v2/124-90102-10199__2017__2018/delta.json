@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.849,
+   "inliers": 4191,
+   "fit": 0.849,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 4
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.992,
+   "inliers": 4211,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "under the F.",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    944,
+    144,
+    189,
+    9
+   ],
+   "bbox_old": [
+    944,
+    145,
+    189,
+    9
+   ],
+   "conf": 91.7,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992 (44 USC",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    967,
+    181,
+    215,
+    12
+   ],
+   "bbox_old": [
+    967,
+    182,
+    215,
+    12
+   ],
+   "conf": 89.6,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "107 Note). 55355",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    853,
+    200,
+    294,
+    12
+   ],
+   "bbox_old": [
+    853,
+    201,
+    294,
+    12
+   ],
+   "conf": 80.3,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ate: 11-24-2017",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    852,
+    218,
+    169,
+    9
+   ],
+   "bbox_old": [
+    852,
+    219,
+    169,
+    9
+   ],
+   "conf": 74.0,
+   "salience": 54,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 4,
+  "hidden_chars": 62,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10210-10327.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130459-05'00'",
+  "modDate": "D:20180310130459-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221122092003-05'00'",
+  "modDate": "D:20221122092003-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.991,
+   "inliers": 4936,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.992,
+   "inliers": 4565,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 4418,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paul",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    285,
+    574,
+    61,
+    18
+   ],
+   "bbox_old": [
+    285,
+    574,
+    61,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Loe",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    699,
+    764,
+    54,
+    43
+   ],
+   "bbox_old": [
+    699,
+    764,
+    54,
+    42
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Loe",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    650,
+    890,
+    56,
+    38
+   ],
+   "bbox_old": [
+    650,
+    889,
+    56,
+    37
+   ],
+   "conf": 65.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the CIA official",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    832,
+    797,
+    240,
+    20
+   ],
+   "bbox_old": [
+    832,
+    797,
+    240,
+    20
+   ],
+   "conf": 70.0,
+   "salience": 35,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 16,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 35,
+  "reason_labels": []
+ }
+}

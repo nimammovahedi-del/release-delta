@@ -1,0 +1,270 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10087-10130.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091752-05'00'",
+  "modDate": "D:20180310091752-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.715,
+   "inliers": 1007,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.748,
+   "inliers": 1076,
+   "fit": 0.998,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.728,
+   "inliers": 1000,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.746,
+   "inliers": 795,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 13
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.668,
+   "inliers": 1501,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thomas J. Flores",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    121,
+    171,
+    199,
+    18
+   ],
+   "bbox_old": [
+    182,
+    188,
+    199,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    924,
+    253,
+    74,
+    17
+   ],
+   "bbox_old": [
+    986,
+    264,
+    74,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    142,
+    473,
+    74,
+    16
+   ],
+   "bbox_old": [
+    207,
+    489,
+    74,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    114,
+    750,
+    75,
+    17
+   ],
+   "bbox_old": [
+    182,
+    764,
+    75,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    114,
+    901,
+    73,
+    17
+   ],
+   "bbox_old": [
+    183,
+    914,
+    73,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flores",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    111,
+    1102,
+    75,
+    17
+   ],
+   "bbox_old": [
+    183,
+    1114,
+    75,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 16,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ }
+}

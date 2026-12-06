@@ -1,0 +1,280 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10088-10137.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091817-05'00'",
+  "modDate": "D:20180310091817-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.388,
+   "inliers": 1093,
+   "fit": 0.932,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 36,
+    "hide": 22
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.359,
+   "inliers": 1244,
+   "fit": 0.95,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.375,
+   "inliers": 908,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 19
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.377,
+   "inliers": 1139,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 14
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Earie",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    806,
+    1184,
+    74,
+    31
+   ],
+   "bbox_old": [
+    793,
+    1140,
+    74,
+    31
+   ],
+   "conf": 59.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    597,
+    902,
+    76,
+    17
+   ],
+   "bbox_old": [
+    593,
+    863,
+    76,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paris",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    208,
+    926,
+    78,
+    18
+   ],
+   "bbox_old": [
+    203,
+    884,
+    78,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ris",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    346,
+    1266,
+    46,
+    18
+   ],
+   "bbox_old": [
+    339,
+    1219,
+    46,
+    18
+   ],
+   "conf": 78.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    408,
+    1370,
+    93,
+    17
+   ],
+   "bbox_old": [
+    401,
+    1321,
+    93,
+    17
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    613,
+    403,
+    91,
+    17
+   ],
+   "bbox_old": [
+    607,
+    353,
+    91,
+    17
+   ],
+   "conf": 62.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    207,
+    428,
+    97,
+    17
+   ],
+   "bbox_old": [
+    201,
+    376,
+    97,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 7,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 10,
+  "reason_labels": []
+ }
+}

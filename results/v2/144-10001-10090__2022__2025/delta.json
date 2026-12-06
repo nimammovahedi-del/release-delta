@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204916+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.875,
+   "inliers": 4170,
+   "fit": 0.875,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 18
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.925,
+   "inliers": 3204,
+   "fit": 0.925,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 20
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878863",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    48,
+    144,
+    14
+   ],
+   "bbox_old": [
+    41,
+    47,
+    144,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN.",
+   "chars": 107,
+   "words": 16,
+   "bbox_new": [
+    33,
+    1590,
+    1199,
+    16
+   ],
+   "bbox_old": [
+    33,
+    1589,
+    1198,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1612,
+    326,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1611,
+    326,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Released on 08-05-2022 under the John F. Kennedy Records Act of 1992",
+   "chars": 68,
+   "words": 12,
+   "bbox_new": [
+    206,
+    1243,
+    813,
+    20
+   ],
+   "bbox_old": [
+    207,
+    1243,
+    812,
+    20
+   ],
+   "conf": 95.4,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pc 6878863",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    62,
+    46,
+    124,
+    17
+   ],
+   "bbox_old": [
+    61,
+    45,
+    124,
+    17
+   ],
+   "conf": 75.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MXDN",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    400,
+    116,
+    65,
+    33
+   ],
+   "bbox_old": [
+    399,
+    115,
+    65,
+    33
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Havana: Ambassador BOSQUES",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    178,
+    379,
+    466,
+    25
+   ],
+   "bbox_old": [
+    177,
+    379,
+    466,
+    25
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Mexico City: Foreign Ministry",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    177,
+    409,
+    515,
+    26
+   ],
+   "bbox_old": [
+    176,
+    409,
+    515,
+    26
+   ],
+   "conf": 95.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "enciphered",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    602,
+    516,
+    148,
+    24
+   ],
+   "bbox_old": [
+    602,
+    516,
+    148,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 02472",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    451,
+    1256,
+    442,
+    20
+   ],
+   "bbox_old": [
+    451,
+    1255,
+    441,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Order 14176, DECLASS. OF RECORDS CONC. THE ASSASSINATIONS OF PRES. JFK, SEN",
+   "chars": 75,
+   "words": 12,
+   "bbox_new": [
+    423,
+    1408,
+    842,
+    14
+   ],
+   "bbox_old": [
+    423,
+    1407,
+    841,
+    14
+   ],
+   "conf": 94.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE DR.",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    130,
+    1430,
+    176,
+    11
+   ],
+   "bbox_old": [
+    130,
+    1429,
+    176,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 300,
+  "hidden_spans": 1,
+  "hidden_chars": 68,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 4,
+   "2": 1,
+   "3": 4
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10110-10042.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092845-05'00'",
+  "modDate": "D:20180310092845-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014122004-04'00'",
+  "modDate": "D:20221014122004-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 2927,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3916,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Congo.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    681,
+    758,
+    142,
+    32
+   ],
+   "bbox_old": [
+    680,
+    757,
+    141,
+    32
+   ],
+   "conf": 91.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Approval on 15 November",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    872,
+    814,
+    292,
+    23
+   ],
+   "bbox_old": [
+    871,
+    813,
+    291,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for use as a PM-Pilot in",
+   "chars": 24,
+   "words": 6,
+   "bbox_new": [
+    747,
+    827,
+    302,
+    43
+   ],
+   "bbox_old": [
+    746,
+    826,
+    301,
+    43
+   ],
+   "conf": 88.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "be willing to help the",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    726,
+    1378,
+    278,
+    21
+   ],
+   "bbox_old": [
+    725,
+    1378,
+    278,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "U. S. if she were approached in the proper",
+   "chars": 42,
+   "words": 9,
+   "bbox_new": [
+    166,
+    1394,
+    535,
+    40
+   ],
+   "bbox_old": [
+    165,
+    1394,
+    535,
+    40
+   ],
+   "conf": 94.3,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 111,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ }
+}

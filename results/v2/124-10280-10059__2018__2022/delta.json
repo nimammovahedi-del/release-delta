@@ -1,0 +1,158 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10280-10059.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130719-05'00'",
+  "modDate": "D:20180310130719-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221129094105-05'00'",
+  "modDate": "D:20221129094105-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.994,
+   "inliers": 4981,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.922,
+   "inliers": 3729,
+   "fit": 0.922,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[era",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    616,
+    169,
+    41,
+    20
+   ],
+   "bbox_old": [
+    616,
+    168,
+    40,
+    20
+   ],
+   "conf": 66.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(DIRECT OR, GE RAL",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    682,
+    608,
+    263,
+    57
+   ],
+   "bbox_old": [
+    682,
+    608,
+    263,
+    57
+   ],
+   "conf": 75.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF OPERAT Lows",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    849,
+    747,
+    188,
+    20
+   ],
+   "bbox_old": [
+    849,
+    747,
+    188,
+    20
+   ],
+   "conf": 76.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": []
+ }
+}

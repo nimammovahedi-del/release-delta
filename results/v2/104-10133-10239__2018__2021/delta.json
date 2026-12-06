@@ -1,0 +1,142 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10133-10239.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093654-05'00'",
+  "modDate": "D:20180310093654-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.661,
+   "inliers": 892,
+   "fit": 0.955,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madrid Station.",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    146,
+    922,
+    231,
+    26
+   ],
+   "bbox_old": [
+    213,
+    889,
+    231,
+    27
+   ],
+   "conf": 95.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "D, round",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    885,
+    270,
+    103,
+    42
+   ],
+   "bbox_old": [
+    957,
+    250,
+    102,
+    42
+   ],
+   "conf": 65.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "9 Not Rep,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    903,
+    290,
+    103,
+    41
+   ],
+   "bbox_old": [
+    974,
+    271,
+    103,
+    40
+   ],
+   "conf": 85.3,
+   "salience": 67,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 15,
+  "hidden_spans": 2,
+  "hidden_chars": 18,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ }
+}

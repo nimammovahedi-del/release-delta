@@ -1,0 +1,195 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10273-10321.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310120315-05'00'",
+  "modDate": "D:20180310120315-05'00'",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.634,
+   "inliers": 940,
+   "fit": 0.933,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 37
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.48,
+   "inliers": 1138,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.548,
+   "inliers": 894,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.476,
+   "inliers": 1166,
+   "fit": 0.952,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 7,
+   "match": 0.471,
+   "inliers": 921,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 9,
+   "match": 0.484,
+   "inliers": 1512,
+   "fit": 0.889,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  3,
+  4,
+  7
+ ],
+ "unmatched_new_pages": [
+  0,
+  4,
+  5,
+  8
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MIAMI)",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    762,
+    713,
+    139,
+    20
+   ],
+   "bbox_old": [
+    734,
+    684,
+    138,
+    20
+   ],
+   "conf": 86.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA/MIAMI,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    538,
+    551,
+    138,
+    20
+   ],
+   "bbox_old": [
+    519,
+    519,
+    137,
+    19
+   ],
+   "conf": 78.0,
+   "salience": 27,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 9,
+  "pages_new": 10,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ }
+}

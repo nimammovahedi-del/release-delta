@@ -1,0 +1,236 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10049-10221.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085434-05'00'",
+  "modDate": "D:20180310085434-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.741,
+   "inliers": 955,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.733,
+   "inliers": 1042,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 17
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.681,
+   "inliers": 1246,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.748,
+   "inliers": 1195,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.753,
+   "inliers": 1101,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.622,
+   "inliers": 1439,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Security Clearance: request in March 1955 by the Monetary Branch/",
+   "chars": 65,
+   "words": 10,
+   "bbox_new": [
+    106,
+    820,
+    1024,
+    41
+   ],
+   "bbox_old": [
+    83,
+    808,
+    1016,
+    59
+   ],
+   "conf": 91.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Finance Division.",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    106,
+    846,
+    268,
+    24
+   ],
+   "bbox_old": [
+    83,
+    848,
+    266,
+    28
+   ],
+   "conf": 95.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1955 and canceled",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    843,
+    1041,
+    268,
+    24
+   ],
+   "bbox_old": [
+    818,
+    1030,
+    266,
+    28
+   ],
+   "conf": 95.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "because of her resignation on 21, August 1959,",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    100,
+    1054,
+    719,
+    34
+   ],
+   "bbox_old": [
+    82,
+    1048,
+    712,
+    46
+   ],
+   "conf": 89.2,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 145,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123706-05'00'",
+  "modDate": "D:20221207123706-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163602-04'00'",
+  "modDate": "D:20230614163602-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4893,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.985,
+   "inliers": 4530,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 0
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO CITY.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    252,
+    535,
+    145,
+    16
+   ],
+   "bbox_old": [
+    251,
+    535,
+    145,
+    16
+   ],
+   "conf": 89.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    687,
+    828,
+    83,
+    13
+   ],
+   "bbox_old": [
+    686,
+    828,
+    83,
+    13
+   ],
+   "conf": 60.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILLS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    604,
+    342,
+    77,
+    17
+   ],
+   "bbox_old": [
+    603,
+    341,
+    76,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILLS)\u2019",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    819,
+    576,
+    75,
+    24
+   ],
+   "bbox_old": [
+    818,
+    576,
+    75,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(BURGGRAF);",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    668,
+    815,
+    130,
+    17
+   ],
+   "bbox_old": [
+    667,
+    815,
+    130,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(CADENA),",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    215,
+    831,
+    102,
+    17
+   ],
+   "bbox_old": [
+    215,
+    830,
+    101,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(CRAWFORD),;",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    744,
+    859,
+    141,
+    17
+   ],
+   "bbox_old": [
+    743,
+    859,
+    141,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 63,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 7,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.821,
+   "inliers": 1858,
+   "fit": 0.821,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.898,
+   "inliers": 1604,
+   "fit": 0.898,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 11
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 2052,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1981,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    629,
+    1243,
+    644,
+    40
+   ],
+   "bbox_old": [
+    627,
+    1243,
+    642,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1050,
+    214,
+    132,
+    12
+   ],
+   "bbox_old": [
+    1048,
+    216,
+    132,
+    12
+   ],
+   "conf": 95.3,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WYNNE MILLER",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    375,
+    808,
+    226,
+    18
+   ],
+   "bbox_old": [
+    374,
+    808,
+    225,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENNY. H, BICKERS",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    375,
+    832,
+    242,
+    20
+   ],
+   "bbox_old": [
+    374,
+    832,
+    241,
+    19
+   ],
+   "conf": 83.7,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELMER. WATSON",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    375,
+    857,
+    182,
+    19
+   ],
+   "bbox_old": [
+    374,
+    857,
+    181,
+    18
+   ],
+   "conf": 87.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ED BUTLER",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    619,
+    932,
+    134,
+    21
+   ],
+   "bbox_old": [
+    617,
+    932,
+    133,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM B, WILSON",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    619,
+    1005,
+    257,
+    20
+   ],
+   "bbox_old": [
+    617,
+    1005,
+    256,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT L, ALBRITTEN",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    619,
+    1030,
+    288,
+    26
+   ],
+   "bbox_old": [
+    617,
+    1030,
+    287,
+    26
+   ],
+   "conf": 90.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WYNNE H. MILLER",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    543,
+    1206,
+    227,
+    22
+   ],
+   "bbox_old": [
+    542,
+    1206,
+    226,
+    22
+   ],
+   "conf": 85.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ED BUTEER",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    787,
+    1230,
+    135,
+    18
+   ],
+   "bbox_old": [
+    785,
+    1230,
+    134,
+    18
+   ],
+   "conf": 88.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELMER WATSON",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    544,
+    1255,
+    181,
+    19
+   ],
+   "bbox_old": [
+    543,
+    1255,
+    180,
+    19
+   ],
+   "conf": 82.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENNY BICKERS",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    543,
+    1281,
+    243,
+    17
+   ],
+   "bbox_old": [
+    542,
+    1281,
+    242,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 136,
+  "hidden_spans": 1,
+  "hidden_chars": 11,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 11,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

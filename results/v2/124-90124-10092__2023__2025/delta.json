@@ -1,0 +1,243 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162511-04'00'",
+  "modDate": "D:20230614162511-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034223-04'00'",
+  "modDate": "D:20250318034223-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3519,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.977,
+   "inliers": 3250,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 3
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 3645,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Information received from [the local office",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    254,
+    707,
+    624,
+    19
+   ],
+   "bbox_old": [
+    253,
+    706,
+    623,
+    19
+   ],
+   "conf": 82.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Central Intelligence Agency) on May 30, 1965, revealed that",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    105,
+    729,
+    891,
+    26
+   ],
+   "bbox_old": [
+    105,
+    728,
+    890,
+    26
+   ],
+   "conf": 95.2,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is employed by the Cia.",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    104,
+    805,
+    336,
+    23
+   ],
+   "bbox_old": [
+    104,
+    805,
+    335,
+    23
+   ],
+   "conf": 95.6,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ALL FBI INFORMATION CONTAINED",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    4,
+    10,
+    315,
+    11
+   ],
+   "bbox_old": [
+    5,
+    11,
+    314,
+    11
+   ],
+   "conf": 89.8,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "HEREIN IS UNCLASSIFIED",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    4,
+    31,
+    239,
+    12
+   ],
+   "bbox_old": [
+    5,
+    32,
+    238,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DATE ADG",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    4,
+    53,
+    350,
+    11
+   ],
+   "bbox_old": [
+    5,
+    54,
+    349,
+    11
+   ],
+   "conf": 93.5,
+   "salience": 69,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 103,
+  "hidden_spans": 3,
+  "hidden_chars": 59,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 3
+  },
+  "top_salience": 69,
+  "reason_labels": []
+ }
+}

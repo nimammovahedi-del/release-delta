@@ -1,0 +1,191 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125342-05'00'",
+  "modDate": "D:20221207125342-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034143-04'00'",
+  "modDate": "D:20250318034143-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.965,
+   "inliers": 3766,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hills",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    366,
+    772,
+    48,
+    13
+   ],
+   "bbox_old": [
+    366,
+    772,
+    47,
+    13
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018Silver Spring, Mad,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    296,
+    788,
+    192,
+    27
+   ],
+   "bbox_old": [
+    296,
+    788,
+    191,
+    27
+   ],
+   "conf": 80.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Apartments \u2018East-West spring,",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    513,
+    821,
+    446,
+    26
+   ],
+   "bbox_old": [
+    513,
+    820,
+    446,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wilson",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    453,
+    883,
+    60,
+    29
+   ],
+   "bbox_old": [
+    452,
+    883,
+    60,
+    29
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "University Comittee for Political and Social",
+   "chars": 44,
+   "words": 6,
+   "bbox_new": [
+    293,
+    1050,
+    446,
+    17
+   ],
+   "bbox_old": [
+    293,
+    1049,
+    446,
+    17
+   ],
+   "conf": 95.3,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 93,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

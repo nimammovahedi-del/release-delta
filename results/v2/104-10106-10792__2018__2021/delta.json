@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10106-10792.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092808-05'00'",
+  "modDate": "D:20180310092808-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.795,
+   "inliers": 996,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.741,
+   "inliers": 1018,
+   "fit": 0.954,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an Agency",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    950,
+    637,
+    136,
+    20
+   ],
+   "bbox_old": [
+    939,
+    644,
+    135,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "asset",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    177,
+    673,
+    76,
+    16
+   ],
+   "bbox_old": [
+    170,
+    679,
+    75,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Station asset,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    385,
+    1126,
+    270,
+    21
+   ],
+   "bbox_old": [
+    377,
+    1131,
+    268,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BADE",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    293,
+    1624,
+    50,
+    39
+   ],
+   "bbox_old": [
+    285,
+    1631,
+    49,
+    39
+   ],
+   "conf": 74.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A JMWAVE asset,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    269,
+    416,
+    226,
+    21
+   ],
+   "bbox_old": [
+    259,
+    422,
+    225,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the JMWAVE asset",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    255,
+    493,
+    244,
+    18
+   ],
+   "bbox_old": [
+    244,
+    498,
+    243,
+    17
+   ],
+   "conf": 93.3,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 53,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ }
+}

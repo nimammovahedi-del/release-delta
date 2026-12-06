@@ -1,0 +1,277 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125058-05'00'",
+  "modDate": "D:20221207125058-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162805-04'00'",
+  "modDate": "D:20230614162805-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4982,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.961,
+   "inliers": 3709,
+   "fit": 0.961,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 1
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jim",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    973,
+    221,
+    38,
+    16
+   ],
+   "bbox_old": [
+    972,
+    221,
+    37,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "young, short, red-haired, agiressive,",
+   "chars": 37,
+   "words": 4,
+   "bbox_new": [
+    429,
+    992,
+    483,
+    26
+   ],
+   "bbox_old": [
+    428,
+    991,
+    483,
+    26
+   ],
+   "conf": 91.2,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a missionary",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    1036,
+    1043,
+    153,
+    21
+   ],
+   "bbox_old": [
+    1035,
+    1042,
+    153,
+    21
+   ],
+   "conf": 94.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for the Morm-n Church in Austria with his wife, Ogden, Utah",
+   "chars": 59,
+   "words": 11,
+   "bbox_new": [
+    62,
+    1088,
+    984,
+    31
+   ],
+   "bbox_old": [
+    61,
+    1087,
+    984,
+    31
+   ],
+   "conf": 94.3,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gen, Sterling RYSOR'E",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    665,
+    1145,
+    276,
+    23
+   ],
+   "bbox_old": [
+    664,
+    1144,
+    276,
+    23
+   ],
+   "conf": 85.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RYSOR sensitive, flushes",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    536,
+    1192,
+    575,
+    25
+   ],
+   "bbox_old": [
+    535,
+    1191,
+    575,
+    25
+   ],
+   "conf": 87.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "manner yet expresses his opinions",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    430,
+    1250,
+    430,
+    24
+   ],
+   "bbox_old": [
+    429,
+    1249,
+    430,
+    24
+   ],
+   "conf": 94.8,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    112,
+    1296,
+    936,
+    35
+   ],
+   "bbox_old": [
+    111,
+    1295,
+    936,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 174,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 81,
+  "reason_labels": []
+ }
+}

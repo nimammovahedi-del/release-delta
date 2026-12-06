@@ -1,0 +1,215 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121837-05'00'",
+  "modDate": "D:20221207121837-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230420085932-04'00'",
+  "modDate": "D:20230420085932-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.997,
+   "inliers": 4004,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 2
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nish",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    458,
+    510,
+    53,
+    18
+   ],
+   "bbox_old": [
+    458,
+    510,
+    53,
+    17
+   ],
+   "conf": 83.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Spanish En s}",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    632,
+    523,
+    204,
+    39
+   ],
+   "bbox_old": [
+    632,
+    522,
+    204,
+    39
+   ],
+   "conf": 65.7,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Spanish Anbassadory",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    784,
+    570,
+    257,
+    42
+   ],
+   "bbox_old": [
+    784,
+    569,
+    257,
+    42
+   ],
+   "conf": 78.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador in Tokyo)",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    114,
+    670,
+    251,
+    21
+   ],
+   "bbox_old": [
+    114,
+    669,
+    250,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Tokyo},",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    116,
+    882,
+    790,
+    42
+   ],
+   "bbox_old": [
+    116,
+    881,
+    789,
+    42
+   ],
+   "conf": 70.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Spanish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    877,
+    1041,
+    91,
+    31
+   ],
+   "bbox_old": [
+    876,
+    1040,
+    91,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 12,
+  "reason_labels": []
+ }
+}

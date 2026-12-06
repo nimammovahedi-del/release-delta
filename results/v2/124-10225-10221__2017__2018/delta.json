@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107132942-05'00'",
+  "modDate": "D:20171107132942-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 2380,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.982,
+   "inliers": 2552,
+   "fit": 0.982,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.984,
+   "inliers": 2251,
+   "fit": 0.984,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.967,
+   "inliers": 2060,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.898,
+   "inliers": 2511,
+   "fit": 0.898,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICKEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    912,
+    879,
+    90,
+    18
+   ],
+   "bbox_old": [
+    911,
+    879,
+    89,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ESTEBAN,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    188,
+    902,
+    115,
+    23
+   ],
+   "bbox_old": [
+    188,
+    902,
+    114,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1168,
+    873,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1168,
+    874,
+    86,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICKEY ESTEBAN,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    380,
+    483,
+    219,
+    22
+   ],
+   "bbox_old": [
+    379,
+    483,
+    218,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICKEY ESTEBAN MICKEY ESTEBAN",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    183,
+    457,
+    768,
+    19
+   ],
+   "bbox_old": [
+    183,
+    457,
+    767,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICKEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    350,
+    532,
+    89,
+    18
+   ],
+   "bbox_old": [
+    349,
+    532,
+    88,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1168,
+    451,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1168,
+    452,
+    86,
+    13
+   ],
+   "conf": 94.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICKEY ESTEBAN,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    422,
+    423,
+    220,
+    22
+   ],
+   "bbox_old": [
+    421,
+    423,
+    219,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1168,
+    419,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1168,
+    420,
+    86,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 79,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 4,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

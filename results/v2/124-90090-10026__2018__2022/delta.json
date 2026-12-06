@@ -1,0 +1,185 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.56,
+   "inliers": 296,
+   "fit": 0.806,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.46,
+   "inliers": 412,
+   "fit": 0.365,
+   "status": "poor-fit"
+  },
+  {
+   "old": 3,
+   "new": 2,
+   "match": 0.596,
+   "inliers": 434,
+   "fit": 0.394,
+   "status": "poor-fit"
+  },
+  {
+   "old": 4,
+   "new": 3,
+   "match": 0.639,
+   "inliers": 302,
+   "fit": 0.324,
+   "status": "poor-fit"
+  },
+  {
+   "old": 5,
+   "new": 4,
+   "match": 0.51,
+   "inliers": 285,
+   "fit": 0.367,
+   "status": "poor-fit"
+  },
+  {
+   "old": 6,
+   "new": 5,
+   "match": 0.415,
+   "inliers": 398,
+   "fit": 0.806,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 41,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 5,
+   "page_old": 6,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    909,
+    1581,
+    280,
+    31
+   ],
+   "bbox_old": [
+    739,
+    1196,
+    203,
+    26
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    402,
+    1777,
+    161,
+    93
+   ],
+   "bbox_old": [
+    371,
+    1334,
+    116,
+    70
+   ],
+   "conf": 0.0,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1393,
+    1963,
+    217,
+    200
+   ],
+   "bbox_old": [
+    1087,
+    1485,
+    158,
+    151
+   ],
+   "conf": 0.0,
+   "salience": 83,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 83,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ }
+}

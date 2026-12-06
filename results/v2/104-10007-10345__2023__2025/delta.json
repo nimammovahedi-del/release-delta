@@ -1,0 +1,381 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614154319-04'00'",
+  "modDate": "D:20230614154319-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318033831-04'00'",
+  "modDate": "D:20250318033831-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.997,
+   "inliers": 4911,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 4926,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.99,
+   "inliers": 4508,
+   "fit": 0.99,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.964,
+   "inliers": 3720,
+   "fit": 0.964,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 4323,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.987,
+   "inliers": 4850,
+   "fit": 0.987,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kuala",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    751,
+    850,
+    70,
+    18
+   ],
+   "bbox_old": [
+    750,
+    850,
+    69,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rangoon",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    751,
+    993,
+    101,
+    22
+   ],
+   "bbox_old": [
+    750,
+    993,
+    100,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Taipei",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    750,
+    1073,
+    115,
+    27
+   ],
+   "bbox_old": [
+    749,
+    1073,
+    114,
+    27
+   ],
+   "conf": 88.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Aden",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    173,
+    260,
+    60,
+    17
+   ],
+   "bbox_old": [
+    172,
+    260,
+    60,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ammani~",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    173,
+    290,
+    129,
+    16
+   ],
+   "bbox_old": [
+    172,
+    290,
+    129,
+    16
+   ],
+   "conf": 62.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Colombo",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    174,
+    431,
+    107,
+    18
+   ],
+   "bbox_old": [
+    173,
+    431,
+    107,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Damascus",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    172,
+    461,
+    126,
+    16
+   ],
+   "bbox_old": [
+    171,
+    461,
+    126,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Karachi",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    173,
+    545,
+    97,
+    17
+   ],
+   "bbox_old": [
+    172,
+    545,
+    97,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Reykjavik",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    739,
+    602,
+    120,
+    21
+   ],
+   "bbox_old": [
+    739,
+    602,
+    120,
+    21
+   ],
+   "conf": 89.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paramaribo",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    167,
+    622,
+    149,
+    17
+   ],
+   "bbox_old": [
+    167,
+    621,
+    148,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 9,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 9,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 10,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 9,
+  "reason_labels": []
+ }
+}

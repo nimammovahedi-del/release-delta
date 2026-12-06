@@ -1,0 +1,173 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.771,
+   "inliers": 1516,
+   "fit": 0.771,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2458,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1024,
+    509,
+    8,
+    10
+   ],
+   "bbox_old": [
+    1022,
+    510,
+    7,
+    9
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Records Collect",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    953,
+    525,
+    110,
+    14
+   ],
+   "bbox_old": [
+    951,
+    526,
+    109,
+    13
+   ],
+   "conf": 89.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Records",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1078,
+    223,
+    84,
+    12
+   ],
+   "bbox_old": [
+    1077,
+    225,
+    84,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    1041,
+    248,
+    132,
+    12
+   ],
+   "bbox_old": [
+    1040,
+    250,
+    132,
+    12
+   ],
+   "conf": 95.7,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 15,
+  "hidden_spans": 2,
+  "hidden_chars": 18,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

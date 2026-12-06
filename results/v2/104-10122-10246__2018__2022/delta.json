@@ -1,0 +1,168 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10122-10246.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310093304-05'00'",
+  "modDate": "D:20180310093304-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221115091930-05'00'",
+  "modDate": "D:20221115091930-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.97,
+   "inliers": 3139,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(thomas Earl Evans",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    82,
+    201,
+    232,
+    51
+   ],
+   "bbox_old": [
+    82,
+    201,
+    231,
+    50
+   ],
+   "conf": 84.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Subject this as a cover to",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    522,
+    521,
+    409,
+    24
+   ],
+   "bbox_old": [
+    521,
+    520,
+    409,
+    24
+   ],
+   "conf": 94.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "enable him to meet with",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    102,
+    574,
+    292,
+    19
+   ],
+   "bbox_old": [
+    102,
+    573,
+    291,
+    19
+   ],
+   "conf": 94.8,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "us Soviet",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    472,
+    572,
+    112,
+    19
+   ],
+   "bbox_old": [
+    471,
+    571,
+    112,
+    19
+   ],
+   "conf": 80.5,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 76,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 34,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125126-05'00'",
+  "modDate": "D:20221207125126-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162908-04'00'",
+  "modDate": "D:20230614162908-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4979,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.977,
+   "inliers": 4079,
+   "fit": 0.977,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.965,
+   "inliers": 2262,
+   "fit": 0.965,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 1
+   },
+   "revealed": 16,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P.D.'s",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    675,
+    1048,
+    87,
+    17
+   ],
+   "bbox_old": [
+    675,
+    1047,
+    87,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P.D.'s",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    180,
+    1218,
+    87,
+    18
+   ],
+   "bbox_old": [
+    179,
+    1217,
+    86,
+    18
+   ],
+   "conf": 84.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P.D.'s",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    426,
+    503,
+    87,
+    18
+   ],
+   "bbox_old": [
+    426,
+    503,
+    86,
+    18
+   ],
+   "conf": 59.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Harvey had a thyroid problem. As one of the",
+   "chars": 43,
+   "words": 9,
+   "bbox_new": [
+    260,
+    677,
+    656,
+    27
+   ],
+   "bbox_old": [
+    260,
+    676,
+    655,
+    27
+   ],
+   "conf": 90.4,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"CIA's most int\u00e9r sting characters\", Harvey was",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    187,
+    699,
+    699,
+    27
+   ],
+   "bbox_old": [
+    187,
+    698,
+    698,
+    27
+   ],
+   "conf": 94.6,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "often talked about}; P.D. has difficulty separating",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    185,
+    726,
+    746,
+    23
+   ],
+   "bbox_old": [
+    185,
+    725,
+    745,
+    23
+   ],
+   "conf": 89.4,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "personal experience from rumors. Describing",
+   "chars": 43,
+   "words": 5,
+   "bbox_new": [
+    185,
+    752,
+    656,
+    22
+   ],
+   "bbox_old": [
+    185,
+    751,
+    655,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Harvey as a \"four martini man at",
+   "chars": 32,
+   "words": 7,
+   "bbox_new": [
+    186,
+    776,
+    476,
+    22
+   ],
+   "bbox_old": [
+    186,
+    775,
+    475,
+    22
+   ],
+   "conf": 95.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "which, coupled with Harvey's thyroid medicine,",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    184,
+    801,
+    683,
+    22
+   ],
+   "bbox_old": [
+    184,
+    800,
+    682,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "caused Harvey to be sleepy, etc., after lunch. In",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    186,
+    827,
+    745,
+    22
+   ],
+   "bbox_old": [
+    186,
+    826,
+    744,
+    22
+   ],
+   "conf": 94.7,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fact, P.D. told us that this was the \"last straw\"",
+   "chars": 49,
+   "words": 10,
+   "bbox_new": [
+    186,
+    852,
+    728,
+    20
+   ],
+   "bbox_old": [
+    186,
+    851,
+    727,
+    20
+   ],
+   "conf": 94.9,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in McCone's eyes; i.e., apparently when McCone",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    186,
+    876,
+    685,
+    23
+   ],
+   "bbox_old": [
+    186,
+    875,
+    684,
+    23
+   ],
+   "conf": 92.4,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "called Harvey in to the Kennedys\u2019 com-",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    185,
+    902,
+    715,
+    22
+   ],
+   "bbox_old": [
+    185,
+    901,
+    714,
+    22
+   ],
+   "conf": 87.9,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "plaints about Harvey's utterings, it was immediately",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    185,
+    926,
+    776,
+    24
+   ],
+   "bbox_old": [
+    185,
+    925,
+    775,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "after lunch and Harvey either fell asleep or failed",
+   "chars": 51,
+   "words": 9,
+   "bbox_new": [
+    185,
+    952,
+    760,
+    23
+   ],
+   "bbox_old": [
+    185,
+    951,
+    759,
+    23
+   ],
+   "conf": 95.9,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to pay attention. (\"McCone did not have an audience.\"}",
+   "chars": 54,
+   "words": 9,
+   "bbox_new": [
+    185,
+    977,
+    820,
+    22
+   ],
+   "bbox_old": [
+    185,
+    976,
+    819,
+    22
+   ],
+   "conf": 93.4,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P.D. added that there was general \u201cbad chemistry\"",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    185,
+    1003,
+    728,
+    22
+   ],
+   "bbox_old": [
+    185,
+    1002,
+    727,
+    22
+   ],
+   "conf": 94.1,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "between McCone and Harvey.",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    184,
+    1028,
+    384,
+    21
+   ],
+   "bbox_old": [
+    184,
+    1027,
+    383,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 16,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 15,
+  "revealed_chars": 676,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 12,
+   "3": 1
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.873,
+   "inliers": 4694,
+   "fit": 0.873,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.978,
+   "inliers": 4779,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "under th",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    133,
+    104,
+    55,
+    26
+   ],
+   "bbox_old": [
+    133,
+    104,
+    55,
+    26
+   ],
+   "conf": 92.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John F. Kennedy",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    216,
+    104,
+    115,
+    25
+   ],
+   "bbox_old": [
+    216,
+    104,
+    115,
+    25
+   ],
+   "conf": 83.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    709,
+    1229,
+    556,
+    40
+   ],
+   "bbox_old": [
+    709,
+    1229,
+    556,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u2018JFK Act 5",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    1084,
+    483,
+    75,
+    32
+   ],
+   "bbox_old": [
+    1084,
+    483,
+    75,
+    32
+   ],
+   "conf": 86.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 15,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": [
+   "\u2018JFK Act 5"
+  ]
+ }
+}

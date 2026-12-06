@@ -1,0 +1,221 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.796,
+   "inliers": 389,
+   "fit": 0.796,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.943,
+   "inliers": 605,
+   "fit": 0.943,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "(44 USC",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    646,
+    1167,
+    75,
+    19
+   ],
+   "bbox_old": [
+    840,
+    1546,
+    101,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[San Jose]: [Ambassador LACAYO]",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    209,
+    452,
+    457,
+    22
+   ],
+   "bbox_old": [
+    263,
+    600,
+    607,
+    34
+   ],
+   "conf": 92.2,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Managua]: [President SOMOZA",
+   "chars": 28,
+   "words": 3,
+   "bbox_new": [
+    210,
+    480,
+    416,
+    21
+   ],
+   "bbox_old": [
+    264,
+    636,
+    553,
+    32
+   ],
+   "conf": 90.7,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3999]",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    920,
+    1244,
+    68,
+    21
+   ],
+   "bbox_old": [
+    1200,
+    1653,
+    90,
+    28
+   ],
+   "conf": 63.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    528,
+    368,
+    146,
+    43
+   ],
+   "bbox_old": [
+    688,
+    493,
+    194,
+    58
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    527,
+    985,
+    143,
+    45
+   ],
+   "bbox_old": [
+    679,
+    1307,
+    191,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 59,
+  "hidden_spans": 1,
+  "hidden_chars": 7,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

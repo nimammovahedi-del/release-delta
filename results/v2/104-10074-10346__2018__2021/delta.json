@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10074-10346.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310091139-05'00'",
+  "modDate": "D:20180310091139-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.66,
+   "inliers": 1077,
+   "fit": 0.94,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.494,
+   "inliers": 1154,
+   "fit": 0.988,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "B RETURN TO CIA",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    806,
+    1248,
+    201,
+    55
+   ],
+   "bbox_old": [
+    865,
+    1232,
+    201,
+    53
+   ],
+   "conf": 92.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "jackground Use Only",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    822,
+    1282,
+    209,
+    26
+   ],
+   "bbox_old": [
+    881,
+    1266,
+    208,
+    27
+   ],
+   "conf": 83.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Do Not Reproduce\u201d",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    821,
+    1285,
+    210,
+    49
+   ],
+   "bbox_old": [
+    880,
+    1271,
+    209,
+    47
+   ],
+   "conf": 83.7,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 51,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 3
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

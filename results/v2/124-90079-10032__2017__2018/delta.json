@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105123026-05'00'",
+  "modDate": "D:20171105123026-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.968,
+   "inliers": 2289,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.993,
+   "inliers": 2548,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.976,
+   "inliers": 1829,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.979,
+   "inliers": 2135,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.968,
+   "inliers": 1885,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARLISLE",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    651,
+    1103,
+    118,
+    21
+   ],
+   "bbox_old": [
+    650,
+    1103,
+    117,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1174,
+    442,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1174,
+    442,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    372,
+    1059,
+    100,
+    23
+   ],
+   "bbox_old": [
+    371,
+    1059,
+    99,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    566,
+    1140,
+    90,
+    20
+   ],
+   "bbox_old": [
+    565,
+    1140,
+    89,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1174,
+    1059,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1174,
+    1060,
+    85,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    577,
+    619,
+    100,
+    17
+   ],
+   "bbox_old": [
+    576,
+    619,
+    99,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    188,
+    641,
+    86,
+    17
+   ],
+   "bbox_old": [
+    188,
+    641,
+    85,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    724,
+    793,
+    102,
+    22
+   ],
+   "bbox_old": [
+    723,
+    793,
+    101,
+    22
+   ],
+   "conf": 80.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FINLEY",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    589,
+    894,
+    88,
+    17
+   ],
+   "bbox_old": [
+    588,
+    894,
+    87,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1174,
+    563,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1174,
+    563,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 47,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 7,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 34,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

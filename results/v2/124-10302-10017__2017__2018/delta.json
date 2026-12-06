@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106153047-05'00'",
+  "modDate": "D:20171106153047-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.981,
+   "inliers": 2420,
+   "fit": 0.981,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.935,
+   "inliers": 2268,
+   "fit": 0.935,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT C.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    704,
+    584,
+    131,
+    19
+   ],
+   "bbox_old": [
+    703,
+    584,
+    130,
+    19
+   ],
+   "conf": 86.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    72,
+    631,
+    116,
+    18
+   ],
+   "bbox_old": [
+    72,
+    631,
+    115,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    433,
+    683,
+    117,
+    17
+   ],
+   "bbox_old": [
+    432,
+    683,
+    116,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    782,
+    830,
+    116,
+    26
+   ],
+   "bbox_old": [
+    781,
+    830,
+    115,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    525,
+    933,
+    116,
+    17
+   ],
+   "bbox_old": [
+    524,
+    933,
+    115,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    660,
+    1032,
+    131,
+    19
+   ],
+   "bbox_old": [
+    659,
+    1032,
+    130,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEISSNER",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    509,
+    1082,
+    118,
+    18
+   ],
+   "bbox_old": [
+    508,
+    1082,
+    117,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 58,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 7,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ }
+}

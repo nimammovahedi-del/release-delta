@@ -1,0 +1,1035 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034927-04'00'",
+  "modDate": "D:20250318034927-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.884,
+   "inliers": 2107,
+   "fit": 0.884,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 1788,
+   "fit": 0.997,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 1620,
+   "fit": 0.979,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.723,
+   "inliers": 99,
+   "fit": 0.723,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 26,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.967,
+   "inliers": 1437,
+   "fit": 0.967,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    831,
+    687,
+    301,
+    80
+   ],
+   "bbox_old": [
+    832,
+    686,
+    301,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    236,
+    1225,
+    942,
+    89
+   ],
+   "bbox_old": [
+    236,
+    1224,
+    944,
+    89
+   ],
+   "conf": 0.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "covey",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    992,
+    197,
+    65,
+    29
+   ],
+   "bbox_old": [
+    994,
+    195,
+    65,
+    29
+   ],
+   "conf": 63.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wae to be aad",
+   "chars": 13,
+   "words": 4,
+   "bbox_new": [
+    467,
+    235,
+    490,
+    23
+   ],
+   "bbox_old": [
+    467,
+    233,
+    491,
+    23
+   ],
+   "conf": 78.8,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in 1943, \"Ths CAA",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    814,
+    264,
+    211,
+    22
+   ],
+   "bbox_old": [
+    815,
+    262,
+    211,
+    22
+   ],
+   "conf": 81.2,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fot cover a9 te",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    286,
+    296,
+    671,
+    23
+   ],
+   "bbox_old": [
+    286,
+    294,
+    672,
+    23
+   ],
+   "conf": 83.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to own cuver and eventually",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    522,
+    323,
+    589,
+    21
+   ],
+   "bbox_old": [
+    522,
+    321,
+    590,
+    21
+   ],
+   "conf": 77.4,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "this wey efficiency of ite",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    284,
+    353,
+    589,
+    27
+   ],
+   "bbox_old": [
+    284,
+    351,
+    590,
+    27
+   ],
+   "conf": 78.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "int oO way its the State hang",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    284,
+    382,
+    864,
+    43
+   ],
+   "bbox_old": [
+    284,
+    380,
+    865,
+    43
+   ],
+   "conf": 75.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "private ta to Cor",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    601,
+    501,
+    534,
+    18
+   ],
+   "bbox_old": [
+    602,
+    499,
+    535,
+    18
+   ],
+   "conf": 81.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "te; it facilitates",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    421,
+    527,
+    687,
+    23
+   ],
+   "bbox_old": [
+    421,
+    525,
+    688,
+    23
+   ],
+   "conf": 69.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ty of aa na of It",
+   "chars": 17,
+   "words": 6,
+   "bbox_new": [
+    361,
+    557,
+    622,
+    26
+   ],
+   "bbox_old": [
+    361,
+    555,
+    623,
+    26
+   ],
+   "conf": 78.7,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "why CUA has its original",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    627,
+    469,
+    438,
+    25
+   ],
+   "bbox_old": [
+    628,
+    467,
+    438,
+    25
+   ],
+   "conf": 75.8,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fox the CIA ys the affect is te",
+   "chars": 31,
+   "words": 8,
+   "bbox_new": [
+    473,
+    586,
+    506,
+    21
+   ],
+   "bbox_old": [
+    473,
+    584,
+    507,
+    21
+   ],
+   "conf": 77.9,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "encroachment on the af",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    338,
+    615,
+    552,
+    22
+   ],
+   "bbox_old": [
+    338,
+    613,
+    553,
+    22
+   ],
+   "conf": 80.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "i missioas, I usdorstandy",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    293,
+    662,
+    398,
+    39
+   ],
+   "bbox_old": [
+    293,
+    660,
+    398,
+    39
+   ],
+   "conf": 68.8,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Department 4",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    353,
+    702,
+    812,
+    28
+   ],
+   "bbox_old": [
+    353,
+    701,
+    813,
+    28
+   ],
+   "conf": 77.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tha d4y of Preaident Inauguration a",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    508,
+    825,
+    575,
+    49
+   ],
+   "bbox_old": [
+    508,
+    824,
+    576,
+    49
+   ],
+   "conf": 74.8,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tn United ware",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    686,
+    876,
+    409,
+    19
+   ],
+   "bbox_old": [
+    687,
+    875,
+    409,
+    19
+   ],
+   "conf": 90.7,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tha ehicf has heen country longer,",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    428,
+    904,
+    667,
+    24
+   ],
+   "bbox_old": [
+    428,
+    903,
+    668,
+    24
+   ],
+   "conf": 83.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ore at hif more (and ts",
+   "chars": 23,
+   "words": 6,
+   "bbox_new": [
+    308,
+    925,
+    713,
+    39
+   ],
+   "bbox_old": [
+    308,
+    924,
+    714,
+    39
+   ],
+   "conf": 83.8,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "bo hae local",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    602,
+    962,
+    412,
+    26
+   ],
+   "bbox_old": [
+    602,
+    961,
+    412,
+    26
+   ],
+   "conf": 79.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tos Fy period",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    579,
+    977,
+    343,
+    59
+   ],
+   "bbox_old": [
+    579,
+    976,
+    343,
+    59
+   ],
+   "conf": 75.3,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018The CLA mon overt internal",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    545,
+    1146,
+    420,
+    50
+   ],
+   "bbox_old": [
+    545,
+    1145,
+    420,
+    50
+   ],
+   "conf": 78.4,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "aber these in the Emhasoy's",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    367,
+    1194,
+    348,
+    24
+   ],
+   "bbox_old": [
+    367,
+    1193,
+    348,
+    24
+   ],
+   "conf": 79.2,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to contact with",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    440,
+    1224,
+    332,
+    21
+   ],
+   "bbox_old": [
+    440,
+    1223,
+    332,
+    21
+   ],
+   "conf": 92.3,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "among them the President of tha",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    356,
+    1252,
+    405,
+    25
+   ],
+   "bbox_old": [
+    356,
+    1251,
+    405,
+    25
+   ],
+   "conf": 87.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "top",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    332,
+    1286,
+    37,
+    21
+   ],
+   "bbox_old": [
+    332,
+    1285,
+    37,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{Lam",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1033,
+    228,
+    66,
+    22
+   ],
+   "bbox_old": [
+    1034,
+    226,
+    66,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ohle to",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    761,
+    240,
+    85,
+    35
+   ],
+   "bbox_old": [
+    762,
+    237,
+    85,
+    35
+   ],
+   "conf": 61.5,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for le tp have CLA",
+   "chars": 18,
+   "words": 5,
+   "bbox_new": [
+    530,
+    371,
+    571,
+    21
+   ],
+   "bbox_old": [
+    530,
+    369,
+    572,
+    21
+   ],
+   "conf": 77.6,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "given the rash of of",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    372,
+    400,
+    750,
+    22
+   ],
+   "bbox_old": [
+    372,
+    398,
+    751,
+    22
+   ],
+   "conf": 84.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an more cf its and GAS",
+   "chars": 22,
+   "words": 6,
+   "bbox_new": [
+    356,
+    428,
+    794,
+    22
+   ],
+   "bbox_old": [
+    356,
+    426,
+    795,
+    22
+   ],
+   "conf": 83.5,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "intrgveted tute if woul",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    564,
+    460,
+    547,
+    23
+   ],
+   "bbox_old": [
+    564,
+    458,
+    548,
+    23
+   ],
+   "conf": 72.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "important to",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    357,
+    489,
+    197,
+    21
+   ],
+   "bbox_old": [
+    357,
+    487,
+    197,
+    21
+   ],
+   "conf": 64.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the CAS promised in",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    348,
+    518,
+    553,
+    23
+   ],
+   "bbox_old": [
+    348,
+    516,
+    554,
+    23
+   ],
+   "conf": 93.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ef 19, 1964, ond te review the currem CAS",
+   "chars": 41,
+   "words": 9,
+   "bbox_new": [
+    283,
+    547,
+    715,
+    21
+   ],
+   "bbox_old": [
+    283,
+    545,
+    716,
+    21
+   ],
+   "conf": 80.1,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "toa steady ef CAS",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    371,
+    576,
+    355,
+    23
+   ],
+   "bbox_old": [
+    371,
+    574,
+    355,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 23,
+  "revealed_chars": 523,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 14,
+   "1": 10,
+   "2": 11,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ }
+}

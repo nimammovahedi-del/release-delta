@@ -1,0 +1,118 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10072-10098.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315134135-04'00'",
+  "modDate": "D:20180315134135-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.448,
+   "inliers": 1392,
+   "fit": 0.96,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PASSED LOCAL.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    761,
+    575,
+    183,
+    21
+   ],
+   "bbox_old": [
+    825,
+    567,
+    183,
+    20
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LIAISON.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    37,
+    609,
+    122,
+    32
+   ],
+   "bbox_old": [
+    101,
+    600,
+    121,
+    31
+   ],
+   "conf": 77.0,
+   "salience": 27,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 2,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 21,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 37,
+  "reason_labels": []
+ }
+}

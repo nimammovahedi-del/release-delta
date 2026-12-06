@@ -1,0 +1,300 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10048-10150.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085425-05'00'",
+  "modDate": "D:20180310085425-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.705,
+   "inliers": 1029,
+   "fit": 0.973,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 15
+   },
+   "revealed": 7,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.71,
+   "inliers": 1230,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "*PACHECO Gonzales",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    619,
+    879,
+    256,
+    21
+   ],
+   "bbox_old": [
+    674,
+    863,
+    255,
+    20
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PACHECO's",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    832,
+    957,
+    134,
+    18
+   ],
+   "bbox_old": [
+    887,
+    940,
+    133,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PACHECO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    130,
+    1010,
+    106,
+    18
+   ],
+   "bbox_old": [
+    187,
+    992,
+    105,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PACHECO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    618,
+    1086,
+    105,
+    18
+   ],
+   "bbox_old": [
+    674,
+    1067,
+    104,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Fraga,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    543,
+    1137,
+    87,
+    23
+   ],
+   "bbox_old": [
+    600,
+    1118,
+    86,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARTINEZ",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    833,
+    1237,
+    119,
+    18
+   ],
+   "bbox_old": [
+    889,
+    1217,
+    118,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARTINEZ",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    648,
+    1338,
+    122,
+    18
+   ],
+   "bbox_old": [
+    705,
+    1316,
+    121,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10048-10150",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    -40,
+    23,
+    104,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    104,
+    17
+   ],
+   "conf": 76.0,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARTINEZ",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    656,
+    180,
+    120,
+    17
+   ],
+   "bbox_old": [
+    705,
+    170,
+    120,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 64,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 6,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": []
+ }
+}

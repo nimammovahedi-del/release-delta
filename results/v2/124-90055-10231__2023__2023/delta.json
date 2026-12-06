@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161852-04'00'",
+  "modDate": "D:20230614161852-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 2,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 856,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.975,
+   "inliers": 1609,
+   "fit": 0.975,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CMF",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    665,
+    1135,
+    39,
+    15
+   ],
+   "bbox_old": [
+    665,
+    1149,
+    41,
+    15
+   ],
+   "conf": 88.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the RCM",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    699,
+    628,
+    77,
+    17
+   ],
+   "bbox_old": [
+    701,
+    618,
+    81,
+    17
+   ],
+   "conf": 84.5,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DECLASSIFICATION AUTHORITY FROM:",
+   "chars": 32,
+   "words": 3,
+   "bbox_new": [
+    845,
+    65,
+    325,
+    10
+   ],
+   "bbox_old": [
+    857,
+    30,
+    345,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FBI INFORMATION ONLY",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    846,
+    127,
+    205,
+    11
+   ],
+   "bbox_old": [
+    858,
+    95,
+    218,
+    11
+   ],
+   "conf": 95.3,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 10,
+  "hidden_spans": 2,
+  "hidden_chars": 52,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ }
+}

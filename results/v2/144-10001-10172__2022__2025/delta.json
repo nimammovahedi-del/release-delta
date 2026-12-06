@@ -1,0 +1,309 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318232954+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.945,
+   "inliers": 4751,
+   "fit": 0.945,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.806,
+   "inliers": 2562,
+   "fit": 0.806,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.923,
+   "inliers": 4799,
+   "fit": 0.923,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6879073",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    49,
+    144,
+    14
+   ],
+   "bbox_old": [
+    41,
+    49,
+    144,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE",
+   "chars": 73,
+   "words": 11,
+   "bbox_new": [
+    157,
+    1323,
+    820,
+    15
+   ],
+   "bbox_old": [
+    157,
+    1323,
+    820,
+    15
+   ],
+   "conf": 95.3,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF PRES. JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 49,
+   "words": 11,
+   "bbox_new": [
+    326,
+    1345,
+    547,
+    13
+   ],
+   "bbox_old": [
+    326,
+    1345,
+    547,
+    13
+   ],
+   "conf": 94.2,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "12122",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    331,
+    1037,
+    72,
+    26
+   ],
+   "bbox_old": [
+    330,
+    1036,
+    72,
+    26
+   ],
+   "conf": 55.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUIS",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    888,
+    1032,
+    59,
+    17
+   ],
+   "bbox_old": [
+    888,
+    1031,
+    58,
+    17
+   ],
+   "conf": 88.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECORDS CONC.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    767,
+    1491,
+    141,
+    11
+   ],
+   "bbox_old": [
+    767,
+    1491,
+    141,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Order",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    137,
+    1490,
+    404,
+    16
+   ],
+   "bbox_old": [
+    136,
+    1490,
+    404,
+    16
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ASSASSINATIONS OF PRES. JFK, SEN. RFK, AND",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    136,
+    1512,
+    472,
+    14
+   ],
+   "bbox_old": [
+    135,
+    1512,
+    472,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ASSASSINATIONS OF JFK, RFK, THE",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    87,
+    1521,
+    517,
+    14
+   ],
+   "bbox_old": [
+    87,
+    1521,
+    517,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 51,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 253,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ }
+}

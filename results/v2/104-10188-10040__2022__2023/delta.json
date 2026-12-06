@@ -1,0 +1,809 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207121923-05'00'",
+  "modDate": "D:20221207121923-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230228134845-05'00'",
+  "modDate": "D:20230228134845-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 4869,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.996,
+   "inliers": 3919,
+   "fit": 0.996,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 0
+   },
+   "revealed": 16,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.976,
+   "inliers": 3323,
+   "fit": 0.976,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 1
+   },
+   "revealed": 11,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican President Lazaro CARDENAS del Rio",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    486,
+    1380,
+    410,
+    15
+   ],
+   "bbox_old": [
+    486,
+    1379,
+    410,
+    15
+   ],
+   "conf": 95.7,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARDENAS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    465,
+    1421,
+    80,
+    13
+   ],
+   "bbox_old": [
+    465,
+    1421,
+    80,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "President of the telephone company",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    479,
+    518,
+    337,
+    20
+   ],
+   "bbox_old": [
+    478,
+    517,
+    336,
+    20
+   ],
+   "conf": 93.2,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "President of the company,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    481,
+    619,
+    243,
+    16
+   ],
+   "bbox_old": [
+    480,
+    618,
+    242,
+    16
+   ],
+   "conf": 95.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "operating",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    1020,
+    717,
+    89,
+    16
+   ],
+   "bbox_old": [
+    1019,
+    716,
+    88,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "centrals \"crosses\"",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    440,
+    734,
+    392,
+    16
+   ],
+   "bbox_old": [
+    439,
+    733,
+    391,
+    16
+   ],
+   "conf": 86.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "telephone company,",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    509,
+    815,
+    173,
+    15
+   ],
+   "bbox_old": [
+    508,
+    814,
+    172,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "telephone certrals,",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    860,
+    1147,
+    185,
+    16
+   ],
+   "bbox_old": [
+    859,
+    1146,
+    184,
+    16
+   ],
+   "conf": 78.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "supervisor of any",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    790,
+    1166,
+    167,
+    17
+   ],
+   "bbox_old": [
+    789,
+    1165,
+    166,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "centrel,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    731,
+    1187,
+    76,
+    15
+   ],
+   "bbox_old": [
+    730,
+    1186,
+    75,
+    15
+   ],
+   "conf": 81.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201ccross\u201d",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    700,
+    1205,
+    69,
+    20
+   ],
+   "bbox_old": [
+    700,
+    1204,
+    68,
+    20
+   ],
+   "conf": 69.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "central",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    584,
+    1228,
+    67,
+    13
+   ],
+   "bbox_old": [
+    584,
+    1227,
+    66,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "distribution",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    1005,
+    1265,
+    119,
+    14
+   ],
+   "bbox_old": [
+    1004,
+    1264,
+    118,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "boxes,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    486,
+    1288,
+    57,
+    13
+   ],
+   "bbox_old": [
+    486,
+    1287,
+    56,
+    13
+   ],
+   "conf": 87.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "linemen",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    711,
+    1307,
+    68,
+    13
+   ],
+   "bbox_old": [
+    711,
+    1306,
+    67,
+    13
+   ],
+   "conf": 93.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "routing of the LIFEAT taps lines,",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    485,
+    1347,
+    331,
+    16
+   ],
+   "bbox_old": [
+    485,
+    1346,
+    330,
+    16
+   ],
+   "conf": 90.8,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "centrals",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    691,
+    1367,
+    78,
+    13
+   ],
+   "bbox_old": [
+    691,
+    1366,
+    77,
+    13
+   ],
+   "conf": 92.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "linenen and centralman,",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    642,
+    1385,
+    223,
+    16
+   ],
+   "bbox_old": [
+    642,
+    1384,
+    222,
+    16
+   ],
+   "conf": 85.3,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "telephone company",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    820,
+    244,
+    167,
+    16
+   ],
+   "bbox_old": [
+    820,
+    243,
+    167,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "telephone control of personnel movements",
+   "chars": 40,
+   "words": 5,
+   "bbox_new": [
+    560,
+    421,
+    494,
+    20
+   ],
+   "bbox_old": [
+    560,
+    420,
+    494,
+    20
+   ],
+   "conf": 94.6,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "full time",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    995,
+    484,
+    89,
+    13
+   ],
+   "bbox_old": [
+    994,
+    483,
+    89,
+    13
+   ],
+   "conf": 82.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "employee of that",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    489,
+    502,
+    158,
+    19
+   ],
+   "bbox_old": [
+    489,
+    502,
+    157,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the supervisor. of the centr-1",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    618,
+    521,
+    286,
+    19
+   ],
+   "bbox_old": [
+    617,
+    521,
+    285,
+    19
+   ],
+   "conf": 85.2,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "company records.",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    1023,
+    562,
+    158,
+    17
+   ],
+   "bbox_old": [
+    1022,
+    562,
+    158,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "centralc,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    943,
+    583,
+    87,
+    15
+   ],
+   "bbox_old": [
+    942,
+    583,
+    87,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of LIFEUD-1 and\u2019 assignments of LIFEUD/2,3 and 16 to",
+   "chars": 52,
+   "words": 9,
+   "bbox_new": [
+    606,
+    619,
+    506,
+    18
+   ],
+   "bbox_old": [
+    605,
+    619,
+    506,
+    18
+   ],
+   "conf": 89.3,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "periodic regular tours in the various centrals",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    487,
+    641,
+    455,
+    16
+   ],
+   "bbox_old": [
+    487,
+    641,
+    454,
+    16
+   ],
+   "conf": 93.1,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "street distribution boxes,",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    606,
+    680,
+    255,
+    14
+   ],
+   "bbox_old": [
+    605,
+    680,
+    254,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "crosses in distribution boxes,",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    643,
+    837,
+    294,
+    16
+   ],
+   "bbox_old": [
+    642,
+    837,
+    293,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 310,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 20,
+   "1": 5,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ }
+}

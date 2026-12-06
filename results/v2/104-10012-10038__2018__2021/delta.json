@@ -1,0 +1,150 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10012-10038.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085208-05'00'",
+  "modDate": "D:20180310085208-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.522,
+   "inliers": 747,
+   "fit": 0.942,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 20
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.541,
+   "inliers": 627,
+   "fit": 0.956,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.56,
+   "inliers": 515,
+   "fit": 0.968,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.591,
+   "inliers": 666,
+   "fit": 0.985,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.605,
+   "inliers": 789,
+   "fit": 0.934,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"MANELL\",",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    350,
+    1081,
+    128,
+    17
+   ],
+   "bbox_old": [
+    350,
+    1156,
+    127,
+    18
+   ],
+   "conf": 66.0,
+   "salience": 22,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 6,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 9,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 22,
+  "reason_labels": []
+ }
+}

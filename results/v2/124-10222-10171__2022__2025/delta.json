@@ -1,0 +1,127 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.794,
+   "inliers": 4012,
+   "fit": 0.855,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.845,
+   "inliers": 4236,
+   "fit": 0.959,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 17
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "9/23/64 reported to his Foreign Ministry that he",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    46,
+    567,
+    725,
+    26
+   ],
+   "bbox_old": [
+    45,
+    566,
+    725,
+    26
+   ],
+   "conf": 95.4,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised the Spanish Foreign Ministry that",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    215,
+    842,
+    620,
+    25
+   ],
+   "bbox_old": [
+    214,
+    841,
+    620,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 89,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}

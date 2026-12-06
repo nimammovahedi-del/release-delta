@@ -1,0 +1,194 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10109-10402.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092839-05'00'",
+  "modDate": "D:20180310092839-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.76,
+   "inliers": 1051,
+   "fit": 0.957,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.702,
+   "inliers": 866,
+   "fit": 0.933,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 21
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.413,
+   "inliers": 2097,
+   "fit": 0.914,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P. Tichborn)-",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    739,
+    1135,
+    194,
+    22
+   ],
+   "bbox_old": [
+    717,
+    1105,
+    193,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "104-10109-10402",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    25,
+    46,
+    104,
+    17
+   ],
+   "bbox_old": [
+    12,
+    14,
+    104,
+    17
+   ],
+   "conf": 71.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a(penetration of the Cuban",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    362,
+    424,
+    400,
+    28
+   ],
+   "bbox_old": [
+    335,
+    395,
+    399,
+    29
+   ],
+   "conf": 92.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "employed as a Contract Agent from 1955 until 1970;",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    316,
+    783,
+    765,
+    27
+   ],
+   "bbox_old": [
+    288,
+    753,
+    761,
+    30
+   ],
+   "conf": 87.2,
+   "salience": 53,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 4,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 89,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ }
+}

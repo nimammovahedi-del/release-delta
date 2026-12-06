@@ -1,0 +1,393 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.703,
+   "inliers": 1117,
+   "fit": 0.703,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.994,
+   "inliers": 1977,
+   "fit": 0.994,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.861,
+   "inliers": 1574,
+   "fit": 0.861,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.991,
+   "inliers": 2213,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    586,
+    1142,
+    319,
+    80
+   ],
+   "bbox_old": [
+    585,
+    1142,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Act of 1992",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    905,
+    221,
+    132,
+    12
+   ],
+   "bbox_old": [
+    904,
+    223,
+    132,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 75,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES VINCENT DI ANGELIS",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    385,
+    407,
+    358,
+    22
+   ],
+   "bbox_old": [
+    384,
+    408,
+    357,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH LATORRE",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    316,
+    1060,
+    210,
+    19
+   ],
+   "bbox_old": [
+    315,
+    1060,
+    209,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES ARNONE",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    316,
+    1085,
+    210,
+    19
+   ],
+   "bbox_old": [
+    315,
+    1085,
+    209,
+    19
+   ],
+   "conf": 79.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES J. POLKA",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    315,
+    1110,
+    210,
+    19
+   ],
+   "bbox_old": [
+    314,
+    1110,
+    209,
+    19
+   ],
+   "conf": 90.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DR. JAMES KANE",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    314,
+    1135,
+    211,
+    19
+   ],
+   "bbox_old": [
+    313,
+    1135,
+    210,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES VINCENT DI ANGELIS",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    314,
+    1210,
+    360,
+    22
+   ],
+   "bbox_old": [
+    313,
+    1210,
+    359,
+    22
+   ],
+   "conf": 93.8,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RUSSELL GARLIN",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    312,
+    1262,
+    212,
+    20
+   ],
+   "bbox_old": [
+    311,
+    1262,
+    211,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SYLVESTER FALKOWSKI",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    313,
+    1287,
+    284,
+    21
+   ],
+   "bbox_old": [
+    312,
+    1287,
+    283,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH FELDMAN",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    313,
+    1312,
+    210,
+    20
+   ],
+   "bbox_old": [
+    312,
+    1312,
+    209,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENRY ZALE",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    312,
+    1338,
+    150,
+    19
+   ],
+   "bbox_old": [
+    311,
+    1338,
+    149,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 161,
+  "hidden_spans": 1,
+  "hidden_chars": 11,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 11,
+   "3": 1
+  },
+  "top_salience": 75,
+  "reason_labels": []
+ }
+}

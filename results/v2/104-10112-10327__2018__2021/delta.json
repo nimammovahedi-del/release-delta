@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10112-10327.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310092949-05'00'",
+  "modDate": "D:20180310092949-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.568,
+   "inliers": 1309,
+   "fit": 0.938,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.607,
+   "inliers": 1436,
+   "fit": 0.834,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JLBender",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    290,
+    479,
+    127,
+    21
+   ],
+   "bbox_old": [
+    264,
+    454,
+    126,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SECRET",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    609,
+    1386,
+    126,
+    39
+   ],
+   "bbox_old": [
+    578,
+    1338,
+    123,
+    37
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "SECRET",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    605,
+    1417,
+    128,
+    41
+   ],
+   "bbox_old": [
+    575,
+    1369,
+    125,
+    39
+   ],
+   "conf": 96.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 6,
+  "hidden_spans": 1,
+  "hidden_chars": 6,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ }
+}

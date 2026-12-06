@@ -1,0 +1,209 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10003-10127.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310085041-05'00'",
+  "modDate": "D:20180310085041-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.747,
+   "inliers": 834,
+   "fit": 0.991,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 38,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.733,
+   "inliers": 701,
+   "fit": 0.98,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 4,
+   "match": 0.769,
+   "inliers": 655,
+   "fit": 0.989,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 5,
+   "match": 0.758,
+   "inliers": 755,
+   "fit": 0.993,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0,
+  3
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    779,
+    25,
+    299,
+    53
+   ],
+   "bbox_old": [
+    785,
+    2,
+    299,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with the Australian security service.",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    333,
+    639,
+    474,
+    39
+   ],
+   "bbox_old": [
+    320,
+    618,
+    472,
+    45
+   ],
+   "conf": 95.6,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NW Page",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    23,
+    2062,
+    337,
+    27
+   ],
+   "bbox_old": [
+    1,
+    2043,
+    333,
+    30
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    758,
+    58,
+    515,
+    75
+   ],
+   "bbox_old": [
+    750,
+    67,
+    516,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 6,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 37,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ }
+}

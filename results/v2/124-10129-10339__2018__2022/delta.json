@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10129-10339_1.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315142054-04'00'",
+  "modDate": "D:20180315142054-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124941-05'00'",
+  "modDate": "D:20221207124941-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.962,
+   "inliers": 4990,
+   "fit": 0.995,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.472,
+   "inliers": 4361,
+   "fit": 0.978,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    180,
+    14,
+    954,
+    22
+   ],
+   "bbox_old": [
+    180,
+    14,
+    954,
+    22
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RASTELLER, Chief,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    452,
+    954,
+    226,
+    23
+   ],
+   "bbox_old": [
+    452,
+    954,
+    225,
+    23
+   ],
+   "conf": 79.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "casof,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    557,
+    1080,
+    87,
+    25
+   ],
+   "bbox_old": [
+    557,
+    1080,
+    86,
+    25
+   ],
+   "conf": 61.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AVID Acting",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    347,
+    1154,
+    286,
+    28
+   ],
+   "bbox_old": [
+    347,
+    1153,
+    285,
+    28
+   ],
+   "conf": 79.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A. BURNS, Asaietant",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    450,
+    1230,
+    361,
+    26
+   ],
+   "bbox_old": [
+    450,
+    1229,
+    360,
+    26
+   ],
+   "conf": 82.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    312,
+    1020,
+    254,
+    39
+   ],
+   "bbox_old": [
+    312,
+    1020,
+    253,
+    39
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 47,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ }
+}

@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107130634-05'00'",
+  "modDate": "D:20171107130634-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.992,
+   "inliers": 1892,
+   "fit": 0.992,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.97,
+   "inliers": 1930,
+   "fit": 0.97,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    738,
+    1233,
+    27,
+    13
+   ],
+   "bbox_old": [
+    736,
+    1234,
+    26,
+    13
+   ],
+   "conf": 78.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2107 Note),",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    838,
+    1233,
+    81,
+    17
+   ],
+   "bbox_old": [
+    836,
+    1234,
+    80,
+    17
+   ],
+   "conf": 77.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "9-22-20)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    837,
+    1254,
+    51,
+    11
+   ],
+   "bbox_old": [
+    835,
+    1255,
+    50,
+    11
+   ],
+   "conf": 74.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GOBLE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    465,
+    801,
+    76,
+    20
+   ],
+   "bbox_old": [
+    462,
+    797,
+    75,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAWRENCE JOHN GOBLE",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    556,
+    704,
+    288,
+    20
+   ],
+   "bbox_old": [
+    552,
+    701,
+    286,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1163,
+    696,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1156,
+    694,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124932-05'00'",
+  "modDate": "D:20221207124932-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161611-04'00'",
+  "modDate": "D:20230614161611-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3543,
+   "fit": 1.0,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 3457,
+   "fit": 0.999,
+   "status": "ok",
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FBI INFORMATION CONTAINED",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    49,
+    13,
+    270,
+    11
+   ],
+   "bbox_old": [
+    48,
+    10,
+    269,
+    11
+   ],
+   "conf": 90.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HEREIN IS UNCLASSIFIED",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    5,
+    34,
+    238,
+    12
+   ],
+   "bbox_old": [
+    4,
+    31,
+    237,
+    12
+   ],
+   "conf": 95.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Spanish Alto Estado Mayor",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    111,
+    580,
+    312,
+    23
+   ],
+   "bbox_old": [
+    111,
+    578,
+    311,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AEM.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    720,
+    627,
+    53,
+    33
+   ],
+   "bbox_old": [
+    719,
+    625,
+    53,
+    33
+   ],
+   "conf": 88.0,
+   "salience": 27,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 76,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ }
+}
