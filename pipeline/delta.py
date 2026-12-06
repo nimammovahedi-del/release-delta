@@ -211,6 +211,9 @@ class Span:
     words: int
     bbox_new: list = field(default_factory=list)
     bbox_old: list = field(default_factory=list)
+    conf: float = 0.0        # mean OCR confidence of the span's words (0-100)
+    salience: int = 0        # 0-100, see salience.py
+    band: int = 0            # 0 noise, 1 minor, 2 substantive, 3 major
 
 
 def compare_words(words, img_other, H, page_self, page_other, kind):
@@ -231,6 +234,7 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
                 continue
             g.sort(key=lambda f: f[0].x)
             text = " ".join(f[0].text for f in g)
+            conf = round(sum(f[0].conf for f in g) / len(g), 1)
             xs = [f[0].x for f in g] + [f[0].x + f[0].w for f in g]
             ys = [f[0].y for f in g] + [f[0].y + f[0].h for f in g]
             oxs = [f[2][0] for f in g] + [f[2][0] + f[2][2] for f in g]
@@ -242,7 +246,7 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
                                   page_other if kind == "revealed" else page_self,
                                   "reason-label", "label", text, len(text), len(g),
                                   self_box if kind == "revealed" else other_box,
-                                  other_box if kind == "revealed" else self_box))
+                                  other_box if kind == "revealed" else self_box, conf))
                 continue
             if is_boilerplate(text):
                 continue
@@ -251,11 +255,11 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
             if kind == "revealed":
                 spans.append(Span(page_self, page_other, kind,
                                   "black-box" if method == "black" else "white-out",
-                                  text, len(text), len(g), self_box, other_box))
+                                  text, len(text), len(g), self_box, other_box, conf))
             else:
                 spans.append(Span(page_other, page_self, kind,
                                   "black-box" if method == "black" else "white-out",
-                                  text, len(text), len(g), other_box, self_box))
+                                  text, len(text), len(g), other_box, self_box, conf))
     return spans
 
 
@@ -265,60 +269,6 @@ def residual_ok(img_a, img_b, H) -> float:
     a, b = warped < INK, img_b < INK
     b_d = cv2.dilate(b.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
     return float((a & b_d).sum() / max(1, a.sum()))
-
-
-# ---------------------------------------------------------------- driver
-def run(old_pdf, new_pdf, out_dir, overlays=False):
-    os.makedirs(out_dir, exist_ok=True)
-    old_imgs, new_imgs = render(old_pdf), render(new_pdf)
-    old_words = [ocr(i) for i in old_imgs]
-    new_words = [ocr(i) for i in new_imgs]
-    pairs = match_pages(old_words, new_words, old_imgs, new_imgs)
-
-    report = {
-        "old": {"file": os.path.basename(old_pdf), **pdf_metadata(old_pdf)},
-        "new": {"file": os.path.basename(new_pdf), **pdf_metadata(new_pdf)},
-        "dpi": DPI,
-        "page_pairs": [],
-        "unmatched_old_pages": sorted(set(range(len(old_imgs))) - {p[0] for p in pairs}),
-        "unmatched_new_pages": sorted(set(range(len(new_imgs))) - {p[1] for p in pairs}),
-        "spans": [],
-    }
-    for i, j, score in pairs:
-        H, inliers = register(old_imgs[i], new_imgs[j])  # old -> new
-        entry = {"old": i, "new": j, "match": score, "inliers": inliers}
-        if H is None:
-            entry["status"] = "unregistered"
-            report["page_pairs"].append(entry)
-            continue
-        Hinv = np.linalg.inv(H)                           # new -> old
-        entry["fit"] = round(residual_ok(old_imgs[i], new_imgs[j], H), 3)
-        entry["status"] = "ok" if entry["fit"] > 0.6 else "poor-fit"
-        if entry["status"] != "ok":   # pages that don't line up give noise, not findings
-            report["page_pairs"].append(entry)
-            continue
-        revealed = compare_words(new_words[j], old_imgs[i], Hinv, j, i, "revealed")
-        hidden = compare_words(old_words[i], new_imgs[j], H, i, j, "hidden")
-        entry["revealed"] = len(revealed)
-        entry["hidden"] = len(hidden)
-        report["page_pairs"].append(entry)
-        report["spans"] += [asdict(s) for s in revealed + hidden]
-        if overlays and (revealed or hidden):
-            draw_overlay(new_imgs[j], revealed, hidden, os.path.join(out_dir, f"new-p{j + 1}.jpg"),
-                         old_imgs[i], Hinv)
-
-    sp = report["spans"]
-    report["summary"] = {
-        "pages_old": len(old_imgs), "pages_new": len(new_imgs), "pages_matched": len(pairs),
-        "revealed_spans": sum(s["kind"] == "revealed" for s in sp),
-        "revealed_chars": sum(s["chars"] for s in sp if s["kind"] == "revealed"),
-        "hidden_spans": sum(s["kind"] == "hidden" for s in sp),
-        "hidden_chars": sum(s["chars"] for s in sp if s["kind"] == "hidden"),
-        "reason_labels": sorted({s["text"] for s in sp if s["kind"] == "reason-label"}),
-    }
-    with open(os.path.join(out_dir, "delta.json"), "w") as f:
-        json.dump(report, f, indent=1)
-    return report
 
 
 def draw_overlay(img, revealed, hidden, path, old_img=None, Hinv=None):
@@ -346,11 +296,6 @@ def draw_overlay(img, revealed, hidden, path, old_img=None, Hinv=None):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser()
-    ap.add_argument("old")
-    ap.add_argument("new")
-    ap.add_argument("--out", default="out")
-    ap.add_argument("--overlays", action="store_true")
-    a = ap.parse_args()
-    r = run(a.old, a.new, a.out, a.overlays)
-    print(json.dumps(r["summary"], indent=1))
+    # kept for old commands; the driver lives in driver.py
+    import runpy
+    runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "driver.py"), run_name="__main__")

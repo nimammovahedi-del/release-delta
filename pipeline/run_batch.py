@@ -4,7 +4,7 @@ Usage: python run_batch.py index/pairs.json SHARD NSHARDS out_dir
 """
 import json, os, sys, tempfile, traceback, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
-from delta import run
+from driver import run
 from manifests import UA
 
 pairs_path, shard, nshards, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
@@ -27,7 +27,12 @@ for p in pairs:
                 with urllib.request.urlopen(req, timeout=180) as r, open(fp, "wb") as f:
                     f.write(r.read())
                 paths.append(fp)
-            rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1')
+            yrs = None
+            try:
+                yrs = int(p['new']['release'][:4]) - int(p['old']['release'][:4])
+            except ValueError:
+                pass
+            rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1', years=yrs)
             print(key, rep["summary"], flush=True)
     except Exception:
         os.makedirs(dest, exist_ok=True)

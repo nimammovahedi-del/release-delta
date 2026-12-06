@@ -58,7 +58,7 @@ jobs:
         run: |
           LIMIT="${{ inputs.limit }}"
           if [ "$MODE" = "trial" ]; then LIMIT=5; export OVERLAYS=1; fi
-          export DONE_DIR=results/full
+          export DONE_DIR=results/v2
           if [ -n "$LIMIT" ]; then
             python -c "import json,random;p=json.load(open('index/pairs.json'));random.Random(1).shuffle(p);json.dump(p[:20*$LIMIT],open('index/pairs.json','w'))"
           fi
@@ -81,7 +81,7 @@ jobs:
         with: { name: summary, path: summary }
       - name: Save results to the repo
         run: |
-          if [ "${{ needs.mode.outputs.mode }}" = "trial" ]; then dest=results/trial-${{ github.run_number }}; else dest=results/full; fi
+          if [ "${{ needs.mode.outputs.mode }}" = "trial" ]; then dest=results/trial-${{ github.run_number }}; else dest=results/v2; fi
           mkdir -p $dest && cp -r deltas/. $dest/ && cp summary/* $dest/
           git config user.name "release-delta bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
