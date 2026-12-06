@@ -24,5 +24,29 @@ def test_boilerplate():
         assert not D.is_boilerplate(t), t
 
 
+def test_salience_bands():
+    import salience as S
+    mk = lambda t, kind="revealed", words=None: {"text": t, "kind": kind, "method": "white-out",
+                                                 "words": words or len(t.split()), "conf": 92, "page_new": 0}
+    assert S.score_span(mk("the"))[1] == 0
+    assert S.score_span(mk("SCOTTI, Elio"))[1] >= 2
+    assert S.score_span(mk("JUAN FERNANDEZ DE it is noted the only weapons obtained"), years=1)[1] == 3
+    assert S.score_span(mk("Security Matter Anarchist", "hidden"))[1] == 3
+
+
+def test_change_regions_find_new_text():
+    import cv2, driver
+    old = np.full((300, 400), 255, np.uint8)
+    new = old.copy()
+    cv2.putText(new, "SECRET NAME", (40, 150), cv2.FONT_HERSHEY_SIMPLEX, 1, 0, 2)
+    regs = driver.change_regions(new, old, np.ones_like(old, bool))
+    assert len(regs["reveal"]) == 1 and not regs["hide"]
+    box = np.full((300, 400), 255, np.uint8)       # an outline alone is not content
+    cv2.rectangle(box, (30, 120), (300, 170), 0, 2)
+    regs = driver.change_regions(old, box, np.ones_like(old, bool))
+    assert not regs["hide"], regs
+
+
 if __name__ == "__main__":
-    test_reason_label_and_overlay(); test_boilerplate(); print("ok")
+    test_reason_label_and_overlay(); test_boilerplate(); test_salience_bands(); test_change_regions_find_new_text()
+    print("ok")
