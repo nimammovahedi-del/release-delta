@@ -82,6 +82,10 @@ def main(root):
                 sc, band, flag = 0, 0, "stamp"
             elif s["kind"] == "hidden" and s["text"] and hidden_records[norm(s["text"])] >= 5:
                 sc, band, flag = 0, 0, "repeated-stamp"
+            elif s["kind"] == "hidden" and key.split("__")[2] == "2025":
+                # The 2025 release lifted every classification withholding, so text that looks
+                # "hidden again" there is almost always a scan or alignment difference.
+                sc, band, flag = min(sc, 30), min(band, 1), "hidden-in-2025"
             elif s["kind"] == "hidden" and s["method"] == "image":
                 sc = min(sc, 30)                        # stamps and marks dropped between releases
                 band = _band(sc)

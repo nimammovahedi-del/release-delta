@@ -97,8 +97,9 @@
     25
    ],
    "conf": 83.0,
-   "salience": 35,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -122,7 +123,8 @@
    ],
    "conf": 0.0,
    "salience": 30,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 1,
@@ -156,18 +158,18 @@
   "pages_ok": 2,
   "ocr_pages": 4,
   "contents": "same",
-  "revealed_spans": 1,
-  "revealed_chars": 15,
+  "revealed_spans": 0,
+  "revealed_chars": 0,
   "hidden_spans": 1,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 2,
+   "0": 3,
    "1": 1,
-   "2": 1,
+   "2": 0,
    "3": 0
   },
-  "top_salience": 35,
+  "top_salience": 30,
   "reason_labels": [
    "\u2018JFK Act 5"
   ]

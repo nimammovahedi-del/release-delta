@@ -105,7 +105,7 @@ def build():
         if r["rif"] in seen:
             continue
         seen.add(r["rif"]); top_reveals.append((f, r, c))
-    hidden = sorted([x for x in finds if x[0]["k"] in ("h", "hi")], key=lambda x: (-x[0]["s"], -x[1]["score"]))
+    hidden = sorted([x for x in finds if x[0]["k"] in ("h", "hi") and x[0]["b"] >= 2], key=lambda x: (-x[0]["s"], -x[1]["score"]))
     hid_recs = collections.OrderedDict()
     for f, r, c in hidden:
         hid_recs.setdefault(r["rif"], (r, c, []))[2].append(f)

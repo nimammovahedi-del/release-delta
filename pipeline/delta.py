@@ -200,10 +200,31 @@ BOILERPLATE = re.compile(
 REASON = re.compile(r"j[fe]k act|\bact \d ?\(|^(pcl )?other( \d)?$|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)", re.I)
 
 
+# Release and declassification stamps that change between releases: the NARA
+# "Released under the John F. Kennedy Assassination Records Collection Act"
+# line, FBI "DATE 06-13-2023 BY ... ADC" and CIA "approved for release" marks.
+RELEASE_DATE = re.compile(r"\b\d{1,2}\s?[-/]\s?\d{1,2}\s?[-/]\s?(20)?(17|18|21|22|23|25)\b")
+STAMP_WORDS = set("""released release releases leased rel on under the john ohn f kennedy kennedys assassination assassinati
+records record collection ollection act of note date pate bate by adc cia for approved nw docid page 1992 usc 2107 sub50
+declassified classified derived from exempt info only information herein unclassified authority""".split())
+
+
+STAMP_EXTRA = re.compile(r"fbi information|ssassinat|^\W*form\W*no\W*$|^\W*\w{2,4} act \d\W*$", re.I)
+
+
+def stamp_share(text: str) -> float:
+    toks = re.findall(r"[a-z0-9]+", text.lower())
+    if not toks:
+        return 1.0
+    return sum(t in STAMP_WORDS for t in toks) / len(toks)
+
+
 def is_boilerplate(text: str) -> bool:
     if len(re.sub(r"[^A-Za-z0-9]", "", text)) < 3:
         return True
-    return bool(BOILERPLATE.search(text))
+    if BOILERPLATE.search(text) or RELEASE_DATE.search(text) or STAMP_EXTRA.search(text):
+        return True
+    return len(text.split()) <= 14 and stamp_share(text) >= 0.6
 
 
 @dataclass

@@ -407,8 +407,9 @@
     32
    ],
    "conf": 74.3,
-   "salience": 57,
-   "band": 2
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 0,
@@ -432,7 +433,8 @@
    ],
    "conf": 0.0,
    "salience": 30,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 1,
@@ -1313,11 +1315,11 @@
   "image_spans": 1,
   "bands": {
    "0": 0,
-   "1": 48,
-   "2": 1,
+   "1": 49,
+   "2": 0,
    "3": 0
   },
-  "top_salience": 57,
+  "top_salience": 30,
   "reason_labels": []
  },
  "rescored": true

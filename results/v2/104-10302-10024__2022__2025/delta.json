@@ -507,8 +507,9 @@
     15
    ],
    "conf": 83.3,
-   "salience": 29,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -567,18 +568,18 @@
   "pages_ok": 33,
   "ocr_pages": 5,
   "contents": "same",
-  "revealed_spans": 2,
-  "revealed_chars": 51,
+  "revealed_spans": 1,
+  "revealed_chars": 21,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
-   "1": 2,
+   "0": 2,
+   "1": 1,
    "2": 0,
    "3": 0
   },
-  "top_salience": 29,
+  "top_salience": 16,
   "reason_labels": []
  },
  "rescored": true
