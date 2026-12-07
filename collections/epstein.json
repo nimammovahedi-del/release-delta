@@ -1,0 +1,20 @@
+{
+  "slug": "epstein",
+  "name": "Epstein files",
+  "publisher": "Department of Justice",
+  "description": "Files from the Department of Justice's Epstein library that were pulled and re-posted with additional redactions and no change log. Each file's earliest archived copy is compared with its latest copy.",
+  "image_prefix": "epstein",
+  "note": "Versions are discovered per document, not listed by hand. Version ids are capture dates (YYYY-MM-DD); never bare years, because rescore.py applies a JFK-only rule to ids ending in 2025.",
+  "discover": {
+    "seed": "collections/epstein-seed.json",
+    "url_pattern": "https://www.justice.gov/epstein/files/DataSet%20{dataset}/{efta}.pdf",
+    "datasets": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+    "cdx": "http://web.archive.org/cdx/search/cdx?url={url}&output=json&fl=timestamp,statuscode,digest,length&collapse=digest&filter=statuscode:200",
+    "capture_url": "https://web.archive.org/web/{timestamp}id_/{url}",
+    "rule": "Query the Wayback CDX API for each seed file, keep the first capture of each distinct digest with status 200. Versions are the earliest capture, the latest capture if its digest differs, and the live DOJ file if its SHA-1 differs from every capture. Consecutive versions are compared. Files with fewer than two distinct versions are skipped and the reason is recorded in results/epstein/versions.json.",
+    "sleep_seconds": 1.5
+  },
+  "documents": [],
+  "versions": [],
+  "comparisons": []
+}

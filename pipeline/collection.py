@@ -12,6 +12,12 @@ Page images go to R2 under SLUG/<key>/<page>.webp (skipped when NO_UPLOAD=1).
 Environment: NO_UPLOAD=1 skips R2 (local runs and tests); FORCE=1 redoes comparisons that
 already have a delta.json; WORK_DIR keeps downloads between runs (default /tmp/collection-SLUG).
 
+Configs with a "discover" block (collections/epstein.json) list many documents, each with its own
+versions: for every seed ID the pipeline finds the DOJ URL, asks the Wayback CDX API for the distinct
+captures, and compares consecutive versions (earliest capture, latest capture, live file). Extra
+environment: MAX_DOCS limits the number of seed files. results/SLUG/versions.json then also holds
+"documents": per-file data set, version list and the reason a file was skipped.
+
 Version ids must not be bare four-digit years: rescore.py applies a JFK-only rule to keys
 whose third part is "2025". Use "2019-04" style ids.
 """
@@ -53,26 +59,58 @@ def looks_like_pdf(path):
         return False
 
 
+SLEEP = 1.5          # seconds between requests to web.archive.org (tests set 0)
+_last = [0.0]
+
+
+def is_archive(url):
+    return "archive.org" in url
+
+
+def throttle(url):
+    if SLEEP and is_archive(url):
+        wait = _last[0] + SLEEP - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[0] = time.time()
+
+
+def http_get(url, headers, timeout, sink=None):
+    """GET with retries. Wayback hosts get a pause between requests and a longer backoff on 429/503."""
+    last = None
+    tries = RETRIES + (2 if is_archive(url) else 0)
+    for attempt in range(tries):
+        try:
+            throttle(url)
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                if sink:
+                    shutil.copyfileobj(r, sink)
+                    return None
+                return r.read()
+        except ValueError:                 # not a usable URL at all: do not retry
+            raise
+        except Exception as e:
+            last = e
+            code = getattr(e, "code", None)
+            if code in (404, 410) or (code in (401, 403) and not is_archive(url)):
+                raise
+            time.sleep((12 if code in (429, 503) else 3) * (attempt + 1) if tries > 1 else 0)
+    raise last
+
+
 def fetch(url, dest):
     """Download url (or copy a local path / file:// URL) to dest."""
     local = url[7:] if url.startswith("file://") else (url if os.path.exists(url) else None)
     if local:
         shutil.copyfile(local, dest)
         return
-    last = None
-    for attempt in range(RETRIES):
-        try:
-            req = urllib.request.Request(url, headers=BROWSER_UA)
-            with urllib.request.urlopen(req, timeout=180) as r, open(dest + ".part", "wb") as fh:
-                shutil.copyfileobj(r, fh)
-            os.replace(dest + ".part", dest)
-            return
-        except ValueError:                 # not a usable URL at all: do not retry
-            raise
-        except Exception as e:
-            last = e
-            time.sleep(3 * (attempt + 1))
-    raise last
+    headers = dict(BROWSER_UA)
+    if "justice.gov" in url:
+        headers["Cookie"] = "justiceGovAgeVerified=true"     # age-gate cookie (UNVERIFIED name)
+    with open(dest + ".part", "wb") as fh:
+        http_get(url, headers, 180, sink=fh)
+    os.replace(dest + ".part", dest)
 
 
 def download_part(urls, dest):
@@ -97,14 +135,14 @@ def build_version(v, work):
     import pymupdf
     parts, info = [], []
     for i, src in enumerate(v["sources"]):
-        dest = os.path.join(work, f"{v['id']}-part{i + 1}.pdf")
+        dest = os.path.join(work, f"{v.get('tok', v['id'])}-part{i + 1}.pdf")
         got = download_part(src["urls"], dest)
         n = pymupdf.open(dest).page_count
-        log(f"  {v['id']} part {i + 1} ({src.get('name', '')}): {n} pages from {got['url']}")
+        log(f"  {v.get('tok', v['id'])} part {i + 1} ({src.get('name', '')}): {n} pages from {got['url']}")
         parts.append(dest)
         info.append({"name": src.get("name", ""), "url": got["url"], "pages": n, "sha256": sha256(dest),
                      "bytes": os.path.getsize(dest)})
-    out = os.path.join(work, v["id"] + ".pdf")
+    out = os.path.join(work, v.get("tok", v["id"]) + ".pdf")
     if len(parts) == 1:
         shutil.copyfile(parts[0], out)
     else:
@@ -114,8 +152,158 @@ def build_version(v, work):
                 doc.insert_pdf(src)
         doc.save(out, garbage=3, deflate=True)
         doc.close()
-    return out, {"id": v["id"], "date": v["date"], "pages": pymupdf.open(out).page_count,
+    return out, {"id": v["id"], "date": v["date"], **({"doc": v["doc"]} if v.get("doc") else {}), "pages": pymupdf.open(out).page_count,
                  "sha256": sha256(out), "bytes": os.path.getsize(out), "parts": info}
+
+
+# ---------------------------------------------------------------- per-document discovery (Epstein)
+
+def sha1_b32(path):
+    """Wayback CDX digest of a file: base32 SHA-1."""
+    import base64
+    h = hashlib.sha1()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return base64.b32encode(h.digest()).decode()
+
+
+def cdx_rows(cdx_url):
+    """Query the Wayback CDX API. Returns [{timestamp, statuscode, digest, length}] oldest first."""
+    raw = http_get(cdx_url, {"User-Agent": BROWSER_UA["User-Agent"]}, 120).decode("utf-8", "replace").strip()
+    if not raw:
+        return []
+    rows = json.loads(raw)
+    keys = rows[0] if rows else []
+    out = [dict(zip(keys, r)) for r in rows[1:]]
+    out.sort(key=lambda r: r["timestamp"])
+    return out
+
+
+def capture_url(disc, timestamp, url):
+    return disc["capture_url"].format(timestamp=timestamp, url=url)
+
+
+def live_url(url):
+    return url
+
+
+def iso_date(timestamp):
+    return f"{timestamp[:4]}-{timestamp[4:6]}-{timestamp[6:8]}"
+
+
+def pick_captures(rows):
+    """From CDX rows (status 200, collapsed by digest) pick the earliest capture and the latest one
+    whose digest differs. A digest seen first is kept at its first timestamp; the date of the latest
+    version is therefore the first time the archive saw those bytes (a lower bound)."""
+    first = []
+    seen = set()
+    for r in rows:
+        if r["digest"] not in seen:
+            seen.add(r["digest"])
+            first.append(r)
+    if not first:
+        return [], 0
+    picks = [first[0]]
+    last_row = rows[-1] if rows[-1]["digest"] != first[0]["digest"] else next(
+        (r for r in reversed(rows) if r["digest"] != first[0]["digest"]), None)
+    if last_row:
+        picks.append(next(r for r in first if r["digest"] == last_row["digest"]))
+    return picks, len(first)
+
+
+def discover_doc(disc, efta, hint, resolved):
+    """Find the DOJ URL and Wayback captures of one file. Returns a dict with
+    dataset, url, picks (list of CDX rows), n_distinct, or {"reason": ...}."""
+    order = []
+    near = sorted(resolved, key=lambda kv: abs(kv[0] - int(efta[4:])))
+    for ds in ([hint] if hint else []) + [d for _, d in near] + list(disc.get("datasets", range(1, 13))):
+        if ds not in order:
+            order.append(ds)
+    for ds in order:
+        url = disc["url_pattern"].format(dataset=ds, efta=efta)
+        rows = cdx_rows(disc["cdx"].format(url=url))
+        rows = [r for r in rows if r.get("statuscode") == "200"]
+        if rows:
+            picks, n = pick_captures(rows)
+            return {"dataset": ds, "url": url, "picks": picks, "n_distinct": n}
+    return {"reason": "no status-200 Wayback capture under any data set (tried %s)" % ",".join(map(str, order))}
+
+
+def plan_discover(cfg, root, report):
+    """Returns (documents, versions): documents[efta] = info dict, versions = flat list of version
+    dicts (id, tok, doc, date, sources) in document then date order."""
+    disc = cfg["discover"]
+    seed = json.load(open(os.path.join(root, disc["seed"])))
+    ids = seed["ids"]
+    cap = os.environ.get("MAX_DOCS")
+    if cap:
+        ids = ids[:int(cap)]
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    documents, versions, resolved = {}, [], []
+    for n, entry in enumerate(ids):
+        efta = entry["efta"]
+        log(f"[{n + 1}/{len(ids)}] discover {efta}")
+        info = {"efta": efta, "versions": [], "skipped": None}
+        documents[efta] = info
+        try:
+            d = discover_doc(disc, efta, entry.get("dataset"), resolved)
+        except Exception as e:
+            info["skipped"] = f"Wayback CDX failed: {type(e).__name__} {str(e)[:120]}"
+            log("  ", info["skipped"])
+            continue
+        if "reason" in d:
+            info["skipped"] = d["reason"]
+            log("  ", info["skipped"])
+            continue
+        resolved.append((int(efta[4:]), d["dataset"]))
+        info.update(dataset=d["dataset"], url=d["url"], distinct_captures=d["n_distinct"])
+        vs = [{"kind": "wayback", "timestamp": r["timestamp"], "digest": r["digest"], "date": iso_date(r["timestamp"]),
+               "urls": [capture_url(disc, r["timestamp"], d["url"])]} for r in d["picks"]]
+        vs.append({"kind": "live", "timestamp": "", "digest": "", "date": today, "urls": [live_url(d["url"])]})
+        used = set()
+        for v in vs:
+            vid = v["date"]
+            if vid in used:
+                vid += "-live" if v["kind"] == "live" else "-b"
+            used.add(vid)
+            v.update(id=vid, tok=f"{efta}~{vid}", doc=efta,
+                     sources=[{"name": "PDF", "urls": v.pop("urls")}], label=("Internet Archive capture " if v["kind"] == "wayback" else "Live DOJ file ") + v["date"])
+            info["versions"].append({k: v[k] for k in ("id", "kind", "date", "timestamp", "digest", "label")})
+            versions.append(v)
+    return documents, versions
+
+
+def prune_and_pair(documents, versions, pdfs, errors):
+    """After download: drop a version whose bytes equal an earlier one of the same file, record why
+    single-version files are skipped, and return the consecutive comparisons."""
+    comparisons = []
+    for efta, info in documents.items():
+        if info["skipped"]:
+            continue
+        keep = []
+        for v in info["versions"]:
+            tok = f"{efta}~{v['id']}"
+            if tok in errors:
+                v["error"] = errors[tok]
+                continue
+            if tok not in pdfs:
+                continue
+            v["sha1"] = sha1_b32(pdfs[tok])
+            if any(k["sha1"] == v["sha1"] for k in keep):
+                v["dropped"] = "same bytes as an earlier version"
+                continue
+            keep.append(v)
+        info["kept"] = [k["id"] for k in keep]
+        if len(keep) < 2:
+            bad = [v for v in info["versions"] if v.get("error")]
+            info["skipped"] = ("only one distinct version found" if not bad else
+                               "a version could not be downloaded: " + bad[0]["error"][:160])
+            continue
+        for a, b in zip(keep, keep[1:]):
+            comparisons.append({"doc": efta, "old": a["id"], "new": b["id"],
+                                "otok": f"{efta}~{a['id']}", "ntok": f"{efta}~{b['id']}"})
+    return comparisons
 
 
 def years_between(a, b):
@@ -145,11 +333,23 @@ def main(slug, root=ROOT, config=None, work=None):
     os.makedirs(work, exist_ok=True)
     results = os.path.join(root, "results", slug)
     os.makedirs(results, exist_ok=True)
-    versions = {v["id"]: v for v in cfg["versions"]}
+    disc = cfg.get("discover")
+    documents = None
+    if disc:
+        documents, dvers = plan_discover(cfg, root, log)
+        cfg["versions"] = dvers
+        # comparisons are only known once the files are downloaded (identical bytes are dropped)
+    for v in cfg["versions"]:
+        v.setdefault("tok", v["id"])
+    versions = {v["tok"]: v for v in cfg["versions"]}
+    if not disc:
+        for c in cfg["comparisons"]:
+            c.setdefault("otok", c["old"])
+            c.setdefault("ntok", c["new"])
 
     # 1. download and join every version a comparison needs
-    need = sorted({x for c in cfg["comparisons"] for x in (c["old"], c["new"])},
-                  key=lambda i: [v["id"] for v in cfg["versions"]].index(i))
+    order = [v["tok"] for v in cfg["versions"]]
+    need = sorted({x for c in cfg["comparisons"] for x in (c["otok"], c["ntok"])}, key=order.index) if not disc else order
     pdfs, vinfo, errors = {}, {}, {}
     for vid in need:
         log("version", vid)
@@ -158,17 +358,29 @@ def main(slug, root=ROOT, config=None, work=None):
             log(f"  {vid}: {vinfo[vid]['pages']} pages, sha256 {vinfo[vid]['sha256'][:16]}")
         except Exception as e:
             errors[vid] = str(e)[:600]
-            log("  ERROR", vid, errors[vid])
-    json.dump({"slug": slug, "versions": vinfo, "errors": errors,
-               "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")},
-              open(os.path.join(results, "versions.json"), "w"), indent=1)
+            log("  ERROR", vid, errors[vid][:200])
+    if disc:
+        cfg["comparisons"] = prune_and_pair(documents, cfg["versions"], pdfs, errors)
+        need_toks = {x for c in cfg["comparisons"] for x in (c["otok"], c["ntok"])}
+        for tok in list(pdfs):                       # free disk: versions that no comparison uses
+            if tok not in need_toks:
+                for f in os.listdir(work):
+                    if f.startswith(tok + ".pdf") or f.startswith(tok + "-part"):
+                        os.remove(os.path.join(work, f))
+                pdfs.pop(tok)
+    out = {"slug": slug, "versions": vinfo, "errors": errors,
+           "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+    if documents is not None:
+        out["documents"] = documents
+        out["discover"] = {"seed": disc["seed"], "rule": disc.get("rule", "")}
+    json.dump(out, open(os.path.join(results, "versions.json"), "w"), indent=1)
 
     # 2. compare
     made = []
     for c in cfg["comparisons"]:
         key = f"{c['doc']}__{c['old']}__{c['new']}"
         dest = os.path.join(results, key)
-        if c["old"] not in pdfs or c["new"] not in pdfs:
+        if c["otok"] not in pdfs or c["ntok"] not in pdfs:
             log(key, "skipped: a version could not be downloaded")
             continue
         if os.path.exists(os.path.join(dest, "delta.json")) and not force:
@@ -176,8 +388,8 @@ def main(slug, root=ROOT, config=None, work=None):
             made.append(key)
             continue
         try:
-            yrs = years_between(versions[c["old"]]["date"], versions[c["new"]]["date"])
-            rep = run(pdfs[c["old"]], pdfs[c["new"]], dest, years=yrs)
+            yrs = years_between(versions[c["otok"]]["date"], versions[c["ntok"]]["date"])
+            rep = run(pdfs[c["otok"]], pdfs[c["ntok"]], dest, years=yrs)
             log(key, rep["summary"])
             made.append(key)
         except Exception:
@@ -202,7 +414,9 @@ def main(slug, root=ROOT, config=None, work=None):
     prefix = cfg.get("image_prefix", slug)
     for key in made:
         d = json.load(open(os.path.join(results, key, "delta.json")))
-        _, old, new = key.split("__")[:3]
+        doc_id, old, new = key.split("__")[:3]
+        if disc:
+            old, new = f"{doc_id}~{old}", f"{doc_id}~{new}"
         if not pages.pages_needed(d):
             manifest[key] = {"s": pages.SCALE, "p": {}, "m": len(d["page_pairs"])}
             continue

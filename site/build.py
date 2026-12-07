@@ -262,7 +262,8 @@ def build():
         cdocs, ctot = records.load_collection(ROOT, c["slug"], cfg["versions"])
         c["url"] = c.get("url") or f"/c/{c['slug']}/"
         EXTRA[c["slug"]] = {"coll": c, "cfg": cfg, "docs": cdocs, "totals": ctot,
-                            "vinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("versions", {})}
+                            "vinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("versions", {}),
+                            "docinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("documents", {}) if cfg.get("discover") else None}
     def span_txt(c):
         ys = c["releases"]
         if c["status"] == "live":
@@ -477,6 +478,9 @@ def build():
         if X["docs"]:
             st = [("Versions compared", len({x for d in X["docs"] for cm in d["comps"] for x in (cm["old"], cm["new"])}), ""),
                   ("Comparisons", tot["pairs"], ""), ("Passages revealed", tot["revealed"], "mint"), ("Hidden again", tot["hidden"], "coral")]
+            if X["docinfo"] is not None:       # many documents: lead with what was covered again
+                st = [("Hidden again", tot["hidden"], "coral"), ("Passages revealed", tot["revealed"], "mint"),
+                      ("Documents compared", len(X["docs"]), ""), ("Comparisons", tot["pairs"], "")]
             stats_html = '<section class="row c4 stats4" style="padding:0">' + "".join(
                 f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in st) + "</section>"
         else:
@@ -500,23 +504,53 @@ def build():
                 crow.append(f'<tr><td>{lab}<div class="muted" style="font-size:13px;margin-top:4px">{why}</div></td><td class="mono">{"0" if h else "—"}</td><td class="mono">{"0" if h else "—"}</td><td class="mono hide-xs">{(str(h.get("pages_old") or "") + " → " + str(h.get("pages_new") or "")) if h else ""}</td></tr>')
         errs = records.load_json(os.path.join(ROOT, "results", slug, "versions.json"), {}).get("errors", {})
         errnote = (f'<p class="muted" style="margin-top:14px">Could not download: {E(", ".join(sorted(errs)))}. Comparisons that need them were skipped.</p>' if errs else "")
+        if X["docinfo"] is not None:
+            drows = []
+            for efta, info in sorted(X["docinfo"].items()):
+                dd = next((d for d in X["docs"] if d["doc"] == efta), None)
+                comps_d = [cm for cm in dd["comps"] if cm["findings"]] if dd else []
+                nr, nh = sum(cm["n"]["r"] for cm in comps_d), sum(cm["n"]["h"] for cm in comps_d)
+                kept = info.get("kept") or []
+                ds = f'Data Set {info["dataset"]}' if info.get("dataset") else "unknown"
+                span = f'{kept[0]} → {kept[-1]}' if len(kept) > 1 else ""
+                if comps_d:
+                    href = f"{base}r/{efta}/"
+                    drows.append((nh, nr, f'<tr class="go" data-href="{href}"><td><a class="t-title" href="{href}">{E(efta)}</a><div class="muted" style="font-size:13px;margin-top:4px">{E(span)}</div></td>'
+                                  f'<td class="mono hide-xs">{E(ds)}</td><td class="mono">{nh:,}</td><td class="mono">{nr:,}</td><td class="mono hide-xs">{len(kept)}</td></tr>'))
+                else:
+                    why = info.get("skipped") or ("No visible differences" if dd else "Not run yet")
+                    drows.append((-1, 0, f'<tr><td>{E(efta)}<div class="muted" style="font-size:13px;margin-top:4px">{E(short(why, 110))}</div></td>'
+                                  f'<td class="mono hide-xs">{E(ds)}</td><td class="mono">0</td><td class="mono">0</td><td class="mono hide-xs">{len(kept)}</td></tr>'))
+            drows.sort(key=lambda t: (-t[0], -t[1]))
+            main_html = ('''<section class="sect"><div class="sect-h"><h2>Documents</h2><span class="lbl hide-xs">Most hidden again first</span></div>
+<p class="muted" style="max-width:46em;margin-bottom:18px">The Department of Justice re-posted these files with new redactions and published no change log. Each file's earliest archived copy is compared with its latest copy. Older copies come from Internet Archive captures of the same justice.gov address, so the date shown is when the archive saw the file, not when the DOJ posted it.</p>
+<table class="tbl"><thead><tr><th>Document</th><th class="hide-xs">Folder</th><th>Hidden again</th><th>Revealed</th><th class="hide-xs">Versions</th></tr></thead><tbody>''' + "".join(t[2] for t in drows) + "</tbody></table></section>")
+        else:
+            main_html = f'''<section class="sect"><div class="sect-h"><h2>Versions</h2><span class="lbl hide-xs">Oldest first</span></div>{vtl}
+<table class="tbl"><thead><tr><th>Date</th><th>Version</th><th class="hide-xs">Released by</th><th class="hide-xs">Pages</th></tr></thead><tbody>{vrows}</tbody></table></section>
+<section class="sect"><div class="sect-h"><h2>Comparisons</h2><span class="lbl hide-xs">Older version → newer version</span></div>
+<table class="tbl"><thead><tr><th>Compared</th><th>Revealed</th><th>Hidden again</th><th class="hide-xs">Pages</th></tr></thead><tbody>{"".join(crow)}</tbody></table>{errnote}</section>'''
         page(base, f"{c['name']} · {NAME}", f"""{subnav}
 <section class="row c31"><div><span class="st live" style="display:inline-block;margin-bottom:18px">Live</span><div class="display" style="font-size:clamp(48px,7.6vw,132px)">{E(c['name'])}</div></div>
 <div style="display:flex;flex-direction:column;justify-content:flex-end;gap:14px"><p class="lead">{E(c['description'])}</p><p class="muted">Published by {E(c['publisher'])}.</p></div></section>
 {stats_html}
-<section class="sect"><div class="sect-h"><h2>Versions</h2><span class="lbl hide-xs">Oldest first</span></div>{vtl}
-<table class="tbl"><thead><tr><th>Date</th><th>Version</th><th class="hide-xs">Released by</th><th class="hide-xs">Pages</th></tr></thead><tbody>{vrows}</tbody></table></section>
-<section class="sect"><div class="sect-h"><h2>Comparisons</h2><span class="lbl hide-xs">Older version → newer version</span></div>
-<table class="tbl"><thead><tr><th>Compared</th><th>Revealed</th><th>Hidden again</th><th class="hide-xs">Pages</th></tr></thead><tbody>{"".join(crow)}</tbody></table>{errnote}</section>""",
+{main_html}""",
              desc=short(c["description"], 200), active="/collections/")
         extra_urls.append(base)
         for d in X["docs"]:
             comps = [cm for cm in d["comps"] if cm["findings"]]
             if not comps:
                 continue
+            dvers = vers
+            if X["docinfo"] is not None:       # per-document versions: Internet Archive captures and the live DOJ file
+                inf = X["docinfo"].get(d["doc"], {})
+                dvers = [{"id": v["id"], "date": v["date"], "short": "Internet Archive" if v["kind"] == "wayback" else "DOJ live file",
+                          "sources": [{"urls": [f'https://web.archive.org/web/{v["timestamp"]}id_/{inf["url"]}' if v["kind"] == "wayback" else inf["url"]]}]}
+                         for v in inf.get("versions", [])]
+                dtitle[d["doc"]] = f'{d["doc"]} (Data Set {inf["dataset"]})' if inf.get("dataset") else d["doc"]
             for cm in comps:
                 for side, vid in (("old_url", cm["old"]), ("new_url", cm["new"])):
-                    v = next((x for x in vers if x["id"] == vid), None)
+                    v = next((x for x in dvers if x["id"] == vid), None)
                     srcs = (v or {}).get("sources", [])
                     cm[side] = srcs[0]["urls"][0] if len(srcs) == 1 and srcs[0]["urls"] and srcs[0]["urls"][0].startswith("http") else ""
             title = dtitle.get(d["doc"], d["doc"])
@@ -524,7 +558,7 @@ def build():
             nh = sum(cm["n"]["h"] for cm in comps)
             top = max(comps, key=lambda cm: max(f["s"] for f in cm["findings"]))
             topf = max(top["findings"], key=lambda f: f["s"])
-            rel_chips = "".join(f'<span class="chip">{E(v["date"])} · {E(v.get("short") or v["id"])}</span>' for v in vers
+            rel_chips = "".join(f'<span class="chip">{E(v["date"])} · {E(v.get("short") or v["id"])}</span>' for v in dvers
                                 if v["id"] in {x for cm in comps for x in (cm["old"], cm["new"])})
             cells = [("Collection", c["name"]), ("Published by", c["publisher"]), ("Document", title), ("Versions", None)]
             meta_html = "".join(f'<div><div class="lbl">{l}</div><div class="v">{E(v) if v is not None else "<div class=chips>" + rel_chips + "</div>"}</div></div>' for l, v in cells)
@@ -533,9 +567,15 @@ def build():
             static_list = "".join(f'<li><b>{KIND[f["k"]]}</b>, page {f["p"] + 1}, {BAND[f["b"]].lower()}: {E(short(find_text(f), 200))}</li>' for f in top["findings"][:25])
             data = {"rif": d["doc"], "topcomp": top["key"], "img_base": f"/img/{X['cfg'].get('image_prefix', slug)}/", "comps": [
                 {k: cm[k] for k in ("key", "old", "new", "ol", "nl", "old_url", "new_url", "different", "findings", "img", "summary", "labels")} for cm in comps]}
+            chip_h = f'<span class="chip h">{nh} hidden again</span>' if nh else ''
+            chip_r = f'<span class="chip r">{nr} revealed</span>'
+            chips_html = (chip_h + chip_r) if X["docinfo"] is not None else (chip_r + chip_h)
+            vnote = ('<p class="muted" style="max-width:46em;margin:0 0 18px">Version labels are capture dates. Older versions come from Internet Archive captures of the same justice.gov address; the date is when the archive saw the file, not when the DOJ posted it. "Hidden again" means a passage readable in the older version is covered in the newer one.</p>'
+                     if X["docinfo"] is not None else "")
             body = f"""<section class="rec-head2"><div class="lbl muted">{E(c['name'])}</div><h1>{E(title)}</h1>
-<div class="rh-chips"><span class="chip r">{nr} revealed</span>{f'<span class="chip h">{nh} hidden again</span>' if nh else ''}</div></section>
+<div class="rh-chips">{chips_html}</div></section>
 <section class="meta">{meta_html}</section>
+{vnote}
 <nav class="tabs" aria-label="Comparisons">{tabs}</nav>
 <section class="note" id="note" hidden></section>
 <section class="work" id="work"><noscript><div class="prose"><p>Changes between {E(top["ol"])} and {E(top["nl"])}:</p><ul>{static_list}</ul></div></noscript></section>
