@@ -125,14 +125,14 @@
     20
    ],
    "conf": 92.3,
-   "salience": 33,
-   "band": 1
+   "salience": 38,
+   "band": 2
   },
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "44USC2107(5)(9)(2)(D)|",
    "chars": 22,
    "words": 1,
@@ -151,7 +151,7 @@
    "conf": 64.0,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 1,
@@ -193,12 +193,14 @@
   "image_spans": 0,
   "bands": {
    "0": 3,
-   "1": 1,
-   "2": 1,
+   "1": 0,
+   "2": 2,
    "3": 0
   },
-  "top_salience": 37,
-  "reason_labels": []
+  "top_salience": 38,
+  "reason_labels": [
+   "44USC2107(5)(9)(2)(D)|"
+  ]
  },
  "rescored": true
 }

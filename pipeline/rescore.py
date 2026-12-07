@@ -22,6 +22,8 @@ from delta import REASON, is_boilerplate  # noqa: E402
 from salience import COMMON, score_span, _band  # noqa: E402
 
 TOK = re.compile(r"[A-Za-z]{3,}")
+# OCR variants of the JFK Act withholding code, e.g. "44USC2107(5)(g)(2)(D)", "JEK (2) (D)"
+REASON_OCR = re.compile(r"2107\s*\(\s*5|\(\s*[g9]\s*\)\s*\(\s*2\s*\)|\bJ[FPE][EKP]\s*(?:\d|\()", re.I)
 
 
 def norm(t):
@@ -71,7 +73,7 @@ def main(root):
         yrs = years_of(key)
         reason_pages = set()
         for s in r["spans"]:
-            if s["text"] and s["kind"] in ("revealed", "hidden") and REASON.search(s["text"]):
+            if s["text"] and s["kind"] in ("revealed", "hidden") and (REASON.search(s["text"]) or REASON_OCR.search(s["text"])):
                 s["kind"], s["method"] = "reason-label", "label"
             if s["kind"] == "reason-label":
                 reason_pages.add(s["page_new"])

@@ -1472,8 +1472,8 @@
   {
    "page_new": 2,
    "page_old": 2,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act (g)(2)(D)",
    "chars": 13,
    "words": 2,
@@ -1492,7 +1492,7 @@
    "conf": 81.5,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 15,
@@ -1563,6 +1563,7 @@
   },
   "top_salience": 46,
   "reason_labels": [
+   "Act (g)(2)(D)",
    "Act 5 (g)(2)(D)",
    "JFK Act (g)(2)(D)"
   ]

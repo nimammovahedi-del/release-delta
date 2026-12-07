@@ -188,7 +188,7 @@
     14
    ],
    "conf": 93.2,
-   "salience": 20,
+   "salience": 25,
    "band": 1
   },
   {
@@ -212,7 +212,7 @@
     34
    ],
    "conf": 93.0,
-   "salience": 47,
+   "salience": 52,
    "band": 2
   },
   {
@@ -236,7 +236,7 @@
     19
    ],
    "conf": 84.0,
-   "salience": 30,
+   "salience": 34,
    "band": 1
   },
   {
@@ -260,7 +260,7 @@
     24
    ],
    "conf": 89.7,
-   "salience": 52,
+   "salience": 57,
    "band": 2
   },
   {
@@ -284,7 +284,7 @@
     24
    ],
    "conf": 96.0,
-   "salience": 15,
+   "salience": 20,
    "band": 1
   },
   {
@@ -308,8 +308,8 @@
     20
    ],
    "conf": 94.0,
-   "salience": 10,
-   "band": 0
+   "salience": 15,
+   "band": 1
   },
   {
    "page_new": 1,
@@ -357,14 +357,14 @@
     13
    ],
    "conf": 95.7,
-   "salience": 37,
+   "salience": 42,
    "band": 2
   },
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "2107(5)(g)(2)",
    "chars": 13,
    "words": 1,
@@ -383,7 +383,7 @@
    "conf": 65.0,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 2,
@@ -515,19 +515,21 @@
   "pages_ok": 3,
   "ocr_pages": 6,
   "contents": "same",
-  "revealed_spans": 10,
-  "revealed_chars": 162,
+  "revealed_spans": 11,
+  "revealed_chars": 169,
   "hidden_spans": 1,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 7,
-   "1": 6,
+   "0": 6,
+   "1": 7,
    "2": 4,
    "3": 1
   },
   "top_salience": 74,
-  "reason_labels": []
+  "reason_labels": [
+   "2107(5)(g)(2)"
+  ]
  },
  "rescored": true
 }

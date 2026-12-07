@@ -812,7 +812,7 @@
     14
    ],
    "conf": 90.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -836,7 +836,7 @@
     14
    ],
    "conf": 77.0,
-   "salience": 22,
+   "salience": 26,
    "band": 1
   },
   {
@@ -860,7 +860,7 @@
     14
    ],
    "conf": 82.0,
-   "salience": 23,
+   "salience": 28,
    "band": 1
   },
   {
@@ -884,7 +884,7 @@
     13
    ],
    "conf": 89.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -908,7 +908,7 @@
     14
    ],
    "conf": 74.0,
-   "salience": 21,
+   "salience": 25,
    "band": 1
   },
   {
@@ -932,7 +932,7 @@
     33
    ],
    "conf": 71.0,
-   "salience": 20,
+   "salience": 24,
    "band": 1
   },
   {
@@ -956,7 +956,7 @@
     13
    ],
    "conf": 77.0,
-   "salience": 22,
+   "salience": 26,
    "band": 1
   },
   {
@@ -980,7 +980,7 @@
     13
    ],
    "conf": 87.0,
-   "salience": 25,
+   "salience": 30,
    "band": 1
   },
   {
@@ -1004,7 +1004,7 @@
     13
    ],
    "conf": 89.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -1028,7 +1028,7 @@
     14
    ],
    "conf": 76.0,
-   "salience": 21,
+   "salience": 26,
    "band": 1
   },
   {
@@ -1052,7 +1052,7 @@
     15
    ],
    "conf": 90.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -1076,7 +1076,7 @@
     15
    ],
    "conf": 71.0,
-   "salience": 20,
+   "salience": 24,
    "band": 1
   },
   {
@@ -1100,7 +1100,7 @@
     13
    ],
    "conf": 65.0,
-   "salience": 18,
+   "salience": 21,
    "band": 1
   },
   {
@@ -1124,7 +1124,7 @@
     13
    ],
    "conf": 85.0,
-   "salience": 24,
+   "salience": 29,
    "band": 1
   },
   {
@@ -1148,7 +1148,7 @@
     14
    ],
    "conf": 88.0,
-   "salience": 25,
+   "salience": 30,
    "band": 1
   },
   {
@@ -1172,14 +1172,14 @@
     13
    ],
    "conf": 88.0,
-   "salience": 25,
+   "salience": 30,
    "band": 1
   },
   {
    "page_new": 2,
    "page_old": 2,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK (2) (D)",
    "chars": 11,
    "words": 3,
@@ -1198,7 +1198,7 @@
    "conf": 78.7,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 3,
@@ -1796,7 +1796,9 @@
    "3": 0
   },
   "top_salience": 46,
-  "reason_labels": []
+  "reason_labels": [
+   "JEK (2) (D)"
+  ]
  },
  "rescored": true
 }

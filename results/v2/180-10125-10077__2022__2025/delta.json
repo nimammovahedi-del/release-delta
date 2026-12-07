@@ -143,7 +143,7 @@
     13
    ],
    "conf": 67.0,
-   "salience": 19,
+   "salience": 22,
    "band": 1
   },
   {
@@ -167,7 +167,7 @@
     15
    ],
    "conf": 74.0,
-   "salience": 21,
+   "salience": 25,
    "band": 1
   },
   {
@@ -191,7 +191,7 @@
     21
    ],
    "conf": 88.0,
-   "salience": 25,
+   "salience": 30,
    "band": 1
   },
   {
@@ -215,7 +215,7 @@
     22
    ],
    "conf": 81.0,
-   "salience": 23,
+   "salience": 28,
    "band": 1
   },
   {
@@ -239,7 +239,7 @@
     14
    ],
    "conf": 73.0,
-   "salience": 20,
+   "salience": 24,
    "band": 1
   },
   {
@@ -263,7 +263,7 @@
     13
    ],
    "conf": 84.0,
-   "salience": 24,
+   "salience": 29,
    "band": 1
   },
   {
@@ -287,7 +287,7 @@
     13
    ],
    "conf": 83.0,
-   "salience": 24,
+   "salience": 28,
    "band": 1
   },
   {
@@ -311,7 +311,7 @@
     22
    ],
    "conf": 72.0,
-   "salience": 20,
+   "salience": 24,
    "band": 1
   },
   {
@@ -335,7 +335,7 @@
     15
    ],
    "conf": 83.0,
-   "salience": 24,
+   "salience": 28,
    "band": 1
   },
   {
@@ -359,7 +359,7 @@
     13
    ],
    "conf": 85.0,
-   "salience": 24,
+   "salience": 29,
    "band": 1
   },
   {
@@ -383,14 +383,14 @@
     21
    ],
    "conf": 81.0,
-   "salience": 23,
+   "salience": 28,
    "band": 1
   },
   {
    "page_new": 0,
    "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JPK (2) (D)",
    "chars": 11,
    "words": 3,
@@ -407,9 +407,9 @@
     32
    ],
    "conf": 74.3,
-   "salience": 30,
-   "band": 1,
-   "flag": "hidden-in-2025"
+   "salience": 0,
+   "band": 0,
+   "flag": "ocr-noise"
   },
   {
    "page_new": 0,
@@ -1310,17 +1310,19 @@
   "contents": "same",
   "revealed_spans": 47,
   "revealed_chars": 517,
-  "hidden_spans": 2,
-  "hidden_chars": 11,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 0,
-   "1": 49,
+   "0": 1,
+   "1": 48,
    "2": 0,
    "3": 0
   },
   "top_salience": 30,
-  "reason_labels": []
+  "reason_labels": [
+   "JPK (2) (D)"
+  ]
  },
  "rescored": true
 }

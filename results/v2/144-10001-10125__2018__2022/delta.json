@@ -996,8 +996,8 @@
   {
    "page_new": 18,
    "page_old": 18,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "2107(5) (g) (2)",
    "chars": 15,
    "words": 3,
@@ -1014,8 +1014,8 @@
     18
    ],
    "conf": 89.3,
-   "salience": 20,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 18,
@@ -1038,7 +1038,7 @@
     60
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   }
  ],
@@ -1049,19 +1049,21 @@
   "pages_ok": 19,
   "ocr_pages": 37,
   "contents": "same",
-  "revealed_spans": 25,
-  "revealed_chars": 247,
+  "revealed_spans": 24,
+  "revealed_chars": 232,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 6,
-   "1": 18,
+   "0": 7,
+   "1": 17,
    "2": 7,
    "3": 0
   },
-  "top_salience": 48,
-  "reason_labels": []
+  "top_salience": 53,
+  "reason_labels": [
+   "2107(5) (g) (2)"
+  ]
  },
  "rescored": true
 }
