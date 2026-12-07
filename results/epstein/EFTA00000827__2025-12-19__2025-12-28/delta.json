@@ -1,0 +1,124 @@
+{
+ "version": 2,
+ "old": {
+  "file": "EFTA00000827~2025-12-19.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "new": {
+  "file": "EFTA00000827~2025-12-28.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4064,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000043,
+    -9e-06,
+    -0.034418,
+    -1.2e-05,
+    1.000013,
+    0.008138,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 55,
+    "hide": 56
+   },
+   "revealed": 0,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1401,
+    16,
+    226,
+    54
+   ],
+   "bbox_old": [
+    1401,
+    16,
+    226,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1320,
+    16,
+    387,
+    270
+   ],
+   "bbox_old": [
+    1320,
+    16,
+    387,
+    270
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ },
+ "rescored": true
+}

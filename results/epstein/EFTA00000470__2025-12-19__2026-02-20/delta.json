@@ -1,0 +1,148 @@
+{
+ "version": 2,
+ "old": {
+  "file": "EFTA00000470~2025-12-19.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "new": {
+  "file": "EFTA00000470~2026-02-20.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 2706,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999995,
+    3.2e-05,
+    -0.020098,
+    -1.1e-05,
+    1.000052,
+    -0.019528,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 14
+   },
+   "revealed": 0,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    5,
+    0,
+    184,
+    172
+   ],
+   "bbox_old": [
+    5,
+    0,
+    184,
+    171
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    947,
+    277,
+    255,
+    343
+   ],
+   "bbox_old": [
+    946,
+    277,
+    254,
+    342
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1026,
+    1358,
+    176,
+    268
+   ],
+   "bbox_old": [
+    1025,
+    1357,
+    175,
+    268
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 0,
+  "image_spans": 3,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ },
+ "rescored": true
+}
