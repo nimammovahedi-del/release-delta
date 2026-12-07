@@ -217,7 +217,7 @@
         if (!rows.length) { res.innerHTML = '<div class="empty">No records with changes match <b>' + esc(qs) + '</b>. Try fewer or shorter words.</div>'; return; }
         res.innerHTML = '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, 200).map(function (r) {
           var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
-          return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a class="t-title" href="/r/' + r[0] + '/">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[2]) + " · " + esc(r[4].replace(/>/g, "→")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
+          return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a class="t-title" href="/r/' + r[0] + '/">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
         }).join("") + "</tbody></table>";
       });
     }
