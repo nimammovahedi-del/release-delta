@@ -6,7 +6,10 @@
   "image_prefix": "mueller",
   "note": "Source URLs come from research notes (sources-epstein-mueller.md). Only justice.gov/storage/report.pdf and the EPIC vol. 1 URL were verified to exist; everything else is unverified until the first Actions run. Version ids are 'YYYY-MM' on purpose: rescore.py special-cases bare-year ids ('2025') for the JFK collection.",
   "documents": [
-    {"id": "report", "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election (Volumes I and II, with appendices)"}
+    {
+      "id": "report",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election (Volumes I and II, with appendices)"
+    }
   ],
   "versions": [
     {
@@ -88,8 +91,11 @@
     }
   ],
   "comparisons": [
-    {"doc": "report", "old": "2019-04", "new": "2019-05"},
-    {"doc": "report", "old": "2019-04", "new": "2020-11"},
-    {"doc": "report", "old": "2019-05", "new": "2020-11"}
-  ]
+    {
+      "doc": "report",
+      "old": "2019-04",
+      "new": "2020-11"
+    }
+  ],
+  "note_comparisons": "Only April 2019 vs November 2020 is shown: the May 2019 copy has the same text and adds FOIA exemption labels, which would show up as noise."
 }

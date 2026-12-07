@@ -197,7 +197,8 @@ def region_state(img: np.ndarray, x, y, w, h) -> str:
 # Release stamps, Bates-style footers and page numbers differ between releases
 # by design; they are not redactions.
 BOILERPLATE = re.compile(
-    r"release under|assassination records|records collection|collection act|usc 2107|"
+    r"^\W*\d{6}\W*$|epic\.org|epic-\d{2}-\d{2}-\d{2}|doj-foia-\d{8}|mueller-report-processed|u\.s\. department of justice\s*$|"
+    r"attorney work product|may contain material protected under fed|release under|assassination records|records collection|collection act|usc 2107|"
     r"released under|\b[nh]w \d|docid|doc ?ld|case ?#|case ss|^page\b|\bpage \d|^\d{2}- ?0{4,5}$|kennedy assassinati|"
     r"^kennedy$|^ollection|\bdate:|^b?\d{1,2}-\d{2}-\d{4}$|"
     # agency release and classification stamps
@@ -211,7 +212,9 @@ BOILERPLATE = re.compile(
 # Labels the reviewers wrote inside a redaction to give its legal reason, e.g.
 # "JFK Act 6 (4)", "OTHER 4", "6 (1)(B)". When a later release drops one, the
 # redaction was lifted: record it as the reason, not as newly hidden text.
-REASON = re.compile(r"j[fe]k act|\bact \d ?\(|^(pcl )?other( \d)?$|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)", re.I)
+REASON = re.compile(r"j[fe]k act|\bact \d ?\(|^(pcl )?other( \d)?$|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)|"
+                    r"\(b\)\s*\(\d\)|harm to ongoing matter|\bhom\b|personal privacy|investigative technique|grand jury|"
+                    r"^\W*(ip|pp|it|gj)\W*$|^\W*((harm|to|ongoing|matter|investigative|technique|personal|privacy|grand|jury)\W*)+$", re.I)
 
 
 # Release and declassification stamps that change between releases: the NARA

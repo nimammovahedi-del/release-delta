@@ -1,20 +1,72 @@
 [
-  {"slug": "jfk", "name": "JFK Assassination Records", "publisher": "National Archives", "status": "live",
-   "releases": ["2017", "2018", "2021", "2022", "2023", "2025"], "url": "/c/jfk/",
-   "description": "Records on the assassination of President Kennedy, released and re-released six times since 2017. Each release lifted more redactions, and a few put new ones in."},
-  {"slug": "epstein", "name": "Epstein files", "publisher": "Department of Justice", "status": "next",
-   "releases": ["2025", "2026"], "url": "",
-   "description": "DOJ re-posted more than 70 files with new black boxes and no log. We will compare each version and match each redaction to the reason the law now requires."},
-  {"slug": "mueller", "name": "Mueller report", "publisher": "Department of Justice", "status": "planned",
-   "releases": ["2019", "2020"], "url": "",
-   "description": "The Special Counsel report: the April 2019 public version against later court-ordered releases that lifted redactions."},
-  {"slug": "cia-crest", "name": "CIA CREST", "publisher": "Central Intelligence Agency", "status": "planned",
-   "releases": [], "url": "",
-   "description": "The CIA's declassified records search tool, where documents were released more than once with different redactions."},
-  {"slug": "fbi-vault", "name": "FBI Vault", "publisher": "Federal Bureau of Investigation", "status": "planned",
-   "releases": [], "url": "",
-   "description": "FBI files posted after FOIA requests, where re-processed files replace earlier releases."},
-  {"slug": "pentagon-papers", "name": "Pentagon Papers", "publisher": "National Archives", "status": "planned",
-   "releases": ["1971", "2011"], "url": "",
-   "description": "The 1971 public editions against the full 2011 declassification."}
+  {
+    "slug": "jfk",
+    "name": "JFK Assassination Records",
+    "publisher": "National Archives",
+    "status": "live",
+    "releases": [
+      "2017",
+      "2018",
+      "2021",
+      "2022",
+      "2023",
+      "2025"
+    ],
+    "url": "/c/jfk/",
+    "description": "Records on the assassination of President Kennedy, released and re-released six times since 2017. Each release lifted more redactions, and a few put new ones in."
+  },
+  {
+    "slug": "epstein",
+    "name": "Epstein files",
+    "publisher": "Department of Justice",
+    "status": "next",
+    "releases": [
+      "2025",
+      "2026"
+    ],
+    "url": "",
+    "description": "DOJ re-posted more than 70 files with new black boxes and no log. We will compare each version and match each redaction to the reason the law now requires."
+  },
+  {
+    "slug": "mueller",
+    "name": "Mueller report",
+    "publisher": "Department of Justice",
+    "status": "live",
+    "releases": [
+      "2019",
+      "2020"
+    ],
+    "url": "/c/mueller/",
+    "description": "The Special Counsel report: the April 2019 public version against later court-ordered releases that lifted redactions."
+  },
+  {
+    "slug": "cia-crest",
+    "name": "CIA CREST",
+    "publisher": "Central Intelligence Agency",
+    "status": "planned",
+    "releases": [],
+    "url": "",
+    "description": "The CIA's declassified records search tool, where documents were released more than once with different redactions."
+  },
+  {
+    "slug": "fbi-vault",
+    "name": "FBI Vault",
+    "publisher": "Federal Bureau of Investigation",
+    "status": "planned",
+    "releases": [],
+    "url": "",
+    "description": "FBI files posted after FOIA requests, where re-processed files replace earlier releases."
+  },
+  {
+    "slug": "pentagon-papers",
+    "name": "Pentagon Papers",
+    "publisher": "National Archives",
+    "status": "planned",
+    "releases": [
+      "1971",
+      "2011"
+    ],
+    "url": "",
+    "description": "The 1971 public editions against the full 2011 declassification."
+  }
 ]
