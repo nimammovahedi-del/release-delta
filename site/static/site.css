@@ -264,3 +264,12 @@ tr.go:hover .q.r,tr.go:hover .q.h{box-shadow:none}
   .stats4 .stat b{font-size:34px}
   .hero-copy .display{font-size:54px}
 }
+/* record note: headline beside the text on wide screens; page list scrolls */
+@media (min-width:1001px){
+  .note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);column-gap:var(--pad);align-items:start}
+  .note .lbl{grid-column:1/-1}
+  .note h3{grid-column:1;grid-row:2/span 4;margin-top:12px}
+  .note p{grid-column:2}
+  .note p:first-of-type{margin-top:12px}
+}
+.vbar .pages{max-height:66px;overflow:auto;flex:1}
