@@ -1,0 +1,65 @@
+name: collection
+# Runs one non-JFK collection (collections/<slug>.json): downloads each version, compares the configured
+# pairs, rescores, renders page images to R2, and commits results/<slug> and images/<slug>-manifest.json.
+# Trigger: push a file runs/collection-<slug>.txt (e.g. runs/collection-mueller.txt), or run it by hand with a slug.
+on:
+  push:
+    paths: ["runs/collection-*.txt"]
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Collection slug (collections/<slug>.json)"
+        required: true
+        default: mueller
+      force:
+        description: "Redo comparisons that already have results (1 = yes)"
+        required: false
+concurrency: { group: collection, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q tesseract-ocr
+      - run: pip install -r requirements.txt
+      - run: python tests/test_delta.py && python tests/test_collection.py
+      - name: Pick slugs
+        id: s
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_SLUG: ${{ inputs.slug }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            slugs="$INPUT_SLUG"
+          else
+            slugs=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD | sed -n 's#^runs/collection-\(.*\)\.txt$#\1#p' | tr '\n' ' ')
+          fi
+          for s in $slugs; do
+            echo "$s" | grep -Eq '^[a-z0-9-]+$' && [ -f "collections/$s.json" ] || { echo "no collection config for '$s'"; exit 1; }
+          done
+          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+      - name: Run collections
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          FORCE: ${{ inputs.force }}
+          WORK_DIR_BASE: ${{ runner.temp }}
+        run: |
+          for s in ${{ steps.s.outputs.slugs }}; do
+            WORK_DIR="$WORK_DIR_BASE/collection-$s" python pipeline/collection.py "$s"
+          done
+      - name: Save results to the repo
+        if: always()
+        env:
+          SLUGS: ${{ steps.s.outputs.slugs }}
+        run: |
+          git config user.name "release-delta bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for s in $SLUGS; do git add "results/$s" "images/$s-manifest.json" 2>/dev/null || true; done
+          git commit -qm "Collection results: $SLUGS" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

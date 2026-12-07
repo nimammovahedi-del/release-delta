@@ -5,7 +5,7 @@ on:
   push:
     paths: ["site/**", "functions/**", "wrangler.toml", ".github/workflows/site.yml", "runs/site.txt"]
   workflow_run:
-    workflows: [delta, pages, summaries]
+    workflows: [delta, pages, summaries, collection]
     types: [completed]
   workflow_dispatch:
 concurrency: { group: site, cancel-in-progress: true }
