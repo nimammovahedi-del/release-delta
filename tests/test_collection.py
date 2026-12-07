@@ -74,6 +74,68 @@ def test_collection_end_to_end():
     print("ok")
 
 
+def test_discover_two_documents_mocked():
+    """Per-document discovery with the Wayback CDX, capture and live fetches mocked (no network)."""
+    collection.RETRIES = 1
+    collection.SLEEP = 0
+    with tempfile.TemporaryDirectory() as td:
+        src = os.path.join(td, "src")
+        os.makedirs(src)
+        covered, shown = os.path.join(src, "covered.pdf"), os.path.join(src, "shown.pdf")
+        make(covered, [PAGE1, PAGE2], cover_first=True)
+        make(shown, [PAGE1, PAGE2])
+        import shutil
+        shutil.copyfile(shown, os.path.join(src, "shown2.pdf"))
+        sha1 = collection.sha1_b32
+        d_cov, d_shown = sha1(covered), sha1(shown)
+        captures = {"20251219214135": covered, "20251228043838": shown, "20251219214301": covered}
+        cdx = {
+            "EFTA00000160": [{"timestamp": "20251219214135", "statuscode": "200", "digest": d_cov, "length": "1"},
+                             {"timestamp": "20251228043838", "statuscode": "200", "digest": d_shown, "length": "1"}],
+            "EFTA00000470": [{"timestamp": "20251219214301", "statuscode": "200", "digest": d_cov, "length": "1"}],
+        }
+        live = {"EFTA00000160": os.path.join(src, "shown2.pdf"),          # same bytes as the latest capture: dropped
+                "EFTA00000470": shown,                                     # differs from its only capture: kept
+                "EFTA00000999": os.path.join(src, "missing.pdf")}
+        calls = []
+
+        def fake_cdx(url):
+            calls.append(url)
+            if "DataSet%201/" not in url:
+                return []
+            efta = url.rsplit("/", 1)[1][:-4]
+            return cdx.get(efta, [])
+
+        collection.cdx_rows = lambda url: fake_cdx(url)
+        collection.capture_url = lambda disc, ts, url: captures[ts]
+        collection.live_url = lambda url: live[url.rsplit("/", 1)[1][:-4]]
+        root = os.path.join(td, "root")
+        os.makedirs(os.path.join(root, "collections"))
+        json.dump({"ids": [{"efta": "EFTA00000160", "dataset": 1}, {"efta": "EFTA00000470"}, {"efta": "EFTA00000999"}]},
+                  open(os.path.join(root, "collections", "seed.json"), "w"))
+        cfg = {"slug": "tinyd", "name": "Tiny discover", "documents": [], "versions": [], "comparisons": [],
+               "discover": {"seed": "collections/seed.json", "datasets": [1, 2],
+                            "url_pattern": "https://www.justice.gov/epstein/files/DataSet%20{dataset}/{efta}.pdf",
+                            "cdx": "cdx://{url}", "capture_url": "x"}}
+        cpath = os.path.join(root, "collections", "tinyd.json")
+        json.dump(cfg, open(cpath, "w"))
+        made = collection.main("tinyd", root=root, work=os.path.join(td, "work"))
+        today = collection.datetime.datetime.now(collection.datetime.timezone.utc).date().isoformat()
+        assert sorted(made) == sorted(["EFTA00000160__2025-12-19__2025-12-28", f"EFTA00000470__2025-12-19__{today}"]), made
+        res = os.path.join(root, "results", "tinyd")
+        v = json.load(open(os.path.join(res, "versions.json")))
+        docs = v["documents"]
+        assert docs["EFTA00000160"]["kept"] == ["2025-12-19", "2025-12-28"] and docs["EFTA00000160"]["dataset"] == 1
+        assert docs["EFTA00000470"]["dataset"] == 1 and len(docs["EFTA00000470"]["kept"]) == 2
+        assert "no status-200" in docs["EFTA00000999"]["skipped"], docs["EFTA00000999"]
+        for key in made:
+            d = json.load(open(os.path.join(res, key, "delta.json")))
+            rev = [x for x in d["spans"] if x["kind"] == "revealed" and x["band"] > 0]
+            assert rev, key
+        assert os.path.exists(os.path.join(root, "images", "tinyd-manifest.json"))
+    print("ok discover")
+
+
 def test_bare_year_ids_rejected():
     try:
         collection.validate({"versions": [{"id": "2025"}], "comparisons": []})
@@ -85,3 +147,4 @@ def test_bare_year_ids_rejected():
 if __name__ == "__main__":
     test_bare_year_ids_rejected()
     test_collection_end_to_end()
+    test_discover_two_documents_mocked()
