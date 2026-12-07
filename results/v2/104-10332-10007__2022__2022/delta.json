@@ -977,8 +977,9 @@
     17
    ],
    "conf": 96.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 4,
@@ -1001,8 +1002,8 @@
     145
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 7,
@@ -1145,8 +1146,9 @@
     35
    ],
    "conf": 88.0,
-   "salience": 63,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 41,
@@ -1169,8 +1171,9 @@
     19
    ],
    "conf": 92.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 42,
@@ -1337,8 +1340,9 @@
     17
    ],
    "conf": 95.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 46,
@@ -1385,8 +1389,9 @@
     16
    ],
    "conf": 96.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 49,
@@ -1625,8 +1630,9 @@
     17
    ],
    "conf": 96.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 60,
@@ -1649,8 +1655,8 @@
     31
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 60,
@@ -1673,8 +1679,8 @@
     95
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 69,
@@ -1721,8 +1727,8 @@
     140
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 74,
@@ -1793,8 +1799,9 @@
     24
    ],
    "conf": 79.0,
-   "salience": 56,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 76,
@@ -1830,18 +1837,19 @@
   "contents": "same",
   "revealed_spans": 2,
   "revealed_chars": 3,
-  "hidden_spans": 29,
-  "hidden_chars": 258,
+  "hidden_spans": 22,
+  "hidden_chars": 204,
   "image_spans": 5,
   "bands": {
-   "0": 5,
-   "1": 1,
-   "2": 9,
-   "3": 21
+   "0": 12,
+   "1": 5,
+   "2": 7,
+   "3": 12
   },
-  "top_salience": 70,
+  "top_salience": 65,
   "reason_labels": [
    "JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

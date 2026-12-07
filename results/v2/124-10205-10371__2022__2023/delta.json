@@ -151,8 +151,9 @@
     12
    ],
    "conf": 91.3,
-   "salience": 40,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -271,8 +272,8 @@
     41
    ],
    "conf": 75.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 2,
@@ -319,8 +320,8 @@
     33
    ],
    "conf": 92.0,
-   "salience": 28,
-   "band": 1
+   "salience": 38,
+   "band": 2
   },
   {
    "page_new": 2,
@@ -343,8 +344,8 @@
     43
    ],
    "conf": 85.0,
-   "salience": 26,
-   "band": 1
+   "salience": 36,
+   "band": 2
   },
   {
    "page_new": 3,
@@ -367,8 +368,9 @@
     12
    ],
    "conf": 90.2,
-   "salience": 40,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 3,
@@ -391,8 +393,9 @@
     11
    ],
    "conf": 88.5,
-   "salience": 43,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 3,
@@ -439,7 +442,7 @@
     29
    ],
    "conf": 60.0,
-   "salience": 18,
+   "salience": 28,
    "band": 1
   },
   {
@@ -463,8 +466,8 @@
     25
    ],
    "conf": 93.5,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 4,
@@ -511,7 +514,7 @@
     25
    ],
    "conf": 85.5,
-   "salience": 18,
+   "salience": 28,
    "band": 1
   },
   {
@@ -583,7 +586,7 @@
     44
    ],
    "conf": 74.0,
-   "salience": 22,
+   "salience": 32,
    "band": 1
   },
   {
@@ -607,8 +610,9 @@
     11
    ],
    "conf": 92.5,
-   "salience": 40,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 5,
@@ -666,18 +670,19 @@
   "pages_ok": 7,
   "ocr_pages": 7,
   "contents": "same",
-  "revealed_spans": 19,
-  "revealed_chars": 404,
+  "revealed_spans": 15,
+  "revealed_chars": 254,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 3,
-   "1": 9,
+   "0": 7,
+   "1": 5,
    "2": 9,
    "3": 1
   },
   "top_salience": 77,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

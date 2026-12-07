@@ -4158,7 +4158,7 @@
     19
    ],
    "conf": 74.3,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -4302,7 +4302,7 @@
     33
    ],
    "conf": 83.3,
-   "salience": 52,
+   "salience": 62,
    "band": 2
   },
   {
@@ -4326,7 +4326,7 @@
     18
    ],
    "conf": 87.6,
-   "salience": 21,
+   "salience": 31,
    "band": 1
   },
   {
@@ -4350,7 +4350,7 @@
     20
    ],
    "conf": 89.3,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -4806,7 +4806,7 @@
     19
    ],
    "conf": 89.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -4830,7 +4830,7 @@
     17
    ],
    "conf": 85.3,
-   "salience": 44,
+   "salience": 54,
    "band": 2
   },
   {
@@ -4854,7 +4854,7 @@
     18
    ],
    "conf": 82.0,
-   "salience": 47,
+   "salience": 57,
    "band": 2
   },
   {
@@ -4926,7 +4926,7 @@
     17
    ],
    "conf": 92.5,
-   "salience": 47,
+   "salience": 57,
    "band": 2
   },
   {
@@ -4950,7 +4950,7 @@
     19
    ],
    "conf": 91.5,
-   "salience": 47,
+   "salience": 57,
    "band": 2
   },
   {
@@ -4998,7 +4998,7 @@
     17
    ],
    "conf": 91.0,
-   "salience": 35,
+   "salience": 45,
    "band": 2
   },
   {
@@ -5022,7 +5022,7 @@
     17
    ],
    "conf": 60.0,
-   "salience": 24,
+   "salience": 34,
    "band": 1
   },
   {
@@ -5268,8 +5268,8 @@
   {
    "page_new": 240,
    "page_old": 240,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "other",
    "chars": 5,
    "words": 1,
@@ -5286,7 +5286,7 @@
     14
    ],
    "conf": 96.0,
-   "salience": 12,
+   "salience": 0,
    "band": 0
   },
   {
@@ -5382,7 +5382,7 @@
     20
    ],
    "conf": 94.3,
-   "salience": 21,
+   "salience": 31,
    "band": 1
   },
   {
@@ -5430,7 +5430,7 @@
     20
    ],
    "conf": 88.3,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   }
  ],
@@ -5453,6 +5453,9 @@
    "3": 1
   },
   "top_salience": 99,
-  "reason_labels": []
- }
+  "reason_labels": [
+   "other"
+  ]
+ },
+ "rescored": true
 }

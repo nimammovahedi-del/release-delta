@@ -170,8 +170,9 @@
     12
    ],
    "conf": 95.0,
-   "salience": 75,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 5,
@@ -266,14 +267,14 @@
     22
    ],
    "conf": 91.3,
-   "salience": 45,
+   "salience": 50,
    "band": 2
   },
   {
    "page_new": 17,
    "page_old": 4,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act 6",
    "chars": 9,
    "words": 3,
@@ -290,8 +291,8 @@
     17
    ],
    "conf": 93.3,
-   "salience": 75,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 20,
@@ -447,16 +448,19 @@
   "contents": "same",
   "revealed_spans": 10,
   "revealed_chars": 149,
-  "hidden_spans": 2,
-  "hidden_chars": 20,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 0,
+   "0": 2,
    "1": 1,
    "2": 9,
-   "3": 2
+   "3": 0
   },
-  "top_salience": 75,
-  "reason_labels": []
- }
+  "top_salience": 50,
+  "reason_labels": [
+   "JEK Act 6"
+  ]
+ },
+ "rescored": true
 }

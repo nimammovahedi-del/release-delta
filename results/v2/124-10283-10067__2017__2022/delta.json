@@ -201,7 +201,7 @@
     20
    ],
    "conf": 96.0,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -273,7 +273,7 @@
     26
    ],
    "conf": 92.5,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -297,8 +297,8 @@
     21
    ],
    "conf": 93.4,
-   "salience": 58,
-   "band": 2
+   "salience": 68,
+   "band": 3
   }
  ],
  "summary": {
@@ -316,12 +316,13 @@
   "bands": {
    "0": 2,
    "1": 0,
-   "2": 6,
-   "3": 0
+   "2": 5,
+   "3": 1
   },
-  "top_salience": 58,
+  "top_salience": 68,
   "reason_labels": [
    "JFK Act 6"
   ]
- }
+ },
+ "rescored": true
 }

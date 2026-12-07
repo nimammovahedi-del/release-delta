@@ -341,8 +341,8 @@
     80
    ],
    "conf": 0.0,
-   "salience": 76,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 1,
@@ -365,7 +365,7 @@
     12
    ],
    "conf": 58.0,
-   "salience": 16,
+   "salience": 19,
    "band": 1
   },
   {
@@ -389,7 +389,7 @@
     12
    ],
    "conf": 91.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -413,7 +413,7 @@
     12
    ],
    "conf": 65.0,
-   "salience": 18,
+   "salience": 21,
    "band": 1
   },
   {
@@ -437,7 +437,7 @@
     12
    ],
    "conf": 90.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -461,7 +461,7 @@
     13
    ],
    "conf": 73.0,
-   "salience": 20,
+   "salience": 24,
    "band": 1
   },
   {
@@ -485,7 +485,7 @@
     12
    ],
    "conf": 66.0,
-   "salience": 18,
+   "salience": 22,
    "band": 1
   },
   {
@@ -509,7 +509,7 @@
     11
    ],
    "conf": 89.0,
-   "salience": 26,
+   "salience": 31,
    "band": 1
   },
   {
@@ -533,7 +533,7 @@
     12
    ],
    "conf": 87.0,
-   "salience": 25,
+   "salience": 30,
    "band": 1
   },
   {
@@ -557,14 +557,14 @@
     13
    ],
    "conf": 85.0,
-   "salience": 24,
+   "salience": 29,
    "band": 1
   },
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act",
    "chars": 7,
    "words": 2,
@@ -581,8 +581,8 @@
     10
    ],
    "conf": 93.0,
-   "salience": 71,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 2,
@@ -941,8 +941,9 @@
     12
    ],
    "conf": 65.3,
-   "salience": 49,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 3,
@@ -1242,16 +1243,19 @@
   "contents": "same",
   "revealed_spans": 44,
   "revealed_chars": 474,
-  "hidden_spans": 3,
-  "hidden_chars": 18,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
   "image_spans": 2,
   "bands": {
-   "0": 1,
-   "1": 43,
-   "2": 2,
-   "3": 2
+   "0": 3,
+   "1": 44,
+   "2": 1,
+   "3": 0
   },
-  "top_salience": 76,
-  "reason_labels": []
- }
+  "top_salience": 46,
+  "reason_labels": [
+   "JEK Act"
+  ]
+ },
+ "rescored": true
 }

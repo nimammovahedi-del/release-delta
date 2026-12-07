@@ -385,8 +385,8 @@
   {
    "page_new": 4,
    "page_old": 4,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act",
    "chars": 7,
    "words": 2,
@@ -403,8 +403,8 @@
     9
    ],
    "conf": 81.0,
-   "salience": 34,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 4,
@@ -427,7 +427,7 @@
     12
    ],
    "conf": 79.0,
-   "salience": 24,
+   "salience": 28,
    "band": 1
   },
   {
@@ -451,7 +451,7 @@
     12
    ],
    "conf": 83.0,
-   "salience": 26,
+   "salience": 30,
    "band": 1
   }
  ],
@@ -462,18 +462,21 @@
   "pages_ok": 5,
   "ocr_pages": 10,
   "contents": "same",
-  "revealed_spans": 14,
-  "revealed_chars": 139,
+  "revealed_spans": 13,
+  "revealed_chars": 132,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 1,
-   "1": 13,
+   "0": 2,
+   "1": 12,
    "2": 1,
    "3": 0
   },
   "top_salience": 48,
-  "reason_labels": []
- }
+  "reason_labels": [
+   "JEK Act"
+  ]
+ },
+ "rescored": true
 }

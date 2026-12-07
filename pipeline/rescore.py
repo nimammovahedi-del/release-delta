@@ -1,0 +1,126 @@
+"""Collection-wide pass over every delta.json: no OCR, minutes not hours.
+
+1. Re-applies the current stamp/footer filter and reason-label rules to the
+   stored spans, so filter fixes don't need a full re-run.
+2. Text that shows up as "newly hidden" in 5+ different records is a stamp or
+   header that changed between releases, not a re-redaction: band 0.
+3. Rarity: a revealed span whose words appear in very few records ranks
+   higher; one made only of words seen everywhere ranks lower.
+4. Writes each delta.json back (summary refreshed) and results/<dir>/top.json,
+   the highest-salience findings for the test page.
+
+Usage: python rescore.py results/v2
+"""
+import collections
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(__file__))
+from delta import REASON, is_boilerplate  # noqa: E402
+from salience import COMMON, score_span, _band  # noqa: E402
+
+TOK = re.compile(r"[A-Za-z]{3,}")
+
+
+def norm(t):
+    return " ".join(TOK.findall(t.lower()))
+
+
+def tokens(t):
+    return {w for w in TOK.findall(t.lower()) if w not in COMMON}
+
+
+def load(root):
+    for key in sorted(os.listdir(root)):
+        f = os.path.join(root, key, "delta.json")
+        if not os.path.exists(f):
+            continue
+        try:
+            yield key, f, json.load(open(f))
+        except ValueError:
+            print("unreadable", f, file=sys.stderr)
+
+
+def years_of(key):
+    try:
+        _, a, b = key.split("__")[:3]
+        return int(b[:4]) - int(a[:4])
+    except ValueError:
+        return None
+
+
+def main(root):
+    hidden_df = collections.Counter()
+    token_df = collections.Counter()
+    for key, _, r in load(root):
+        rif = key.split("__")[0]
+        hid, toks = set(), set()
+        for s in r["spans"]:
+            if s["kind"] == "hidden" and s["text"]:
+                hid.add(norm(s["text"]))
+            if s["kind"] == "revealed":
+                toks |= tokens(s["text"])
+        for h in hid:
+            hidden_df[(h, rif)] += 1
+        token_df.update(toks)
+    hidden_records = collections.Counter(h for h, _ in hidden_df)
+    top = []
+    for key, f, r in load(root):
+        yrs = years_of(key)
+        reason_pages = set()
+        for s in r["spans"]:
+            if s["text"] and s["kind"] in ("revealed", "hidden") and REASON.search(s["text"]):
+                s["kind"], s["method"] = "reason-label", "label"
+            if s["kind"] == "reason-label":
+                reason_pages.add(s["page_new"])
+        for s in r["spans"]:
+            sc, band = score_span(s, yrs, s["page_new"] in reason_pages, r.get("contents", "same"))
+            flag = None
+            if s["text"] and s["kind"] != "reason-label" and is_boilerplate(s["text"]):
+                sc, band, flag = 0, 0, "stamp"
+            elif s["kind"] == "hidden" and s["text"] and hidden_records[norm(s["text"])] >= 5:
+                sc, band, flag = 0, 0, "repeated-stamp"
+            elif s["kind"] == "hidden" and s["method"] == "image":
+                sc = min(sc, 30)                        # stamps and marks dropped between releases
+                band = _band(sc)
+            elif s["kind"] == "revealed" and s["text"] and band > 0:
+                tk = tokens(s["text"])
+                if tk:
+                    rare = min(token_df[t] for t in tk)
+                    if rare <= 3:
+                        sc += 10
+                    elif all(token_df[t] > 300 for t in tk):
+                        sc -= 10
+                    sc = max(0, min(100, sc))
+                    band = _band(sc)
+            s["salience"], s["band"] = sc, band
+            if flag:
+                s["flag"] = flag
+            if band >= 2 and s["text"]:
+                top.append({"key": key, "page": s["page_new"], "kind": s["kind"], "text": s["text"],
+                            "salience": sc, "band": band})
+        sp = r["spans"]
+        real = [s for s in sp if s["band"] > 0]
+        r["summary"].update({
+            "revealed_spans": sum(s["kind"] == "revealed" for s in real),
+            "revealed_chars": sum(s["chars"] for s in real if s["kind"] == "revealed"),
+            "hidden_spans": sum(s["kind"] == "hidden" for s in real),
+            "hidden_chars": sum(s["chars"] for s in real if s["kind"] == "hidden"),
+            "image_spans": sum(s["method"] == "image" for s in real),
+            "bands": {b: sum(s["band"] == b for s in sp) for b in range(4)},
+            "top_salience": max((s["salience"] for s in sp), default=0),
+            "reason_labels": sorted({s["text"] for s in sp if s["kind"] == "reason-label"}),
+        })
+        r["rescored"] = True
+        with open(f, "w") as fh:
+            json.dump(r, fh, indent=1)
+    top.sort(key=lambda t: -t["salience"])
+    with open(os.path.join(root, "top.json"), "w") as fh:
+        json.dump(top[:5000], fh, indent=0)
+    print(f"rescored; {len(top)} findings in bands 2-3", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

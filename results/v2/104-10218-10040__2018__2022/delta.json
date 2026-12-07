@@ -256,7 +256,7 @@
     21
    ],
    "conf": 90.0,
-   "salience": 17,
+   "salience": 27,
    "band": 1
   },
   {
@@ -280,8 +280,8 @@
     15
    ],
    "conf": 68.3,
-   "salience": 32,
-   "band": 1
+   "salience": 42,
+   "band": 2
   },
   {
    "page_new": 8,
@@ -328,7 +328,7 @@
     36
    ],
    "conf": 84.5,
-   "salience": 36,
+   "salience": 46,
    "band": 2
   },
   {
@@ -352,7 +352,7 @@
     36
    ],
    "conf": 75.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -376,7 +376,7 @@
     35
    ],
    "conf": 90.0,
-   "salience": 43,
+   "salience": 53,
    "band": 2
   },
   {
@@ -400,7 +400,7 @@
     36
    ],
    "conf": 78.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -424,7 +424,7 @@
     36
    ],
    "conf": 82.0,
-   "salience": 15,
+   "salience": 25,
    "band": 1
   },
   {
@@ -448,7 +448,7 @@
     36
    ],
    "conf": 82.8,
-   "salience": 44,
+   "salience": 54,
    "band": 2
   },
   {
@@ -472,7 +472,7 @@
     36
    ],
    "conf": 91.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -496,7 +496,7 @@
     14
    ],
    "conf": 79.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -568,7 +568,7 @@
     33
    ],
    "conf": 69.5,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -688,8 +688,8 @@
     33
    ],
    "conf": 93.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 10,
@@ -712,7 +712,7 @@
     21
    ],
    "conf": 93.0,
-   "salience": 50,
+   "salience": 60,
    "band": 2
   },
   {
@@ -736,7 +736,7 @@
     20
    ],
    "conf": 96.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -760,8 +760,8 @@
     14
    ],
    "conf": 91.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 10,
@@ -784,8 +784,8 @@
     20
    ],
    "conf": 92.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 10,
@@ -826,11 +826,12 @@
   "image_spans": 0,
   "bands": {
    "0": 4,
-   "1": 10,
-   "2": 12,
+   "1": 6,
+   "2": 16,
    "3": 0
   },
-  "top_salience": 50,
+  "top_salience": 60,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

@@ -129,8 +129,9 @@
     25
    ],
    "conf": 96.0,
-   "salience": 71,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -153,8 +154,8 @@
     29
    ],
    "conf": 84.3,
-   "salience": 14,
-   "band": 0
+   "salience": 19,
+   "band": 1
   },
   {
    "page_new": 1,
@@ -177,7 +178,7 @@
     29
    ],
    "conf": 86.3,
-   "salience": 40,
+   "salience": 55,
    "band": 2
   },
   {
@@ -201,8 +202,8 @@
     30
    ],
    "conf": 85.0,
-   "salience": 22,
-   "band": 1
+   "salience": 37,
+   "band": 2
   },
   {
    "page_new": 1,
@@ -225,14 +226,14 @@
     22
    ],
    "conf": 71.0,
-   "salience": 8,
+   "salience": 11,
    "band": 0
   },
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "FK Act 5 (g)(2)(D)",
    "chars": 18,
    "words": 4,
@@ -249,8 +250,8 @@
     45
    ],
    "conf": 92.5,
-   "salience": 71,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 3,
@@ -345,8 +346,9 @@
     20
    ],
    "conf": 67.0,
-   "salience": 54,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 5,
@@ -380,20 +382,22 @@
   "pages_ok": 6,
   "ocr_pages": 12,
   "contents": "same",
-  "revealed_spans": 2,
-  "revealed_chars": 48,
-  "hidden_spans": 3,
-  "hidden_chars": 38,
+  "revealed_spans": 3,
+  "revealed_chars": 63,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 6,
+   "0": 8,
    "1": 1,
    "2": 2,
-   "3": 2
+   "3": 0
   },
-  "top_salience": 71,
+  "top_salience": 55,
   "reason_labels": [
+   "FK Act 5 (g)(2)(D)",
    "JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

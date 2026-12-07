@@ -178,8 +178,8 @@
   {
    "page_new": 1,
    "page_old": 2,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "K Act 5 (g)(2)(D)",
    "chars": 17,
    "words": 4,
@@ -196,7 +196,7 @@
     19
    ],
    "conf": 92.8,
-   "salience": 9,
+   "salience": 0,
    "band": 0
   },
   {
@@ -341,7 +341,9 @@
   "top_salience": 25,
   "reason_labels": [
    "JFK Act 5",
-   "JFK Act 5 (g)(2)(D)"
+   "JFK Act 5 (g)(2)(D)",
+   "K Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

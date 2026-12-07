@@ -285,8 +285,9 @@
     13
    ],
    "conf": 96.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -309,8 +310,9 @@
     12
    ],
    "conf": 95.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -357,7 +359,7 @@
     23
    ],
    "conf": 92.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -405,7 +407,7 @@
     23
    ],
    "conf": 79.0,
-   "salience": 35,
+   "salience": 45,
    "band": 2
   },
   {
@@ -429,7 +431,7 @@
     20
    ],
    "conf": 93.0,
-   "salience": 28,
+   "salience": 18,
    "band": 1
   },
   {
@@ -453,7 +455,7 @@
     23
    ],
    "conf": 92.5,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -477,8 +479,8 @@
     28
    ],
    "conf": 94.5,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   }
  ],
  "summary": {
@@ -490,18 +492,19 @@
   "contents": "same",
   "revealed_spans": 5,
   "revealed_chars": 58,
-  "hidden_spans": 3,
-  "hidden_chars": 22,
+  "hidden_spans": 1,
+  "hidden_chars": 7,
   "image_spans": 0,
   "bands": {
-   "0": 4,
-   "1": 2,
-   "2": 4,
-   "3": 2
+   "0": 6,
+   "1": 1,
+   "2": 5,
+   "3": 0
   },
-  "top_salience": 67,
+  "top_salience": 58,
   "reason_labels": [
    "JFK Act"
   ]
- }
+ },
+ "rescored": true
 }

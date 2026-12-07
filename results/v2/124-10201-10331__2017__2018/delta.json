@@ -135,8 +135,8 @@
     18
    ],
    "conf": 89.5,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -159,7 +159,7 @@
     19
    ],
    "conf": 96.0,
-   "salience": 43,
+   "salience": 53,
    "band": 2
   },
   {
@@ -225,13 +225,14 @@
   "image_spans": 0,
   "bands": {
    "0": 1,
-   "1": 1,
-   "2": 2,
+   "1": 0,
+   "2": 3,
    "3": 0
   },
-  "top_salience": 43,
+  "top_salience": 53,
   "reason_labels": [
    "OTHER 4"
   ]
- }
+ },
+ "rescored": true
 }

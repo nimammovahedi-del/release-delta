@@ -205,8 +205,9 @@
     16
    ],
    "conf": 79.0,
-   "salience": 28,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -600,14 +601,14 @@
   "pages_ok": 8,
   "ocr_pages": 10,
   "contents": "same",
-  "revealed_spans": 15,
-  "revealed_chars": 113,
+  "revealed_spans": 14,
+  "revealed_chars": 106,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 4,
-   "1": 13,
+   "0": 5,
+   "1": 12,
    "2": 2,
    "3": 0
   },
@@ -616,5 +617,6 @@
    "JFK Act 6",
    "\u2018JFK Act 6"
   ]
- }
+ },
+ "rescored": true
 }

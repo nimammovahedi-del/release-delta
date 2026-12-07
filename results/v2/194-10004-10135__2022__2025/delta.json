@@ -87,8 +87,9 @@
     12
    ],
    "conf": 89.5,
-   "salience": 71,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -148,18 +149,19 @@
   "contents": "same",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 2,
-  "hidden_chars": 23,
+  "hidden_spans": 1,
+  "hidden_chars": 15,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 2,
    "1": 0,
    "2": 0,
-   "3": 2
+   "3": 1
   },
-  "top_salience": 71,
+  "top_salience": 67,
   "reason_labels": [
    "JFK Act 5"
   ]
- }
+ },
+ "rescored": true
 }

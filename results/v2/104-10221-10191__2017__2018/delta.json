@@ -1059,7 +1059,7 @@
     27
    ],
    "conf": 92.0,
-   "salience": 16,
+   "salience": 26,
    "band": 1
   },
   {
@@ -1083,7 +1083,7 @@
     24
    ],
    "conf": 85.1,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -1107,8 +1107,8 @@
     20
    ],
    "conf": 80.3,
-   "salience": 29,
-   "band": 1
+   "salience": 39,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -1131,7 +1131,7 @@
     31
    ],
    "conf": 80.0,
-   "salience": 15,
+   "salience": 25,
    "band": 1
   },
   {
@@ -1179,8 +1179,8 @@
     25
    ],
    "conf": 80.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -1683,7 +1683,7 @@
     23
    ],
    "conf": 66.7,
-   "salience": 23,
+   "salience": 33,
    "band": 1
   },
   {
@@ -2451,7 +2451,7 @@
     26
    ],
    "conf": 88.3,
-   "salience": 73,
+   "salience": 83,
    "band": 3
   },
   {
@@ -2475,8 +2475,8 @@
     27
    ],
    "conf": 86.5,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 6,
@@ -2499,7 +2499,7 @@
     32
    ],
    "conf": 84.5,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -2523,7 +2523,7 @@
     32
    ],
    "conf": 86.6,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -2643,7 +2643,7 @@
     17
    ],
    "conf": 74.5,
-   "salience": 23,
+   "salience": 33,
    "band": 1
   },
   {
@@ -3435,8 +3435,8 @@
     34
    ],
    "conf": 79.3,
-   "salience": 32,
-   "band": 1
+   "salience": 42,
+   "band": 2
   },
   {
    "page_new": 8,
@@ -3747,8 +3747,8 @@
     25
    ],
    "conf": 85.0,
-   "salience": 27,
-   "band": 1
+   "salience": 37,
+   "band": 2
   },
   {
    "page_new": 9,
@@ -3771,7 +3771,7 @@
     31
    ],
    "conf": 78.2,
-   "salience": 16,
+   "salience": 26,
    "band": 1
   },
   {
@@ -3885,11 +3885,12 @@
   "image_spans": 3,
   "bands": {
    "0": 92,
-   "1": 15,
-   "2": 11,
+   "1": 10,
+   "2": 16,
    "3": 1
   },
-  "top_salience": 73,
+  "top_salience": 83,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

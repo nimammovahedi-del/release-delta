@@ -76,14 +76,14 @@
     15
    ],
    "conf": 93.5,
-   "salience": 51,
+   "salience": 41,
    "band": 2
   },
   {
    "page_new": 1,
    "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "K Act 5 (g)(2)(D)",
    "chars": 17,
    "words": 4,
@@ -100,8 +100,8 @@
     25
    ],
    "conf": 92.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 1,
@@ -124,7 +124,7 @@
     18
    ],
    "conf": 60.0,
-   "salience": 24,
+   "salience": 34,
    "band": 1
   },
   {
@@ -183,20 +183,22 @@
   "pages_ok": 2,
   "ocr_pages": 4,
   "contents": "same",
-  "revealed_spans": 4,
-  "revealed_chars": 53,
+  "revealed_spans": 3,
+  "revealed_chars": 36,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
-   "1": 3,
+   "0": 2,
+   "1": 2,
    "2": 1,
    "3": 0
   },
-  "top_salience": 51,
+  "top_salience": 41,
   "reason_labels": [
-   "JFK Act 5 (g)(2)(D)"
+   "JFK Act 5 (g)(2)(D)",
+   "K Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

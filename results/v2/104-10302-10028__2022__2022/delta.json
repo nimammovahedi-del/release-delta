@@ -1572,8 +1572,8 @@
   {
    "page_new": 2,
    "page_old": 11,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 5 (g)(2)(D)",
    "chars": 15,
    "words": 3,
@@ -1590,7 +1590,7 @@
     28
    ],
    "conf": 83.7,
-   "salience": 11,
+   "salience": 0,
    "band": 0
   },
   {
@@ -1614,8 +1614,8 @@
     23
    ],
    "conf": 95.5,
-   "salience": 14,
-   "band": 0
+   "salience": 19,
+   "band": 1
   },
   {
    "page_new": 2,
@@ -1638,7 +1638,7 @@
     21
    ],
    "conf": 94.8,
-   "salience": 38,
+   "salience": 43,
    "band": 2
   },
   {
@@ -1662,7 +1662,7 @@
     1212
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -1686,7 +1686,7 @@
     439
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -1710,7 +1710,7 @@
     19
    ],
    "conf": 93.8,
-   "salience": 65,
+   "salience": 70,
    "band": 3
   },
   {
@@ -1734,7 +1734,7 @@
     24
    ],
    "conf": 95.4,
-   "salience": 65,
+   "salience": 70,
    "band": 3
   },
   {
@@ -1758,7 +1758,7 @@
     23
    ],
    "conf": 96.0,
-   "salience": 65,
+   "salience": 70,
    "band": 3
   },
   {
@@ -1782,7 +1782,7 @@
     19
    ],
    "conf": 71.0,
-   "salience": 50,
+   "salience": 53,
    "band": 2
   },
   {
@@ -2478,8 +2478,8 @@
     156
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 22,
@@ -3636,8 +3636,8 @@
   {
    "page_new": 33,
    "page_old": 37,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 5 (g)(2)(D)",
    "chars": 15,
    "words": 3,
@@ -3654,7 +3654,7 @@
     31
    ],
    "conf": 88.7,
-   "salience": 12,
+   "salience": 0,
    "band": 0
   },
   {
@@ -3678,7 +3678,7 @@
     402
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -3702,7 +3702,7 @@
     237
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -3726,7 +3726,7 @@
     108
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -3750,7 +3750,7 @@
     225
    ],
    "conf": 0.0,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -4014,8 +4014,8 @@
     63
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 63,
@@ -4278,8 +4278,8 @@
     261
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 105,
@@ -5009,22 +5009,24 @@
   "pages_ok": 97,
   "ocr_pages": 194,
   "contents": "same",
-  "revealed_spans": 88,
-  "revealed_chars": 29,
+  "revealed_spans": 89,
+  "revealed_chars": 51,
   "hidden_spans": 49,
   "hidden_chars": 1018,
   "image_spans": 90,
   "bands": {
-   "0": 10,
-   "1": 0,
+   "0": 9,
+   "1": 4,
    "2": 93,
-   "3": 44
+   "3": 41
   },
   "top_salience": 70,
   "reason_labels": [
+   "Act 5 (g)(2)(D)",
    "JFK Act 5 (g)(2)(D",
    "JFK Act 5 (g)(2)(D)",
    "JFK Act 5 (g)(2)(D) UFK Act"
   ]
- }
+ },
+ "rescored": true
 }
