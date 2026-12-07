@@ -1,0 +1,101 @@
+{
+ "version": 2,
+ "old": {
+  "file": "EFTA00037156~2025-12-23.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "new": {
+  "file": "EFTA00037156~2026-01-04.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.991,
+   "inliers": 4640,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -2e-06,
+    0.002076,
+    -0.0,
+    0.999994,
+    0.002551,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "black-box",
+   "text": "Sarah",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    2639,
+    313,
+    68,
+    18
+   ],
+   "bbox_old": [
+    2640,
+    313,
+    68,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

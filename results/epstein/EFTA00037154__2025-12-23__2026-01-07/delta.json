@@ -1,0 +1,100 @@
+{
+ "version": 2,
+ "old": {
+  "file": "EFTA00037154~2025-12-23.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "new": {
+  "file": "EFTA00037154~2026-01-07.pdf",
+  "format": "PDF 1.5",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4678,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000001,
+    0.0,
+    -0.001034,
+    -1e-06,
+    1.000004,
+    -0.003531,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "black-box",
+   "text": "sarahranso...",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    1305,
+    129,
+    132,
+    17
+   ],
+   "bbox_old": [
+    1306,
+    130,
+    133,
+    17
+   ],
+   "conf": 87.0,
+   "salience": 64,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 13,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 64,
+  "reason_labels": []
+ },
+ "rescored": true
+}
