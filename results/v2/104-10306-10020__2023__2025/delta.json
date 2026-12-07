@@ -333,8 +333,9 @@
     18
    ],
    "conf": 71.0,
-   "salience": 53,
-   "band": 2
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
   }
  ],
  "summary": {
@@ -351,11 +352,11 @@
   "image_spans": 0,
   "bands": {
    "0": 0,
-   "1": 0,
-   "2": 1,
+   "1": 1,
+   "2": 0,
    "3": 0
   },
-  "top_salience": 53,
+  "top_salience": 30,
   "reason_labels": []
  },
  "rescored": true

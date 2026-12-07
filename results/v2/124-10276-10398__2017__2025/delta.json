@@ -166,8 +166,9 @@
     15
    ],
    "conf": 85.5,
-   "salience": 21,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 66,
@@ -204,16 +205,16 @@
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 1,
-  "hidden_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
-   "1": 1,
+   "0": 2,
+   "1": 0,
    "2": 0,
    "3": 0
   },
-  "top_salience": 21,
+  "top_salience": 0,
   "reason_labels": []
  },
  "rescored": true

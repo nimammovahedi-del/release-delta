@@ -50,7 +50,20 @@
 
   function record(R) {
     var tabs = $$(".tabs button"), work = $("#work"), note = $("#note"), links = $("#links");
-    var state = { comp: null, page: null, filter: "all", sel: null, pos: 50 };
+    var state = { comp: null, page: null, filter: "all", sel: null, pos: 50, boxes: true, mode: "wipe", fit: "page" };
+    try { state.mode = localStorage.ovMode || "wipe"; state.fit = localStorage.ovFit || "page"; } catch (e) {}
+    function step(d) {
+      var ps = pagesOf(state.comp), i = ps.indexOf(state.page);
+      var n = ps[Math.max(0, Math.min(ps.length - 1, (i < 0 ? 0 : i) + d))];
+      if (n != null && n !== state.page) { state.sel = null; showPage(n); drawList(); }
+    }
+    document.addEventListener("keydown", function (e) {
+      if (!document.fullscreenElement && !$(".pseudo-fs")) return;
+      if (e.key === "ArrowRight" || e.key === "PageDown") { step(1); e.preventDefault(); }
+      if (e.key === "ArrowLeft" || e.key === "PageUp") { step(-1); e.preventDefault(); }
+      if (e.key === "Escape" && $(".pseudo-fs")) $(".pseudo-fs").classList.remove("pseudo-fs");
+    });
+    document.addEventListener("fullscreenchange", function () { var b = $("#fsb"); if (b) b.textContent = document.fullscreenElement ? "Exit full screen ✕" : "Full screen ⤢"; });
     function pick(key) {
       var c = R.comps.filter(function (x) { return x.key === key; })[0] || R.comps[0];
       state.comp = c; state.sel = null;
@@ -91,16 +104,33 @@
       var nH = c.findings.length - nR;
       var nB = c.findings.filter(function (f) { return f.b >= 2; }).length;
       work.innerHTML =
-        '<div class="viewer"><div class="vbar"><span class="lbl">Pages with changes</span><div class="pages">' +
+        '<div class="viewer" id="viewer"><div class="vbar"><span class="lbl">Pages with changes</span><div class="pages">' +
         pages.map(function (p) { return '<button data-p="' + p + '">' + (p + 1) + "</button>"; }).join("") +
-        '</div><label><input type="checkbox" id="bx" checked> Boxes</label></div><div class="stagewrap" id="stagewrap"></div></div>' +
+        '</div></div><div class="vtools"><div class="seg"><button data-nav="-1" aria-label="Previous page with changes">◀</button><button data-nav="1" aria-label="Next page with changes">▶</button></div>' +
+        '<div class="seg">' + seg("mode", "wipe", "Wipe") + seg("mode", "side", "Side by side") + '</div>' +
+        '<div class="seg">' + seg("fit", "page", "Whole page") + seg("fit", "width", "Full width") + '</div>' +
+        '<label class="bxl"><input type="checkbox" id="bx"' + (state.boxes ? " checked" : "") + '> Boxes</label>' +
+        '<button class="fsb" id="fsb">Full screen ⤢</button></div><div class="stagewrap" id="stagewrap"></div></div>' +
         '<div class="findings"><div class="ffilter">' +
         btn("all", "All " + c.findings.length) + btn("big", "Major + notable " + nB) + btn("r", "Revealed " + nR) + (nH ? btn("h", "Hidden again " + nH) : "") +
         '</div><div class="flist" id="flist"></div></div>';
+      function seg(k, v, t) { return '<button data-' + k + '="' + v + '" aria-pressed="' + (state[k] === v) + '">' + t + "</button>"; }
       function btn(k, t) { return '<button data-f="' + k + '" aria-pressed="' + (state.filter === k) + '">' + t + "</button>"; }
       $$(".vbar .pages button", work).forEach(function (b) { b.onclick = function () { state.sel = null; showPage(+b.getAttribute("data-p")); drawList(); }; });
       $$(".ffilter button", work).forEach(function (b) { b.onclick = function () { state.filter = b.getAttribute("data-f"); drawWork(); }; });
-      $("#bx").onchange = function () { var st = $(".stage"); if (st) st.classList.toggle("noboxes", !this.checked); };
+      $("#bx").onchange = function () { state.boxes = this.checked; $$(".stage").forEach(function (st) { st.classList.toggle("noboxes", !state.boxes); }); };
+      $$("[data-mode]", work).forEach(function (b) { b.onclick = function () { state.mode = b.getAttribute("data-mode"); try { localStorage.ovMode = state.mode; } catch (e) {} syncSeg(); showPage(state.page); }; });
+      $$("[data-fit]", work).forEach(function (b) { b.onclick = function () { state.fit = b.getAttribute("data-fit"); try { localStorage.ovFit = state.fit; } catch (e) {} syncSeg(); showPage(state.page); }; });
+      $$("[data-nav]", work).forEach(function (b) { b.onclick = function () { step(+b.getAttribute("data-nav")); }; });
+      $("#fsb").onclick = function () {
+        var v = $("#viewer");
+        if (document.fullscreenElement) document.exitFullscreen();
+        else if (v.requestFullscreen) v.requestFullscreen(); else v.classList.toggle("pseudo-fs");
+      };
+      function syncSeg() {
+        $$("[data-mode]", work).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-mode") === state.mode); });
+        $$("[data-fit]", work).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-fit") === state.fit); });
+      }
       drawList(); showPage(state.page);
     }
     function drawList() {
@@ -141,17 +171,28 @@
         var pad = 4, x = f.bb[0] * s - pad, y = f.bb[1] * s - pad, w = f.bb[2] * s + 2 * pad, h = f.bb[3] * s + 2 * pad;
         return '<div class="box ' + f.k + '" data-i="' + i + '" style="left:' + (100 * x / W) + "%;top:" + (100 * y / H) + "%;width:" + (100 * w / W) + "%;height:" + (100 * h / H) + '%"></div>';
       }).join("");
-      sw.innerHTML = '<div class="stage' + ($("#bx") && !$("#bx").checked ? " noboxes" : "") + '" style="aspect-ratio:' + W + "/" + H + '">' +
-        '<img class="new" src="' + base + '.webp" width="' + W + '" height="' + H + '" alt="Page ' + (p + 1) + " in the " + esc(c.new) + ' release">' +
-        '<img class="old" src="' + base + '-old.webp" width="' + W + '" height="' + H + '" alt="Page ' + (p + 1) + " in the " + esc(c.old) + ' release, lined up with the newer page">' +
-        '<div class="boxes">' + boxes + '</div><div class="handle"></div>' +
-        '<span class="side l lbl plain">◀ ' + esc(c.old) + ' release</span><span class="side rr lbl plain">' + esc(c.new) + ' release ▶</span>' +
-        '<input class="slider" type="range" min="0" max="100" value="' + state.pos + '" aria-label="Wipe between the ' + esc(c.old) + " and " + esc(c.new) + ' release"></div>' +
-        '<p class="lbl plain muted" style="text-align:center;margin-top:12px">Drag across the page to wipe between the two releases. Green boxes: revealed. Coral boxes: hidden again.</p>';
+      var cls = "stage" + (state.boxes ? "" : " noboxes"), ar = "aspect-ratio:" + W + "/" + H + ";--arw:" + W + ";--arh:" + H;
+      var bx = '<div class="boxes">' + boxes + "</div>";
+      var oldAlt = "Page " + (p + 1) + " in the " + esc(c.old) + " release, lined up with the newer page", newAlt = "Page " + (p + 1) + " in the " + esc(c.new) + " release";
+      var html;
+      if (state.mode === "side") {
+        html = '<div class="pair"><figure><figcaption class="lbl plain">' + esc(c.old) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img src="' + base + '-old.webp" alt="' + oldAlt + '">' + bx + "</div></figure>" +
+          '<figure><figcaption class="lbl plain">' + esc(c.new) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img src="' + base + '.webp" alt="' + newAlt + '">' + bx + "</div></figure></div>";
+      } else {
+        html = '<div class="' + cls + '" style="' + ar + '">' +
+          '<img class="new" src="' + base + '.webp" width="' + W + '" height="' + H + '" alt="' + newAlt + '">' +
+          '<img class="old" src="' + base + '-old.webp" width="' + W + '" height="' + H + '" alt="' + oldAlt + '">' + bx + '<div class="handle"></div>' +
+          '<span class="side l lbl plain">◀ ' + esc(c.old) + ' release</span><span class="side rr lbl plain">' + esc(c.new) + ' release ▶</span>' +
+          '<input class="slider" type="range" min="0" max="100" value="' + state.pos + '" aria-label="Wipe between the ' + esc(c.old) + " and " + esc(c.new) + ' release"></div>';
+      }
+      sw.className = "stagewrap fit-" + state.fit + " mode-" + state.mode;
+      sw.innerHTML = html + '<p class="lbl plain muted vhint">Page ' + (p + 1) + " · " + (state.mode === "wipe" ? "Drag across the page to wipe between releases. " : "") + "Green: revealed. Coral: hidden again.</p>";
       var st = $(".stage", sw), sl = $(".slider", st);
-      function set(v) { state.pos = v; $(".old", st).style.clipPath = "inset(0 " + (100 - v) + "% 0 0)"; $(".handle", st).style.left = v + "%"; }
-      sl.oninput = function () { set(+sl.value); };
-      set(state.pos);
+      if (sl) {
+        var set = function (v) { state.pos = v; $(".old", st).style.clipPath = "inset(0 " + (100 - v) + "% 0 0)"; $(".handle", st).style.left = v + "%"; };
+        sl.oninput = function () { set(+sl.value); };
+        set(state.pos);
+      }
       markSel();
     }
     tabs.forEach(function (b) { b.onclick = function () { pick(b.getAttribute("data-key")); }; });

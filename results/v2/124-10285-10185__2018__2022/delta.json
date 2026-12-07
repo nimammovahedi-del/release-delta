@@ -144,8 +144,9 @@
     16
    ],
    "conf": 95.0,
-   "salience": 32,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   }
  ],
  "summary": {
@@ -155,14 +156,14 @@
   "pages_ok": 3,
   "ocr_pages": 5,
   "contents": "same",
-  "revealed_spans": 3,
-  "revealed_chars": 51,
+  "revealed_spans": 2,
+  "revealed_chars": 48,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 0,
-   "1": 1,
+   "0": 1,
+   "1": 0,
    "2": 2,
    "3": 0
   },
