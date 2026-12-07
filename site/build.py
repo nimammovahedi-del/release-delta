@@ -262,16 +262,20 @@ def build():
          else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in COLLS)
     n_all = len(meta) or len(recs)
     n_changed = len(recs)
-    ag_rev, ag_n = collections.Counter(), collections.Counter()
+    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department"}
+    def agname(m):
+        a = agency(m) or "Unknown"
+        return AG_NAME.get(a.upper(), a)
+    ag_rev, ag_n, ag_chg = collections.Counter(), collections.Counter(), collections.Counter()
     for m in meta.values():
-        ag_n[agency(m) or "Unknown"] += 1
+        ag_n[agname(m)] += 1
     for r in recs:
-        ag_rev[agency(r["meta"]) or "Unknown"] += sum(c["n"]["r"] for c in r["comps"])
-    ag_top = [(a, v) for a, v in ag_rev.most_common(8) if a != "Unknown"][:8]
+        ag_rev[agname(r["meta"])] += sum(c["n"]["r"] for c in r["comps"])
+        ag_chg[agname(r["meta"])] += 1
+    ag_top = [(a, v) for a, v in ag_rev.most_common(9) if a != "Unknown"][:8]
     ag_max = max([v for _, v in ag_top] or [1])
-    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee (SGO)", "ARMY": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department"}
     ag_rows = "".join(
-        f'<tr class="go" data-href="/browse/?q={urllib.parse.quote_plus(a)}"><td>{E(AG_NAME.get(a.upper(), a))}</td><td class="mono"><span class="b" style="width:{max(2, 220 * v / ag_max):.0f}px"></span>{v:,}</td><td class="mono">{ag_n[a]:,}</td></tr>'
+        f'<tr class="go" data-href="/search/?q={urllib.parse.quote_plus(a)}"><td>{E(a)}</td><td class="mono"><span class="b" style="width:{max(2, 220 * v / ag_max):.0f}px"></span>{v:,}</td><td class="mono">{ag_chg[a]:,} of {ag_n[a]:,}</td></tr>'
         for a, v in ag_top)
 
     def track(ys, live):
@@ -308,7 +312,7 @@ def build():
 <section class="row c4 stats4" style="padding:0">{jstats}</section>
 {rel_section}
 <section class="row split"><div style="padding:0"><div class="sect-h"><h2>By agency</h2><span class="lbl hide-xs">Revealed passages</span></div>
-<table class="tbl agt"><thead><tr><th>Agency</th><th>Revealed</th><th>Records</th></tr></thead><tbody>{ag_rows}</tbody></table></div>
+<table class="tbl agt"><thead><tr><th>Agency</th><th>Revealed</th><th>Records changed</th></tr></thead><tbody>{ag_rows}</tbody></table></div>
 <div style="padding:0"><div class="sect-h"><h2>Start here</h2></div>{start_cards}</div></section>""",
          desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {len(jfk['releases'])} releases.", active="/collections/")
 
