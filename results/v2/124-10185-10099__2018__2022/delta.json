@@ -1949,7 +1949,7 @@
     27
    ],
    "conf": 94.8,
-   "salience": 44,
+   "salience": 54,
    "band": 2
   },
   {
@@ -1973,7 +1973,7 @@
     26
    ],
    "conf": 95.8,
-   "salience": 53,
+   "salience": 63,
    "band": 2
   },
   {
@@ -2069,7 +2069,7 @@
     29
    ],
    "conf": 95.9,
-   "salience": 53,
+   "salience": 63,
    "band": 2
   },
   {
@@ -2093,7 +2093,7 @@
     27
    ],
    "conf": 95.7,
-   "salience": 44,
+   "salience": 54,
    "band": 2
   },
   {
@@ -2333,8 +2333,9 @@
     15
    ],
    "conf": 92.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 22,
@@ -2525,7 +2526,7 @@
     23
    ],
    "conf": 87.5,
-   "salience": 41,
+   "salience": 46,
    "band": 2
   },
   {
@@ -2549,7 +2550,7 @@
     84
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
@@ -2573,14 +2574,14 @@
     284
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
    "page_new": 29,
    "page_old": 31,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 6 (1)",
    "chars": 9,
    "words": 3,
@@ -2597,8 +2598,8 @@
     19
    ],
    "conf": 93.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 30,
@@ -2693,14 +2694,14 @@
     20
    ],
    "conf": 90.0,
-   "salience": 12,
-   "band": 0
+   "salience": 17,
+   "band": 1
   },
   {
    "page_new": 32,
    "page_old": 34,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 6 (1) (A)",
    "chars": 13,
    "words": 4,
@@ -2717,8 +2718,8 @@
     19
    ],
    "conf": 95.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 32,
@@ -2741,8 +2742,8 @@
     28
    ],
    "conf": 0.0,
-   "salience": 78,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 34,
@@ -3101,7 +3102,7 @@
     25
    ],
    "conf": 67.7,
-   "salience": 16,
+   "salience": 26,
    "band": 1
   },
   {
@@ -3245,8 +3246,9 @@
     21
    ],
    "conf": 74.0,
-   "salience": 58,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 111,
@@ -3701,7 +3703,7 @@
     18
    ],
    "conf": 93.5,
-   "salience": 17,
+   "salience": 27,
    "band": 1
   },
   {
@@ -3773,8 +3775,9 @@
     13
    ],
    "conf": 71.7,
-   "salience": 56,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 126,
@@ -4013,7 +4016,7 @@
     25
    ],
    "conf": 93.2,
-   "salience": 80,
+   "salience": 90,
    "band": 3
   },
   {
@@ -4037,8 +4040,8 @@
     25
    ],
    "conf": 95.8,
-   "salience": 58,
-   "band": 2
+   "salience": 68,
+   "band": 3
   },
   {
    "page_new": 137,
@@ -4181,7 +4184,7 @@
     26
    ],
    "conf": 84.0,
-   "salience": 20,
+   "salience": 30,
    "band": 1
   },
   {
@@ -4253,14 +4256,14 @@
     136
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
    "page_new": 142,
    "page_old": 87,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act 6 (B)",
    "chars": 13,
    "words": 4,
@@ -4277,8 +4280,8 @@
     43
    ],
    "conf": 89.0,
-   "salience": 72,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 145,
@@ -4301,8 +4304,8 @@
     23
    ],
    "conf": 93.0,
-   "salience": 12,
-   "band": 0
+   "salience": 17,
+   "band": 1
   },
   {
    "page_new": 145,
@@ -4325,14 +4328,14 @@
     126
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
    "page_new": 145,
    "page_old": 90,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 6 (1) (B)",
    "chars": 13,
    "words": 4,
@@ -4349,8 +4352,8 @@
     19
    ],
    "conf": 93.5,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 147,
@@ -4445,8 +4448,9 @@
     18
    ],
    "conf": 91.0,
-   "salience": 78,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 147,
@@ -4637,7 +4641,7 @@
     30
    ],
    "conf": 96.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -4805,7 +4809,7 @@
     101
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
@@ -4829,7 +4833,7 @@
     113
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
@@ -4853,14 +4857,14 @@
     112
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
    "page_new": 155,
    "page_old": 100,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act 6",
    "chars": 9,
    "words": 3,
@@ -4877,8 +4881,8 @@
     16
    ],
    "conf": 92.7,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 158,
@@ -5045,7 +5049,7 @@
     26
    ],
    "conf": 94.4,
-   "salience": 85,
+   "salience": 95,
    "band": 3
   },
   {
@@ -5285,8 +5289,9 @@
     18
    ],
    "conf": 86.0,
-   "salience": 74,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 166,
@@ -5464,24 +5469,30 @@
   "pages_ok": 94,
   "ocr_pages": 187,
   "contents": "same",
-  "revealed_spans": 121,
-  "revealed_chars": 1842,
-  "hidden_spans": 12,
-  "hidden_chars": 120,
+  "revealed_spans": 123,
+  "revealed_chars": 1854,
+  "hidden_spans": 2,
+  "hidden_chars": 19,
   "image_spans": 71,
   "bands": {
-   "0": 27,
-   "1": 21,
-   "2": 97,
-   "3": 15
+   "0": 35,
+   "1": 24,
+   "2": 94,
+   "3": 7
   },
   "top_salience": 100,
   "reason_labels": [
    "6 (1)",
+   "Act 6 (1)",
+   "Act 6 (1) (A)",
+   "Act 6 (1) (B)",
+   "JEK Act 6",
+   "JEK Act 6 (B)",
    "JFK Act 6 (1)",
    "JFK Act 6 (1) (A)",
    "JFK Act 6 (1) (B)",
    "JFK Act 6 (1) (C)"
   ]
- }
+ },
+ "rescored": true
 }

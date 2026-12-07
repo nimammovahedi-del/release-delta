@@ -111,8 +111,9 @@
     16
    ],
    "conf": 93.5,
-   "salience": 32,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -159,8 +160,9 @@
     13
    ],
    "conf": 95.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -183,8 +185,9 @@
     12
    ],
    "conf": 96.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -314,21 +317,22 @@
   "pages_ok": 3,
   "ocr_pages": 6,
   "contents": "same",
-  "revealed_spans": 4,
-  "revealed_chars": 54,
-  "hidden_spans": 2,
-  "hidden_chars": 19,
+  "revealed_spans": 3,
+  "revealed_chars": 47,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 4,
-   "1": 2,
+   "0": 7,
+   "1": 1,
    "2": 2,
-   "3": 2
+   "3": 0
   },
-  "top_salience": 67,
+  "top_salience": 50,
   "reason_labels": [
    "JFK Act",
    "JFK Act 6"
   ]
- }
+ },
+ "rescored": true
 }

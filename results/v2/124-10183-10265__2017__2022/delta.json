@@ -3217,7 +3217,7 @@
     26
    ],
    "conf": 92.9,
-   "salience": 88,
+   "salience": 98,
    "band": 3
   },
   {
@@ -3481,7 +3481,7 @@
     33
    ],
    "conf": 86.7,
-   "salience": 49,
+   "salience": 59,
    "band": 2
   },
   {
@@ -3505,7 +3505,7 @@
     35
    ],
    "conf": 80.8,
-   "salience": 49,
+   "salience": 59,
    "band": 2
   },
   {
@@ -3529,8 +3529,8 @@
     32
    ],
    "conf": 90.6,
-   "salience": 60,
-   "band": 2
+   "salience": 70,
+   "band": 3
   },
   {
    "page_new": 124,
@@ -3577,8 +3577,8 @@
     35
    ],
    "conf": 86.7,
-   "salience": 58,
-   "band": 2
+   "salience": 68,
+   "band": 3
   },
   {
    "page_new": 124,
@@ -3673,7 +3673,7 @@
     27
    ],
    "conf": 94.5,
-   "salience": 24,
+   "salience": 34,
    "band": 1
   },
   {
@@ -3769,7 +3769,7 @@
     23
    ],
    "conf": 88.3,
-   "salience": 94,
+   "salience": 100,
    "band": 3
   },
   {
@@ -3817,8 +3817,8 @@
     23
    ],
    "conf": 92.1,
-   "salience": 59,
-   "band": 2
+   "salience": 69,
+   "band": 3
   },
   {
    "page_new": 149,
@@ -3865,7 +3865,7 @@
     23
    ],
    "conf": 90.2,
-   "salience": 86,
+   "salience": 96,
    "band": 3
   },
   {
@@ -3913,8 +3913,8 @@
     25
    ],
    "conf": 87.2,
-   "salience": 57,
-   "band": 2
+   "salience": 67,
+   "band": 3
   },
   {
    "page_new": 149,
@@ -3961,7 +3961,7 @@
     21
    ],
    "conf": 94.5,
-   "salience": 49,
+   "salience": 59,
    "band": 2
   },
   {
@@ -3985,7 +3985,7 @@
     24
    ],
    "conf": 88.8,
-   "salience": 21,
+   "salience": 31,
    "band": 1
   },
   {
@@ -4057,7 +4057,7 @@
     20
    ],
    "conf": 85.0,
-   "salience": 82,
+   "salience": 92,
    "band": 3
   },
   {
@@ -4081,8 +4081,8 @@
     25
    ],
    "conf": 84.7,
-   "salience": 56,
-   "band": 2
+   "salience": 66,
+   "band": 3
   },
   {
    "page_new": 150,
@@ -4177,7 +4177,7 @@
     28
    ],
    "conf": 86.8,
-   "salience": 47,
+   "salience": 57,
    "band": 2
   }
  ],
@@ -4196,12 +4196,13 @@
   "bands": {
    "0": 2,
    "1": 7,
-   "2": 19,
-   "3": 15
+   "2": 14,
+   "3": 20
   },
   "top_salience": 100,
   "reason_labels": [
    "JFK Act"
   ]
- }
+ },
+ "rescored": true
 }

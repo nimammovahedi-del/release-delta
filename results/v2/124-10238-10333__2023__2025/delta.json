@@ -2439,8 +2439,8 @@
     16
    ],
    "conf": 94.8,
-   "salience": 18,
-   "band": 1
+   "salience": 8,
+   "band": 0
   },
   {
    "page_new": 0,
@@ -2463,8 +2463,9 @@
     9
    ],
    "conf": 93.5,
-   "salience": 69,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 161,
@@ -2703,7 +2704,7 @@
     39
    ],
    "conf": 62.0,
-   "salience": 16,
+   "salience": 19,
    "band": 1
   },
   {
@@ -2727,14 +2728,14 @@
     23
    ],
    "conf": 92.0,
-   "salience": 24,
+   "salience": 29,
    "band": 1
   },
   {
    "page_new": 164,
    "page_old": 164,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 5 (g)",
    "chars": 9,
    "words": 3,
@@ -2751,8 +2752,8 @@
     12
    ],
    "conf": 92.7,
-   "salience": 69,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 165,
@@ -2906,18 +2907,21 @@
   "pages_ok": 171,
   "ocr_pages": 40,
   "contents": "same",
-  "revealed_spans": 13,
-  "revealed_chars": 132,
-  "hidden_spans": 2,
-  "hidden_chars": 17,
+  "revealed_spans": 12,
+  "revealed_chars": 110,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 2,
   "bands": {
-   "0": 5,
-   "1": 11,
+   "0": 8,
+   "1": 10,
    "2": 2,
-   "3": 2
+   "3": 0
   },
-  "top_salience": 69,
-  "reason_labels": []
- }
+  "top_salience": 44,
+  "reason_labels": [
+   "Act 5 (g)"
+  ]
+ },
+ "rescored": true
 }

@@ -149,8 +149,8 @@
     17
    ],
    "conf": 92.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 1,
@@ -293,7 +293,7 @@
     18
    ],
    "conf": 80.0,
-   "salience": 32,
+   "salience": 22,
    "band": 1
   },
   {
@@ -365,7 +365,7 @@
     23
    ],
    "conf": 93.3,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -599,11 +599,12 @@
   "image_spans": 0,
   "bands": {
    "0": 9,
-   "1": 4,
-   "2": 6,
+   "1": 3,
+   "2": 7,
    "3": 1
   },
   "top_salience": 68,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

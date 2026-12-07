@@ -2091,7 +2091,7 @@
     14
    ],
    "conf": 76.0,
-   "salience": 15,
+   "salience": 25,
    "band": 1
   },
   {
@@ -2115,8 +2115,9 @@
     14
    ],
    "conf": 92.5,
-   "salience": 22,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -2163,8 +2164,8 @@
     22
    ],
    "conf": 95.0,
-   "salience": 58,
-   "band": 2
+   "salience": 68,
+   "band": 3
   },
   {
    "page_new": 40,
@@ -2235,7 +2236,7 @@
     22
    ],
    "conf": 91.0,
-   "salience": 22,
+   "salience": 32,
    "band": 1
   },
   {
@@ -2259,7 +2260,7 @@
     21
    ],
    "conf": 91.5,
-   "salience": 22,
+   "salience": 32,
    "band": 1
   },
   {
@@ -2283,7 +2284,7 @@
     20
    ],
    "conf": 85.5,
-   "salience": 21,
+   "salience": 31,
    "band": 1
   },
   {
@@ -2355,7 +2356,7 @@
     34
    ],
    "conf": 89.7,
-   "salience": 96,
+   "salience": 100,
    "band": 3
   },
   {
@@ -2427,8 +2428,8 @@
     30
    ],
    "conf": 91.6,
-   "salience": 57,
-   "band": 2
+   "salience": 67,
+   "band": 3
   },
   {
    "page_new": 126,
@@ -2499,7 +2500,7 @@
     32
    ],
    "conf": 94.4,
-   "salience": 88,
+   "salience": 98,
    "band": 3
   },
   {
@@ -2582,20 +2583,21 @@
   "pages_ok": 145,
   "ocr_pages": 290,
   "contents": "same",
-  "revealed_spans": 18,
-  "revealed_chars": 735,
+  "revealed_spans": 17,
+  "revealed_chars": 713,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 3,
-   "1": 6,
-   "2": 7,
-   "3": 5
+   "0": 4,
+   "1": 5,
+   "2": 5,
+   "3": 7
   },
-  "top_salience": 96,
+  "top_salience": 100,
   "reason_labels": [
    "JFK Act 6 (1) (C)"
   ]
- }
+ },
+ "rescored": true
 }

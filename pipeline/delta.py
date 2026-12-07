@@ -184,14 +184,20 @@ def region_state(img: np.ndarray, x, y, w, h) -> str:
 # by design; they are not redactions.
 BOILERPLATE = re.compile(
     r"release under|assassination records|records collection|collection act|usc 2107|"
-    r"released under|\bnw \d|docid|doc ?ld|case#|^page\b|\bpage \d|^\d{2}-0{4,5}$|kennedy assassinati|^kennedy$|^ollection|\bdate:|^b?\d{1,2}-\d{2}-\d{4}$",
+    r"released under|\b[nh]w \d|docid|doc ?ld|case ?#|case ss|^page\b|\bpage \d|^\d{2}- ?0{4,5}$|kennedy assassinati|"
+    r"^kennedy$|^ollection|\bdate:|^b?\d{1,2}-\d{2}-\d{4}$|"
+    # agency release and classification stamps
+    r"approved for rel|\brel \d\b|^approved$|herein is unclassified|authority derived|declassif|classified by|"
+    r"background use only|do not reproduce|^(top )?secret\b.{0,12}$|^confidential$|^unclassified$|act of 1992|\b44 usc|"
+    # record numbers printed in page headers
+    r"^\d{3}-\d{5}-\d{5}$",
     re.I)
 
 
 # Labels the reviewers wrote inside a redaction to give its legal reason, e.g.
 # "JFK Act 6 (4)", "OTHER 4", "6 (1)(B)". When a later release drops one, the
 # redaction was lifted: record it as the reason, not as newly hidden text.
-REASON = re.compile(r"jfk act|^(pcl )?other \d|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)", re.I)
+REASON = re.compile(r"j[fe]k act|\bact \d ?\(|^(pcl )?other( \d)?$|^\d \(\d\)(\([a-z]\))?$|^\(?b\)? ?\(\d\)", re.I)
 
 
 def is_boilerplate(text: str) -> bool:

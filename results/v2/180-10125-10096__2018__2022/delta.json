@@ -129,14 +129,14 @@
     17
    ],
    "conf": 74.0,
-   "salience": 22,
+   "salience": 26,
    "band": 1
   },
   {
    "page_new": 0,
    "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 5 (2)",
    "chars": 9,
    "words": 3,
@@ -153,8 +153,8 @@
     32
    ],
    "conf": 85.0,
-   "salience": 19,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 0,
@@ -177,7 +177,7 @@
     14
    ],
    "conf": 81.0,
-   "salience": 25,
+   "salience": 29,
    "band": 1
   },
   {
@@ -201,7 +201,7 @@
     12
    ],
    "conf": 86.0,
-   "salience": 27,
+   "salience": 31,
    "band": 1
   },
   {
@@ -548,18 +548,21 @@
   "pages_ok": 6,
   "ocr_pages": 12,
   "contents": "same",
-  "revealed_spans": 18,
-  "revealed_chars": 196,
+  "revealed_spans": 17,
+  "revealed_chars": 187,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 0,
-   "1": 18,
+   "0": 1,
+   "1": 17,
    "2": 0,
    "3": 0
   },
-  "top_salience": 28,
-  "reason_labels": []
- }
+  "top_salience": 31,
+  "reason_labels": [
+   "Act 5 (2)"
+  ]
+ },
+ "rescored": true
 }

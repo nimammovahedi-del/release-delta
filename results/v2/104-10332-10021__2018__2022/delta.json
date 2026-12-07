@@ -391,8 +391,9 @@
     12
    ],
    "conf": 96.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -415,8 +416,9 @@
     12
    ],
    "conf": 92.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 2,
@@ -469,8 +471,8 @@
   {
    "page_new": 17,
    "page_old": 17,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Act 5 (g)(2)(D)",
    "chars": 15,
    "words": 3,
@@ -487,8 +489,8 @@
     15
    ],
    "conf": 90.7,
-   "salience": 20,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 21,
@@ -594,20 +596,22 @@
   "pages_ok": 23,
   "ocr_pages": 46,
   "contents": "same",
-  "revealed_spans": 6,
-  "revealed_chars": 59,
-  "hidden_spans": 3,
-  "hidden_chars": 28,
+  "revealed_spans": 5,
+  "revealed_chars": 44,
+  "hidden_spans": 1,
+  "hidden_chars": 10,
   "image_spans": 3,
   "bands": {
-   "0": 1,
-   "1": 1,
+   "0": 4,
+   "1": 0,
    "2": 5,
-   "3": 3
+   "3": 1
   },
   "top_salience": 78,
   "reason_labels": [
+   "Act 5 (g)(2)(D)",
    "JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

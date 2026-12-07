@@ -2168,8 +2168,9 @@
     14
    ],
    "conf": 96.0,
-   "salience": 44,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 74,
@@ -2192,7 +2193,7 @@
     18
    ],
    "conf": 81.5,
-   "salience": 36,
+   "salience": 46,
    "band": 2
   },
   {
@@ -2216,7 +2217,7 @@
     18
    ],
    "conf": 85.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -2264,7 +2265,7 @@
     19
    ],
    "conf": 81.0,
-   "salience": 36,
+   "salience": 46,
    "band": 2
   },
   {
@@ -2312,7 +2313,7 @@
     16
    ],
    "conf": 89.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -2336,8 +2337,8 @@
     15
    ],
    "conf": 80.0,
-   "salience": 30,
-   "band": 1
+   "salience": 40,
+   "band": 2
   },
   {
    "page_new": 74,
@@ -2360,8 +2361,8 @@
     27
    ],
    "conf": 91.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 74,
@@ -2672,7 +2673,7 @@
     23
    ],
    "conf": 96.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -2744,8 +2745,8 @@
     49
    ],
    "conf": 64.5,
-   "salience": 27,
-   "band": 1
+   "salience": 37,
+   "band": 2
   },
   {
    "page_new": 124,
@@ -2768,7 +2769,7 @@
     19
    ],
    "conf": 94.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -2936,7 +2937,7 @@
     39
    ],
    "conf": 81.0,
-   "salience": 35,
+   "salience": 45,
    "band": 2
   },
   {
@@ -2960,7 +2961,7 @@
     52
    ],
    "conf": 85.3,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -3152,7 +3153,7 @@
     28
    ],
    "conf": 86.7,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -3200,7 +3201,7 @@
     39
    ],
    "conf": 84.3,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -3224,7 +3225,7 @@
     42
    ],
    "conf": 87.3,
-   "salience": 43,
+   "salience": 53,
    "band": 2
   }
  ],
@@ -3235,18 +3236,19 @@
   "pages_ok": 151,
   "ocr_pages": 35,
   "contents": "same",
-  "revealed_spans": 40,
-  "revealed_chars": 470,
+  "revealed_spans": 39,
+  "revealed_chars": 451,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 5,
-   "1": 17,
-   "2": 23,
+   "0": 6,
+   "1": 14,
+   "2": 25,
    "3": 0
   },
   "top_salience": 54,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

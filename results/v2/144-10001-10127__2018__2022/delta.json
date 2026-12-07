@@ -239,8 +239,9 @@
     14
    ],
    "conf": 96.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 3,
@@ -263,8 +264,9 @@
     14
    ],
    "conf": 87.0,
-   "salience": 70,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 4,
@@ -287,8 +289,9 @@
     15
    ],
    "conf": 94.0,
-   "salience": 38,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 4,
@@ -311,8 +314,9 @@
     14
    ],
    "conf": 96.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 7,
@@ -335,8 +339,9 @@
     14
    ],
    "conf": 96.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 10,
@@ -359,8 +364,9 @@
     16
    ],
    "conf": 92.0,
-   "salience": 38,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 10,
@@ -383,8 +389,9 @@
     14
    ],
    "conf": 94.7,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 11,
@@ -407,8 +414,9 @@
     15
    ],
    "conf": 93.5,
-   "salience": 38,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 11,
@@ -431,8 +439,9 @@
     23
    ],
    "conf": 90.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   }
  ],
  "summary": {
@@ -442,18 +451,19 @@
   "pages_ok": 12,
   "ocr_pages": 16,
   "contents": "same",
-  "revealed_spans": 3,
-  "revealed_chars": 18,
-  "hidden_spans": 7,
-  "hidden_chars": 98,
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 1,
+  "hidden_chars": 28,
   "image_spans": 0,
   "bands": {
-   "0": 0,
+   "0": 9,
    "1": 0,
-   "2": 3,
-   "3": 7
+   "2": 0,
+   "3": 1
   },
   "top_salience": 73,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

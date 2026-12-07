@@ -163,8 +163,8 @@
     22
    ],
    "conf": 95.5,
-   "salience": 33,
-   "band": 1
+   "salience": 48,
+   "band": 2
   },
   {
    "page_new": 4,
@@ -187,8 +187,8 @@
     18
    ],
    "conf": 96.0,
-   "salience": 28,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 4,
@@ -211,8 +211,8 @@
     32
    ],
    "conf": 89.0,
-   "salience": 28,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 4,
@@ -235,8 +235,8 @@
     19
    ],
    "conf": 96.0,
-   "salience": 28,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 4,
@@ -259,14 +259,14 @@
     20
    ],
    "conf": 95.0,
-   "salience": 28,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 4,
    "page_old": 4,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "OTHER",
    "chars": 5,
    "words": 1,
@@ -283,8 +283,8 @@
     28
    ],
    "conf": 96.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 5,
@@ -307,8 +307,8 @@
     19
    ],
    "conf": 96.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -331,8 +331,8 @@
     19
    ],
    "conf": 96.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -355,7 +355,7 @@
     37
    ],
    "conf": 93.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -379,8 +379,8 @@
     18
    ],
    "conf": 96.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -403,8 +403,8 @@
     18
    ],
    "conf": 96.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -427,8 +427,8 @@
     19
    ],
    "conf": 96.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -464,18 +464,20 @@
   "contents": "same",
   "revealed_spans": 11,
   "revealed_chars": 83,
-  "hidden_spans": 1,
-  "hidden_chars": 5,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
-   "1": 10,
-   "2": 1,
-   "3": 1
+   "0": 2,
+   "1": 0,
+   "2": 11,
+   "3": 0
   },
-  "top_salience": 67,
+  "top_salience": 48,
   "reason_labels": [
+   "OTHER",
    "OTHER 4"
   ]
- }
+ },
+ "rescored": true
 }

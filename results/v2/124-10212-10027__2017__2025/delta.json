@@ -179,8 +179,9 @@
     13
    ],
    "conf": 96.0,
-   "salience": 75,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -203,8 +204,9 @@
     12
    ],
    "conf": 95.7,
-   "salience": 75,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 2,
@@ -275,7 +277,7 @@
     19
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -360,18 +362,19 @@
   "contents": "same",
   "revealed_spans": 5,
   "revealed_chars": 46,
-  "hidden_spans": 3,
-  "hidden_chars": 32,
+  "hidden_spans": 1,
+  "hidden_chars": 14,
   "image_spans": 1,
   "bands": {
-   "0": 2,
+   "0": 4,
    "1": 0,
    "2": 5,
-   "3": 3
+   "3": 1
   },
   "top_salience": 75,
   "reason_labels": [
    "Grand Jury [JFK Act 10(a)2]"
   ]
- }
+ },
+ "rescored": true
 }

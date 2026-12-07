@@ -6301,7 +6301,7 @@
     21
    ],
    "conf": 95.3,
-   "salience": 54,
+   "salience": 64,
    "band": 2
   },
   {
@@ -6373,7 +6373,7 @@
     25
    ],
    "conf": 95.1,
-   "salience": 95,
+   "salience": 100,
    "band": 3
   },
   {
@@ -6421,7 +6421,7 @@
     24
    ],
    "conf": 95.8,
-   "salience": 98,
+   "salience": 100,
    "band": 3
   },
   {
@@ -6469,7 +6469,7 @@
     25
    ],
    "conf": 94.8,
-   "salience": 90,
+   "salience": 100,
    "band": 3
   },
   {
@@ -6877,7 +6877,7 @@
     24
    ],
    "conf": 93.4,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -6925,7 +6925,7 @@
     40
    ],
    "conf": 88.6,
-   "salience": 24,
+   "salience": 34,
    "band": 1
   },
   {
@@ -7021,7 +7021,7 @@
     33
    ],
    "conf": 94.9,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -7117,8 +7117,8 @@
     34
    ],
    "conf": 93.5,
-   "salience": 55,
-   "band": 2
+   "salience": 65,
+   "band": 3
   },
   {
    "page_new": 216,
@@ -7165,7 +7165,7 @@
     40
    ],
    "conf": 95.1,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -7309,8 +7309,8 @@
     41
    ],
    "conf": 90.0,
-   "salience": 30,
-   "band": 1
+   "salience": 40,
+   "band": 2
   },
   {
    "page_new": 216,
@@ -7381,7 +7381,7 @@
     22
    ],
    "conf": 95.2,
-   "salience": 54,
+   "salience": 64,
    "band": 2
   },
   {
@@ -7453,7 +7453,7 @@
     25
    ],
    "conf": 88.0,
-   "salience": 20,
+   "salience": 30,
    "band": 1
   },
   {
@@ -7501,7 +7501,7 @@
     39
    ],
    "conf": 75.4,
-   "salience": 48,
+   "salience": 58,
    "band": 2
   },
   {
@@ -7525,7 +7525,7 @@
     24
    ],
    "conf": 91.7,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -7573,7 +7573,7 @@
     28
    ],
    "conf": 94.7,
-   "salience": 81,
+   "salience": 91,
    "band": 3
   },
   {
@@ -7927,11 +7927,12 @@
   "image_spans": 0,
   "bands": {
    "0": 2,
-   "1": 20,
+   "1": 19,
    "2": 29,
-   "3": 21
+   "3": 22
   },
   "top_salience": 100,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

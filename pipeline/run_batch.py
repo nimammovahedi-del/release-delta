@@ -12,6 +12,9 @@ pairs = json.load(open(pairs_path))[shard::nshards]
 os.makedirs(out, exist_ok=True)
 for p in pairs:
     key = f"{p['rif']}__{p['old']['release']}__{p['new']['release']}"
+    if p['old']['release'] == p['new']['release']:   # several postings in one release: keep keys apart
+        import hashlib
+        key += "__" + hashlib.sha1((p['old']['url'] + p['new']['url']).encode()).hexdigest()[:6]
     dest = os.path.join(out, key)
     if os.path.exists(os.path.join(dest, "delta.json")):
         continue

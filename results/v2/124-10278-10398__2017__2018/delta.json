@@ -190,8 +190,9 @@
     17
    ],
    "conf": 68.0,
-   "salience": 16,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -340,8 +341,8 @@
   {
    "page_new": 3,
    "page_old": 3,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act",
    "chars": 7,
    "words": 2,
@@ -358,8 +359,8 @@
     36
    ],
    "conf": 93.5,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 4,
@@ -478,8 +479,8 @@
     24
    ],
    "conf": 95.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 6,
@@ -502,8 +503,8 @@
     19
    ],
    "conf": 95.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 6,
@@ -526,8 +527,8 @@
     19
    ],
    "conf": 94.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 6,
@@ -694,8 +695,8 @@
     22
    ],
    "conf": 92.0,
-   "salience": 28,
-   "band": 1
+   "salience": 38,
+   "band": 2
   },
   {
    "page_new": 8,
@@ -718,8 +719,8 @@
     32
    ],
    "conf": 95.0,
-   "salience": 28,
-   "band": 1
+   "salience": 38,
+   "band": 2
   },
   {
    "page_new": 8,
@@ -742,8 +743,8 @@
     24
    ],
    "conf": 85.5,
-   "salience": 31,
-   "band": 1
+   "salience": 41,
+   "band": 2
   }
  ],
  "summary": {
@@ -753,20 +754,22 @@
   "pages_ok": 10,
   "ocr_pages": 20,
   "contents": "same",
-  "revealed_spans": 14,
-  "revealed_chars": 93,
-  "hidden_spans": 2,
-  "hidden_chars": 30,
+  "revealed_spans": 13,
+  "revealed_chars": 78,
+  "hidden_spans": 1,
+  "hidden_chars": 23,
   "image_spans": 2,
   "bands": {
-   "0": 8,
-   "1": 12,
-   "2": 2,
-   "3": 2
+   "0": 10,
+   "1": 5,
+   "2": 8,
+   "3": 1
   },
   "top_salience": 67,
   "reason_labels": [
+   "JEK Act",
    "JFK Act 6"
   ]
- }
+ },
+ "rescored": true
 }

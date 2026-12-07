@@ -867,7 +867,7 @@
     27
    ],
    "conf": 93.7,
-   "salience": 82,
+   "salience": 92,
    "band": 3
   },
   {
@@ -1059,8 +1059,8 @@
     19
    ],
    "conf": 96.0,
-   "salience": 15,
-   "band": 1
+   "salience": 5,
+   "band": 0
   },
   {
    "page_new": 6,
@@ -1083,8 +1083,8 @@
     19
    ],
    "conf": 95.0,
-   "salience": 15,
-   "band": 1
+   "salience": 5,
+   "band": 0
   },
   {
    "page_new": 6,
@@ -1131,8 +1131,8 @@
     20
    ],
    "conf": 96.0,
-   "salience": 16,
-   "band": 1
+   "salience": 6,
+   "band": 0
   },
   {
    "page_new": 6,
@@ -1323,7 +1323,7 @@
     18
    ],
    "conf": 91.0,
-   "salience": 45,
+   "salience": 55,
    "band": 2
   },
   {
@@ -1371,7 +1371,7 @@
     21
    ],
    "conf": 93.7,
-   "salience": 45,
+   "salience": 55,
    "band": 2
   },
   {
@@ -1443,7 +1443,7 @@
     19
    ],
    "conf": 91.7,
-   "salience": 16,
+   "salience": 26,
    "band": 1
   },
   {
@@ -1899,7 +1899,7 @@
     17
    ],
    "conf": 93.5,
-   "salience": 19,
+   "salience": 29,
    "band": 1
   },
   {
@@ -1971,7 +1971,7 @@
     22
    ],
    "conf": 96.0,
-   "salience": 21,
+   "salience": 31,
    "band": 1
   },
   {
@@ -2787,7 +2787,7 @@
     24
    ],
    "conf": 94.2,
-   "salience": 16,
+   "salience": 26,
    "band": 1
   },
   {
@@ -3411,7 +3411,7 @@
     42
    ],
    "conf": 94.3,
-   "salience": 79,
+   "salience": 89,
    "band": 3
   },
   {
@@ -3579,7 +3579,7 @@
     25
    ],
    "conf": 88.0,
-   "salience": 17,
+   "salience": 27,
    "band": 1
   },
   {
@@ -3603,7 +3603,7 @@
     46
    ],
    "conf": 83.0,
-   "salience": 15,
+   "salience": 25,
    "band": 1
   },
   {
@@ -3686,18 +3686,19 @@
   "pages_ok": 58,
   "ocr_pages": 67,
   "contents": "same",
-  "revealed_spans": 49,
-  "revealed_chars": 1021,
+  "revealed_spans": 46,
+  "revealed_chars": 968,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 69,
-   "1": 36,
+   "0": 72,
+   "1": 33,
    "2": 8,
    "3": 5
   },
-  "top_salience": 90,
+  "top_salience": 92,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

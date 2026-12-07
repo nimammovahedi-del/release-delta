@@ -187,7 +187,7 @@
     23
    ],
    "conf": 94.4,
-   "salience": 85,
+   "salience": 95,
    "band": 3
   },
   {
@@ -211,8 +211,8 @@
     27
    ],
    "conf": 95.3,
-   "salience": 56,
-   "band": 2
+   "salience": 66,
+   "band": 3
   }
  ],
  "summary": {
@@ -230,10 +230,11 @@
   "bands": {
    "0": 0,
    "1": 2,
-   "2": 4,
-   "3": 1
+   "2": 3,
+   "3": 2
   },
-  "top_salience": 85,
+  "top_salience": 95,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

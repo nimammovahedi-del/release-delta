@@ -701,6 +701,30 @@
     17
    ],
    "conf": 95.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GUTIERREZ",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    297,
+    814,
+    134,
+    18
+   ],
+   "bbox_old": [
+    296,
+    814,
+    133,
+    18
+   ],
+   "conf": 95.0,
    "salience": 34,
    "band": 1
   },
@@ -714,30 +738,6 @@
    "words": 1,
    "bbox_new": [
     297,
-    814,
-    134,
-    18
-   ],
-   "bbox_old": [
-    296,
-    814,
-    133,
-    18
-   ],
-   "conf": 95.0,
-   "salience": 29,
-   "band": 1
-  },
-  {
-   "page_new": 5,
-   "page_old": 5,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "GUTIERREZ",
-   "chars": 9,
-   "words": 1,
-   "bbox_new": [
-    297,
     963,
     134,
     18
@@ -749,14 +749,14 @@
     18
    ],
    "conf": 95.0,
-   "salience": 29,
+   "salience": 34,
    "band": 1
   },
   {
    "page_new": 5,
    "page_old": 5,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "OTHER",
    "chars": 5,
    "words": 1,
@@ -773,14 +773,14 @@
     12
    ],
    "conf": 96.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 5,
    "page_old": 5,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "OTHER",
    "chars": 5,
    "words": 1,
@@ -797,8 +797,8 @@
     36
    ],
    "conf": 96.0,
-   "salience": 67,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 6,
@@ -858,18 +858,20 @@
   "contents": "same",
   "revealed_spans": 5,
   "revealed_chars": 87,
-  "hidden_spans": 2,
-  "hidden_chars": 10,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
-   "1": 3,
-   "2": 2,
-   "3": 2
+   "0": 4,
+   "1": 2,
+   "2": 3,
+   "3": 0
   },
-  "top_salience": 67,
+  "top_salience": 44,
   "reason_labels": [
+   "OTHER",
    "OTHER 4"
   ]
- }
+ },
+ "rescored": true
 }

@@ -276,8 +276,9 @@
     17
    ],
    "conf": 68.0,
-   "salience": 51,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 6,
@@ -324,7 +325,7 @@
     24
    ],
    "conf": 94.5,
-   "salience": 20,
+   "salience": 30,
    "band": 1
   },
   {
@@ -348,7 +349,7 @@
     20
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -372,7 +373,7 @@
     22
    ],
    "conf": 94.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -396,8 +397,8 @@
     17
    ],
    "conf": 91.0,
-   "salience": 32,
-   "band": 1
+   "salience": 42,
+   "band": 2
   },
   {
    "page_new": 7,
@@ -492,8 +493,8 @@
     18
    ],
    "conf": 91.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 7,
@@ -516,7 +517,7 @@
     21
    ],
    "conf": 92.5,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -564,7 +565,7 @@
     21
    ],
    "conf": 82.5,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -588,7 +589,7 @@
     18
    ],
    "conf": 91.5,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -612,8 +613,8 @@
     17
    ],
    "conf": 88.0,
-   "salience": 32,
-   "band": 1
+   "salience": 42,
+   "band": 2
   },
   {
    "page_new": 7,
@@ -636,8 +637,8 @@
     17
    ],
    "conf": 92.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 7,
@@ -660,8 +661,8 @@
     17
    ],
    "conf": 92.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 8,
@@ -684,7 +685,7 @@
     25
    ],
    "conf": 86.3,
-   "salience": 49,
+   "salience": 59,
    "band": 2
   },
   {
@@ -841,16 +842,17 @@
   "contents": "same",
   "revealed_spans": 20,
   "revealed_chars": 549,
-  "hidden_spans": 1,
-  "hidden_chars": 15,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 3,
-   "1": 8,
-   "2": 12,
+   "0": 4,
+   "1": 3,
+   "2": 16,
    "3": 1
   },
   "top_salience": 81,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

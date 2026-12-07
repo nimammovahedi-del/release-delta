@@ -249,7 +249,7 @@
     24
    ],
    "conf": 92.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -297,7 +297,7 @@
     19
    ],
    "conf": 92.5,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -345,7 +345,7 @@
     17
    ],
    "conf": 92.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -417,7 +417,7 @@
     17
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -441,7 +441,7 @@
     18
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -465,7 +465,7 @@
     17
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -489,7 +489,7 @@
     24
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -513,7 +513,7 @@
     22
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -537,7 +537,7 @@
     18
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -633,7 +633,7 @@
     20
    ],
    "conf": 91.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -657,7 +657,7 @@
     19
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -681,7 +681,7 @@
     19
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -705,8 +705,8 @@
     18
    ],
    "conf": 84.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 5,
@@ -777,7 +777,7 @@
     22
    ],
    "conf": 92.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -801,7 +801,7 @@
     23
    ],
    "conf": 92.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -825,7 +825,7 @@
     17
    ],
    "conf": 90.0,
-   "salience": 37,
+   "salience": 47,
    "band": 2
   },
   {
@@ -873,7 +873,7 @@
     18
    ],
    "conf": 88.5,
-   "salience": 36,
+   "salience": 46,
    "band": 2
   }
  ],
@@ -891,13 +891,14 @@
   "image_spans": 1,
   "bands": {
    "0": 6,
-   "1": 2,
-   "2": 22,
+   "1": 1,
+   "2": 23,
    "3": 0
   },
-  "top_salience": 46,
+  "top_salience": 52,
   "reason_labels": [
    "OTHER 4"
   ]
- }
+ },
+ "rescored": true
 }

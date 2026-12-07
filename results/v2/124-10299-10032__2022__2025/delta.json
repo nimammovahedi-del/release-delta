@@ -135,8 +135,9 @@
     20
    ],
    "conf": 96.0,
-   "salience": 71,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -292,18 +293,19 @@
   "contents": "same",
   "revealed_spans": 4,
   "revealed_chars": 77,
-  "hidden_spans": 3,
-  "hidden_chars": 31,
+  "hidden_spans": 2,
+  "hidden_chars": 20,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 3,
    "1": 2,
    "2": 2,
-   "3": 3
+   "3": 2
   },
   "top_salience": 71,
   "reason_labels": [
    "JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

@@ -79,7 +79,7 @@
     19
    ],
    "conf": 96.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -103,7 +103,7 @@
     24
    ],
    "conf": 94.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -127,8 +127,8 @@
     18
    ],
    "conf": 95.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 1,
@@ -151,8 +151,8 @@
     20
    ],
    "conf": 93.0,
-   "salience": 33,
-   "band": 1
+   "salience": 43,
+   "band": 2
   },
   {
    "page_new": 1,
@@ -217,13 +217,14 @@
   "image_spans": 0,
   "bands": {
    "0": 2,
-   "1": 2,
-   "2": 2,
+   "1": 0,
+   "2": 4,
    "3": 0
   },
-  "top_salience": 38,
+  "top_salience": 48,
   "reason_labels": [
    "OTHER 4"
   ]
- }
+ },
+ "rescored": true
 }

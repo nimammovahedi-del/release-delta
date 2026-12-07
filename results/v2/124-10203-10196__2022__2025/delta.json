@@ -88,8 +88,8 @@
     12
    ],
    "conf": 95.0,
-   "salience": 42,
-   "band": 2
+   "salience": 32,
+   "band": 1
   },
   {
    "page_new": 2,
@@ -136,7 +136,7 @@
     25
    ],
    "conf": 86.5,
-   "salience": 40,
+   "salience": 50,
    "band": 2
   },
   {
@@ -160,7 +160,7 @@
     18
    ],
    "conf": 83.0,
-   "salience": 35,
+   "salience": 45,
    "band": 2
   },
   {
@@ -184,7 +184,7 @@
     17
    ],
    "conf": 90.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -208,7 +208,7 @@
     19
    ],
    "conf": 90.0,
-   "salience": 38,
+   "salience": 48,
    "band": 2
   },
   {
@@ -232,8 +232,8 @@
     12
    ],
    "conf": 95.0,
-   "salience": 42,
-   "band": 2
+   "salience": 32,
+   "band": 1
   },
   {
    "page_new": 4,
@@ -274,14 +274,15 @@
   "image_spans": 0,
   "bands": {
    "0": 2,
-   "1": 0,
-   "2": 6,
+   "1": 2,
+   "2": 4,
    "3": 0
   },
-  "top_salience": 42,
+  "top_salience": 50,
   "reason_labels": [
    "\u2018JFK Act 5 (g)(2)",
    "\u2018JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

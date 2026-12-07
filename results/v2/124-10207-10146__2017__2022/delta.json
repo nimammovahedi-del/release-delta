@@ -447,8 +447,9 @@
     13
    ],
    "conf": 89.0,
-   "salience": 74,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 6,
@@ -471,7 +472,7 @@
     17
    ],
    "conf": 96.0,
-   "salience": 45,
+   "salience": 50,
    "band": 2
   },
   {
@@ -495,14 +496,14 @@
     17
    ],
    "conf": 96.0,
-   "salience": 36,
+   "salience": 41,
    "band": 2
   },
   {
    "page_new": 6,
    "page_old": 6,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act 6",
    "chars": 9,
    "words": 3,
@@ -519,8 +520,8 @@
     17
    ],
    "conf": 93.7,
-   "salience": 75,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 7,
@@ -543,7 +544,7 @@
     17
    ],
    "conf": 92.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -615,7 +616,7 @@
     21
    ],
    "conf": 95.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -663,7 +664,7 @@
     34
    ],
    "conf": 82.7,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -687,7 +688,7 @@
     26
    ],
    "conf": 91.5,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -711,8 +712,8 @@
     21
    ],
    "conf": 86.0,
-   "salience": 34,
-   "band": 1
+   "salience": 44,
+   "band": 2
   },
   {
    "page_new": 9,
@@ -735,7 +736,7 @@
     33
    ],
    "conf": 88.0,
-   "salience": 44,
+   "salience": 54,
    "band": 2
   },
   {
@@ -759,7 +760,7 @@
     25
    ],
    "conf": 86.7,
-   "salience": 49,
+   "salience": 59,
    "band": 2
   },
   {
@@ -807,7 +808,7 @@
     21
    ],
    "conf": 96.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -1071,7 +1072,7 @@
     21
    ],
    "conf": 93.3,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -1095,7 +1096,7 @@
     24
    ],
    "conf": 90.3,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -1119,7 +1120,7 @@
     17
    ],
    "conf": 91.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -1191,7 +1192,7 @@
     22
    ],
    "conf": 91.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -1215,7 +1216,7 @@
     24
    ],
    "conf": 87.7,
-   "salience": 53,
+   "salience": 63,
    "band": 2
   },
   {
@@ -1239,7 +1240,7 @@
     20
    ],
    "conf": 87.0,
-   "salience": 48,
+   "salience": 58,
    "band": 2
   },
   {
@@ -1263,7 +1264,7 @@
     17
    ],
    "conf": 91.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -1287,7 +1288,7 @@
     18
    ],
    "conf": 84.0,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -1359,7 +1360,7 @@
     18
    ],
    "conf": 93.3,
-   "salience": 50,
+   "salience": 60,
    "band": 2
   },
   {
@@ -1383,7 +1384,7 @@
     20
    ],
    "conf": 87.7,
-   "salience": 52,
+   "salience": 62,
    "band": 2
   },
   {
@@ -1407,7 +1408,7 @@
     26
    ],
    "conf": 93.3,
-   "salience": 50,
+   "salience": 60,
    "band": 2
   },
   {
@@ -1431,7 +1432,7 @@
     18
    ],
    "conf": 95.0,
-   "salience": 50,
+   "salience": 60,
    "band": 2
   },
   {
@@ -1575,7 +1576,7 @@
     23
    ],
    "conf": 91.0,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -1599,8 +1600,8 @@
     24
    ],
    "conf": 93.3,
-   "salience": 58,
-   "band": 2
+   "salience": 68,
+   "band": 3
   },
   {
    "page_new": 16,
@@ -1623,7 +1624,7 @@
     24
    ],
    "conf": 91.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -1653,8 +1654,8 @@
   {
    "page_new": 16,
    "page_old": 16,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act 6",
    "chars": 9,
    "words": 3,
@@ -1671,8 +1672,8 @@
     16
    ],
    "conf": 93.7,
-   "salience": 80,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 17,
@@ -1695,7 +1696,7 @@
     18
    ],
    "conf": 92.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -1719,7 +1720,7 @@
     23
    ],
    "conf": 92.5,
-   "salience": 46,
+   "salience": 56,
    "band": 2
   },
   {
@@ -1815,7 +1816,7 @@
     17
    ],
    "conf": 90.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -1839,7 +1840,7 @@
     23
    ],
    "conf": 96.0,
-   "salience": 51,
+   "salience": 61,
    "band": 2
   },
   {
@@ -1983,7 +1984,7 @@
     22
    ],
    "conf": 93.0,
-   "salience": 42,
+   "salience": 52,
    "band": 2
   },
   {
@@ -2055,8 +2056,8 @@
     25
    ],
    "conf": 73.0,
-   "salience": 32,
-   "band": 1
+   "salience": 42,
+   "band": 2
   },
   {
    "page_new": 20,
@@ -2079,7 +2080,7 @@
     18
    ],
    "conf": 89.0,
-   "salience": 36,
+   "salience": 46,
    "band": 2
   },
   {
@@ -2103,7 +2104,7 @@
     21
    ],
    "conf": 95.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -2151,7 +2152,7 @@
     33
    ],
    "conf": 93.0,
-   "salience": 41,
+   "salience": 51,
    "band": 2
   },
   {
@@ -2175,7 +2176,7 @@
     18
    ],
    "conf": 95.5,
-   "salience": 54,
+   "salience": 64,
    "band": 2
   },
   {
@@ -2236,19 +2237,21 @@
   "contents": "same",
   "revealed_spans": 57,
   "revealed_chars": 648,
-  "hidden_spans": 3,
-  "hidden_chars": 41,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 16,
-   "1": 2,
-   "2": 55,
-   "3": 3
+   "0": 19,
+   "1": 0,
+   "2": 56,
+   "3": 1
   },
-  "top_salience": 80,
+  "top_salience": 68,
   "reason_labels": [
+   "JEK Act 6",
    "JFK Act",
    "JFK Act 6"
   ]
- }
+ },
+ "rescored": true
 }

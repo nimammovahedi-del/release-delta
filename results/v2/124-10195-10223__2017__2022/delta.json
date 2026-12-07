@@ -101,8 +101,9 @@
     17
    ],
    "conf": 88.0,
-   "salience": 44,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -184,20 +185,21 @@
   "pages_ok": 4,
   "ocr_pages": 8,
   "contents": "same",
-  "revealed_spans": 3,
-  "revealed_chars": 30,
+  "revealed_spans": 2,
+  "revealed_chars": 19,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 2,
    "1": 0,
-   "2": 3,
+   "2": 2,
    "3": 0
   },
   "top_salience": 46,
   "reason_labels": [
    "JFK Act"
   ]
- }
+ },
+ "rescored": true
 }

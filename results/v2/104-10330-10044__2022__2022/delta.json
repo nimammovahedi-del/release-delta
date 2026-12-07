@@ -175,8 +175,8 @@
   {
    "page_new": 4,
    "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JEK Act",
    "chars": 7,
    "words": 2,
@@ -193,8 +193,8 @@
     11
    ],
    "conf": 90.5,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 4,
@@ -217,8 +217,9 @@
     16
    ],
    "conf": 95.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 4,
@@ -241,8 +242,8 @@
     120
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   },
   {
    "page_new": 4,
@@ -265,8 +266,8 @@
     95
    ],
    "conf": 0.0,
-   "salience": 70,
-   "band": 3
+   "salience": 30,
+   "band": 1
   }
  ],
  "summary": {
@@ -276,18 +277,21 @@
   "pages_ok": 5,
   "ocr_pages": 10,
   "contents": "same",
-  "revealed_spans": 1,
-  "revealed_chars": 7,
-  "hidden_spans": 6,
-  "hidden_chars": 30,
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 5,
+  "hidden_chars": 24,
   "image_spans": 2,
   "bands": {
-   "0": 0,
-   "1": 1,
+   "0": 2,
+   "1": 2,
    "2": 3,
-   "3": 3
+   "3": 0
   },
-  "top_salience": 70,
-  "reason_labels": []
- }
+  "top_salience": 64,
+  "reason_labels": [
+   "JEK Act"
+  ]
+ },
+ "rescored": true
 }

@@ -1877,8 +1877,8 @@
   {
    "page_new": 37,
    "page_old": 37,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "IFK Act 5 (g)(2)(D)",
    "chars": 19,
    "words": 4,
@@ -1895,8 +1895,8 @@
     15
    ],
    "conf": 70.8,
-   "salience": 37,
-   "band": 2
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 37,
@@ -1919,7 +1919,7 @@
     30
    ],
    "conf": 73.7,
-   "salience": 15,
+   "salience": 19,
    "band": 1
   },
   {
@@ -1943,7 +1943,7 @@
     25
    ],
    "conf": 96.0,
-   "salience": 19,
+   "salience": 24,
    "band": 1
   },
   {
@@ -2002,18 +2002,21 @@
   "pages_ok": 131,
   "ocr_pages": 261,
   "contents": "same",
-  "revealed_spans": 5,
-  "revealed_chars": 62,
+  "revealed_spans": 4,
+  "revealed_chars": 43,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 0,
+   "0": 1,
    "1": 4,
-   "2": 1,
+   "2": 0,
    "3": 0
   },
-  "top_salience": 37,
-  "reason_labels": []
- }
+  "top_salience": 24,
+  "reason_labels": [
+   "IFK Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
 }

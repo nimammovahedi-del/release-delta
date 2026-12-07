@@ -1669,8 +1669,8 @@
     21
    ],
    "conf": 70.5,
-   "salience": 25,
-   "band": 1
+   "salience": 35,
+   "band": 2
   }
  ],
  "summary": {
@@ -1687,11 +1687,12 @@
   "image_spans": 0,
   "bands": {
    "0": 11,
-   "1": 8,
-   "2": 5,
+   "1": 7,
+   "2": 6,
    "3": 0
   },
   "top_salience": 55,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

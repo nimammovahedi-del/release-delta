@@ -1647,7 +1647,7 @@
     19
    ],
    "conf": 58.0,
-   "salience": 18,
+   "salience": 28,
    "band": 1
   },
   {
@@ -1671,7 +1671,7 @@
     16
    ],
    "conf": 68.0,
-   "salience": 22,
+   "salience": 32,
    "band": 1
   },
   {
@@ -1719,7 +1719,7 @@
     21
    ],
    "conf": 89.4,
-   "salience": 45,
+   "salience": 55,
    "band": 2
   },
   {
@@ -1863,8 +1863,8 @@
     18
    ],
    "conf": 92.0,
-   "salience": 31,
-   "band": 1
+   "salience": 41,
+   "band": 2
   },
   {
    "page_new": 35,
@@ -1887,7 +1887,7 @@
     18
    ],
    "conf": 89.0,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   },
   {
@@ -1959,8 +1959,8 @@
     17
    ],
    "conf": 75.0,
-   "salience": 25,
-   "band": 1
+   "salience": 35,
+   "band": 2
   },
   {
    "page_new": 36,
@@ -2079,7 +2079,7 @@
     15
    ],
    "conf": 59.0,
-   "salience": 18,
+   "salience": 28,
    "band": 1
   },
   {
@@ -2175,8 +2175,8 @@
     16
    ],
    "conf": 64.0,
-   "salience": 30,
-   "band": 1
+   "salience": 40,
+   "band": 2
   },
   {
    "page_new": 49,
@@ -2367,8 +2367,8 @@
     16
    ],
    "conf": 96.0,
-   "salience": 30,
-   "band": 1
+   "salience": 40,
+   "band": 2
   },
   {
    "page_new": 90,
@@ -2439,7 +2439,7 @@
     16
    ],
    "conf": 58.0,
-   "salience": 19,
+   "salience": 29,
    "band": 1
   },
   {
@@ -2487,7 +2487,7 @@
     42
    ],
    "conf": 89.1,
-   "salience": 65,
+   "salience": 75,
    "band": 3
   },
   {
@@ -2535,7 +2535,7 @@
     41
    ],
    "conf": 89.4,
-   "salience": 68,
+   "salience": 78,
    "band": 3
   },
   {
@@ -2559,8 +2559,8 @@
     38
    ],
    "conf": 79.8,
-   "salience": 57,
-   "band": 2
+   "salience": 67,
+   "band": 3
   },
   {
    "page_new": 96,
@@ -2607,7 +2607,7 @@
     34
    ],
    "conf": 85.8,
-   "salience": 39,
+   "salience": 49,
    "band": 2
   }
  ],
@@ -2625,11 +2625,12 @@
   "image_spans": 0,
   "bands": {
    "0": 1,
-   "1": 24,
-   "2": 13,
-   "3": 7
+   "1": 20,
+   "2": 16,
+   "3": 8
   },
   "top_salience": 87,
   "reason_labels": []
- }
+ },
+ "rescored": true
 }

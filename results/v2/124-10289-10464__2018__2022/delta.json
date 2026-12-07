@@ -76,8 +76,8 @@
   {
    "page_new": 1,
    "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "K Act 5 (g)(2)(D)",
    "chars": 17,
    "words": 4,
@@ -94,8 +94,8 @@
     28
    ],
    "conf": 92.8,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0
   }
  ],
  "summary": {
@@ -105,20 +105,22 @@
   "pages_ok": 1,
   "ocr_pages": 2,
   "contents": "same",
-  "revealed_spans": 1,
-  "revealed_chars": 17,
+  "revealed_spans": 0,
+  "revealed_chars": 0,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
-   "1": 1,
+   "0": 2,
+   "1": 0,
    "2": 0,
    "3": 0
   },
-  "top_salience": 30,
+  "top_salience": 0,
   "reason_labels": [
-   "JFK Act 5 (g)(2)(D)"
+   "JFK Act 5 (g)(2)(D)",
+   "K Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }

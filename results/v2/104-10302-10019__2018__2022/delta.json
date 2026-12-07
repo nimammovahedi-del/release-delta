@@ -311,8 +311,9 @@
     12
    ],
    "conf": 96.0,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
   },
   {
    "page_new": 0,
@@ -335,8 +336,9 @@
     12
    ],
    "conf": 94.7,
-   "salience": 73,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 5,
@@ -407,7 +409,7 @@
     4
    ],
    "conf": 55.0,
-   "salience": 19,
+   "salience": 29,
    "band": 1
   },
   {
@@ -516,18 +518,19 @@
   "contents": "same",
   "revealed_spans": 2,
   "revealed_chars": 30,
-  "hidden_spans": 2,
-  "hidden_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 5,
+   "0": 7,
    "1": 2,
    "2": 0,
-   "3": 2
+   "3": 0
   },
-  "top_salience": 73,
+  "top_salience": 29,
   "reason_labels": [
    "JFK Act 5 (g)(2)(D)"
   ]
- }
+ },
+ "rescored": true
 }
