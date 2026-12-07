@@ -139,3 +139,12 @@ def main(out_dir="index"):
 
 if __name__ == "__main__":
     main(*sys.argv[1:])
+
+
+def pair_key(p):
+    """Directory name for one pair, the same as run_batch.py uses."""
+    import hashlib
+    key = f"{p['rif']}__{p['old']['release']}__{p['new']['release']}"
+    if p['old']['release'] == p['new']['release']:
+        key += "__" + hashlib.sha1((p['old']['url'] + p['new']['url']).encode()).hexdigest()[:6]
+    return key

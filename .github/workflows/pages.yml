@@ -1,0 +1,77 @@
+name: pages
+# Record details from NARA's spreadsheets, plus page images for the record viewer (uploaded to R2).
+# Runs after each delta run, or when runs/pages.txt changes (a line "trial" = 5 pairs per shard).
+on:
+  push:
+    paths: ["runs/pages.txt"]
+  workflow_run:
+    workflows: [delta]
+    types: [completed]
+  workflow_dispatch:
+concurrency: { group: pages, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    outputs:
+      limit: ${{ steps.m.outputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: if grep -q trial runs/pages.txt 2>/dev/null && [ "${{ github.event_name }}" = "push" ]; then echo limit=5 >> "$GITHUB_OUTPUT"; else echo limit= >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python pipeline/manifests.py index && python pipeline/metadata.py index/meta.json
+      - uses: actions/upload-artifact@v4
+        with: { name: catalog, path: index }
+  images:
+    needs: catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { name: catalog, path: index }
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          LIMIT: ${{ needs.catalog.outputs.limit }}
+        run: |
+          mkdir -p shardout
+          timeout 300m python pipeline/pages.py results/v2 index/pairs.json ${{ matrix.shard }} 10 shardout/images-${{ matrix.shard }}.json images/manifest.json || true
+      - uses: actions/upload-artifact@v4
+        with: { name: "images-${{ matrix.shard }}", path: shardout }
+  collect:
+    needs: images
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: catalog, path: catalog }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "images-*", path: shardout, merge-multiple: true }
+      - name: Merge and save
+        run: |
+          mkdir -p images index
+          python - <<'PY'
+          import json, glob, os
+          m = json.load(open("images/manifest.json")) if os.path.exists("images/manifest.json") else {}
+          for f in glob.glob("shardout/*.json"):
+              m.update(json.load(open(f)))
+          json.dump(m, open("images/manifest.json", "w"), separators=(",", ":"))
+          print(len(m), "pairs with images listed")
+          PY
+          cp catalog/meta.json catalog/pairs.json index/
+          git config user.name "release-delta bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images index
+          git commit -qm "Page images and record details" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
