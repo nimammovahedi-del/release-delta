@@ -50,6 +50,34 @@ def render_page(doc, i, dpi=DPI):
     return np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width).copy()
 
 
+def render_pair(d, docs, key, s3, pool, prefix="jfk"):
+    """Render the changed pages of one pair and upload them to <prefix>/<key>/<page>[-old].webp.
+
+    docs = {"old": pymupdf.Document, "new": pymupdf.Document}. With s3=None nothing is
+    uploaded (local test runs). Returns (manifest page entries, number of images)."""
+    entry, futs = {}, []
+    for pn, po in sorted(pages_needed(d).items()):
+        new = render_page(docs["new"], pn)
+        old = render_page(docs["old"], po)
+        H, fit = align(d, docs, pn, po)
+        ok = H is not None and fit >= FIT_OK
+        if ok:
+            warped = cv2.warpPerspective(old, H, (new.shape[1], new.shape[0]), borderValue=255)
+        else:
+            warped = cv2.resize(old, (new.shape[1], new.shape[0]))
+        for suffix, img in (("", new), ("-old", warped)):
+            body = cv2.imencode(".webp", img, [cv2.IMWRITE_WEBP_QUALITY, 50])[1].tobytes()
+            if s3 is not None:
+                futs.append(pool.submit(r2.put, s3, f"{prefix}/{key}/{pn}{suffix}.webp", body))
+            else:
+                futs.append(None)
+        entry[str(pn)] = [new.shape[1], new.shape[0], int(ok), po, fit]
+    for f in futs:
+        if f is not None:
+            f.result()
+    return entry, len(futs)
+
+
 def main(results, pairs_path, shard, nshards, out, done_path=None):
     shard, nshards = int(shard), int(nshards)
     done = json.load(open(done_path)) if done_path and os.path.exists(done_path) else {}
@@ -93,24 +121,8 @@ def main(results, pairs_path, shard, nshards, out, done_path=None):
                     with urllib.request.urlopen(req, timeout=180) as r, open(fp, "wb") as fh:
                         fh.write(r.read())
                     docs[side] = pymupdf.open(fp)
-                entry = {}
-                futs = []
-                for pn, po in sorted(want.items()):
-                    new = render_page(docs["new"], pn)
-                    old = render_page(docs["old"], po)
-                    H, fit = align(d, docs, pn, po)
-                    ok = H is not None and fit >= FIT_OK
-                    if ok:
-                        warped = cv2.warpPerspective(old, H, (new.shape[1], new.shape[0]), borderValue=255)
-                    else:
-                        warped = cv2.resize(old, (new.shape[1], new.shape[0]))
-                    for suffix, img in (("", new), ("-old", warped)):
-                        body = cv2.imencode(".webp", img, [cv2.IMWRITE_WEBP_QUALITY, 50])[1].tobytes()
-                        futs.append(pool.submit(r2.put, s3, f"jfk/{key}/{pn}{suffix}.webp", body))
-                    entry[str(pn)] = [new.shape[1], new.shape[0], int(ok), po, fit]
-                for f in futs:
-                    f.result()
-                n_img += len(futs)
+                entry, n = render_pair(d, docs, key, s3, pool)
+                n_img += n
                 manifest[key] = {"s": SCALE, "p": entry, "m": len(d["page_pairs"])}
         except Exception as e:
             print(key, "ERROR", type(e).__name__, str(e)[:200], flush=True)

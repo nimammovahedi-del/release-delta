@@ -1,0 +1,95 @@
+{
+  "slug": "mueller",
+  "name": "Mueller report",
+  "publisher": "Department of Justice",
+  "description": "The Special Counsel's report on Russian interference in the 2016 election, from the April 2019 public version to the November 2020 reprocessed release that lifted redactions after court orders.",
+  "image_prefix": "mueller",
+  "note": "Source URLs come from research notes (sources-epstein-mueller.md). Only justice.gov/storage/report.pdf and the EPIC vol. 1 URL were verified to exist; everything else is unverified until the first Actions run. Version ids are 'YYYY-MM' on purpose: rescore.py special-cases bare-year ids ('2025') for the JFK collection.",
+  "documents": [
+    {"id": "report", "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election (Volumes I and II, with appendices)"}
+  ],
+  "versions": [
+    {
+      "id": "2019-04",
+      "ref": "v1",
+      "date": "2019-04-18",
+      "short": "Apr 2019",
+      "label": "Public redacted report",
+      "released_by": "Department of Justice (Attorney General Barr)",
+      "description": "The first public version: two volumes and four appendices, 448 pages, about 11 percent of the text redacted under four labels (Harm to Ongoing Matter, Personal Privacy, Investigative Technique, Grand Jury).",
+      "sources": [
+        {
+          "name": "Full report",
+          "urls": [
+            "https://www.justice.gov/storage/report.pdf",
+            "https://web.archive.org/web/20190418id_/https://www.justice.gov/storage/report.pdf",
+            "https://web.archive.org/web/2019id_/https://www.justice.gov/storage/report.pdf"
+          ]
+        }
+      ],
+      "note": "Primary URL verified in research. Expected 448 pages; the run records the real count in results/mueller/versions.json."
+    },
+    {
+      "id": "2019-05",
+      "ref": "v2",
+      "date": "2019-05-06",
+      "short": "May 2019",
+      "label": "Redactions labeled with FOIA exemptions",
+      "released_by": "Department of Justice, in the BuzzFeed News / EPIC FOIA suits (D.D.C. 19-957, 19-810)",
+      "description": "Same text and the same redactions as April, but each redaction is labeled with the FOIA exemption(s) that justify it. No new text, so few or no revealed passages are expected.",
+      "sources": [
+        {
+          "name": "Full report, exemption-labeled",
+          "urls": [
+            "https://assets.documentcloud.org/documents/5991061/BUZZFEED-MUELLER-REPORT-FOIA.pdf",
+            "https://epic.org/foia/doj/mueller-report/Mueller-Report-Processed.pdf",
+            "https://web.archive.org/web/2019id_/https://assets.documentcloud.org/documents/5991061/BUZZFEED-MUELLER-REPORT-FOIA.pdf",
+            "https://web.archive.org/web/2019id_/https://epic.org/foia/doj/mueller-report/Mueller-Report-Processed.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED: file downloads not tested from this sandbox. The two primary URLs are alternatives for the same document, tried in order. Page count and layout versus April are unknown."
+    },
+    {
+      "id": "2020-11",
+      "ref": "v7",
+      "date": "2020-11-02",
+      "short": "Nov 2020",
+      "label": "Reprocessed report with court-ordered releases",
+      "released_by": "Department of Justice, in EPIC, BuzzFeed / Leopold and CNN FOIA cases",
+      "description": "The most complete full-report PDF found: includes passages released after the Stone trial ended (Stone, WikiLeaks and Assange material) and later court orders. EPIC hosts it as three files, joined here in order into one PDF.",
+      "sources": [
+        {
+          "name": "Volume I",
+          "urls": [
+            "https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-1.pdf",
+            "https://web.archive.org/web/2022id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-1.pdf",
+            "https://web.archive.org/web/2023id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-1.pdf"
+          ]
+        },
+        {
+          "name": "Volume II",
+          "urls": [
+            "https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-2.pdf",
+            "https://web.archive.org/web/2022id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-2.pdf",
+            "https://web.archive.org/web/2023id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-vol-2.pdf"
+          ]
+        },
+        {
+          "name": "Appendices",
+          "urls": [
+            "https://epic.org/wp-content/uploads/2022/02/Mueller-Report-appendices.pdf",
+            "https://web.archive.org/web/2022id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-appendices.pdf",
+            "https://web.archive.org/web/2023id_/https://epic.org/wp-content/uploads/2022/02/Mueller-Report-appendices.pdf"
+          ]
+        }
+      ],
+      "note": "Volume I URL verified in research (207 pages). Volume II and Appendices URLs follow the same pattern but are UNVERIFIED. These files were uploaded to epic.org in 2022; whether they are byte-for-byte the November 2020 release (rather than a later reprocessing) is UNVERIFIED. Part order is Volume I, Volume II, Appendices."
+    }
+  ],
+  "comparisons": [
+    {"doc": "report", "old": "2019-04", "new": "2019-05"},
+    {"doc": "report", "old": "2019-04", "new": "2020-11"},
+    {"doc": "report", "old": "2019-05", "new": "2020-11"}
+  ]
+}

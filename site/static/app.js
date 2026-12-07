@@ -113,8 +113,8 @@
     }
     function drawLinks() {
       var c = state.comp;
-      links.innerHTML = (c.old_url ? '<a class="btn ghost" href="' + esc(c.old_url) + '" target="_blank" rel="noopener">Original ' + esc(c.old) + " PDF</a>" : "") +
-        (c.new_url ? '<a class="btn ghost" href="' + esc(c.new_url) + '" target="_blank" rel="noopener">Original ' + esc(c.new) + " PDF</a>" : "") +
+      links.innerHTML = (c.old_url ? '<a class="btn ghost" href="' + esc(c.old_url) + '" target="_blank" rel="noopener">Original ' + esc(c.ol || c.old) + " PDF</a>" : "") +
+        (c.new_url ? '<a class="btn ghost" href="' + esc(c.new_url) + '" target="_blank" rel="noopener">Original ' + esc(c.nl || c.new) + " PDF</a>" : "") +
         (c.different ? '<span class="chip h">These two files differ a lot. They may not be the same document.</span>' : "");
     }
     function visible(f) {
@@ -130,7 +130,7 @@
       var nB = c.findings.filter(function (f) { return f.b >= 2; }).length;
       var kinds = {};
       c.findings.forEach(function (f) { kinds[f.p] = (kinds[f.p] || "") + (f.k === "h" || f.k === "hi" ? "h" : "r"); });
-      var base = "/img/jfk/" + encodeURIComponent(c.key) + "/";
+      var base = (R.img_base || "/img/jfk/") + encodeURIComponent(c.key) + "/";
       var thumbs = pages.map(function (p) {
         var im = c.img && c.img.p && c.img.p[String(p)], k = kinds[p] || "";
         var dot = k.indexOf("r") >= 0 && k.indexOf("h") >= 0 ? "rh" : k.indexOf("h") >= 0 ? "h" : "r";
@@ -201,7 +201,7 @@
       var bx = $('.box[data-i="' + i + '"]', st); if (!bx) return;
       var c = state.comp, hid = f.k === "h" || f.k === "hi";
       var txt = f.t ? esc(f.t) : (f.k === "hi" ? "A signature, stamp or picture area was covered in the newer release." : "A signature, stamp, handwriting or picture area became visible.");
-      var where = hid ? "Readable in " + esc(c.old) + ", covered in " + esc(c.new) : "Covered in " + esc(c.old) + ", readable in " + esc(c.new);
+      var where = hid ? "Readable in " + esc(c.ol || c.old) + ", covered in " + esc(c.nl || c.new) : "Covered in " + esc(c.ol || c.old) + ", readable in " + esc(c.nl || c.new);
       var d = document.createElement("div");
       d.className = "reader " + (hid ? "h" : "r");
       d.innerHTML = '<div class="rtop"><span class="chip ' + (hid ? "h" : "r") + '">' + KIND[f.k] + '</span><span class="chip b' + f.b + '">' + BAND[f.b] + '</span><span class="lbl plain muted">Page ' + (f.p + 1) + '</span><button class="ib rx" aria-label="Close" title="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>' +
@@ -255,7 +255,7 @@
     function pageHTML(p) {
       var c = state.comp, im = c.img && c.img.p && c.img.p[String(p)];
       if (!im) return '<section class="pgs" data-p="' + p + '"><div class="noimg"><p class="lbl plain">Page ' + (p + 1) + ': image not ready yet</p><p class="muted" style="margin-top:8px">The list still shows every change. The original PDFs are linked below.</p></div></section>';
-      var W = im[0], H = im[1], s = c.img.s, base = "/img/jfk/" + encodeURIComponent(c.key) + "/" + p;
+      var W = im[0], H = im[1], s = c.img.s, base = (R.img_base || "/img/jfk/") + encodeURIComponent(c.key) + "/" + p;
       var q = im.length > 4 ? "?v=2" : "";
       var aligned = im[2] !== 0 && !(im.length > 4 && im[4] < 0.6);
       var mode = aligned ? state.mode : "side";
@@ -266,18 +266,18 @@
       }).join("");
       var cls = "stage" + (state.boxes ? "" : " noboxes"), ar = "aspect-ratio:" + W + "/" + H + ";--arw:" + W + ";--arh:" + H;
       var bx = '<div class="boxes">' + boxes + "</div>", lazy = state.view === "all" ? ' loading="lazy"' : "";
-      var oldAlt = "Page " + (p + 1) + " in the " + esc(c.old) + " release, lined up with the newer page", newAlt = "Page " + (p + 1) + " in the " + esc(c.new) + " release";
+      var oldAlt = "Page " + (p + 1) + " in the " + esc(c.ol || c.old) + " release, lined up with the newer page", newAlt = "Page " + (p + 1) + " in the " + esc(c.nl || c.new) + " release";
       var head = '<div class="pgh"><span class="lbl plain">Page ' + (p + 1) + "</span>" + (aligned ? "" : '<span class="lbl plain muted">These two scans could not be lined up exactly, so they are shown side by side</span>') + "</div>";
       var html;
       if (mode === "side") {
-        html = '<div class="pair" style="' + ar + '"><figure><figcaption class="lbl plain">' + esc(c.old) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '-old.webp' + q + '" alt="' + oldAlt + '">' + (aligned ? bx : "") + "</div></figure>" +
-          '<figure><figcaption class="lbl plain">' + esc(c.new) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '.webp' + q + '" alt="' + newAlt + '">' + bx + "</div></figure></div>";
+        html = '<div class="pair" style="' + ar + '"><figure><figcaption class="lbl plain">' + esc(c.ol || c.old) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '-old.webp' + q + '" alt="' + oldAlt + '">' + (aligned ? bx : "") + "</div></figure>" +
+          '<figure><figcaption class="lbl plain">' + esc(c.nl || c.new) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '.webp' + q + '" alt="' + newAlt + '">' + bx + "</div></figure></div>";
       } else {
         html = '<div class="' + cls + ' wipe-st" style="' + ar + '">' +
           '<img' + lazy + ' class="new" src="' + base + '.webp' + q + '" width="' + W + '" height="' + H + '" alt="' + newAlt + '">' +
           '<img' + lazy + ' class="old" src="' + base + '-old.webp' + q + '" width="' + W + '" height="' + H + '" alt="' + oldAlt + '">' + bx + '<div class="handle"></div>' +
-          '<span class="side l lbl plain">' + esc(c.old) + '</span><span class="side rr lbl plain">' + esc(c.new) + '</span>' +
-          '<input class="slider" type="range" min="0" max="100" value="' + state.pos + '" aria-label="Wipe between the ' + esc(c.old) + " and " + esc(c.new) + ' release"></div>';
+          '<span class="side l lbl plain">' + esc(c.ol || c.old) + '</span><span class="side rr lbl plain">' + esc(c.nl || c.new) + '</span>' +
+          '<input class="slider" type="range" min="0" max="100" value="' + state.pos + '" aria-label="Wipe between the ' + esc(c.ol || c.old) + " and " + esc(c.nl || c.new) + ' release"></div>';
       }
       return '<section class="pgs" data-p="' + p + '">' + head + html + "</section>";
     }

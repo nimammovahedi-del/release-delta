@@ -252,6 +252,17 @@ def build():
     # ---------- collections ----------
     COLLS = json.load(open(os.path.join(ROOT, "site/collections.json")))
     STATUS = {"live": "Live", "next": "Next up", "planned": "Planned"}
+    # Live collections other than JFK: results/<slug>/ + collections/<slug>.json (a missing or empty results dir is fine)
+    EXTRA = {}
+    for c in COLLS:
+        if c["status"] != "live" or c["slug"] == "jfk":
+            continue
+        cp = os.path.join(ROOT, "collections", c["slug"] + ".json")
+        cfg = json.load(open(cp)) if os.path.exists(cp) else {"versions": [], "documents": [], "comparisons": []}
+        cdocs, ctot = records.load_collection(ROOT, c["slug"], cfg["versions"])
+        c["url"] = c.get("url") or f"/c/{c['slug']}/"
+        EXTRA[c["slug"]] = {"coll": c, "cfg": cfg, "docs": cdocs, "totals": ctot,
+                            "vinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("versions", {})}
     def span_txt(c):
         ys = c["releases"]
         if c["status"] == "live":
@@ -286,14 +297,15 @@ def build():
     ccards = []
     for c in COLLS:
         live = c["status"] == "live"
-        nums = (f'<div class="nums"><div><big>{totals["revealed"]:,}</big>Revealed</div><div><big>{n_hidden_text:,}</big>Hidden again</div></div>' if live
+        cr, ch = (totals["revealed"], n_hidden_text) if c["slug"] == "jfk" else ((EXTRA[c["slug"]]["totals"]["revealed"], EXTRA[c["slug"]]["totals"]["hidden"]) if c["slug"] in EXTRA else (0, 0))
+        nums = (f'<div class="nums"><div><big>{cr:,}</big>Revealed</div><div><big>{ch:,}</big>Hidden again</div></div>' if live
                 else '<div class="nums muted"><div><big>—</big>Revealed</div><div><big>—</big>Hidden again</div></div>')
         inner = (f'<span class="st {c["status"]}">{STATUS[c["status"]]}</span><div class="lbl plain muted">{E(c["publisher"])}</div><h3>{E(c["name"])}</h3>'
                  f'<p style="font-size:15px">{E(c["description"])}</p>{nums}{track(c["releases"], live)}')
         ccards.append(f'<a href="{c["url"]}" class="cc">{inner}</a>' if live and c["url"] else f'<div class="cc off">{inner}</div>')
     n_live = sum(1 for c in COLLS if c["status"] == "live")
     cstats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in [
-        ("Collections live", n_live, ""), ("Records tracked", n_all, ""), ("Passages revealed", totals["revealed"], "mint"), ("Collections in the queue", len(COLLS) - n_live, "")])
+        ("Collections live", n_live, ""), ("Records tracked", n_all, ""), ("Passages revealed", totals["revealed"] + sum(x["totals"]["revealed"] for x in EXTRA.values()), "mint"), ("Collections in the queue", len(COLLS) - n_live, "")])
     page("/collections/", f"Collections · {NAME}", f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:20px">Collections</div><div class="display" style="font-size:clamp(56px,9vw,160px)">Every release,<br>overlaid.</div></div>
 <div style="display:flex;flex-direction:column;justify-content:flex-end;gap:16px"><p class="lead">Governments release the same documents more than once. Each collection lines up every version and shows what was revealed, and what was covered again.</p></div></section>
 <section class="row c4 stats4" style="padding:0">{cstats}</section>
@@ -451,8 +463,90 @@ def build():
 <script type="application/json" id="rec-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>"""
         page(f"/r/{r['rif']}/", f"{short(title_of(r), 70)} · {r['rif']} · {NAME}", body, desc=short(desc, 200))
 
+    # ---------- other collections: /c/<slug>/ and /c/<slug>/r/<doc>/ ----------
+    extra_urls = []
+    for slug, X in EXTRA.items():
+        c, cfg = X["coll"], X["cfg"]
+        vers = cfg["versions"]
+        vname = {v["id"]: v.get("short") or v.get("label") or v["id"] for v in vers}
+        tot = X["totals"]
+        have = {(d["doc"], cm["key"]): cm for d in X["docs"] for cm in d["comps"]}
+        dtitle = {d["id"]: d.get("title", d["id"]) for d in cfg.get("documents", [])}
+        base = f"/c/{slug}/"
+        subnav = f'<nav class="sub" aria-label="Collection"><a href="/collections/">← All collections</a><a class="on" href="{base}" aria-current="page">Overview</a></nav>'
+        if X["docs"]:
+            st = [("Versions compared", len({x for d in X["docs"] for cm in d["comps"] for x in (cm["old"], cm["new"])}), ""),
+                  ("Comparisons", tot["pairs"], ""), ("Passages revealed", tot["revealed"], "mint"), ("Hidden again", tot["hidden"], "coral")]
+            stats_html = '<section class="row c4 stats4" style="padding:0">' + "".join(
+                f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in st) + "</section>"
+        else:
+            stats_html = '<section class="prose"><p><b>Data is coming.</b> This collection is set up, but its comparisons have not finished running yet. Check back after the first run.</p></section>'
+        vrows = "".join(
+            f'<tr><td class="mono">{E(v["date"])}</td><td><b>{E(v.get("label", v["id"]))}</b><div class="muted" style="font-size:13px;margin-top:4px">{E(v.get("description", ""))}</div></td>'
+            f'<td class="hide-xs">{E(v.get("released_by", ""))}</td><td class="mono hide-xs">{E(X["vinfo"].get(v["id"], {}).get("pages", ""))}</td></tr>' for v in vers)
+        vtl = ('<div class="track">' + "<b></b>".join('<i class="f"></i>' for _ in vers) + '</div><div class="yrs">' +
+               "".join(f"<span>{E(v['date'])}</span>" for v in vers) + "</div>") if vers else ""
+        crow = []
+        for cm in cfg.get("comparisons", []):
+            key = f"{cm['doc']}__{cm['old']}__{cm['new']}"
+            h = have.get((cm["doc"], key))
+            lab = f'{E(vname.get(cm["old"], cm["old"]))} → {E(vname.get(cm["new"], cm["new"]))}'
+            if h and h["findings"]:
+                href = f'{base}r/{cm["doc"]}/#{cm["old"]}-{cm["new"]}'
+                crow.append(f'<tr class="go" data-href="{href}"><td><a class="t-title" href="{href}">{lab}</a><div class="muted" style="font-size:13px;margin-top:4px">{E(short(dtitle.get(cm["doc"], cm["doc"]), 90))}</div></td>'
+                            f'<td class="mono">{h["n"]["r"]:,}</td><td class="mono">{h["n"]["h"]:,}</td><td class="mono hide-xs">{h.get("pages_old") or ""} → {h.get("pages_new") or ""}</td></tr>')
+            else:
+                why = "No differences found" if h else "Not run yet"
+                crow.append(f'<tr><td>{lab}<div class="muted" style="font-size:13px;margin-top:4px">{why}</div></td><td class="mono">{"0" if h else "—"}</td><td class="mono">{"0" if h else "—"}</td><td class="mono hide-xs">{(str(h.get("pages_old") or "") + " → " + str(h.get("pages_new") or "")) if h else ""}</td></tr>')
+        errs = records.load_json(os.path.join(ROOT, "results", slug, "versions.json"), {}).get("errors", {})
+        errnote = (f'<p class="muted" style="margin-top:14px">Could not download: {E(", ".join(sorted(errs)))}. Comparisons that need them were skipped.</p>' if errs else "")
+        page(base, f"{c['name']} · {NAME}", f"""{subnav}
+<section class="row c31"><div><span class="st live" style="display:inline-block;margin-bottom:18px">Live</span><div class="display" style="font-size:clamp(48px,7.6vw,132px)">{E(c['name'])}</div></div>
+<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:14px"><p class="lead">{E(c['description'])}</p><p class="muted">Published by {E(c['publisher'])}.</p></div></section>
+{stats_html}
+<section class="sect"><div class="sect-h"><h2>Versions</h2><span class="lbl hide-xs">Oldest first</span></div>{vtl}
+<table class="tbl"><thead><tr><th>Date</th><th>Version</th><th class="hide-xs">Released by</th><th class="hide-xs">Pages</th></tr></thead><tbody>{vrows}</tbody></table></section>
+<section class="sect"><div class="sect-h"><h2>Comparisons</h2><span class="lbl hide-xs">Older version → newer version</span></div>
+<table class="tbl"><thead><tr><th>Compared</th><th>Revealed</th><th>Hidden again</th><th class="hide-xs">Pages</th></tr></thead><tbody>{"".join(crow)}</tbody></table>{errnote}</section>""",
+             desc=short(c["description"], 200), active="/collections/")
+        extra_urls.append(base)
+        for d in X["docs"]:
+            comps = [cm for cm in d["comps"] if cm["findings"]]
+            if not comps:
+                continue
+            for cm in comps:
+                for side, vid in (("old_url", cm["old"]), ("new_url", cm["new"])):
+                    v = next((x for x in vers if x["id"] == vid), None)
+                    srcs = (v or {}).get("sources", [])
+                    cm[side] = srcs[0]["urls"][0] if len(srcs) == 1 and srcs[0]["urls"] and srcs[0]["urls"][0].startswith("http") else ""
+            title = dtitle.get(d["doc"], d["doc"])
+            nr = sum(cm["n"]["r"] for cm in comps)
+            nh = sum(cm["n"]["h"] for cm in comps)
+            top = max(comps, key=lambda cm: max(f["s"] for f in cm["findings"]))
+            topf = max(top["findings"], key=lambda f: f["s"])
+            rel_chips = "".join(f'<span class="chip">{E(v["date"])} · {E(v.get("short") or v["id"])}</span>' for v in vers
+                                if v["id"] in {x for cm in comps for x in (cm["old"], cm["new"])})
+            cells = [("Collection", c["name"]), ("Published by", c["publisher"]), ("Document", title), ("Versions", None)]
+            meta_html = "".join(f'<div><div class="lbl">{l}</div><div class="v">{E(v) if v is not None else "<div class=chips>" + rel_chips + "</div>"}</div></div>' for l, v in cells)
+            tabs = "".join(f'<button data-key="{cm["key"]}" aria-selected="false"><span class="lbl">{E(cm["ol"])} → {E(cm["nl"])}</span>'
+                           f'<small>{cm["n"]["r"]} revealed{(", " + str(cm["n"]["h"]) + " hidden again") if cm["n"]["h"] else ""}</small></button>' for cm in comps)
+            static_list = "".join(f'<li><b>{KIND[f["k"]]}</b>, page {f["p"] + 1}, {BAND[f["b"]].lower()}: {E(short(find_text(f), 200))}</li>' for f in top["findings"][:25])
+            data = {"rif": d["doc"], "topcomp": top["key"], "img_base": f"/img/{X['cfg'].get('image_prefix', slug)}/", "comps": [
+                {k: cm[k] for k in ("key", "old", "new", "ol", "nl", "old_url", "new_url", "different", "findings", "img", "summary", "labels")} for cm in comps]}
+            body = f"""<section class="rec-head2"><div class="lbl muted">{E(c['name'])}</div><h1>{E(title)}</h1>
+<div class="rh-chips"><span class="chip r">{nr} revealed</span>{f'<span class="chip h">{nh} hidden again</span>' if nh else ''}</div></section>
+<section class="meta">{meta_html}</section>
+<nav class="tabs" aria-label="Comparisons">{tabs}</nav>
+<section class="note" id="note" hidden></section>
+<section class="work" id="work"><noscript><div class="prose"><p>Changes between {E(top["ol"])} and {E(top["nl"])}:</p><ul>{static_list}</ul></div></noscript></section>
+<section class="links" id="links"></section>
+<script type="application/json" id="rec-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>"""
+            page(f"{base}r/{d['doc']}/", f"{short(title, 70)} · {c['name']} · {NAME}", body,
+                 desc=short(f"{nr} passages revealed across {len(comps)} comparisons. {find_text(topf)}", 200))
+            extra_urls.append(f"{base}r/{d['doc']}/")
+
     # ---------- misc ----------
-    urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + [f"/r/{r['rif']}/" for r in recs]
+    urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + [f"/r/{r['rif']}/" for r in recs] + extra_urls
     open(os.path.join(DIST, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
                                                         "".join(f"<url><loc>{BRAND['site_url']}{u}</loc></url>" for u in urls) + "</urlset>")
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
