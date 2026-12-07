@@ -55,7 +55,7 @@ def kc(k):
 
 def page(path, title, body, desc=None, active=None):
     desc = desc or BRAND["tagline"]
-    nav = [("/reveals/", "Biggest reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse"), ("/how/", "How it works")]
+    nav = [("/reveals/", "Reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse")]
     navh = "".join(f'<a href="{u}"{" aria-current=page" if u == active else ""}>{t}</a>' for u, t in nav)
     full = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
@@ -65,7 +65,7 @@ def page(path, title, body, desc=None, active=None):
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/site.css?v={VERSION}"></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/"><i></i>{E(NAME)}</a><nav class="nav">{navh}</nav>
-<a class="btn" href="/search/"><span>Search</span></a></div></header>
+<form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
 <div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} Built from the National Archives' public releases of the JFK Assassination Records Collection, 2017 to 2025.</p></div>
@@ -303,8 +303,8 @@ def build():
         data = {"rif": r["rif"], "topcomp": r["topcomp"], "comps": [
             {k: c[k] for k in ("key", "old", "new", "old_url", "new_url", "different", "findings", "img", "summary", "labels")} for c in r["comps"]]}
         desc = (s or {}).get("headline") or f'{topc["n"]["r"]} passages revealed between the {topc["old"]} and {topc["new"]} releases. {short(find_text(r["top"]), 120)}'
-        body = f"""<section class="row c31 rec-head"><div><div class="lbl" style="margin-bottom:18px">Record {r["rif"]}</div><h1 class="h1">{E(title_of(r))}</h1></div>
-<div class="stat {'dark' if r['band'] == 3 else 'mint'}"><span class="lbl">Top change</span><b style="font-size:clamp(36px,3.6vw,60px)">{BAND[r['band']]}</b><span class="mono" style="font-size:13px">{r['n']['r']} revealed · {r['n']['h']} hidden again</span></div></section>
+        body = f"""<section class="rec-head2"><div class="lbl muted">Record {r["rif"]}</div><h1>{E(title_of(r))}</h1>
+<div class="rh-chips"><span class="chip b{r['band']}">{BAND[r['band']]}</span><span class="chip r">{r['n']['r']} revealed</span>{f'<span class="chip h">{r["n"]["h"]} hidden again</span>' if r['n']['h'] else ''}</div></section>
 <section class="meta">{meta_html}</section>
 <nav class="tabs" aria-label="Comparisons">{tabs}</nav>
 <section class="note" id="note" hidden></section>
