@@ -9,6 +9,8 @@ on:
     types: [completed]
   workflow_dispatch:
 concurrency: { group: site, cancel-in-progress: true }
+permissions:
+  contents: write
 jobs:
   deploy:
     runs-on: ubuntu-latest
