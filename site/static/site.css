@@ -226,3 +226,41 @@ tr.go:hover .q.r,tr.go:hover .q.h{box-shadow:none}
   .tbl td,.tbl th{padding-left:12px;padding-right:12px}
   .hide-xs{display:none}
 }
+
+/* landing A: the wipe */
+.hero-a{grid-template-columns:1fr 1.25fr}
+.hero-copy{display:flex;flex-direction:column;gap:26px}
+.hero-copy .display{font-size:clamp(60px,8.2vw,148px)}
+.hero-copy .lead{color:#d6d6d6}
+.hero-doc{padding:0!important;border-left:var(--line);background:var(--soft);display:flex;flex-direction:column}
+.hero-doc .stagewrap{flex:1;display:flex;align-items:center}
+.hero-doc .stage{width:100%}
+.searchbar.inv{outline-color:#fff;margin-top:auto}
+.searchbar.inv input{background:var(--ink);color:#fff}
+.searchbar.inv input::placeholder{color:#9a9a9a}
+.searchbar.inv .btn{background:var(--mint);color:var(--ink)}
+.searchbar.inv .btn:hover{background:#fff}
+.cap{display:flex;justify-content:space-between;gap:12px;padding:12px var(--pad);border-top:var(--line);font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;background:var(--paper);transition:background .12s,color .12s}
+.cap:hover{background:var(--ink);color:var(--paper)}
+.kicker{font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.hl-c{box-shadow:inset 0 -.55em 0 var(--coral)}
+.hl-m{box-shadow:inset 0 -.55em 0 var(--mint)}
+.bigq{font-size:clamp(26px,2.6vw,40px);letter-spacing:-.03em;line-height:1.1;font-weight:500}
+.story{display:flex;flex-direction:column;gap:14px;text-decoration:none;transition:background .12s,color .12s}
+.story:hover{background:var(--ink);color:var(--paper)}
+.story:hover .muted{color:#bbb}
+.story h3{font-size:22px;font-weight:500;letter-spacing:-.02em;line-height:1.15}
+.thumb{background:#fff;outline:1px solid var(--grey);overflow:hidden;aspect-ratio:16/10}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.wipe img.old{position:absolute;inset:0;width:100%;height:100%}
+@media (max-width:1000px){.hero-a{grid-template-columns:1fr}.hero-doc{border-left:0;border-top:var(--line)}}
+.hero>div{min-width:0}
+@media (max-width:600px){
+  .row.c4.stats4{grid-template-columns:1fr 1fr}
+  .row.c4.stats4>*:nth-child(2n){border-left:var(--line)}
+  .row.c4.stats4>*:nth-child(n+3){border-top:var(--line)}
+  .row.c4.stats4>*+*:nth-child(odd){border-left:0}
+  .stats4 .stat{min-height:120px}
+  .stats4 .stat b{font-size:34px}
+  .hero-copy .display{font-size:54px}
+}

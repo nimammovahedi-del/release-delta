@@ -184,20 +184,39 @@ def build():
     cards = "".join(f'<div class="card"><span class="num">{n}</span><h3>{t}</h3><p>{d}</p>{icons[i]}</div>' for i, (n, t, d) in enumerate(how_cards))
     pairs_html = "".join(f'<tr class="go" data-href="/browse/?rel={k}"><td class="mono">{k.replace(">", " → ")}</td><td style="text-align:right" class="mono">{v:,} records</td></tr>'
                          for k, v in sorted(pair_counts.items(), key=lambda x: -x[1]) if v >= 5)
+    def wipe(old, new, a, b, pos=48, alt=""):
+        return (f'<div class="stage wipe" style="aspect-ratio:auto"><img class="new" src="/static/feature/{new}.webp" alt="{E(alt)} ({b} release)">'
+                f'<img class="old" src="/static/feature/{old}.webp" alt="{E(alt)} ({a} release)" style="clip-path:inset(0 {100 - pos}% 0 0)">'
+                f'<div class="handle" style="left:{pos}%"></div><span class="side l lbl plain">◀ {a} release</span><span class="side rr lbl plain">{b} release ▶</span>'
+                f'<input class="slider" type="range" min="0" max="100" value="{pos}" aria-label="Wipe between the {a} and {b} release"></div>')
+    n_fbi = next((c["n"]["r"] for r in recs if r["rif"] == "124-10287-10403" for c in r["comps"] if c["old"] == "2017" and c["new"] == "2018"), 7)
+    feats = [
+        ("104-10123-10169", "2022-2023", "cia-new", "CIA · 2022 → 2023 · Major", "Four names restored to a CIA security clearance list",
+         "Pett, Robinson, Scotti and Young were blank in 2022. The 2023 release shows them.", ""),
+        ("124-10287-10403", "2017-2018", "fbi-new", "FBI · 2017 → 2018 · Major", "A weapons list behind an anti-Castro raid",
+         "Recoilless rifle, 2½ pounds of C-4, time delay devices: the passage the FBI held back in 2017.", ""),
+        ("104-10012-10024", "2018-2022", None, "CIA · 2018 → 2022 · Major", "“He is identified KGB and served in Mexico City from 1961–71”",
+         "A counterintelligence memo names a Soviet officer the 2018 release still covered.", ""),
+    ]
+    fcards = "".join(
+        f'<a class="story" href="/r/{rif}/#{h}"><div class="thumb"' + (f'><img src="/static/feature/{img}.webp" alt="">' if img else ' style="background:var(--mint)"><img src="/static/halftone-ink.png" alt="" style="image-rendering:pixelated">') +
+        f'</div><span class="kicker">{k}</span><h3>{E(t)}</h3><p class="muted">{E(d)}</p></a>' for rif, h, img, k, t, d, _ in feats)
     home = f"""
-<section class="hero"><div><div class="lbl" style="margin-bottom:28px">The JFK files, release by release</div>
-<div class="display">{E(NAME)}</div>
-<p class="lead" style="margin-top:32px">The National Archives has released the JFK assassination records several times since 2017, each time with fewer black boxes. We line up every version of every page and show what each new release revealed, and what it covered up again.</p>
-<div class="hero-actions"><a class="btn" href="/reveals/">See the biggest reveals</a><a class="btn ghost" href="/how/">How it works</a></div></div>
-<div class="art" role="img" aria-label="Halftone of a redacted CIA memo"><span class="tag lbl plain">From record 157-10011-10121</span></div></section>
-<section class="row c4" style="padding:0">{stat_html}</section>
-<section class="sect"><div class="sect-h"><h2>Biggest reveals</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
-<table class="tbl">{head_row}<tbody>{reveal_rows(top_reveals[:10])}</tbody></table></section>
+<section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">The JFK files, release by release</div>
+<div class="display">See what<br>they<br>covered.</div>
+<p class="lead">Every time the National Archives re-released a JFK record, some black boxes came off. {E(NAME)} lines up each version page by page. Drag across the page to watch it change.</p>
+<form class="searchbar inv" action="/search/"><input name="q" placeholder="A name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form></div>
+<div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
+<a class="cap" href="/r/124-10287-10403/#2017-2018"><span>FBI memo, Miami, April 1966 · Record 124-10287-10403</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
+<section class="row c4 stats4" style="padding:0">{stat_html}</section>
+<section class="sect"><div class="sect-h"><h2>Finds worth a look</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
+<div class="row c3 finds" style="border-bottom:0">{fcards}</div></section>
+<section class="row"><div style="display:flex;flex-direction:column;gap:18px"><div class="lbl">Hidden again</div>
+<div class="bigq">In 2017 the subject line read <span class="hl-c">Charles William Wiley</span>. In 2018 it was blank again.</div>
+<p class="muted">{n_hidden_text:,} passages could be read in an earlier release and are covered in a later one. Some are real re-redactions; some are scan differences, so every one links to the page.</p>
+<div class="hero-actions" style="margin-top:6px"><a class="btn" href="/hidden/">See all hidden again</a><a class="btn ghost" href="/r/157-10011-10121/#2017-2018">Open the Wiley memo</a></div></div>
+<div style="padding:0;background:var(--soft)"><div class="stagewrap">{wipe("wiley-old", "wiley-new", "2017", "2018", 55, "Security memo on Charles William Wiley, 1974")}</div></div></section>
 <section class="sect dark"><div class="sect-h"><h2>How to read a difference</h2><span class="lbl hide-xs">Four things to know</span></div><div class="cards">{cards}</div></section>
-<section class="sect"><div class="sect-h"><h2>Hidden again</h2><a class="btn ghost" href="/hidden/">All {len(hid_recs):,} records</a></div>
-<div class="row c3" style="border-bottom:0">{''.join(hid_cards)}</div></section>
-<section class="row c13"><div><div class="lbl">By release</div><p style="margin-top:14px" class="muted">Each record can appear in several releases. Every pair of consecutive versions is compared.</p></div>
-<div style="padding:0"><table class="tbl"><tbody>{pairs_html}</tbody></table></div></section>
 <section class="cta"><div class="lbl" style="margin-bottom:20px">Search {len(recs):,} records with changes</div><div class="display up">Search the files</div>
 <form class="searchbar" action="/search/"><input name="q" placeholder="A name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form></section>"""
     page("/", f"{NAME}: what each JFK release revealed", home)
