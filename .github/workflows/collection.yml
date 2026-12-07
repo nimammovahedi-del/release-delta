@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: sudo apt-get install -y -q tesseract-ocr
@@ -34,11 +34,13 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           INPUT_SLUG: ${{ inputs.slug }}
+          BEFORE: ${{ github.event.before }}
         run: |
           if [ "$EVENT" = "workflow_dispatch" ]; then
             slugs="$INPUT_SLUG"
           else
-            slugs=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD | sed -n 's#^runs/collection-\(.*\)\.txt$#\1#p' | tr '\n' ' ')
+            base="$BEFORE"; git cat-file -e "$base" 2>/dev/null || base=HEAD~1
+            slugs=$(git diff --name-only --diff-filter=AM "$base" HEAD | sed -n 's#^runs/collection-\(.*\)\.txt$#\1#p' | sort -u | tr '\n' ' ')
           fi
           for s in $slugs; do
             echo "$s" | grep -Eq '^[a-z0-9-]+$' && [ -f "collections/$s.json" ] || { echo "no collection config for '$s'"; exit 1; }
