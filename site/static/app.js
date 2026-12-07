@@ -31,6 +31,13 @@
     } else counters.forEach(function (c) { c.textContent = fmt(c.getAttribute("data-count")); });
   }
 
+  /* ---- feature wipes on the landing page ---- */
+  $$(".wipe").forEach(function (st) {
+    var sl = $(".slider", st), old = $(".old", st), h = $(".handle", st);
+    if (!sl) return;
+    sl.addEventListener("input", function () { old.style.clipPath = "inset(0 " + (100 - sl.value) + "% 0 0)"; h.style.left = sl.value + "%"; });
+  });
+
   /* ---- whole table rows act as links ---- */
   document.addEventListener("click", function (e) {
     var tr = e.target.closest && e.target.closest("tr.go[data-href]");
