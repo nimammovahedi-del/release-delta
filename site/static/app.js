@@ -79,6 +79,7 @@
       if (e.key === "ArrowLeft" || e.key === "PageUp" || e.key === "k") { step(-1); e.preventDefault(); }
       if (e.key === "+" || e.key === "=") zoom(1);
       if (e.key === "-") zoom(-1);
+      if (e.key === "Escape") closeReader();
       if (e.key === "Escape" && $(".pseudo-fs")) $(".pseudo-fs").classList.remove("pseudo-fs");
     });
     document.addEventListener("fullscreenchange", function () { var b = $("#fsb"); if (b) { b.innerHTML = ic(document.fullscreenElement ? "fsx" : "fs"); b.title = document.fullscreenElement ? "Exit full screen" : "Full screen"; } });
@@ -181,6 +182,7 @@
           var i = +b.getAttribute("data-i"), f = state.comp.findings[i];
           state.sel = i; $$(".fitem", fl).forEach(function (x) { x.classList.toggle("on", x === b); });
           if (state.page !== f.p || state.view === "all") goPage(f.p, false); else markSel();
+          openReader(i);
           var st = $(".stage .box.on");
           if (st && window.innerWidth < 1000) $("#stagewrap").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
           else if (st) st.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
@@ -189,6 +191,49 @@
     }
     function markSel() {
       $$(".stage .box").forEach(function (b) { b.classList.toggle("on", +b.getAttribute("data-i") === state.sel); });
+    }
+    function closeReader() { $$(".reader").forEach(function (x) { x.remove(); }); }
+    function openReader(i, st) {
+      closeReader();
+      var f = state.comp.findings[i]; if (!f) return;
+      st = st || $$('.stage .box[data-i="' + i + '"]').map(function (b) { return b.closest(".stage"); }).pop();
+      if (!st) return;
+      var bx = $('.box[data-i="' + i + '"]', st); if (!bx) return;
+      var c = state.comp, hid = f.k === "h" || f.k === "hi";
+      var txt = f.t ? esc(f.t) : (f.k === "hi" ? "A signature, stamp or picture area was covered in the newer release." : "A signature, stamp, handwriting or picture area became visible.");
+      var where = hid ? "Readable in " + esc(c.old) + ", covered in " + esc(c.new) : "Covered in " + esc(c.old) + ", readable in " + esc(c.new);
+      var d = document.createElement("div");
+      d.className = "reader " + (hid ? "h" : "r");
+      d.innerHTML = '<div class="rtop"><span class="chip ' + (hid ? "h" : "r") + '">' + KIND[f.k] + '</span><span class="chip b' + f.b + '">' + BAND[f.b] + '</span><span class="lbl plain muted">Page ' + (f.p + 1) + '</span><button class="ib rx" aria-label="Close" title="Close"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 2l10 10M12 2L2 12"/></svg></button></div>' +
+        '<p class="rtext' + (f.t ? "" : " none") + '">' + txt + '</p><div class="rfoot"><span class="lbl plain muted">' + where + (f.c && f.c < 70 && f.t ? " · hard to read, may be misread" : "") + "</span>" +
+        (f.t ? '<button class="rcopy lbl plain">Copy</button>' : "") + "</div>";
+      st.appendChild(d);
+      var top = bx.offsetTop + bx.offsetHeight + 8;
+      if (top + 180 > st.clientHeight && bx.offsetTop > 200) top = Math.max(0, bx.offsetTop - d.offsetHeight - 8);
+      d.style.top = top + "px";
+      d.style.left = Math.max(8, Math.min(bx.offsetLeft, st.clientWidth - d.offsetWidth - 8)) + "px";
+      $(".rx", d).onclick = function (e) { e.stopPropagation(); closeReader(); };
+      d.addEventListener("pointerdown", function (e) { e.stopPropagation(); });
+      d.addEventListener("pointerup", function (e) { e.stopPropagation(); });
+      var cp = $(".rcopy", d); if (cp) cp.onclick = function () { try { navigator.clipboard.writeText(f.t); cp.textContent = "Copied"; } catch (e) {} };
+    }
+    function hookStage(st) {
+      var x0 = 0, y0 = 0, p0 = state.pos;
+      st.addEventListener("pointerdown", function (e) { x0 = e.clientX; y0 = e.clientY; p0 = state.pos; });
+      st.addEventListener("pointerup", function (e) {
+        if (Math.abs(e.clientX - x0) > 6 || Math.abs(e.clientY - y0) > 6) return;
+        var best = null, area = 1e12;
+        $$(".box", st).forEach(function (b) {
+          var r = b.getBoundingClientRect();
+          if (e.clientX >= r.left - 4 && e.clientX <= r.right + 4 && e.clientY >= r.top - 4 && e.clientY <= r.bottom + 4 && r.width * r.height < area) { best = b; area = r.width * r.height; }
+        });
+        if (!best || !state.boxes) { closeReader(); return; }
+        var i = +best.getAttribute("data-i"), sl = $(".slider", st);
+        if (sl && +sl.value !== p0) { sl.value = p0; sl.oninput(); }
+        state.sel = i; markSel();
+        $$(".fitem").forEach(function (x) { var on = +x.getAttribute("data-i") === i; x.classList.toggle("on", on); if (on) { var fl = $("#flist"); if (fl) fl.scrollTop = x.offsetTop - fl.offsetTop - 40; } });
+        openReader(i, st);
+      });
     }
     function mark(p) {
       state.page = p;
@@ -244,13 +289,14 @@
       sw.style.setProperty("--z", state.zoom);
       if (state.page == null) { sw.innerHTML = '<div class="noimg"><p class="lbl plain">No page-level changes to show</p></div>'; mark(null); return; }
       var list = state.view === "all" ? ps : [state.page];
-      sw.innerHTML = list.map(pageHTML).join("") + '<p class="lbl plain muted vhint">' + (state.mode === "wipe" ? "Drag across a page to wipe between releases. " : "") + "Green: revealed. Coral: hidden again. Arrow keys change page.</p>";
+      sw.innerHTML = list.map(pageHTML).join("") + '<p class="lbl plain muted vhint">' + (state.mode === "wipe" ? "Drag across a page to wipe between releases. " : "") + "Click a box to read its text. Green: revealed. Coral: hidden again. Arrow keys change page.</p>";
       $$(".wipe-st", sw).forEach(function (st) {
         var sl = $(".slider", st);
         var set = function (v) { state.pos = v; $(".old", st).style.clipPath = "inset(0 " + (100 - v) + "% 0 0)"; $(".handle", st).style.left = v + "%"; };
         sl.oninput = function () { set(+sl.value); };
         set(state.pos);
       });
+      $$(".stage", sw).forEach(hookStage);
       mark(state.page); markSel();
       if (state.view === "all") {
         var first = true;
@@ -333,10 +379,15 @@
         var rows = ids.map(function (i) { return D.rows[i]; });
         if (rifq) rows = D.rows.filter(function (r) { return r[0] === rifq[0]; }).concat(rows.filter(function (r) { return r[0] !== rifq[0]; }));
         if (!rows.length) { res.innerHTML = '<div class="empty">No records with changes match <b>' + esc(qs) + '</b>. Try fewer or shorter words.</div>'; return; }
-        res.innerHTML = '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, 200).map(function (r) {
-          var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
-          return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a class="t-title" href="/r/' + r[0] + '/">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
-        }).join("") + "</tbody></table>";
+        var lim = 100;
+        function draw() {
+          res.innerHTML = '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records" + (rows.length > lim ? ", showing " + lim : "") + "</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, lim).map(function (r) {
+            var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
+            return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a class="t-title" href="/r/' + r[0] + '/">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
+          }).join("") + "</tbody></table>" + (rows.length > lim ? '<div class="pager"><button class="btn ghost" id="smore">Show more</button></div>' : "");
+          var sm = $("#smore"); if (sm) sm.onclick = function () { lim += 200; draw(); };
+        }
+        draw();
       });
     }
     var tmr; input.addEventListener("input", function () { clearTimeout(tmr); tmr = setTimeout(run, 250); });
