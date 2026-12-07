@@ -1,6 +1,6 @@
 """Build the static site into dist/ from results/v2, index/, images/ and summaries/.
 Usage: python site/build.py   (run from the repo root)"""
-import collections, datetime, html, json, os, re, shutil, sys
+import collections, datetime, html, json, os, re, shutil, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 import records
 
@@ -23,6 +23,37 @@ def nice_date(s):
     if not 1 <= mo <= 12:
         return y
     return (f"{d} " if d else "") + f"{MONTHS[mo - 1]} {y}"
+
+
+# Agency tags: full names and parent departments, so "DOJ" finds FBI records and "Defense" finds Army, NSA and Joint Chiefs records.
+TAGS = {
+    "FBI": ["FBI", "Federal Bureau of Investigation", "Justice Department", "DOJ"],
+    "CIA": ["CIA", "Central Intelligence Agency"],
+    "CENTRAL INTELLIGENCE AGENCY": ["CIA", "Central Intelligence Agency"],
+    "HSCA": ["House Select Committee on Assassinations", "HSCA", "Congress"],
+    "SSCIA": ["Church Committee", "Senate Select Committee on Intelligence", "SSCIA", "Congress"],
+    "SSCSGO": ["Church Committee", "Senate", "Congress"],
+    "NSA": ["NSA", "National Security Agency", "Defense Department", "DOD"],
+    "ARMY": ["Army", "Military", "Defense Department", "DOD"], "USA": ["Army", "Military", "Defense Department", "DOD"],
+    "INSCOM": ["Army Intelligence", "INSCOM", "Military", "Defense Department", "DOD"], "INSCOM/CSF": ["Army Intelligence", "INSCOM", "Military", "Defense Department", "DOD"],
+    "JCS": ["Joint Chiefs of Staff", "JCS", "Military", "Defense Department", "DOD"],
+    "OSD": ["Secretary of Defense", "OSD", "Pentagon", "Defense Department", "DOD"], "DOD": ["Pentagon", "Defense Department", "DOD"],
+    "ROCKCOM": ["Rockefeller Commission"], "ROCK": ["Rockefeller Commission"], "ROCKEFELLER COMMISSION": ["Rockefeller Commission"], "ROCKCOMCOP": ["Rockefeller Commission"],
+    "NARA": ["National Archives", "NARA"], "ARRB": ["Assassination Records Review Board", "ARRB"],
+    "LBJ": ["LBJ Library", "White House", "President Johnson"], "WH": ["White House"],
+    "WC": ["Warren Commission"], "DOS": ["State Department", "DOS"],
+    "DOJ": ["Justice Department", "DOJ"], "DEPT. OF JUSTICE": ["Justice Department", "DOJ"],
+    "USSS": ["Secret Service", "Treasury"], "KISS/SCOW": ["Gerald Ford Library", "White House"],
+}
+
+
+def tags_of(r):
+    m, out = r["meta"], []
+    for k in (m.get("agency"), m.get("originator")):
+        for t in TAGS.get((k or "").strip().upper(), [k] if k and len(k) <= 12 and "/" not in k else []):
+            if t and t not in out:
+                out.append(t)
+    return out
 
 
 def agency(m):
@@ -68,7 +99,7 @@ def page(path, title, body, desc=None, active=None):
 <form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
-<div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} Built from the National Archives' public releases of the JFK Assassination Records Collection, 2017 to 2025.</p></div>
+<div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} First collection: the JFK Assassination Records, from the National Archives' releases of 2017 to 2025. More collections are on the way.</p></div>
 <div><div class="lbl" style="margin-bottom:10px">Explore</div><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
 <div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a></div>
 </div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
@@ -119,7 +150,7 @@ def build():
         c = next(x for x in r["comps"] if x["key"] == r["topcomp"])
         snip = (c.get("summary") or {}).get("headline") or find_text(r["top"])
         return [r["rif"], short(title_of(r), 120), agency(r["meta"]), nice_date(r["meta"].get("date", "")),
-                " ".join(sorted({rel_pair(x) for x in r["comps"]})), r["band"], r["n"]["r"], r["n"]["h"], short(snip, 140), r["top"]["k"]]
+                " ".join(sorted({rel_pair(x) for x in r["comps"]})), r["band"], r["n"]["r"], r["n"]["h"], short(snip, 140), r["top"]["k"], " · ".join(tags_of(r)[:3])]
 
     rows = [rec_row(r) for r in recs]
     os.makedirs(os.path.join(DIST, "data/s"), exist_ok=True)
@@ -133,10 +164,11 @@ def build():
         text = " ".join([r["rif"], title_of(r), agency(m), m.get("from", ""), m.get("to", ""), m.get("originator", ""), m.get("file", "")] +
                         [f["t"] for c in r["comps"] for f in c["findings"]] +
                         [(c.get("summary") or {}).get(k, "") for c in r["comps"] for k in ("headline", "summary")])
-        for t in set(re.findall(r"[a-z0-9]+", text.lower())):
+        tagtoks = set(re.findall(r"[a-z0-9]+", " ".join(tags_of(r)).lower()))
+        for t in set(re.findall(r"[a-z0-9]+", text.lower())) | tagtoks:
             if len(t) >= 3 and t not in STOP and len(t) <= 30:
                 lst = inv[t]
-                if len(lst) < 400:
+                if len(lst) < 400 or t in tagtoks:
                     lst.append(i)
     shards = collections.defaultdict(dict)
     for t, lst in inv.items():
@@ -158,6 +190,22 @@ def build():
         return "".join(out)
 
     head_row = '<thead><tr><th>#</th><th>Record</th><th>Importance</th><th class="hide-xs">What the newer release shows</th></tr></thead>'
+
+    # ---------- release-by-release graphic ----------
+    REL_NOTE = {"2017": "First release", "2018": "Second pass", "2021": "Biden review", "2022": "Final review", "2023": "Agency follow-up", "2025": "All classified text lifted"}
+    rel_r, rel_h = collections.Counter(), collections.Counter()
+    for r in recs:
+        for c in r["comps"]:
+            for f in c["findings"]:
+                if f["b"] >= 2:
+                    (rel_h if f["k"] in ("h", "hi") else rel_r)[c["new"]] += 1
+    mx_r, mx_h = max(rel_r.values() or [1]), max(rel_h.values() or [1])
+    rel_cols = "".join(
+        f'<div><div class="lbl plain muted">{REL_NOTE.get(y, "")}</div><div class="yr">{y}</div>'
+        f'<div class="rbar"><i style="width:{max(1, 100 * rel_r[y] / mx_r):.1f}%"></i></div><div class="mono rnum">{rel_r[y]:,} revealed</div>'
+        f'<div class="rbar h"><i style="width:{(100 * rel_h[y] / mx_h) if rel_h[y] else 0:.1f}%"></i></div><div class="mono rnum">{rel_h[y]:,} hidden again</div></div>'
+        for y in ["2017", "2018", "2021", "2022", "2023", "2025"])
+    rel_section = f"""<section class="sect"><div class="sect-h"><h2>Release by release</h2><span class="lbl hide-xs">Notable and major changes that each release brought</span></div><div class="tl6">{rel_cols}</div></section>"""
 
     # ---------- home ----------
     stats = [("Records compared", totals["records_compared"], ""), ("Pages lined up", totals["pages"], "mint"),
@@ -202,13 +250,16 @@ def build():
         f'<a class="story" href="/r/{rif}/#{h}"><div class="thumb"' + (f'><img src="/static/feature/{img}.webp" alt="">' if img else ' style="background:var(--mint)"><img src="/static/halftone-ink.png" alt="" style="image-rendering:pixelated">') +
         f'</div><span class="kicker">{k}</span><h3>{E(t)}</h3><p class="muted">{E(d)}</p></a>' for rif, h, img, k, t, d, _ in feats)
     home = f"""
-<section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">The JFK files, release by release</div>
-<div class="display">See what<br>they<br>covered.</div>
-<p class="lead">Every time the National Archives re-released a JFK record, some black boxes came off. {E(NAME)} lines up each version page by page. Drag across the page to watch it change.</p>
-<form class="searchbar inv" action="/search/"><input name="q" placeholder="A name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form></div>
+<section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">Government records, release by release</div>
+<div class="display">See what<br>they covered.</div>
+<form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
+<div class="qtags"><span class="lbl plain">Try</span><a href="/search/?q=Oswald">Oswald</a><a href="/search/?q=Mexico+City">Mexico City</a><a href="/search/?q=DOJ">Justice Dept</a><a href="/search/?q=Castro">Castro</a><a href="/search/?q=KGB">KGB</a></div>
+<p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
+<div class="colls"><a href="/browse/" class="on"><i></i>JFK Assassination Records <span>Live · 6 releases, 2017–2025</span></a><span class="soon"><i></i>Epstein files <span>Next</span></span><span class="soon"><i></i>Mueller report <span>Planned</span></span></div></div>
 <div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
-<a class="cap" href="/r/124-10287-10403/#2017-2018"><span>FBI memo, Miami, April 1966 · Record 124-10287-10403</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
+<a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
 <section class="row c4 stats4" style="padding:0">{stat_html}</section>
+{rel_section}
 <section class="sect"><div class="sect-h"><h2>Finds worth a look</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
 <div class="row c3 finds" style="border-bottom:0">{fcards}</div></section>
 <section class="row"><div style="display:flex;flex-direction:column;gap:18px"><div class="lbl">Hidden again</div>
@@ -219,7 +270,7 @@ def build():
 <section class="sect dark"><div class="sect-h"><h2>How to read a difference</h2><span class="lbl hide-xs">Four things to know</span></div><div class="cards">{cards}</div></section>
 <section class="cta"><div class="lbl" style="margin-bottom:20px">Search {len(recs):,} records with changes</div><div class="display up">Search the files</div>
 <form class="searchbar" action="/search/"><input name="q" placeholder="A name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form></section>"""
-    page("/", f"{NAME}: what each JFK release revealed", home)
+    page("/", f"{NAME}: what each new release of government records revealed", home)
 
     # ---------- reveals ----------
     rv = f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:18px">Ranked by importance</div><div class="h1">Biggest reveals</div>
@@ -260,28 +311,48 @@ def build():
     page("/search/", f"Search · {NAME}", sr)
 
     # ---------- how it works ----------
-    hw = f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:18px">Method and limits</div><div class="h1">How it works</div></div><div class="stat dark"><span class="lbl">Releases compared</span><b>2017–2025</b></div></section>
+    def step(n, title, body, art, flip=False):
+        txt = f'<div class="hstep-t"><span class="num">{n}</span><h2>{title}</h2>{body}</div>'
+        ill = f'<div class="hstep-i">{art}</div>'
+        return f'<section class="hstep{" flip" if flip else ""}">{txt}{ill}</section>'
+    hw = f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:18px">Method and limits</div><div class="h1">How it works</div>
+<p class="lead" style="margin-top:18px">Governments often release the same record more than once, with different parts blacked out each time. {E(NAME)} lines up the versions and shows exactly what changed.</p></div>
+<div class="stat dark"><span class="lbl">Pages lined up so far</span><b data-count="{totals['pages']}">{totals['pages']:,}</b></div></section>
+""" + step("01", "Collect every release", "<p>We download each version of each record from the official release lists. In the JFK collection, a record can appear in up to six releases between 2017 and 2025, with fewer black boxes each time.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true">
+<g font-family="Geist Mono,monospace" font-size="12">
+<g transform="translate(20,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#232323"/><rect x="12" y="34" width="50" height="8" fill="#232323"/><rect x="12" y="50" width="66" height="8" fill="#232323"/><rect x="12" y="66" width="40" height="8" fill="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2017</text></g>
+<g transform="translate(120,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2018</text></g>
+<g transform="translate(220,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#FFA08C" stroke="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2022</text></g>
+<g transform="translate(320,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="82" width="60" height="8" fill="#A1FFCB" stroke="#232323"/><text x="0" y="145">2025</text></g>
+<path d="M20 225H410" stroke="#232323"/><g fill="#232323"><rect x="16" y="221" width="8" height="8"/><rect x="116" y="221" width="8" height="8"/><rect x="216" y="221" width="8" height="8"/><rect x="316" y="221" width="8" height="8"/><rect x="402" y="221" width="8" height="8"/></g>
+<text x="20" y="250">ONE RECORD, FOUR RELEASES</text></g></svg>""") + step("02", "Line up the pages", "<p>Old scans are shifted, tilted or scaled differently. We match each old page to its new page and line it up using hundreds of landmarks on the page. Then we check how much of the ink lands in the same place.</p><p>Pages that line up badly are left out rather than guessed. So far 90% of page pairs line up at 98% or better.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
+<g transform="translate(40,30) rotate(-4)"><rect width="140" height="180" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><rect x="16" y="24" width="100" height="8" fill="#8A8A8A"/><rect x="16" y="44" width="80" height="8" fill="#8A8A8A"/><rect x="16" y="64" width="108" height="8" fill="#8A8A8A"/><rect x="16" y="84" width="60" height="8" fill="#8A8A8A"/></g>
+<text x="40" y="240">OLD SCAN: SHIFTED, TILTED</text>
+<path d="M200 120h40" stroke="#232323" stroke-width="1.5"/><path d="M234 114l8 6-8 6" fill="none" stroke="#232323" stroke-width="1.5"/>
+<g transform="translate(260,30)"><rect width="140" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="100" height="8" fill="#232323"/><rect x="16" y="44" width="80" height="8" fill="#232323"/><rect x="16" y="64" width="108" height="8" fill="#232323"/><rect x="16" y="84" width="60" height="8" fill="#232323"/>
+<g stroke="#1E9E5A" stroke-width="1.5"><circle cx="16" cy="24" r="4" fill="#A1FFCB"/><circle cx="116" cy="28" r="4" fill="#A1FFCB"/><circle cx="124" cy="68" r="4" fill="#A1FFCB"/><circle cx="76" cy="88" r="4" fill="#A1FFCB"/></g></g>
+<text x="260" y="240">LINED UP</text></g></svg>""", True) + step("03", "Find what changed", "<p>With the pages on top of each other, we look for places where a black or white box came off and text appeared (green), or where readable text was covered (coral). Then we read just those areas with text recognition.</p><p>On every record page you can click a box to read its text, or drag across the page to wipe between the two releases.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
+<g transform="translate(20,30)"><rect width="180" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="148" height="8" fill="#232323"/><rect x="16" y="44" width="148" height="22" fill="#232323"/><rect x="16" y="76" width="120" height="8" fill="#232323"/><rect x="16" y="96" width="148" height="8" fill="#232323"/><rect x="16" y="116" width="90" height="8" fill="#232323"/></g>
+<text x="20" y="240">OLDER RELEASE</text>
+<g transform="translate(220,30)"><rect width="180" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="148" height="8" fill="#232323"/>
+<rect x="12" y="40" width="156" height="30" fill="#A1FFCB" stroke="#1E9E5A"/><text x="20" y="53" font-size="10">KOSTIKOV, BORN 17 MARCH</text><text x="20" y="65" font-size="10">SERVED IN MEXICO CITY</text>
+<rect x="16" y="76" width="120" height="8" fill="#232323"/><rect x="12" y="92" width="156" height="16" fill="#FFA08C" stroke="#C23A22"/><rect x="16" y="116" width="90" height="8" fill="#232323"/></g>
+<text x="220" y="240">NEWER RELEASE: WHAT CHANGED</text></g></svg>""") + step("04", "Rate what matters", "<p>Every change gets an importance score. Names, file numbers, agencies and long passages score higher. Release stamps, page numbers and other markings are filtered out.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
+<rect x="20" y="30" width="380" height="54" fill="#232323"/><text x="34" y="52" fill="#fff">MAJOR</text><text x="34" y="72" fill="#A1FFCB" font-family="Geist,sans-serif" font-size="14">Names, file numbers, agencies, long passages</text>
+<rect x="20" y="96" width="290" height="54" fill="#A1FFCB" stroke="#232323"/><text x="34" y="118">NOTABLE</text><text x="34" y="138" font-family="Geist,sans-serif" font-size="14">Real text, shorter or less certain</text>
+<rect x="20" y="162" width="180" height="54" fill="#fff" stroke="#232323"/><text x="34" y="184">MINOR</text><text x="34" y="204" font-family="Geist,sans-serif" font-size="14">Fragments, single words</text>
+<rect x="220" y="162" width="180" height="54" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><text x="234" y="184" fill="#8A8A8A">FILTERED OUT</text><text x="234" y="204" fill="#8A8A8A" font-family="Geist,sans-serif" font-size="14">Stamps, page numbers</text>
+<text x="20" y="246">EVERY CHANGE GETS A SCORE</text></g></svg>""", True) + f"""
+{rel_section}
 <section class="prose">
-<h2>Where the documents come from</h2>
-<p>The National Archives published the JFK Assassination Records in several rounds: 2017, 2018, 2021, 2022, 2023 and 2025. Many records appear in more than one round, each time with fewer passages withheld. The files are scanned pages with no text layer.</p>
-<h2>What we do</h2>
-<ul><li>Download every version of every record from the Archives' own release lists.</li>
-<li>Pair each version with the next one, then line up each page with its match, even when the scan is shifted or rotated.</li>
-<li>Compare the two pages pixel by pixel to find where ink appeared or disappeared, and where black boxes came or went.</li>
-<li>Read only the changed areas with text recognition (OCR), and keep the words that sit inside them.</li>
-<li>Score each change for importance and filter out stamps, page numbers and release markings.</li></ul>
-<h2>What the importance labels mean</h2>
-<div class="bandkey"><span class="chip b3">Major</span><span>Long passages, or passages with people's names, file numbers or agencies, read with good confidence.</span>
-<span class="chip b2">Notable</span><span>Substantive text that is shorter or less certain.</span>
-<span class="chip b1">Minor</span><span>Short fragments, single words or unclear text. Shown on record pages, left out of rankings.</span></div>
 <h2>Plain-word notes</h2>
 <p>For the most important records, Claude (an AI model made by Anthropic) writes a short note from the changed passages only. These notes can be wrong when the scan is hard to read, so check them against the page.</p>
 <h2>Limits</h2>
-<ul><li>OCR on old typewritten scans misreads letters. Quotes on this site are machine-read; the page image is the source of truth.</li>
-<li>"Hidden again" sometimes catches scan or stamp differences rather than a real new redaction. Drag across the page to see for yourself.</li>
+<ul><li>Text recognition on old typewritten scans misreads letters. Quotes on this site are machine-read; the page image is the source of truth.</li>
+<li>"Hidden again" sometimes catches scan differences rather than a real new redaction. Drag across the page to check.</li>
 <li>Handwriting, signatures and pictures are shown as areas, without text.</li>
 <li>A few records were posted under the same number but are different documents. Those are flagged on the record page.</li></ul>
-<h2>Updates</h2><p>The comparison runs every night and picks up any new release the Archives posts. More collections will be added over time.</p>
+<h2>Updates and new collections</h2><p>The comparison runs every night and picks up any new release. The JFK files are the first collection; more are being added.</p>
 </section>"""
     page("/how/", f"How it works · {NAME}", hw, active="/how/")
 
@@ -304,7 +375,7 @@ def build():
             {k: c[k] for k in ("key", "old", "new", "old_url", "new_url", "different", "findings", "img", "summary", "labels")} for c in r["comps"]]}
         desc = (s or {}).get("headline") or f'{topc["n"]["r"]} passages revealed between the {topc["old"]} and {topc["new"]} releases. {short(find_text(r["top"]), 120)}'
         body = f"""<section class="rec-head2"><div class="lbl muted">Record {r["rif"]}</div><h1>{E(title_of(r))}</h1>
-<div class="rh-chips"><span class="chip b{r['band']}">{BAND[r['band']]}</span><span class="chip r">{r['n']['r']} revealed</span>{f'<span class="chip h">{r["n"]["h"]} hidden again</span>' if r['n']['h'] else ''}</div></section>
+<div class="rh-chips">{''.join(f'<a class="tag" href="/search/?q={urllib.parse.quote_plus(t)}">{E(t)}</a>' for t in tags_of(r))}<span class="chip b{r['band']}">{BAND[r['band']]}</span><span class="chip r">{r['n']['r']} revealed</span>{f'<span class="chip h">{r["n"]["h"]} hidden again</span>' if r['n']['h'] else ''}</div></section>
 <section class="meta">{meta_html}</section>
 <nav class="tabs" aria-label="Comparisons">{tabs}</nav>
 <section class="note" id="note" hidden></section>
