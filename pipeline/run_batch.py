@@ -10,6 +10,10 @@ from manifests import UA
 pairs_path, shard, nshards, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 pairs = json.load(open(pairs_path))[shard::nshards]
 os.makedirs(out, exist_ok=True)
+# Pairs to re-run with the current page matching even though they were done before.
+REDO = set()
+if os.path.exists("runs/redo.txt"):
+    REDO = {l.strip() for l in open("runs/redo.txt") if l.strip() and not l.startswith("#")}
 for p in pairs:
     key = f"{p['rif']}__{p['old']['release']}__{p['new']['release']}"
     if p['old']['release'] == p['new']['release']:   # several postings in one release: keep keys apart
@@ -20,7 +24,13 @@ for p in pairs:
         continue
     done = os.environ.get("DONE_DIR")
     if done and os.path.exists(os.path.join(done, key, "delta.json")):
-        continue
+        if key not in REDO:
+            continue
+        try:
+            if json.load(open(os.path.join(done, key, "delta.json"))).get("pairing", 0) >= 3:
+                continue
+        except ValueError:
+            pass
     try:
         with tempfile.TemporaryDirectory() as td:
             paths = []

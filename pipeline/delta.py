@@ -128,7 +128,21 @@ def match_pages(old_words, new_words, old_imgs, new_imgs):
             i -= 1
         else:
             j -= 1
-    return pairs[::-1]
+    pairs = pairs[::-1]
+    # Second pass for re-ordered files: pair the leftover pages by best mutual
+    # match, in any order, when the text clearly agrees.
+    used_o, used_n = {i for i, _, _ in pairs}, {j for _, j, _ in pairs}
+    left_o = [i for i in range(n) if i not in used_o]
+    left_n = [j for j in range(m) if j not in used_n]
+    if left_o and left_n:
+        sub = S[np.ix_(left_o, left_n)]
+        extra = []
+        for a, i in enumerate(left_o):
+            b = int(np.argmax(sub[a]))
+            if sub[a, b] >= 0.35 and int(np.argmax(sub[:, b])) == a:
+                extra.append((i, left_n[b], round(float(sub[a, b]), 3)))
+        pairs = sorted(pairs + extra, key=lambda t: t[1])
+    return pairs
 
 
 # ---------------------------------------------------------------- registration

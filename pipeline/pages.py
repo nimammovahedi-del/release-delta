@@ -55,6 +55,14 @@ def main(results, pairs_path, shard, nshards, out, done_path=None):
     done = json.load(open(done_path)) if done_path and os.path.exists(done_path) else {}
     # redo pairs made before alignment scores were stored
     done = {k: v for k, v in done.items() if all(len(e) >= 5 for e in v.get("p", {}).values())}
+    # pairs re-run with better page matching get new pictures once
+    if os.path.exists("runs/redo.txt"):
+        redo = {l.strip() for l in open("runs/redo.txt") if l.strip() and not l.startswith("#")}
+        for k in list(done):
+            if k in redo and done[k].get("m") is None:
+                f = os.path.join(results, k, "delta.json")
+                if os.path.exists(f) and json.load(open(f)).get("pairing", 0) >= 3:
+                    del done[k]
     pairs = {pair_key(p): p for p in json.load(open(pairs_path))}
     todo = []
     for key in sorted(os.listdir(results)):
@@ -73,7 +81,7 @@ def main(results, pairs_path, shard, nshards, out, done_path=None):
         d = json.load(open(os.path.join(results, key, "delta.json")))
         want = pages_needed(d)
         if not want:
-            manifest[key] = {"s": SCALE, "p": {}}
+            manifest[key] = {"s": SCALE, "p": {}, "m": len(d["page_pairs"])}
             continue
         p = pairs[key]
         try:
@@ -103,7 +111,7 @@ def main(results, pairs_path, shard, nshards, out, done_path=None):
                 for f in futs:
                     f.result()
                 n_img += len(futs)
-                manifest[key] = {"s": SCALE, "p": entry}
+                manifest[key] = {"s": SCALE, "p": entry, "m": len(d["page_pairs"])}
         except Exception as e:
             print(key, "ERROR", type(e).__name__, str(e)[:200], flush=True)
         if i % 50 == 0:

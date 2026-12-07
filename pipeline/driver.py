@@ -118,7 +118,7 @@ def run(old_pdf, new_pdf, out_dir, overlays=False, years=None):
         "version": 2,
         "old": {"file": os.path.basename(old_pdf), **pdf_metadata(old_pdf)},
         "new": {"file": os.path.basename(new_pdf), **pdf_metadata(new_pdf)},
-        "dpi": DPI, "matching": method, "contents": contents,
+        "dpi": DPI, "matching": method, "pairing": 3, "contents": contents,
         "page_pairs": [],
         "unmatched_old_pages": sorted(set(range(n)) - {p[0] for p in pairs}),
         "unmatched_new_pages": sorted(set(range(m)) - {p[1] for p in pairs}),
