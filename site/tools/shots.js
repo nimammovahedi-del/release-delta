@@ -16,6 +16,7 @@ const [base, out] = process.argv.slice(2);
         if (s) { const bb = await s.boundingBox(); await p.mouse.click(bb.x + bb.width * 0.3, bb.y + bb.height * 0.3); }
         await p.waitForTimeout(800);
       }
+      if (n.startsWith('rec')) { const w = await p.$('#work'); if (w) await w.screenshot({ path: `${out}/${vw}-${n}-viewer.png` }); }
       await p.screenshot({ path: `${out}/${vw}-${n}.png`, fullPage: !n.startsWith('rec') && vw === 'd' ? true : n.startsWith('rec') && vw === 'm' });
     }
   }
