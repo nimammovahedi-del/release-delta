@@ -12,11 +12,28 @@ from concurrent.futures import ThreadPoolExecutor
 import cv2, numpy as np, pymupdf
 sys.path.insert(0, os.path.dirname(__file__))
 from manifests import UA, pair_key
-from delta import register
+from delta import register, residual_ok, DPI as ANALYSIS_DPI
 import r2
 
 DPI = 120
-SCALE = DPI / 150          # span boxes are stored at 150 DPI
+SCALE = DPI / ANALYSIS_DPI   # span boxes are stored at the analysis DPI (150)
+FIT_OK = 0.6                 # same threshold the analysis uses
+S = np.diag([SCALE, SCALE, 1.0])
+
+
+def align(d, docs, pn, po):
+    """One alignment for analysis and pictures.
+
+    Uses the matrix stored by the analysis when there is one; otherwise
+    re-derives it exactly as the analysis did (same 150 DPI render, same
+    ORB + RANSAC settings), then measures the fit. The 150 DPI matrix is
+    scaled to the 120 DPI picture frame, so boxes and pictures agree."""
+    new150 = render_page(docs["new"], pn, ANALYSIS_DPI)
+    old150 = render_page(docs["old"], po, ANALYSIS_DPI)
+    stored = next((pp for pp in d["page_pairs"] if pp.get("new") == pn and pp.get("old") == po), {})
+    H = np.array(stored["H"], float).reshape(3, 3) if stored.get("H") else register(old150, new150)[0]
+    fit = residual_ok(old150, new150, H) if H is not None else 0.0
+    return (S @ H @ np.linalg.inv(S) if H is not None else None), round(fit, 3)
 
 
 def pages_needed(d):
@@ -28,14 +45,16 @@ def pages_needed(d):
     return want
 
 
-def render_page(doc, i):
-    pix = doc.load_page(i).get_pixmap(dpi=DPI, colorspace=pymupdf.csGRAY)
+def render_page(doc, i, dpi=DPI):
+    pix = doc.load_page(i).get_pixmap(dpi=dpi, colorspace=pymupdf.csGRAY)
     return np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width).copy()
 
 
 def main(results, pairs_path, shard, nshards, out, done_path=None):
     shard, nshards = int(shard), int(nshards)
     done = json.load(open(done_path)) if done_path and os.path.exists(done_path) else {}
+    # redo pairs made before alignment scores were stored
+    done = {k: v for k, v in done.items() if all(len(e) >= 5 for e in v.get("p", {}).values())}
     pairs = {pair_key(p): p for p in json.load(open(pairs_path))}
     todo = []
     for key in sorted(os.listdir(results)):
@@ -71,15 +90,16 @@ def main(results, pairs_path, shard, nshards, out, done_path=None):
                 for pn, po in sorted(want.items()):
                     new = render_page(docs["new"], pn)
                     old = render_page(docs["old"], po)
-                    H, inl = register(old, new)
-                    if H is not None:
+                    H, fit = align(d, docs, pn, po)
+                    ok = H is not None and fit >= FIT_OK
+                    if ok:
                         warped = cv2.warpPerspective(old, H, (new.shape[1], new.shape[0]), borderValue=255)
                     else:
                         warped = cv2.resize(old, (new.shape[1], new.shape[0]))
                     for suffix, img in (("", new), ("-old", warped)):
                         body = cv2.imencode(".webp", img, [cv2.IMWRITE_WEBP_QUALITY, 50])[1].tobytes()
                         futs.append(pool.submit(r2.put, s3, f"jfk/{key}/{pn}{suffix}.webp", body))
-                    entry[str(pn)] = [new.shape[1], new.shape[0], int(H is not None), po]
+                    entry[str(pn)] = [new.shape[1], new.shape[0], int(ok), po, fit]
                 for f in futs:
                     f.result()
                 n_img += len(futs)

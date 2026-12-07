@@ -133,6 +133,7 @@ def run(old_pdf, new_pdf, out_dir, overlays=False, years=None):
             report["page_pairs"].append(entry)
             continue
         entry["status"] = "ok"
+        entry["H"] = [round(float(v), 6) for v in H.ravel()]
         new, old = new_imgs[j], old_imgs[i]
         size = (new.shape[1], new.shape[0])
         old_w = cv2.warpPerspective(old, H, size, borderValue=255)

@@ -50,20 +50,44 @@
 
   function record(R) {
     var tabs = $$(".tabs button"), work = $("#work"), note = $("#note"), links = $("#links");
-    var state = { comp: null, page: null, filter: "all", sel: null, pos: 50, boxes: true, mode: "wipe", fit: "page" };
-    try { state.mode = localStorage.ovMode || "wipe"; state.fit = localStorage.ovFit || "page"; } catch (e) {}
+    var state = { comp: null, page: null, filter: "all", sel: null, pos: 50, boxes: true, mode: "wipe", view: "one", zoom: 1 };
+    try { state.mode = localStorage.ovMode || "wipe"; state.view = localStorage.ovView || "one"; } catch (e) {}
+    var ZOOMS = [0.6, 0.8, 1, 1.5, 2, 3], io = null;
+    var IC = {
+      prev: '<path d="M11 4L6 9l5 5"/>', next: '<path d="M7 4l5 5-5 5"/>',
+      wipe: '<rect x="2.5" y="2.5" width="13" height="13"/><path d="M9 1v16"/><path d="M5.5 9h-1M13.5 9h-1"/>',
+      side: '<rect x="1.5" y="3.5" width="6.5" height="11"/><rect x="10" y="3.5" width="6.5" height="11"/>',
+      one: '<rect x="4.5" y="1.5" width="9" height="15"/><path d="M7 5h4M7 8h4M7 11h3"/>',
+      all: '<rect x="4.5" y="1.5" width="9" height="6"/><rect x="4.5" y="10.5" width="9" height="6"/>',
+      zin: '<circle cx="8" cy="8" r="5.5"/><path d="M12 12l4.5 4.5M5.5 8h5M8 5.5v5"/>',
+      zout: '<circle cx="8" cy="8" r="5.5"/><path d="M12 12l4.5 4.5M5.5 8h5"/>',
+      boxes: '<rect x="2.5" y="2.5" width="13" height="13" stroke-dasharray="2.5 2"/><rect x="6" y="6" width="6" height="6" fill="currentColor" stroke="none"/>',
+      fs: '<path d="M2 7V2h5M11 2h5v5M16 11v5h-5M7 16H2v-5"/>', fsx: '<path d="M7 2v5H2M16 7h-5V2M11 16v-5h5M2 11h5v5"/>'
+    };
+    function ic(n) { return '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">' + IC[n] + "</svg>"; }
+    function ib(attr, icon, label, pressed) { return '<button class="ib" ' + attr + ' title="' + label + '" aria-label="' + label + '"' + (pressed == null ? "" : ' aria-pressed="' + pressed + '"') + ">" + ic(icon) + "</button>"; }
     function step(d) {
       var ps = pagesOf(state.comp), i = ps.indexOf(state.page);
       var n = ps[Math.max(0, Math.min(ps.length - 1, (i < 0 ? 0 : i) + d))];
-      if (n != null && n !== state.page) { state.sel = null; showPage(n); drawList(); }
+      if (n != null && n !== state.page) { state.sel = null; goPage(n, true); drawList(); }
     }
     document.addEventListener("keydown", function (e) {
-      if (!document.fullscreenElement && !$(".pseudo-fs")) return;
-      if (e.key === "ArrowRight" || e.key === "PageDown") { step(1); e.preventDefault(); }
-      if (e.key === "ArrowLeft" || e.key === "PageUp") { step(-1); e.preventDefault(); }
+      if (!$("#viewer")) return;
+      var t = e.target && e.target.tagName;
+      if (t === "INPUT" || t === "SELECT" || t === "TEXTAREA") return;
+      if (e.key === "ArrowRight" || e.key === "PageDown" || e.key === "j") { step(1); e.preventDefault(); }
+      if (e.key === "ArrowLeft" || e.key === "PageUp" || e.key === "k") { step(-1); e.preventDefault(); }
+      if (e.key === "+" || e.key === "=") zoom(1);
+      if (e.key === "-") zoom(-1);
       if (e.key === "Escape" && $(".pseudo-fs")) $(".pseudo-fs").classList.remove("pseudo-fs");
     });
-    document.addEventListener("fullscreenchange", function () { var b = $("#fsb"); if (b) b.textContent = document.fullscreenElement ? "Exit full screen ✕" : "Full screen ⤢"; });
+    document.addEventListener("fullscreenchange", function () { var b = $("#fsb"); if (b) { b.innerHTML = ic(document.fullscreenElement ? "fsx" : "fs"); b.title = document.fullscreenElement ? "Exit full screen" : "Full screen"; } });
+    function zoom(d) {
+      var i = ZOOMS.indexOf(state.zoom); i = Math.max(0, Math.min(ZOOMS.length - 1, i + d));
+      state.zoom = ZOOMS[i];
+      var sw = $("#stagewrap"); if (sw) sw.style.setProperty("--z", state.zoom);
+      var zl = $("#zl"); if (zl) zl.textContent = Math.round(state.zoom * 100) + "%";
+    }
     function pick(key) {
       var c = R.comps.filter(function (x) { return x.key === key; })[0] || R.comps[0];
       state.comp = c; state.sel = null;
@@ -99,39 +123,48 @@
       return true;
     }
     function drawWork() {
-      var c = state.comp, pages = pagesOf(c), img = c.img && c.img.p ? c.img : null;
+      var c = state.comp, pages = pagesOf(c);
       var nR = c.findings.filter(function (f) { return f.k === "r" || f.k === "i"; }).length;
       var nH = c.findings.length - nR;
       var nB = c.findings.filter(function (f) { return f.b >= 2; }).length;
+      var kinds = {};
+      c.findings.forEach(function (f) { kinds[f.p] = (kinds[f.p] || "") + (f.k === "h" || f.k === "hi" ? "h" : "r"); });
+      var base = "/img/jfk/" + encodeURIComponent(c.key) + "/";
+      var thumbs = pages.map(function (p) {
+        var im = c.img && c.img.p && c.img.p[String(p)], k = kinds[p] || "";
+        var dot = k.indexOf("r") >= 0 && k.indexOf("h") >= 0 ? "rh" : k.indexOf("h") >= 0 ? "h" : "r";
+        return '<button class="th" data-p="' + p + '" title="Page ' + (p + 1) + '">' + (im ? '<img loading="lazy" src="' + base + p + '.webp' + (im.length > 4 ? "?v=2" : "") + '" alt="">' : '<span class="ph"></span>') +
+          '<span class="n"><i class="dot ' + dot + '"></i>' + (p + 1) + "</span></button>";
+      }).join("");
       work.innerHTML =
-        '<div class="viewer" id="viewer"><div class="vbar"><span class="lbl">Pages with changes</span><div class="pages">' +
-        pages.map(function (p) { return '<button data-p="' + p + '">' + (p + 1) + "</button>"; }).join("") +
-        '</div></div><div class="vtools"><div class="seg"><button data-nav="-1" aria-label="Previous page with changes">◀</button><button data-nav="1" aria-label="Next page with changes">▶</button></div>' +
-        '<div class="seg">' + seg("mode", "wipe", "Wipe") + seg("mode", "side", "Side by side") + '</div>' +
-        '<div class="seg">' + seg("fit", "page", "Whole page") + seg("fit", "width", "Full width") + '</div>' +
-        '<label class="bxl"><input type="checkbox" id="bx"' + (state.boxes ? " checked" : "") + '> Boxes</label>' +
-        '<button class="fsb" id="fsb">Full screen ⤢</button></div><div class="stagewrap" id="stagewrap"></div></div>' +
+        '<div class="viewer" id="viewer"><div class="vhead"><div class="vtools">' +
+        '<div class="ig">' + ib('data-nav="-1"', "prev", "Previous page with changes") + '<span class="pgl" id="pgl"></span>' + ib('data-nav="1"', "next", "Next page with changes") + "</div>" +
+        '<div class="ig">' + ib('data-mode="wipe"', "wipe", "Wipe between releases", state.mode === "wipe") + ib('data-mode="side"', "side", "Side by side", state.mode === "side") + "</div>" +
+        '<div class="ig">' + ib('data-view="one"', "one", "One page at a time", state.view === "one") + ib('data-view="all"', "all", "Scroll through all changed pages", state.view === "all") + "</div>" +
+        '<div class="ig">' + ib('data-z="-1"', "zout", "Smaller") + '<span class="zl" id="zl">' + Math.round(state.zoom * 100) + "%</span>" + ib('data-z="1"', "zin", "Larger") + "</div>" +
+        '<div class="ig end">' + ib('id="bx"', "boxes", "Show boxes", state.boxes) + ib('id="fsb"', "fs", "Full screen") + "</div>" +
+        '</div><div class="thumbs" id="thumbs">' + thumbs + '</div></div><div class="stagewrap" id="stagewrap"></div></div>' +
         '<div class="findings"><div class="ffilter">' +
         btn("all", "All " + c.findings.length) + btn("big", "Major + notable " + nB) + btn("r", "Revealed " + nR) + (nH ? btn("h", "Hidden again " + nH) : "") +
         '</div><div class="flist" id="flist"></div></div>';
-      function seg(k, v, t) { return '<button data-' + k + '="' + v + '" aria-pressed="' + (state[k] === v) + '">' + t + "</button>"; }
       function btn(k, t) { return '<button data-f="' + k + '" aria-pressed="' + (state.filter === k) + '">' + t + "</button>"; }
-      $$(".vbar .pages button", work).forEach(function (b) { b.onclick = function () { state.sel = null; showPage(+b.getAttribute("data-p")); drawList(); }; });
+      $$(".th", work).forEach(function (b) { b.onclick = function () { state.sel = null; goPage(+b.getAttribute("data-p"), true); drawList(); }; });
       $$(".ffilter button", work).forEach(function (b) { b.onclick = function () { state.filter = b.getAttribute("data-f"); drawWork(); }; });
-      $("#bx").onchange = function () { state.boxes = this.checked; $$(".stage").forEach(function (st) { st.classList.toggle("noboxes", !state.boxes); }); };
-      $$("[data-mode]", work).forEach(function (b) { b.onclick = function () { state.mode = b.getAttribute("data-mode"); try { localStorage.ovMode = state.mode; } catch (e) {} syncSeg(); showPage(state.page); }; });
-      $$("[data-fit]", work).forEach(function (b) { b.onclick = function () { state.fit = b.getAttribute("data-fit"); try { localStorage.ovFit = state.fit; } catch (e) {} syncSeg(); showPage(state.page); }; });
+      $("#bx").onclick = function () { state.boxes = !state.boxes; this.setAttribute("aria-pressed", state.boxes); $$(".stage").forEach(function (st) { st.classList.toggle("noboxes", !state.boxes); }); };
+      $$("[data-mode]", work).forEach(function (b) { b.onclick = function () { state.mode = b.getAttribute("data-mode"); try { localStorage.ovMode = state.mode; } catch (e) {} sync(); render(); }; });
+      $$("[data-view]", work).forEach(function (b) { b.onclick = function () { state.view = b.getAttribute("data-view"); try { localStorage.ovView = state.view; } catch (e) {} sync(); render(); }; });
       $$("[data-nav]", work).forEach(function (b) { b.onclick = function () { step(+b.getAttribute("data-nav")); }; });
+      $$("[data-z]", work).forEach(function (b) { b.onclick = function () { zoom(+b.getAttribute("data-z")); }; });
       $("#fsb").onclick = function () {
         var v = $("#viewer");
         if (document.fullscreenElement) document.exitFullscreen();
         else if (v.requestFullscreen) v.requestFullscreen(); else v.classList.toggle("pseudo-fs");
       };
-      function syncSeg() {
+      function sync() {
         $$("[data-mode]", work).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-mode") === state.mode); });
-        $$("[data-fit]", work).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-fit") === state.fit); });
+        $$("[data-view]", work).forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-view") === state.view); });
       }
-      drawList(); showPage(state.page);
+      drawList(); render();
     }
     function drawList() {
       var c = state.comp, fl = $("#flist");
@@ -147,7 +180,7 @@
         b.onclick = function () {
           var i = +b.getAttribute("data-i"), f = state.comp.findings[i];
           state.sel = i; $$(".fitem", fl).forEach(function (x) { x.classList.toggle("on", x === b); });
-          if (state.page !== f.p) showPage(f.p); else markSel();
+          if (state.page !== f.p || state.view === "all") goPage(f.p, false); else markSel();
           var st = $(".stage .box.on");
           if (st && window.innerWidth < 1000) $("#stagewrap").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
           else if (st) st.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
@@ -157,43 +190,80 @@
     function markSel() {
       $$(".stage .box").forEach(function (b) { b.classList.toggle("on", +b.getAttribute("data-i") === state.sel); });
     }
-    function showPage(p) {
+    function mark(p) {
       state.page = p;
-      $$(".vbar .pages button").forEach(function (b) { b.setAttribute("aria-pressed", +b.getAttribute("data-p") === p ? "true" : "false"); });
-      var c = state.comp, sw = $("#stagewrap"), im = c.img && c.img.p && c.img.p[String(p)];
-      if (p == null || !im) {
-        sw.innerHTML = '<div class="noimg"><p class="lbl plain">Page image not ready yet</p><p class="muted" style="margin-top:8px">The list on the right still shows every change. Open the original PDFs below to see the page.</p></div>';
-        return;
-      }
+      var ps = pagesOf(state.comp), i = ps.indexOf(p), l = $("#pgl");
+      if (l) l.innerHTML = p == null ? "No pages" : "Page " + (p + 1) + ' <span class="muted">' + (i + 1) + "/" + ps.length + "</span>";
+      $$(".th").forEach(function (b) {
+        var on = +b.getAttribute("data-p") === p; b.setAttribute("aria-pressed", on);
+        if (on) { var t = $("#thumbs"); if (t) t.scrollTo({ left: b.offsetLeft - t.clientWidth / 2 + b.clientWidth / 2, behavior: reduce ? "auto" : "smooth" }); }
+      });
+    }
+    function goPage(p, scroll) {
+      if (state.view === "all") {
+        mark(p); markSel();
+        var sec = $('.pgs[data-p="' + p + '"]');
+        if (sec && scroll) sec.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+      } else { state.page = p; render(); }
+    }
+    function showPage(p) { goPage(p, true); }
+    function pageHTML(p) {
+      var c = state.comp, im = c.img && c.img.p && c.img.p[String(p)];
+      if (!im) return '<section class="pgs" data-p="' + p + '"><div class="noimg"><p class="lbl plain">Page ' + (p + 1) + ': image not ready yet</p><p class="muted" style="margin-top:8px">The list still shows every change. The original PDFs are linked below.</p></div></section>';
       var W = im[0], H = im[1], s = c.img.s, base = "/img/jfk/" + encodeURIComponent(c.key) + "/" + p;
+      var q = im.length > 4 ? "?v=2" : "";
+      var aligned = im[2] !== 0 && !(im.length > 4 && im[4] < 0.6);
+      var mode = aligned ? state.mode : "side";
       var boxes = c.findings.map(function (f, i) {
         if (f.p !== p || !f.bb || !visible(f)) return "";
         var pad = 4, x = f.bb[0] * s - pad, y = f.bb[1] * s - pad, w = f.bb[2] * s + 2 * pad, h = f.bb[3] * s + 2 * pad;
         return '<div class="box ' + f.k + '" data-i="' + i + '" style="left:' + (100 * x / W) + "%;top:" + (100 * y / H) + "%;width:" + (100 * w / W) + "%;height:" + (100 * h / H) + '%"></div>';
       }).join("");
       var cls = "stage" + (state.boxes ? "" : " noboxes"), ar = "aspect-ratio:" + W + "/" + H + ";--arw:" + W + ";--arh:" + H;
-      var bx = '<div class="boxes">' + boxes + "</div>";
+      var bx = '<div class="boxes">' + boxes + "</div>", lazy = state.view === "all" ? ' loading="lazy"' : "";
       var oldAlt = "Page " + (p + 1) + " in the " + esc(c.old) + " release, lined up with the newer page", newAlt = "Page " + (p + 1) + " in the " + esc(c.new) + " release";
+      var head = '<div class="pgh"><span class="lbl plain">Page ' + (p + 1) + "</span>" + (aligned ? "" : '<span class="lbl plain muted">These two scans could not be lined up exactly, so they are shown side by side</span>') + "</div>";
       var html;
-      if (state.mode === "side") {
-        html = '<div class="pair"><figure><figcaption class="lbl plain">' + esc(c.old) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img src="' + base + '-old.webp" alt="' + oldAlt + '">' + bx + "</div></figure>" +
-          '<figure><figcaption class="lbl plain">' + esc(c.new) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img src="' + base + '.webp" alt="' + newAlt + '">' + bx + "</div></figure></div>";
+      if (mode === "side") {
+        html = '<div class="pair" style="' + ar + '"><figure><figcaption class="lbl plain">' + esc(c.old) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '-old.webp' + q + '" alt="' + oldAlt + '">' + (aligned ? bx : "") + "</div></figure>" +
+          '<figure><figcaption class="lbl plain">' + esc(c.new) + ' release</figcaption><div class="' + cls + '" style="' + ar + '"><img' + lazy + ' src="' + base + '.webp' + q + '" alt="' + newAlt + '">' + bx + "</div></figure></div>";
       } else {
-        html = '<div class="' + cls + '" style="' + ar + '">' +
-          '<img class="new" src="' + base + '.webp" width="' + W + '" height="' + H + '" alt="' + newAlt + '">' +
-          '<img class="old" src="' + base + '-old.webp" width="' + W + '" height="' + H + '" alt="' + oldAlt + '">' + bx + '<div class="handle"></div>' +
-          '<span class="side l lbl plain">◀ ' + esc(c.old) + ' release</span><span class="side rr lbl plain">' + esc(c.new) + ' release ▶</span>' +
+        html = '<div class="' + cls + ' wipe-st" style="' + ar + '">' +
+          '<img' + lazy + ' class="new" src="' + base + '.webp' + q + '" width="' + W + '" height="' + H + '" alt="' + newAlt + '">' +
+          '<img' + lazy + ' class="old" src="' + base + '-old.webp' + q + '" width="' + W + '" height="' + H + '" alt="' + oldAlt + '">' + bx + '<div class="handle"></div>' +
+          '<span class="side l lbl plain">' + esc(c.old) + '</span><span class="side rr lbl plain">' + esc(c.new) + '</span>' +
           '<input class="slider" type="range" min="0" max="100" value="' + state.pos + '" aria-label="Wipe between the ' + esc(c.old) + " and " + esc(c.new) + ' release"></div>';
       }
-      sw.className = "stagewrap fit-" + state.fit + " mode-" + state.mode;
-      sw.innerHTML = html + '<p class="lbl plain muted vhint">Page ' + (p + 1) + " · " + (state.mode === "wipe" ? "Drag across the page to wipe between releases. " : "") + "Green: revealed. Coral: hidden again.</p>";
-      var st = $(".stage", sw), sl = $(".slider", st);
-      if (sl) {
+      return '<section class="pgs" data-p="' + p + '">' + head + html + "</section>";
+    }
+    function render() {
+      var c = state.comp, sw = $("#stagewrap"), ps = pagesOf(c);
+      if (io) { io.disconnect(); io = null; }
+      if (state.page == null || ps.indexOf(state.page) < 0) state.page = ps.length ? ps[0] : null;
+      sw.className = "stagewrap v-" + state.view + " mode-" + state.mode;
+      sw.style.setProperty("--z", state.zoom);
+      if (state.page == null) { sw.innerHTML = '<div class="noimg"><p class="lbl plain">No page-level changes to show</p></div>'; mark(null); return; }
+      var list = state.view === "all" ? ps : [state.page];
+      sw.innerHTML = list.map(pageHTML).join("") + '<p class="lbl plain muted vhint">' + (state.mode === "wipe" ? "Drag across a page to wipe between releases. " : "") + "Green: revealed. Coral: hidden again. Arrow keys change page.</p>";
+      $$(".wipe-st", sw).forEach(function (st) {
+        var sl = $(".slider", st);
         var set = function (v) { state.pos = v; $(".old", st).style.clipPath = "inset(0 " + (100 - v) + "% 0 0)"; $(".handle", st).style.left = v + "%"; };
         sl.oninput = function () { set(+sl.value); };
         set(state.pos);
+      });
+      mark(state.page); markSel();
+      if (state.view === "all") {
+        var first = true;
+        io = new IntersectionObserver(function (es) {
+          if (first) { first = false; return; }
+          var best = null;
+          es.forEach(function (e) { if (e.isIntersecting && (!best || e.boundingClientRect.top < best.boundingClientRect.top)) best = e; });
+          if (best) mark(+best.target.getAttribute("data-p"));
+        }, { root: document.fullscreenElement ? $("#viewer") : null, rootMargin: "-30% 0px -60% 0px" });
+        $$(".pgs", sw).forEach(function (x) { io.observe(x); });
+        var sec = $('.pgs[data-p="' + state.page + '"]', sw);
+        if (sec && sec !== $(".pgs", sw)) setTimeout(function () { sec.scrollIntoView({ block: "start" }); }, 0);
       }
-      markSel();
     }
     tabs.forEach(function (b) { b.onclick = function () { pick(b.getAttribute("data-key")); }; });
     var want = (location.hash || "").slice(1), start = R.topcomp;
