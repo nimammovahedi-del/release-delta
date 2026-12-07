@@ -86,7 +86,7 @@ def kc(k):
 
 def page(path, title, body, desc=None, active=None):
     desc = desc or BRAND["tagline"]
-    nav = [("/reveals/", "Reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse")]
+    nav = [("/collections/", "Collections"), ("/reveals/", "Reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse")]
     navh = "".join(f'<a href="{u}"{" aria-current=page" if u == active else ""}>{t}</a>' for u, t in nav)
     full = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
@@ -249,13 +249,76 @@ def build():
     fcards = "".join(
         f'<a class="story" href="/r/{rif}/#{h}"><div class="thumb"' + (f'><img src="/static/feature/{img}.webp" alt="">' if img else ' style="background:var(--mint)"><img src="/static/halftone-ink.png" alt="" style="image-rendering:pixelated">') +
         f'</div><span class="kicker">{k}</span><h3>{E(t)}</h3><p class="muted">{E(d)}</p></a>' for rif, h, img, k, t, d, _ in feats)
+    # ---------- collections ----------
+    COLLS = json.load(open(os.path.join(ROOT, "site/collections.json")))
+    STATUS = {"live": "Live", "next": "Next up", "planned": "Planned"}
+    def span_txt(c):
+        ys = c["releases"]
+        if c["status"] == "live":
+            return f"Live · {len(ys)} releases, {ys[0]}–{ys[-1]}"
+        return STATUS[c["status"]].replace(" up", "")
+    colls_html = "".join(
+        (f'<a href="{c["url"]}" class="on"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></a>' if c["status"] == "live" and c["url"]
+         else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in COLLS)
+    n_all = len(meta) or len(recs)
+    n_changed = len(recs)
+    ag_rev, ag_n = collections.Counter(), collections.Counter()
+    for m in meta.values():
+        ag_n[agency(m) or "Unknown"] += 1
+    for r in recs:
+        ag_rev[agency(r["meta"]) or "Unknown"] += sum(c["n"]["r"] for c in r["comps"])
+    ag_top = [(a, v) for a, v in ag_rev.most_common(8) if a != "Unknown"][:8]
+    ag_max = max([v for _, v in ag_top] or [1])
+    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee (SGO)", "ARMY": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department"}
+    ag_rows = "".join(
+        f'<tr class="go" data-href="/browse/?q={urllib.parse.quote_plus(a)}"><td>{E(AG_NAME.get(a.upper(), a))}</td><td class="mono"><span class="b" style="width:{max(2, 220 * v / ag_max):.0f}px"></span>{v:,}</td><td class="mono">{ag_n[a]:,}</td></tr>'
+        for a, v in ag_top)
+
+    def track(ys, live):
+        if not ys:
+            return '<div class="track"><i></i><b></b><i></i></div><div class="yrs"><span>Releases to be mapped</span></div>'
+        t = "<b></b>".join(f'<i class="{"f" if live else ""}"></i>' for _ in ys)
+        return f'<div class="track">{t}</div><div class="yrs">' + "".join(f"<span>{y}</span>" for y in ys) + "</div>"
+    ccards = []
+    for c in COLLS:
+        live = c["status"] == "live"
+        nums = (f'<div class="nums"><div><big>{totals["revealed"]:,}</big>Revealed</div><div><big>{n_hidden_text:,}</big>Hidden again</div></div>' if live
+                else '<div class="nums muted"><div><big>—</big>Revealed</div><div><big>—</big>Hidden again</div></div>')
+        inner = (f'<span class="st {c["status"]}">{STATUS[c["status"]]}</span><div class="lbl plain muted">{E(c["publisher"])}</div><h3>{E(c["name"])}</h3>'
+                 f'<p style="font-size:15px">{E(c["description"])}</p>{nums}{track(c["releases"], live)}')
+        ccards.append(f'<a href="{c["url"]}" class="cc">{inner}</a>' if live and c["url"] else f'<div class="cc off">{inner}</div>')
+    n_live = sum(1 for c in COLLS if c["status"] == "live")
+    cstats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in [
+        ("Collections live", n_live, ""), ("Records tracked", n_all, ""), ("Passages revealed", totals["revealed"], "mint"), ("Collections in the queue", len(COLLS) - n_live, "")])
+    page("/collections/", f"Collections · {NAME}", f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:20px">Collections</div><div class="display" style="font-size:clamp(56px,9vw,160px)">Every release,<br>overlaid.</div></div>
+<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:16px"><p class="lead">Governments release the same documents more than once. Each collection lines up every version and shows what was revealed, and what was covered again.</p></div></section>
+<section class="row c4 stats4" style="padding:0">{cstats}</section>
+<section class="cgrid">{''.join(ccards)}</section>""", desc="Collections of government records that were released more than once, compared version by version.", active="/collections/")
+
+    jfk = next(c for c in COLLS if c["slug"] == "jfk")
+    sub = f'<nav class="sub" aria-label="Collection"><a href="/collections/">← All collections</a><a class="on" href="/c/jfk/" aria-current="page">Overview</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse {n_all:,} records</a></nav>'
+    jstats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in [
+        ("Records", n_all, ""), ("Records that changed", n_changed, ""), ("Passages revealed", totals["revealed"], "mint"), ("Hidden again", n_hidden_text, "coral")])
+    start_cards = "".join(
+        f'<a class="story sh" href="/r/{rif}/#{h}">' + (f'<img src="/static/feature/{img}.webp" alt="">' if img else '<div class="ph m"></div>') +
+        f'<div class="lbl">{k}</div><div class="sh-t">{E(t)}</div></a>' for rif, h, img, k, t, d, _ in feats)
+    page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""{sub}
+<section class="row c31"><div><span class="st live" style="display:inline-block;margin-bottom:18px">Live</span><div class="display" style="font-size:clamp(48px,7.6vw,132px)">{E(jfk['name'])}</div></div>
+<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:14px"><p class="lead">The National Archives has released this collection {len(jfk['releases'])} times since {jfk['releases'][0]}. Each version is compared with the one before.</p><a class="btn" href="/reveals/">Biggest reveals</a></div></section>
+<section class="row c4 stats4" style="padding:0">{jstats}</section>
+{rel_section}
+<section class="row split"><div style="padding:0"><div class="sect-h"><h2>By agency</h2><span class="lbl hide-xs">Revealed passages</span></div>
+<table class="tbl agt"><thead><tr><th>Agency</th><th>Revealed</th><th>Records</th></tr></thead><tbody>{ag_rows}</tbody></table></div>
+<div style="padding:0"><div class="sect-h"><h2>Start here</h2></div>{start_cards}</div></section>""",
+         desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {len(jfk['releases'])} releases.", active="/collections/")
+
     home = f"""
 <section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">Government records, release by release</div>
 <div class="display">See what<br>they covered.</div>
 <form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
 <div class="qtags"><span class="lbl plain">Try</span><a href="/search/?q=Oswald">Oswald</a><a href="/search/?q=Mexico+City">Mexico City</a><a href="/search/?q=DOJ">Justice Dept</a><a href="/search/?q=Castro">Castro</a><a href="/search/?q=KGB">KGB</a></div>
 <p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
-<div class="colls"><a href="/browse/" class="on"><i></i>JFK Assassination Records <span>Live · 6 releases, 2017–2025</span></a><span class="soon"><i></i>Epstein files <span>Next</span></span><span class="soon"><i></i>Mueller report <span>Planned</span></span></div></div>
+<div class="colls">{colls_html}<a href="/collections/" class="all">All collections →</a></div></div>
 <div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
 <a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
 <section class="row c4 stats4" style="padding:0">{stat_html}</section>
@@ -385,7 +448,7 @@ def build():
         page(f"/r/{r['rif']}/", f"{short(title_of(r), 70)} · {r['rif']} · {NAME}", body, desc=short(desc, 200))
 
     # ---------- misc ----------
-    urls = ["/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + [f"/r/{r['rif']}/" for r in recs]
+    urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + [f"/r/{r['rif']}/" for r in recs]
     open(os.path.join(DIST, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
                                                         "".join(f"<url><loc>{BRAND['site_url']}{u}</loc></url>" for u in urls) + "</urlset>")
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
