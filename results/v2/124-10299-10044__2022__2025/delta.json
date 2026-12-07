@@ -176,8 +176,8 @@
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "JFK (g)(2)(D)",
    "chars": 13,
    "words": 2,
@@ -194,9 +194,9 @@
     32
    ],
    "conf": 80.0,
-   "salience": 30,
-   "band": 1,
-   "flag": "hidden-in-2025"
+   "salience": 0,
+   "band": 0,
+   "flag": "ocr-noise"
   }
  ],
  "summary": {
@@ -208,17 +208,18 @@
   "contents": "same",
   "revealed_spans": 3,
   "revealed_chars": 20,
-  "hidden_spans": 1,
-  "hidden_chars": 13,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 2,
-   "1": 2,
+   "0": 3,
+   "1": 1,
    "2": 2,
    "3": 0
   },
   "top_salience": 51,
   "reason_labels": [
+   "JFK (g)(2)(D)",
    "JFK Act 5 (g)(2)(D)"
   ]
  },

@@ -400,14 +400,14 @@
     14
    ],
    "conf": 93.0,
-   "salience": 19,
+   "salience": 24,
    "band": 1
   },
   {
    "page_new": 10,
    "page_old": 10,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "44USC2107(5)(g)(2)(D)|",
    "chars": 22,
    "words": 1,
@@ -426,7 +426,7 @@
    "conf": 87.0,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 11,
@@ -495,8 +495,10 @@
    "2": 0,
    "3": 0
   },
-  "top_salience": 23,
-  "reason_labels": []
+  "top_salience": 24,
+  "reason_labels": [
+   "44USC2107(5)(g)(2)(D)|"
+  ]
  },
  "rescored": true
 }

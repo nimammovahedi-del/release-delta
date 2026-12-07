@@ -75,8 +75,8 @@
     24
    ],
    "conf": 88.5,
-   "salience": 14,
-   "band": 0
+   "salience": 19,
+   "band": 1
   },
   {
    "page_new": 0,
@@ -99,14 +99,14 @@
     14
    ],
    "conf": 95.3,
-   "salience": 45,
+   "salience": 50,
    "band": 2
   },
   {
    "page_new": 0,
    "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "2107(5) (g) (2) (D) (4)",
    "chars": 23,
    "words": 5,
@@ -125,7 +125,7 @@
    "conf": 91.4,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 1,
@@ -148,7 +148,7 @@
     28
    ],
    "conf": 75.5,
-   "salience": 8,
+   "salience": 12,
    "band": 0
   },
   {
@@ -172,8 +172,8 @@
     32
    ],
    "conf": 95.0,
-   "salience": 32,
-   "band": 1
+   "salience": 37,
+   "band": 2
   },
   {
    "page_new": 1,
@@ -196,7 +196,7 @@
     19
    ],
    "conf": 93.5,
-   "salience": 47,
+   "salience": 52,
    "band": 2
   },
   {
@@ -220,7 +220,7 @@
     19
    ],
    "conf": 86.0,
-   "salience": 10,
+   "salience": 14,
    "band": 0
   },
   {
@@ -244,14 +244,14 @@
     14
    ],
    "conf": 95.3,
-   "salience": 49,
+   "salience": 54,
    "band": 2
   },
   {
    "page_new": 1,
    "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "2107(5) (g) (2) (D) (4)",
    "chars": 23,
    "words": 5,
@@ -270,7 +270,7 @@
    "conf": 90.6,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   }
  ],
  "summary": {
@@ -280,19 +280,21 @@
   "pages_ok": 2,
   "ocr_pages": 4,
   "contents": "same",
-  "revealed_spans": 4,
-  "revealed_chars": 40,
+  "revealed_spans": 5,
+  "revealed_chars": 47,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 5,
+   "0": 4,
    "1": 1,
-   "2": 3,
+   "2": 4,
    "3": 0
   },
-  "top_salience": 49,
-  "reason_labels": []
+  "top_salience": 54,
+  "reason_labels": [
+   "2107(5) (g) (2) (D) (4)"
+  ]
  },
  "rescored": true
 }

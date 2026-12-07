@@ -123,8 +123,8 @@
   {
    "page_new": 2,
    "page_old": 2,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "44USC2107(5)(g)(2)(D))",
    "chars": 22,
    "words": 1,
@@ -143,7 +143,7 @@
    "conf": 60.0,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   }
  ],
  "summary": {
@@ -165,7 +165,9 @@
    "3": 0
   },
   "top_salience": 23,
-  "reason_labels": []
+  "reason_labels": [
+   "44USC2107(5)(g)(2)(D))"
+  ]
  },
  "rescored": true
 }

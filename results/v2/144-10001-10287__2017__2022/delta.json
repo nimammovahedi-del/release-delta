@@ -165,8 +165,8 @@
   {
    "page_new": 2,
    "page_old": 2,
-   "kind": "hidden",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "SC2107(5)(g)(2)(D)",
    "chars": 18,
    "words": 1,
@@ -185,7 +185,7 @@
    "conf": 57.0,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "ocr-noise"
   },
   {
    "page_new": 3,
@@ -377,7 +377,9 @@
    "3": 0
   },
   "top_salience": 50,
-  "reason_labels": []
+  "reason_labels": [
+   "SC2107(5)(g)(2)(D)"
+  ]
  },
  "rescored": true
 }
