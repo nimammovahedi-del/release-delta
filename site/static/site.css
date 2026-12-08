@@ -1,7 +1,7 @@
 /* Release Delta. Swiss grid, square corners, 1px rules, mint accent. */
 :root{
-  --ink:#232323; --paper:#fff; --grey:#D9D9D9; --soft:#F3F3F3; --mid:#8A8A8A;
-  --mint:#A1FFCB; --mint-deep:#1E9E5A; --coral:#FFA08C; --coral-deep:#C23A22;
+  --ink:#111111; --paper:#fff; --grey:#DADADA; --soft:#F4F4F4; --mid:#8A8A8A;
+  --mint:#7CF5B0; --mint-deep:#0B8A47; --coral:#FF6B4A; --coral-deep:#B42B10;
   --line:1px solid var(--grey);
   --sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -159,10 +159,10 @@ tr.go:hover .q.r,tr.go:hover .q.h{box-shadow:none}
 .stage img{width:100%;height:auto}
 .stage .old{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}
 .stage .boxes{position:absolute;inset:0;pointer-events:none}
-.stage .box{position:absolute;outline:1.5px solid rgba(35,35,35,.5);mix-blend-mode:multiply}
-.stage .box.r{background:rgba(161,255,203,.3);outline-color:#1E9E5A}
-.stage .box.h,.stage .box.hi{background:rgba(255,160,140,.3);outline-color:#C23A22}
-.stage .box.i{background:rgba(161,255,203,.2);outline-style:dashed;outline-color:#1E9E5A}
+.stage .box{position:absolute;outline:1.5px solid rgba(17,17,17,.5);mix-blend-mode:multiply}
+.stage .box.r{background:rgba(124,245,176,.3);outline-color:#0B8A47}
+.stage .box.h,.stage .box.hi{background:rgba(255,107,74,.3);outline-color:#B42B10}
+.stage .box.i{background:rgba(124,245,176,.2);outline-style:dashed;outline-color:#0B8A47}
 .stage .box.on{outline:3px solid var(--ink);box-shadow:0 0 0 4px var(--mint)}
 .stage .box.h.on,.stage .box.hi.on{box-shadow:0 0 0 4px var(--coral)}
 .stage.noboxes .boxes{display:none}
@@ -417,3 +417,7 @@ a.cc:hover .st{outline-color:var(--paper)}
 .colls>*{padding:6px 0;font-size:14px}
 .colls .all{padding-top:10px}
 .note[hidden]{display:none!important}
+.legend{display:flex;gap:26px;flex-wrap:wrap;align-items:center;padding:var(--pad);font-size:15px}
+.legend .k{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:0}
+.legend .k.r{background:var(--mint);outline:1px solid var(--mint-deep)}.legend .k.h{background:var(--coral);outline:1px solid var(--coral-deep)}
+.legend a.lbl{margin-left:auto}
