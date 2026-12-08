@@ -421,3 +421,35 @@ a.cc:hover .st{outline-color:var(--paper)}
 .legend .k{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:0}
 .legend .k.r{background:var(--mint);outline:1px solid var(--mint-deep)}.legend .k.h{background:var(--coral);outline:1px solid var(--coral-deep)}
 .legend a.lbl{margin-left:auto}
+
+/* 2026-12-08 accessibility + refine (option B) */
+
+:root{--mid:#6B6B6B}
+.hero-copy .lead{color:#E6E6E6}.searchbar.inv input::placeholder{color:#B5B5B5}
+.lbl,.kicker,.cap,.nav a,.qtags a,.colls span,.tag,.chip{font-size:12.5px!important}
+.qtags a{min-height:36px;display:inline-flex;align-items:center}
+@media (pointer:coarse),(max-width:600px){
+ .nav a{min-height:44px}.searchbar input{min-height:52px}.searchbar .btn{min-width:88px}
+ .qtags a{min-height:44px;padding:0 14px}.colls a,.colls .soon{min-height:44px;display:flex;align-items:center}
+ .legend a.lbl,.sect-h .btn{min-height:44px;display:inline-flex;align-items:center}
+}
+
+
+.lbl,.kicker,.cap,.nav a,.colls span,.qtags .lbl{text-transform:none!important;letter-spacing:0!important;font-family:var(--sans)!important;font-size:14px!important}
+.nav a{font-weight:500}
+.hero-a{grid-template-columns:.9fr 1.35fr}
+.hero-copy .display{font-size:clamp(56px,6.4vw,112px)}
+.colls a,.colls .soon{border:0!important;padding:8px 0}
+.colls a span:after{content:"";}
+.stats4 .stat{min-height:140px}
+.stat .lbl{font-size:15px!important}
+.finds .story .kicker{display:inline-block;padding:4px 8px;background:var(--soft);font-size:13px!important}
+.finds .story h3{font-size:22px}
+.hero-doc .cap{font-size:14px!important}
+
+@media (pointer:coarse),(max-width:600px){.ib,.vtools button{min-width:44px;min-height:44px}.chip,.tag{min-height:32px;display:inline-flex;align-items:center}.top .hsearch input{min-height:44px}}
+.hero-copy .display{line-height:.92}
+.hero-copy{container-type:inline-size}
+.hero-copy .display,.hero-copy .display{font-size:min(16.5cqi,120px)!important;letter-spacing:-.045em}
+@media (max-width:1000px){.hero-a{grid-template-columns:1fr!important}.hero-copy{padding-bottom:28px}}
+@media (max-width:600px){.colls a span,.colls .soon span{font-size:13px!important;white-space:nowrap}}
