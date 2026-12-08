@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -32,11 +33,22 @@
    "inliers": 930,
    "fit": 0.923,
    "status": "ok",
+   "H": [
+    1.055238,
+    0.003432,
+    -22.363391,
+    -0.004236,
+    1.040219,
+    -36.679502,
+    4e-06,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 9,
     "hide": 10
    },
-   "revealed": 2,
+   "revealed": 1,
    "hidden": 1
   }
  ],
@@ -50,31 +62,6 @@
   2
  ],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Act of 1992 (44 USC.",
-   "chars": 20,
-   "words": 5,
-   "bbox_new": [
-    525,
-    1088,
-    153,
-    17
-   ],
-   "bbox_old": [
-    517,
-    1089,
-    146,
-    17
-   ],
-   "conf": 90.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 0,
    "page_old": 0,
@@ -137,7 +124,7 @@
   "hidden_chars": 11,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 1,
    "1": 1,
    "2": 0,
    "3": 0

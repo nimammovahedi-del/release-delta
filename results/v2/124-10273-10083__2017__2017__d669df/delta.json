@@ -18,8 +18,18 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
- "page_pairs": [],
+ "page_pairs": [
+  {
+   "old": 75,
+   "new": 75,
+   "match": 0.423,
+   "inliers": 0,
+   "fit": 0.118,
+   "status": "poor-fit"
+  }
+ ],
  "unmatched_old_pages": [
   0,
   1,
@@ -96,7 +106,6 @@
   72,
   73,
   74,
-  75,
   76,
   77,
   78,
@@ -405,7 +414,6 @@
   72,
   73,
   74,
-  75,
   76,
   77,
   78,
@@ -517,7 +525,7 @@
  "summary": {
   "pages_old": 307,
   "pages_new": 182,
-  "pages_matched": 0,
+  "pages_matched": 1,
   "pages_ok": 0,
   "ocr_pages": 0,
   "contents": "different",

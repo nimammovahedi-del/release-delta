@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -27,11 +28,22 @@
    "inliers": 343,
    "fit": 0.771,
    "status": "ok",
+   "H": [
+    0.993614,
+    0.00912,
+    -9.304479,
+    -0.006716,
+    1.000044,
+    -13.830547,
+    -7e-06,
+    8e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 44,
     "hide": 50
    },
-   "revealed": 2,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -898,58 +910,7 @@
   190,
   191
  ],
- "spans": [
-  {
-   "page_new": 0,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Assassination",
-   "chars": 13,
-   "words": 1,
-   "bbox_new": [
-    897,
-    166,
-    156,
-    13
-   ],
-   "bbox_old": [
-    905,
-    185,
-    155,
-    13
-   ],
-   "conf": 95.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Act of",
-   "chars": 6,
-   "words": 2,
-   "bbox_new": [
-    1029,
-    191,
-    72,
-    12
-   ],
-   "bbox_old": [
-    1037,
-    210,
-    71,
-    12
-   ],
-   "conf": 94.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  }
- ],
+ "spans": [],
  "summary": {
   "pages_old": 651,
   "pages_new": 192,
@@ -963,7 +924,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 0,
    "1": 0,
    "2": 0,
    "3": 0

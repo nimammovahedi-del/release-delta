@@ -28,6 +28,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -37,6 +38,17 @@
    "inliers": 4998,
    "fit": 1.0,
    "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 0
@@ -51,6 +63,42 @@
    "inliers": 4994,
    "fit": 1.0,
    "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.2,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 0
@@ -161,6 +209,14 @@
    "inliers": 31,
    "fit": 0.478,
    "status": "poor-fit"
+  },
+  {
+   "old": 7,
+   "new": 20,
+   "match": 0.4,
+   "inliers": 3,
+   "fit": 0.0,
+   "status": "unregistered"
   },
   {
    "old": 21,
@@ -281,6 +337,17 @@
    "inliers": 5000,
    "fit": 1.0,
    "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 0
@@ -303,6 +370,17 @@
    "inliers": 5000,
    "fit": 1.0,
    "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 0
@@ -317,6 +395,17 @@
    "inliers": 5000,
    "fit": 1.0,
    "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 0
@@ -326,27 +415,23 @@
   }
  ],
  "unmatched_old_pages": [
-  2,
   3,
   6,
-  7,
   9,
   20
  ],
  "unmatched_new_pages": [
-  2,
   3,
   6,
   7,
-  9,
-  20
+  9
  ],
  "spans": [],
  "summary": {
   "pages_old": 39,
   "pages_new": 39,
-  "pages_matched": 33,
-  "pages_ok": 5,
+  "pages_matched": 35,
+  "pages_ok": 6,
   "ocr_pages": 0,
   "contents": "different",
   "revealed_spans": 0,

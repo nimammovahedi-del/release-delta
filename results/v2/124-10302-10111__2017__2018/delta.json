@@ -21,6 +21,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -30,11 +31,22 @@
    "inliers": 355,
    "fit": 0.887,
    "status": "ok",
+   "H": [
+    1.380964,
+    0.001781,
+    -214.048058,
+    -0.009088,
+    1.38638,
+    -67.342545,
+    -3e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 51,
     "hide": 0
    },
-   "revealed": 14,
+   "revealed": 12,
    "hidden": 0
   },
   {
@@ -44,6 +56,17 @@
    "inliers": 302,
    "fit": 0.995,
    "status": "ok",
+   "H": [
+    1.730041,
+    0.028491,
+    -441.053403,
+    -0.02901,
+    1.728976,
+    -49.649202,
+    -0.0,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 53,
     "hide": 6
@@ -73,31 +96,6 @@
    "page_old": 1,
    "kind": "revealed",
    "method": "white-out",
-   "text": "John",
-   "chars": 4,
-   "words": 1,
-   "bbox_new": [
-    1073,
-    141,
-    49,
-    12
-   ],
-   "bbox_old": [
-    929,
-    156,
-    35,
-    8
-   ],
-   "conf": 95.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "AGENCY:",
    "chars": 7,
    "words": 1,
@@ -116,31 +114,6 @@
    "conf": 69.0,
    "salience": 21,
    "band": 1
-  },
-  {
-   "page_new": 0,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "RECORD",
-   "chars": 6,
-   "words": 1,
-   "bbox_new": [
-    155,
-    191,
-    76,
-    15
-   ],
-   "bbox_old": [
-    266,
-    187,
-    54,
-    11
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -1020,7 +993,7 @@
   "hidden_chars": 0,
   "image_spans": 2,
   "bands": {
-   "0": 10,
+   "0": 8,
    "1": 15,
    "2": 14,
    "3": 0

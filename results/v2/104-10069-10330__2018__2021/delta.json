@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 1095,
    "fit": 0.891,
    "status": "ok",
+   "H": [
+    0.99399,
+    0.002899,
+    11.249758,
+    -0.003781,
+    1.009252,
+    -3.643401,
+    0.0,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 27,
     "hide": 16
    },
    "revealed": 3,
-   "hidden": 2
+   "hidden": 1
   },
   {
    "old": 1,
@@ -46,6 +58,17 @@
    "inliers": 910,
    "fit": 0.952,
    "status": "ok",
+   "H": [
+    1.001215,
+    0.007149,
+    6.916453,
+    -0.00454,
+    1.009807,
+    -1.654584,
+    5e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 30,
     "hide": 16
@@ -60,6 +83,17 @@
    "inliers": 579,
    "fit": 0.907,
    "status": "ok",
+   "H": [
+    1.005493,
+    0.008775,
+    5.22348,
+    -0.004912,
+    1.019872,
+    3.921667,
+    5e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 27,
     "hide": 20
@@ -74,6 +108,17 @@
    "inliers": 773,
    "fit": 0.898,
    "status": "ok",
+   "H": [
+    1.002549,
+    0.001731,
+    10.649955,
+    0.001183,
+    1.012789,
+    -20.866733,
+    6e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 26,
     "hide": 32
@@ -88,6 +133,17 @@
    "inliers": 383,
    "fit": 0.756,
    "status": "ok",
+   "H": [
+    1.000222,
+    -0.002219,
+    14.062591,
+    0.001374,
+    1.01272,
+    -16.236831,
+    3e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 55,
     "hide": 36
@@ -200,31 +256,6 @@
    "salience": 0,
    "band": 0,
    "flag": "repeated-stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Do Not Reproduce",
-   "chars": 16,
-   "words": 3,
-   "bbox_new": [
-    488,
-    172,
-    191,
-    24
-   ],
-   "bbox_old": [
-    479,
-    177,
-    193,
-    24
-   ],
-   "conf": 95.7,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 2,
@@ -984,7 +1015,7 @@
   "hidden_chars": 0,
   "image_spans": 5,
   "bands": {
-   "0": 11,
+   "0": 10,
    "1": 10,
    "2": 13,
    "3": 2

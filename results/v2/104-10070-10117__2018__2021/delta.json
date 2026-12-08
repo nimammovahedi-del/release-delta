@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 1217,
    "fit": 0.862,
    "status": "ok",
+   "H": [
+    1.000053,
+    -0.000225,
+    2.300811,
+    0.001274,
+    1.013103,
+    -0.215727,
+    3e-06,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 7,
     "hide": 21
@@ -40,12 +52,48 @@
    "hidden": 2
   },
   {
+   "old": 4,
+   "new": 3,
+   "match": 0.448,
+   "inliers": 1079,
+   "fit": 0.895,
+   "status": "ok",
+   "H": [
+    0.993337,
+    -0.009068,
+    10.260366,
+    0.004426,
+    1.001686,
+    -5.060359,
+    0.0,
+    -5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
    "old": 2,
    "new": 4,
    "match": 0.255,
    "inliers": 1050,
    "fit": 0.916,
    "status": "ok",
+   "H": [
+    0.995318,
+    -0.000379,
+    3.862393,
+    -0.00371,
+    1.009966,
+    -3.64461,
+    -2e-06,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 12
@@ -60,6 +108,17 @@
    "inliers": 1265,
    "fit": 0.911,
    "status": "ok",
+   "H": [
+    0.997719,
+    -0.000584,
+    -0.897496,
+    -0.001324,
+    1.007183,
+    -3.319697,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 9
@@ -74,6 +133,17 @@
    "inliers": 1918,
    "fit": 0.776,
    "status": "ok",
+   "H": [
+    0.995908,
+    -0.00282,
+    5.744902,
+    0.000498,
+    1.006047,
+    3.84751,
+    3e-06,
+    -5e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 5,
     "hide": 13
@@ -83,13 +153,11 @@
   }
  ],
  "unmatched_old_pages": [
-  0,
-  4
+  0
  ],
  "unmatched_new_pages": [
   0,
-  1,
-  3
+  1
  ],
  "spans": [
   {
@@ -135,6 +203,54 @@
     1478,
     961,
     157
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for use by Dutch CA",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    490,
+    1206,
+    218,
+    21
+   ],
+   "bbox_old": [
+    490,
+    1198,
+    218,
+    21
+   ],
+   "conf": 94.8,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    282,
+    1576,
+    986,
+    68
+   ],
+   "bbox_old": [
+    285,
+    1560,
+    984,
+    70
    ],
    "conf": 0.0,
    "salience": 30,
@@ -192,18 +308,18 @@
  "summary": {
   "pages_old": 6,
   "pages_new": 7,
-  "pages_matched": 4,
-  "pages_ok": 4,
-  "ocr_pages": 8,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
   "contents": "same",
-  "revealed_spans": 0,
-  "revealed_chars": 0,
-  "hidden_spans": 4,
+  "revealed_spans": 1,
+  "revealed_chars": 19,
+  "hidden_spans": 5,
   "hidden_chars": 0,
-  "image_spans": 4,
+  "image_spans": 5,
   "bands": {
    "0": 0,
-   "1": 4,
+   "1": 6,
    "2": 0,
    "3": 0
   },

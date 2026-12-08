@@ -10,7 +10,7 @@ pymupdf.mupdf.FzErrorFormat: code=7: no objects found
 The above exception was the direct cause of the following exception:
 
 Traceback (most recent call last):
-  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 38, in <module>
+  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 48, in <module>
     rep = run(paths[0], paths[1], dest, overlays=os.environ.get('OVERLAYS') == '1', years=yrs)
           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/release-delta/release-delta/pipeline/driver.py", line 108, in run
@@ -21,4 +21,4 @@ Traceback (most recent call last):
           ^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pymupdf/__init__.py", line 3026, in __init__
     raise FileDataError(f'Failed to open file {filename!r}.') from e
-pymupdf.FileDataError: Failed to open file '/tmp/tmp87cuctnb/new.pdf'.
+pymupdf.FileDataError: Failed to open file '/tmp/tmphefmugh_/new.pdf'.

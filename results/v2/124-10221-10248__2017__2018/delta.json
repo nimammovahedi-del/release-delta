@@ -22,6 +22,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -31,11 +32,22 @@
    "inliers": 340,
    "fit": 0.925,
    "status": "ok",
+   "H": [
+    1.3779,
+    -0.002936,
+    -206.595712,
+    0.002206,
+    1.397906,
+    -60.191777,
+    -4e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 51,
     "hide": 0
    },
-   "revealed": 11,
+   "revealed": 5,
    "hidden": 0
   },
   {
@@ -45,11 +57,22 @@
    "inliers": 549,
    "fit": 0.92,
    "status": "ok",
+   "H": [
+    1.39196,
+    -0.012064,
+    -212.795449,
+    0.007145,
+    1.394165,
+    -66.815153,
+    -1e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 65,
     "hide": 3
    },
-   "revealed": 8,
+   "revealed": 7,
    "hidden": 0
   },
   {
@@ -59,6 +82,17 @@
    "inliers": 536,
    "fit": 0.826,
    "status": "ok",
+   "H": [
+    1.385144,
+    -0.014022,
+    -206.631938,
+    0.0069,
+    1.395431,
+    -71.486601,
+    -8e-06,
+    5e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 76,
     "hide": 5
@@ -73,11 +107,22 @@
    "inliers": 525,
    "fit": 0.847,
    "status": "ok",
+   "H": [
+    1.384953,
+    -0.014645,
+    -207.478343,
+    0.007222,
+    1.392466,
+    -68.384506,
+    -6e-06,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 63,
     "hide": 4
    },
-   "revealed": 11,
+   "revealed": 8,
    "hidden": 0
   },
   {
@@ -87,6 +132,17 @@
    "inliers": 544,
    "fit": 0.854,
    "status": "ok",
+   "H": [
+    1.383034,
+    -0.003001,
+    -215.653036,
+    -0.00612,
+    1.394716,
+    -64.85218,
+    -8e-06,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 64,
     "hide": 3
@@ -101,11 +157,22 @@
    "inliers": 539,
    "fit": 0.854,
    "status": "ok",
+   "H": [
+    1.383152,
+    -0.025377,
+    -191.147981,
+    0.017523,
+    1.38784,
+    -76.0367,
+    -3e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 60,
     "hide": 3
    },
-   "revealed": 8,
+   "revealed": 7,
    "hidden": 0
   }
  ],
@@ -165,156 +232,6 @@
    "conf": 96.0,
    "salience": 6,
    "band": 0
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Information",
-   "chars": 11,
-   "words": 1,
-   "bbox_new": [
-    607,
-    130,
-    90,
-    15
-   ],
-   "bbox_old": [
-    589,
-    134,
-    65,
-    10
-   ],
-   "conf": 92.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "RECORD",
-   "chars": 6,
-   "words": 1,
-   "bbox_new": [
-    155,
-    190,
-    76,
-    29
-   ],
-   "bbox_old": [
-    262,
-    178,
-    55,
-    20
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "RECORD",
-   "chars": 6,
-   "words": 1,
-   "bbox_new": [
-    172,
-    245,
-    76,
-    15
-   ],
-   "bbox_old": [
-    275,
-    217,
-    55,
-    10
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Information",
-   "chars": 11,
-   "words": 1,
-   "bbox_new": [
-    627,
-    343,
-    90,
-    18
-   ],
-   "bbox_old": [
-    604,
-    286,
-    65,
-    13
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "FROM:",
-   "chars": 5,
-   "words": 1,
-   "bbox_new": [
-    263,
-    407,
-    53,
-    15
-   ],
-   "bbox_old": [
-    341,
-    333,
-    38,
-    10
-   ],
-   "conf": 95.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "DATE OF",
-   "chars": 7,
-   "words": 2,
-   "bbox_new": [
-    106,
-    847,
-    78,
-    15
-   ],
-   "bbox_old": [
-    228,
-    648,
-    56,
-    10
-   ],
-   "conf": 69.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -531,31 +448,6 @@
    "conf": 77.0,
    "salience": 38,
    "band": 2
-  },
-  {
-   "page_new": 3,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "ALL REFERENCES DATE-TIME GROUP PRIOR TO DECLASSIFICATION.",
-   "chars": 57,
-   "words": 7,
-   "bbox_new": [
-    345,
-    1504,
-    778,
-    14
-   ],
-   "bbox_old": [
-    409,
-    1118,
-    557,
-    13
-   ],
-   "conf": 89.6,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 3,
@@ -946,31 +838,6 @@
    "page_old": 3,
    "kind": "revealed",
    "method": "white-out",
-   "text": "HEREIN",
-   "chars": 6,
-   "words": 1,
-   "bbox_new": [
-    853,
-    1251,
-    92,
-    26
-   ],
-   "bbox_old": [
-    773,
-    940,
-    66,
-    19
-   ],
-   "conf": 82.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 5,
-   "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "NOT",
    "chars": 3,
    "words": 1,
@@ -989,56 +856,6 @@
    "conf": 96.0,
    "salience": 0,
    "band": 0
-  },
-  {
-   "page_new": 5,
-   "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "DECLASSIFICATION.",
-   "chars": 17,
-   "words": 1,
-   "bbox_new": [
-    936,
-    1509,
-    185,
-    13
-   ],
-   "bbox_old": [
-    835,
-    1123,
-    132,
-    10
-   ],
-   "conf": 89.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 5,
-   "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "THE",
-   "chars": 3,
-   "words": 1,
-   "bbox_new": [
-    586,
-    1525,
-    38,
-    13
-   ],
-   "bbox_old": [
-    584,
-    1139,
-    27,
-    9
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 6,
@@ -1357,31 +1174,6 @@
    "page_old": 5,
    "kind": "revealed",
    "method": "white-out",
-   "text": "BY DECLASSIFICATION.",
-   "chars": 20,
-   "words": 2,
-   "bbox_new": [
-    617,
-    1499,
-    497,
-    18
-   ],
-   "bbox_old": [
-    602,
-    1115,
-    356,
-    18
-   ],
-   "conf": 89.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 7,
-   "page_old": 5,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "MESSAGE A WAVY DEPARTMENT",
    "chars": 25,
    "words": 4,
@@ -1439,7 +1231,7 @@
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 16,
+   "0": 5,
    "1": 18,
    "2": 19,
    "3": 1

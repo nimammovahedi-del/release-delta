@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 754,
    "fit": 0.863,
    "status": "ok",
+   "H": [
+    0.995308,
+    0.002739,
+    -66.347406,
+    -0.001882,
+    0.989178,
+    12.174006,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 14,
     "hide": 11
@@ -46,6 +58,17 @@
    "inliers": 495,
    "fit": 0.834,
    "status": "ok",
+   "H": [
+    0.996162,
+    0.001663,
+    -68.577095,
+    -0.000793,
+    0.987557,
+    13.264411,
+    2e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 14,
     "hide": 11
@@ -60,6 +83,17 @@
    "inliers": 652,
    "fit": 0.893,
    "status": "ok",
+   "H": [
+    0.99947,
+    0.005927,
+    -69.854198,
+    -0.002924,
+    0.991621,
+    12.613116,
+    3e-06,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 14,
     "hide": 20
@@ -74,11 +108,22 @@
    "inliers": 422,
    "fit": 0.833,
    "status": "ok",
+   "H": [
+    0.99374,
+    0.002503,
+    -67.684926,
+    -0.002936,
+    0.983619,
+    11.321801,
+    2e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 17,
     "hide": 23
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 2
   },
   {
@@ -88,11 +133,22 @@
    "inliers": 925,
    "fit": 0.872,
    "status": "ok",
+   "H": [
+    0.993432,
+    0.007489,
+    -70.134095,
+    -0.008623,
+    0.987002,
+    17.134787,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 15,
     "hide": 17
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -102,6 +158,17 @@
    "inliers": 503,
    "fit": 0.819,
    "status": "ok",
+   "H": [
+    0.999631,
+    0.014907,
+    -87.565381,
+    -0.013783,
+    0.990885,
+    24.535839,
+    2e-06,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 12,
     "hide": 9
@@ -137,8 +204,7 @@
    ],
    "conf": 59.0,
    "salience": 43,
-   "band": 2,
-   "flag": "ocr-noise"
+   "band": 2
   },
   {
    "page_new": 1,
@@ -215,31 +281,6 @@
   {
    "page_new": 4,
    "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "CIA",
-   "chars": 3,
-   "words": 1,
-   "bbox_new": [
-    294,
-    1086,
-    45,
-    16
-   ],
-   "bbox_old": [
-    360,
-    1090,
-    45,
-    16
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 4,
-   "page_old": 3,
    "kind": "hidden",
    "method": "image",
    "text": "",
@@ -284,31 +325,6 @@
    "conf": 0.0,
    "salience": 30,
    "band": 1
-  },
-  {
-   "page_new": 5,
-   "page_old": 4,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "CIA",
-   "chars": 3,
-   "words": 1,
-   "bbox_new": [
-    399,
-    380,
-    44,
-    16
-   ],
-   "bbox_old": [
-    468,
-    371,
-    44,
-    16
-   ],
-   "conf": 95.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   }
  ],
  "summary": {
@@ -324,7 +340,7 @@
   "hidden_chars": 5,
   "image_spans": 5,
   "bands": {
-   "0": 2,
+   "0": 0,
    "1": 4,
    "2": 2,
    "3": 0

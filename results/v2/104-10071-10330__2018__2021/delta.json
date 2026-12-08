@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 1303,
    "fit": 0.925,
    "status": "ok",
+   "H": [
+    0.993091,
+    0.005287,
+    -69.16747,
+    -0.00918,
+    1.006893,
+    2.613439,
+    -0.0,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 14,
     "hide": 13
@@ -115,8 +127,7 @@
    ],
    "conf": 66.0,
    "salience": 50,
-   "band": 2,
-   "flag": "ocr-noise"
+   "band": 2
   }
  ],
  "summary": {

@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -27,11 +28,22 @@
    "inliers": 332,
    "fit": 0.85,
    "status": "ok",
+   "H": [
+    1.295767,
+    -0.003681,
+    51.186066,
+    -0.006514,
+    1.284813,
+    57.219952,
+    -8e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 12,
     "hide": 5
    },
-   "revealed": 3,
+   "revealed": 1,
    "hidden": 0
   },
   {
@@ -41,6 +53,17 @@
    "inliers": 208,
    "fit": 0.962,
    "status": "ok",
+   "H": [
+    1.306946,
+    -0.021592,
+    64.442295,
+    0.021658,
+    1.287642,
+    30.851225,
+    -2e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 86,
     "hide": 17
@@ -55,56 +78,6 @@
  ],
  "unmatched_new_pages": [],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "\u2018eleased under the John F.",
-   "chars": 26,
-   "words": 5,
-   "bbox_new": [
-    588,
-    1484,
-    312,
-    21
-   ],
-   "bbox_old": [
-    415,
-    1106,
-    238,
-    17
-   ],
-   "conf": 88.4,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "\u2018ollection Act of 1992 (44 USC",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    588,
-    1546,
-    353,
-    25
-   ],
-   "bbox_old": [
-    415,
-    1153,
-    269,
-    20
-   ],
-   "conf": 91.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 0,
    "page_old": 0,
@@ -335,7 +308,7 @@
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 5,
+   "0": 3,
    "1": 4,
    "2": 2,
    "3": 0
