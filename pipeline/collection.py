@@ -21,7 +21,7 @@ environment: MAX_DOCS limits the number of seed files. results/SLUG/versions.jso
 Version ids must not be bare four-digit years: rescore.py applies a JFK-only rule to keys
 whose third part is "2025". Use "2019-04" style ids.
 """
-import datetime, hashlib, json, os, re, shutil, sys, time, urllib.request
+import datetime, hashlib, json, os, re, shutil, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -128,7 +128,7 @@ def download_part(urls, dest):
         return {"url": "(cached)", "tried": []}
     tried = []
     for url in urls:
-        vault = "vault.fbi.gov" in url
+        vault = urllib.parse.urlparse(url).hostname == "vault.fbi.gov"
         if vault and VAULT_BLOCKED:
             tried.append(f"{url}: skipped, vault.fbi.gov blocked us earlier")
             continue
@@ -417,10 +417,22 @@ def vault_key(original):
 def cdx_vault_pages(disc):
     """Page through the Wayback wildcard listing of vault.fbi.gov PDFs. Yields rows as dicts."""
     resume = ""
+    t0 = time.time()
     for page in range(int(disc.get("max_cdx_pages", 60))):
+        if time.time() - t0 > float(disc.get("max_cdx_minutes", 90)) * 60:
+            DISCOVER_ERRORS.append(f"CDX listing stopped after {page} pages: time budget used")
+            return
         url = disc["cdx_list"] + (("&resumeKey=" + urllib.request.quote(resume)) if resume else "")
         log("cdx list page", page)
-        raw = http_get(url, {"User-Agent": CREST_UA}, 100).decode("utf-8", "replace")
+        for attempt in range(4):
+            try:
+                raw = http_get(url, {"User-Agent": CREST_UA}, 100).decode("utf-8", "replace")
+                break
+            except Exception as e:
+                if attempt == 3 or getattr(e, "code", None) in (401, 403):
+                    raise
+                log("  cdx page failed, waiting", type(e).__name__, str(e)[:60])
+                time.sleep(30 * (attempt + 1))
         lines = raw.split("\n")
         resume = ""
         if "" in [l.strip() for l in lines]:
@@ -477,7 +489,7 @@ def plan_vault(cfg, root, report):
         key = vault_key(rows[-1]["original"])[1]
         picks, n = pick_captures(rows)
         orig = rows[-1]["original"]
-        live = "https://vault.fbi.gov/" + k.split("/", 1)[1] + ("/at_download/file" if "at_download" in orig.lower() else "")
+        live = "https://vault.fbi.gov/" + re.sub(r"^https?://[^/]+/", "", orig).split("?")[0].rstrip("/")
         info = {"efta": key, "url": live, "distinct_captures": n, "max_capture_bytes": big, "versions": [], "skipped": None}
         documents[key] = info
         vs = [{"kind": "wayback", "timestamp": r["timestamp"], "digest": r["digest"], "date": iso_date(r["timestamp"]),
