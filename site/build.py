@@ -342,10 +342,9 @@ def build():
               '<a class="lbl" href="/how/">How it works →</a></section>')
     home = f"""
 <section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">Government records, release by release</div>
-<div class="display">See what<br>they covered.</div>
+<div class="display">See what the<br>government<br>covered.</div>
 <p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
 <form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
-<div class="qtags"><span class="lbl plain">Try</span><a href="/search/?q=Oswald">Oswald</a><a href="/search/?q=Mexico+City">Mexico City</a><a href="/search/?q=DOJ">Justice Dept</a><a href="/search/?q=Castro">Castro</a><a href="/search/?q=KGB">KGB</a></div>
 <div class="colls">{colls_html}<a href="/collections/" class="all">All collections →</a></div></div>
 <div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
 <a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
