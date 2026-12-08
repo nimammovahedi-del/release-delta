@@ -36,6 +36,8 @@ BROWSER_UA = {
 RETRIES = 3
 CREST_UA = "Overlaid research bot (+https://github.com/nimammovahedi-del/release-delta)"
 FINAL = []              # [final url, status] of the last crest_get
+HONEST_UA = [False]      # vault mode: identify as the research bot on every request, Wayback included
+VAULT_BLOCKED = []       # set when vault.fbi.gov answers 401/403/429 or a non-PDF page; no further live requests
 DISCOVER_ERRORS = []     # problems met while discovering documents; written to versions.json
 
 
@@ -71,7 +73,7 @@ def is_archive(url):
 
 
 def throttle(url):
-    if SLEEP and (is_archive(url) or "cia.gov" in url):
+    if SLEEP and (is_archive(url) or "cia.gov" in url or "vault.fbi.gov" in url):
         wait = _last[0] + SLEEP - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -111,7 +113,7 @@ def fetch(url, dest):
         shutil.copyfile(local, dest)
         return
     headers = dict(BROWSER_UA)
-    if "cia.gov" in url:
+    if "cia.gov" in url or "vault.fbi.gov" in url or (HONEST_UA[0] and is_archive(url)):
         headers["User-Agent"] = CREST_UA
     if "justice.gov" in url:
         headers["Cookie"] = "justiceGovAgeVerified=true"     # age-gate cookie (UNVERIFIED name)
@@ -126,13 +128,23 @@ def download_part(urls, dest):
         return {"url": "(cached)", "tried": []}
     tried = []
     for url in urls:
+        vault = "vault.fbi.gov" in url
+        if vault and VAULT_BLOCKED:
+            tried.append(f"{url}: skipped, vault.fbi.gov blocked us earlier")
+            continue
         try:
             fetch(url, dest)
             if looks_like_pdf(dest):
                 return {"url": url, "tried": tried}
             tried.append(f"{url}: not a readable PDF")
+            if vault:
+                VAULT_BLOCKED.append(url)
+                DISCOVER_ERRORS.append(f"BLOCKED, stopped without trying to evade: vault.fbi.gov returned a non-PDF page for {url}")
         except Exception as e:
             tried.append(f"{url}: {type(e).__name__} {str(e)[:100]}")
+            if vault and getattr(e, "code", None) in (401, 403, 429):
+                VAULT_BLOCKED.append(url)
+                DISCOVER_ERRORS.append(f"BLOCKED, stopped without trying to evade: HTTP {e.code} from {url}")
         log("  failed", tried[-1])
     raise RuntimeError("no source worked: " + " | ".join(tried))
 
@@ -177,7 +189,7 @@ def sha1_b32(path):
 
 def cdx_rows(cdx_url):
     """Query the Wayback CDX API. Returns [{timestamp, statuscode, digest, length}] oldest first."""
-    raw = http_get(cdx_url, {"User-Agent": BROWSER_UA["User-Agent"]}, 120).decode("utf-8", "replace").strip()
+    raw = http_get(cdx_url, {"User-Agent": CREST_UA if HONEST_UA[0] else BROWSER_UA["User-Agent"]}, 120).decode("utf-8", "replace").strip()
     if not raw:
         return []
     rows = json.loads(raw)
@@ -391,12 +403,108 @@ def plan_crest(cfg, root, report):
 DISCOVER_STATS = {}
 
 
+# ---------------------------------------------------------------- FBI Vault discovery (Wayback wildcard)
+
+def vault_key(original):
+    """(grouping key, document key) of a vault.fbi.gov URL: scheme, www and the at_download suffix are ignored."""
+    u = re.sub(r"^https?://(www\.)?", "", original.strip().lower()).split("?")[0].split("#")[0]
+    u = re.sub(r"/at_download/file$", "", u).rstrip("/")
+    segs = [x for x in u.split("/")[1:] if x]
+    slug = re.sub(r"[^a-z0-9]+", "-", "-".join(segs[-2:] if len(segs) > 1 and segs[-1] != segs[0] else segs[-1:]))[:46].strip("-")
+    return u, (slug or "vault") + "-" + hashlib.sha1(u.encode()).hexdigest()[:6]
+
+
+def cdx_vault_pages(disc):
+    """Page through the Wayback wildcard listing of vault.fbi.gov PDFs. Yields rows as dicts."""
+    resume = ""
+    for page in range(int(disc.get("max_cdx_pages", 60))):
+        url = disc["cdx_list"] + (("&resumeKey=" + urllib.request.quote(resume)) if resume else "")
+        log("cdx list page", page)
+        raw = http_get(url, {"User-Agent": CREST_UA}, 180).decode("utf-8", "replace")
+        lines = raw.split("\n")
+        resume = ""
+        if "" in [l.strip() for l in lines]:
+            i = [l.strip() for l in lines].index("")
+            resume = next((l.strip() for l in lines[i + 1:] if l.strip()), "")
+            lines = lines[:i]
+        n = 0
+        for line in lines:
+            f = line.split()
+            if len(f) == 4 and f[1].isdigit():
+                n += 1
+                yield {"original": f[0], "timestamp": f[1], "digest": f[2], "length": int(f[3]) if f[3].isdigit() else 0}
+        DISCOVER_STATS["cdx_pages"] = page + 1
+        if not resume or not n:
+            return
+
+
+def plan_vault(cfg, root, report):
+    """List archived vault.fbi.gov PDFs, keep URLs with 2+ distinct digests, rank them (latest capture
+    after 2015 first, then smaller), cap at max_docs. Versions: earliest capture, latest capture with a
+    different digest, and the live file (dropped later if its bytes equal a capture)."""
+    disc = cfg["discover"]
+    HONEST_UA[0] = True
+    cap = int(os.environ.get("MAX_DOCS") or disc.get("max_docs", 150))
+    max_bytes = int(disc.get("max_bytes", 40_000_000))
+    by = {}
+    stats = DISCOVER_STATS
+    stats.update(rows=0, urls=0)
+    try:
+        for r in cdx_vault_pages(disc):
+            stats["rows"] += 1
+            k, _ = vault_key(r["original"])
+            by.setdefault(k, []).append(r)
+    except Exception as e:
+        code = getattr(e, "code", None)
+        DISCOVER_ERRORS.append(("BLOCKED, stopped without trying to evade: " if code in (401, 403) else "") +
+                               f"Wayback CDX listing: {type(e).__name__} {str(e)[:160]}")
+        log("CDX listing stopped", DISCOVER_ERRORS[-1])
+    stats["urls"] = len(by)
+    cands = []
+    for k, rows in by.items():
+        rows.sort(key=lambda r: r["timestamp"])
+        if len({r["digest"] for r in rows}) < 2:
+            continue
+        big = max(r["length"] for r in rows)
+        if big > max_bytes:
+            continue
+        cands.append((0 if rows[-1]["timestamp"][:4] >= "2015" else 1, big, k, rows))
+    stats["urls_with_2plus_digests"] = len(cands)
+    cands.sort(key=lambda c: (c[0], c[1], c[2]))
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    documents, versions = {}, []
+    for _, big, k, rows in cands[:cap]:
+        key = vault_key(rows[-1]["original"])[1]
+        picks, n = pick_captures(rows)
+        orig = rows[-1]["original"]
+        live = "https://vault.fbi.gov/" + k.split("/", 1)[1] + ("/at_download/file" if "at_download" in orig.lower() else "")
+        info = {"efta": key, "url": live, "distinct_captures": n, "max_capture_bytes": big, "versions": [], "skipped": None}
+        documents[key] = info
+        vs = [{"kind": "wayback", "timestamp": r["timestamp"], "digest": r["digest"], "date": iso_date(r["timestamp"]),
+               "urls": [disc["capture_url"].format(timestamp=r["timestamp"], url=r["original"])]} for r in picks]
+        vs.append({"kind": "live", "timestamp": "", "digest": "", "date": today, "urls": [live]})
+        used = set()
+        for v in vs:
+            vid = v["date"]
+            if vid in used:
+                vid += "-live" if v["kind"] == "live" else "-b"
+            used.add(vid)
+            v.update(id=vid, tok=f"{key}~{vid}", doc=key, sources=[{"name": "PDF", "urls": v.pop("urls")}],
+                     label=("Internet Archive capture " if v["kind"] == "wayback" else "Live FBI Vault file ") + v["date"])
+            info["versions"].append({x: v[x] for x in ("id", "kind", "date", "timestamp", "digest", "label")})
+            versions.append(v)
+    stats["documents_kept"] = len(documents)
+    return documents, versions
+
+
 def plan_discover(cfg, root, report):
     """Returns (documents, versions): documents[efta] = info dict, versions = flat list of version
     dicts (id, tok, doc, date, sources) in document then date order."""
     disc = cfg["discover"]
     if disc.get("mode") == "crest":
         return plan_crest(cfg, root, report)
+    if disc.get("mode") == "vault":
+        return plan_vault(cfg, root, report)
     seed = json.load(open(os.path.join(root, disc["seed"])))
     ids = seed["ids"]
     cap = os.environ.get("MAX_DOCS")
@@ -536,8 +644,9 @@ def main(slug, root=ROOT, config=None, work=None):
     if documents is not None:
         out["documents"] = documents
         out["discover"] = {"seed": disc.get("seed", ""), "rule": disc.get("rule", "")}
-        if disc.get("mode") == "crest":
+        if disc.get("mode") in ("crest", "vault"):
             out["discover"]["stats"] = DISCOVER_STATS
+        if disc.get("mode") == "crest":
             out["discover"]["topics"] = disc["topics"]
         if DISCOVER_ERRORS:
             out["discover_errors"] = DISCOVER_ERRORS
