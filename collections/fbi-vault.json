@@ -1,0 +1,21 @@
+{
+  "slug": "fbi-vault",
+  "name": "FBI Vault",
+  "publisher": "Federal Bureau of Investigation",
+  "description": "PDFs on the FBI Vault that changed over time at the same URL. For each file the earliest archived copy is compared with the latest copy (and the live file if it differs).",
+  "image_prefix": "fbi-vault",
+  "note": "Phase 1: URLs come from a Wayback CDX wildcard listing of vault.fbi.gov PDFs, not a hand list. Version ids are capture dates (YYYY-MM-DD). Many files differ only by re-encoding of the same scan; the pipeline reports nothing for those. If vault.fbi.gov or the Wayback Machine blocks the runner, versions.json records it in discover_errors and nothing is evaded.",
+  "discover": {
+    "mode": "vault",
+    "cdx_list": "http://web.archive.org/cdx/search/cdx?url=vault.fbi.gov/*&filter=mimetype:application/pdf&filter=statuscode:200&collapse=digest&fl=original,timestamp,digest,length&showResumeKey=true&limit=10000",
+    "capture_url": "https://web.archive.org/web/{timestamp}id_/{url}",
+    "max_cdx_pages": 60,
+    "max_docs": 150,
+    "max_bytes": 40000000,
+    "rule": "List archived vault.fbi.gov PDFs through the Wayback CDX API (status 200, collapsed by digest, paged with resumeKey). Keep URLs with 2+ distinct digests and no capture over 40 MB, rank those whose latest capture is 2015 or later first and smaller files first, keep 150. Versions are the earliest capture, the latest capture if its digest differs, and the live vault.fbi.gov file if its bytes differ from every capture. Consecutive versions are compared. Requests are at least 1.5 s apart with an honest research-bot User-Agent; on 403 or a non-PDF page requests stop and the error is recorded.",
+    "sleep_seconds": 1.5
+  },
+  "documents": [],
+  "versions": [],
+  "comparisons": []
+}
