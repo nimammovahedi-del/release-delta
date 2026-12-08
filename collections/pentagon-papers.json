@@ -1,0 +1,267 @@
+{
+  "slug": "pentagon-papers",
+  "name": "Pentagon Papers",
+  "publisher": "Department of Defense / National Archives",
+  "description": "The Department of Defense study of U.S. decision-making on Vietnam. The 1971 House Armed Services Committee (GPO) edition printed the study with omissions; the National Archives published the complete, declassified study on 2011-06-13. Compared volume by volume for the Part V.B internal-documents volumes.",
+  "image_prefix": "pentagon-papers",
+  "note": "GPO side: govinfo.gov Congressional Committee Prints CPRT-92HPRT67244Ob1..12 (Jacket 67-244 O), a facsimile of the same typescripts. NARA side: one PDF per volume from the archives.gov Pentagon Papers page (S3 mirror). The GPO PDF URLs follow govinfo's standard pattern and were not fetchable from the authoring sandbox (host blocked), so they are unverified until the first Actions run. GPO books group several NARA volumes, so multi-volume NARA parts are joined in order; pagination differs (GPO omitted pages), so page matching is by content. Version ids are per document (gpo-bNN, nara-bNN) so each volume has its own pair.",
+  "documents": [
+    {
+      "id": "book-08",
+      "title": "Part V.B.2, Internal documents, Truman administration (GPO Book 8)"
+    },
+    {
+      "id": "book-09",
+      "title": "Part V.B.3, Internal documents, Eisenhower administration, Vols. I-II (GPO Book 9)"
+    },
+    {
+      "id": "book-10",
+      "title": "Part V.B.3, Internal documents, Eisenhower administration, Vols. III-IV (GPO Book 10)"
+    },
+    {
+      "id": "book-11",
+      "title": "Part V.B.4, Internal documents, Kennedy administration, Book I (GPO Book 11)"
+    },
+    {
+      "id": "book-12",
+      "title": "Part V.B.4, Internal documents, Kennedy administration, Book II (GPO Book 12)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "gpo-b08",
+      "doc": "book-08",
+      "ref": "v1",
+      "date": "1971-01-01",
+      "short": "1971 GPO",
+      "label": "House Armed Services Committee print (redacted/partial)",
+      "released_by": "House Committee on Armed Services, U.S. Government Printing Office",
+      "description": "The 1971 committee print, Book 8 of 12 of 'United States-Vietnam Relations, 1945-1967', with sporadic omissions.",
+      "sources": [
+        {
+          "name": "GPO Book 8",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-92HPRT67244Ob8/pdf/CPRT-92HPRT67244Ob8.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED URL pattern (govinfo)."
+    },
+    {
+      "id": "nara-b08",
+      "doc": "book-08",
+      "ref": "v2",
+      "date": "2011-06-13",
+      "short": "2011 NARA",
+      "label": "Complete NARA release",
+      "released_by": "National Archives and Records Administration",
+      "description": "The complete study released on 2011-06-13, one PDF per volume.",
+      "sources": [
+        {
+          "name": "Truman Vol. I",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-2a.pdf"
+          ]
+        },
+        {
+          "name": "Truman Vol. II",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-2b.pdf"
+          ]
+        }
+      ],
+      "note": "NARA S3 URLs verified reachable (HEAD 200)."
+    },
+    {
+      "id": "gpo-b09",
+      "doc": "book-09",
+      "ref": "v1",
+      "date": "1971-01-01",
+      "short": "1971 GPO",
+      "label": "House Armed Services Committee print (redacted/partial)",
+      "released_by": "House Committee on Armed Services, U.S. Government Printing Office",
+      "description": "The 1971 committee print, Book 9 of 12 of 'United States-Vietnam Relations, 1945-1967', with sporadic omissions.",
+      "sources": [
+        {
+          "name": "GPO Book 9",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-92HPRT67244Ob9/pdf/CPRT-92HPRT67244Ob9.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED URL pattern (govinfo)."
+    },
+    {
+      "id": "nara-b09",
+      "doc": "book-09",
+      "ref": "v2",
+      "date": "2011-06-13",
+      "short": "2011 NARA",
+      "label": "Complete NARA release",
+      "released_by": "National Archives and Records Administration",
+      "description": "The complete study released on 2011-06-13, one PDF per volume.",
+      "sources": [
+        {
+          "name": "Eisenhower Vol. I",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-3a.pdf"
+          ]
+        },
+        {
+          "name": "Eisenhower Vol. II",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-3b.pdf"
+          ]
+        }
+      ],
+      "note": "NARA S3 URLs verified reachable (HEAD 200)."
+    },
+    {
+      "id": "gpo-b10",
+      "doc": "book-10",
+      "ref": "v1",
+      "date": "1971-01-01",
+      "short": "1971 GPO",
+      "label": "House Armed Services Committee print (redacted/partial)",
+      "released_by": "House Committee on Armed Services, U.S. Government Printing Office",
+      "description": "The 1971 committee print, Book 10 of 12 of 'United States-Vietnam Relations, 1945-1967', with sporadic omissions.",
+      "sources": [
+        {
+          "name": "GPO Book 10",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-92HPRT67244Ob10/pdf/CPRT-92HPRT67244Ob10.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED URL pattern (govinfo)."
+    },
+    {
+      "id": "nara-b10",
+      "doc": "book-10",
+      "ref": "v2",
+      "date": "2011-06-13",
+      "short": "2011 NARA",
+      "label": "Complete NARA release",
+      "released_by": "National Archives and Records Administration",
+      "description": "The complete study released on 2011-06-13, one PDF per volume.",
+      "sources": [
+        {
+          "name": "Eisenhower Vol. III",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-3c.pdf"
+          ]
+        },
+        {
+          "name": "Eisenhower Vol. IV",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-3d.pdf"
+          ]
+        }
+      ],
+      "note": "NARA S3 URLs verified reachable (HEAD 200)."
+    },
+    {
+      "id": "gpo-b11",
+      "doc": "book-11",
+      "ref": "v1",
+      "date": "1971-01-01",
+      "short": "1971 GPO",
+      "label": "House Armed Services Committee print (redacted/partial)",
+      "released_by": "House Committee on Armed Services, U.S. Government Printing Office",
+      "description": "The 1971 committee print, Book 11 of 12 of 'United States-Vietnam Relations, 1945-1967', with sporadic omissions.",
+      "sources": [
+        {
+          "name": "GPO Book 11",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-92HPRT67244Ob11/pdf/CPRT-92HPRT67244Ob11.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED URL pattern (govinfo)."
+    },
+    {
+      "id": "nara-b11",
+      "doc": "book-11",
+      "ref": "v2",
+      "date": "2011-06-13",
+      "short": "2011 NARA",
+      "label": "Complete NARA release",
+      "released_by": "National Archives and Records Administration",
+      "description": "The complete study released on 2011-06-13, one PDF per volume.",
+      "sources": [
+        {
+          "name": "Kennedy Book I",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-I.pdf"
+          ]
+        }
+      ],
+      "note": "NARA S3 URLs verified reachable (HEAD 200)."
+    },
+    {
+      "id": "gpo-b12",
+      "doc": "book-12",
+      "ref": "v1",
+      "date": "1971-01-01",
+      "short": "1971 GPO",
+      "label": "House Armed Services Committee print (redacted/partial)",
+      "released_by": "House Committee on Armed Services, U.S. Government Printing Office",
+      "description": "The 1971 committee print, Book 12 of 12 of 'United States-Vietnam Relations, 1945-1967', with sporadic omissions.",
+      "sources": [
+        {
+          "name": "GPO Book 12",
+          "urls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-92HPRT67244Ob12/pdf/CPRT-92HPRT67244Ob12.pdf"
+          ]
+        }
+      ],
+      "note": "UNVERIFIED URL pattern (govinfo)."
+    },
+    {
+      "id": "nara-b12",
+      "doc": "book-12",
+      "ref": "v2",
+      "date": "2011-06-13",
+      "short": "2011 NARA",
+      "label": "Complete NARA release",
+      "released_by": "National Archives and Records Administration",
+      "description": "The complete study released on 2011-06-13, one PDF per volume.",
+      "sources": [
+        {
+          "name": "Kennedy Book II",
+          "urls": [
+            "https://nara-media-001.s3.amazonaws.com/arcmedia/research/pentagon-papers/Pentagon-Papers-Part-V-B-4-Book-II.pdf"
+          ]
+        }
+      ],
+      "note": "NARA S3 URLs verified reachable (HEAD 200)."
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "book-08",
+      "old": "gpo-b08",
+      "new": "nara-b08"
+    },
+    {
+      "doc": "book-09",
+      "old": "gpo-b09",
+      "new": "nara-b09"
+    },
+    {
+      "doc": "book-10",
+      "old": "gpo-b10",
+      "new": "nara-b10"
+    },
+    {
+      "doc": "book-11",
+      "old": "gpo-b11",
+      "new": "nara-b11"
+    },
+    {
+      "doc": "book-12",
+      "old": "gpo-b12",
+      "new": "nara-b12"
+    }
+  ]
+}
