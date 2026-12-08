@@ -311,7 +311,13 @@ def plan_crest(cfg, root, report):
                 url = disc["search_url"].format(query=urllib.request.quote(topic)) + (f"?page={pg}" if pg else "")
                 log("search", topic, "page", pg)
                 try:
-                    res = parse_results(crest_get(url))
+                    body = crest_get(url)
+                    res = parse_results(body)
+                    if not res:
+                        links = sorted(set(re.findall(r'href="([^"]*readingroom/[^"]{0,80})"', body)))[:8]
+                        DISCOVER_ERRORS.append(f"no results parsed for {topic!r} page {pg} ({url}): {len(body)} bytes, "
+                                               f"title={re.findall(r'<title>(.*?)</title>', body, re.S)[:1]}, sample links={links}, "
+                                               f"head={re.sub(chr(10) + '+', ' ', body[:200])!r}")
                 except Blocked:
                     raise
                 except Exception as e:
