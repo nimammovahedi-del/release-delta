@@ -197,7 +197,7 @@ def region_state(img: np.ndarray, x, y, w, h) -> str:
 # Release stamps, Bates-style footers and page numbers differ between releases
 # by design; they are not redactions.
 BOILERPLATE = re.compile(
-    r"^\W*\d{6}\W*$|epic\.org|epic-\d{2}-\d{2}-\d{2}|doj-foia-\d{8}|mueller-report-processed|u\.s\. department of justice\s*$|"
+    r"^\W*\d{6}\W*$|nnd project number|^\W*declassified\W+authority\W+nnd|epic\.org|epic-\d{2}-\d{2}-\d{2}|doj-foia-\d{8}|mueller-report-processed|u\.s\. department of justice\s*$|"
     r"attorney work product|may contain material protected under fed|release under|assassination records|records collection|collection act|usc 2107|"
     r"released under|\b[nh]w \d|docid|doc ?ld|case ?#|case ss|^page\b|\bpage \d|^\d{2}- ?0{4,5}$|kennedy assassinati|"
     r"^kennedy$|^ollection|\bdate:|^b?\d{1,2}-\d{2}-\d{4}$|"
