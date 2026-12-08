@@ -13,7 +13,7 @@ for key in sorted(os.listdir(src)) if os.path.isdir(src) else []:
     except Exception:
         errors += 1
         continue
-    rif, old, new = key.rsplit("__", 2)
+    rif, old, new = key.split("__")[:3]
     poor = sum(p.get("status") != "ok" for p in r["page_pairs"])
     summ = dict(r["summary"])
     bands = summ.pop("bands", {})
