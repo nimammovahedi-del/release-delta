@@ -1,0 +1,36 @@
+name: salvage
+# Saves the shard results of delta runs whose collect step failed.
+# Push runs/salvage.txt with one run id per line.
+on:
+  push:
+    paths: ["runs/salvage.txt"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  salvage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Download shard results
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p deltas index
+          for id in $(grep -o '[0-9]\+' runs/salvage.txt); do
+            gh run download "$id" -R "${{ github.repository }}" -p 'deltas-*' -D "dl-$id" || echo "no artifacts for $id"
+            gh run download "$id" -R "${{ github.repository }}" -n index -D index || true
+            for d in dl-$id/*/; do [ -d "$d" ] && cp -r "$d". deltas/; done
+          done
+          ls deltas | wc -l
+      - name: Save results to the repo
+        run: |
+          dest=results/v2
+          mkdir -p $dest && cp -r deltas/. $dest/
+          python pipeline/rescore.py $dest
+          python pipeline/collect.py $dest index summary && cp summary/* $dest/
+          git config user.name "release-delta bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results && git commit -qm "Salvaged delta results" && git pull -q --rebase && git push -q

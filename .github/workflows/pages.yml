@@ -5,7 +5,7 @@ on:
   push:
     paths: ["runs/pages.txt"]
   workflow_run:
-    workflows: [delta]
+    workflows: [delta, salvage]
     types: [completed]
   workflow_dispatch:
 concurrency: { group: pages, cancel-in-progress: false }
