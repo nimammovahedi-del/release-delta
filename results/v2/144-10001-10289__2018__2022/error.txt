@@ -1,5 +1,5 @@
 Traceback (most recent call last):
-  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 30, in <module>
+  File "/home/runner/work/release-delta/release-delta/pipeline/run_batch.py", line 40, in <module>
     with urllib.request.urlopen(req, timeout=180) as r, open(fp, "wb") as f:
          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen

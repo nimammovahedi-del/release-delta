@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -40,12 +41,23 @@
    "inliers": 757,
    "fit": 0.87,
    "status": "ok",
+   "H": [
+    0.979288,
+    -0.020405,
+    19.853209,
+    0.016124,
+    0.966447,
+    58.333894,
+    5e-06,
+    7e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 17,
     "hide": 19
    },
    "revealed": 0,
-   "hidden": 2
+   "hidden": 1
   },
   {
    "old": 2,
@@ -149,31 +161,6 @@
    "page_new": 66,
    "page_old": 1,
    "kind": "hidden",
-   "method": "black-box",
-   "text": "under. John",
-   "chars": 11,
-   "words": 2,
-   "bbox_new": [
-    150,
-    72,
-    171,
-    15
-   ],
-   "bbox_old": [
-    134,
-    10,
-    175,
-    15
-   ],
-   "conf": 85.5,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 66,
-   "page_old": 1,
-   "kind": "hidden",
    "method": "white-out",
    "text": "11-14-201",
    "chars": 9,
@@ -209,7 +196,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 1,
    "1": 0,
    "2": 0,
    "3": 0

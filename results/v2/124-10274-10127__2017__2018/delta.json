@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -27,12 +28,64 @@
    "inliers": 382,
    "fit": 0.725,
    "status": "ok",
+   "H": [
+    1.010844,
+    0.001455,
+    -75.308012,
+    0.001944,
+    1.003715,
+    -52.89119,
+    -7e-06,
+    9e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 61,
     "hide": 31
    },
-   "revealed": 4,
-   "hidden": 5
+   "revealed": 3,
+   "hidden": 4
+  },
+  {
+   "old": 359,
+   "new": 136,
+   "match": 0.597,
+   "inliers": 432,
+   "fit": 0.798,
+   "status": "ok",
+   "H": [
+    0.999939,
+    -0.003239,
+    -4.873958,
+    0.00401,
+    1.016696,
+    -12.799434,
+    0.0,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 38
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 138,
+   "match": 0.559,
+   "inliers": 451,
+   "fit": 0.514,
+   "status": "poor-fit"
+  },
+  {
+   "old": 76,
+   "new": 142,
+   "match": 0.844,
+   "inliers": 14,
+   "fit": 0.047,
+   "status": "poor-fit"
   },
   {
    "old": 177,
@@ -56,6 +109,22 @@
    "match": 0.235,
    "inliers": 104,
    "fit": 0.305,
+   "status": "poor-fit"
+  },
+  {
+   "old": 514,
+   "new": 397,
+   "match": 0.88,
+   "inliers": 421,
+   "fit": 0.599,
+   "status": "poor-fit"
+  },
+  {
+   "old": 260,
+   "new": 420,
+   "match": 0.368,
+   "inliers": 17,
+   "fit": 0.296,
    "status": "poor-fit"
   },
   {
@@ -83,6 +152,47 @@
    "status": "poor-fit"
   },
   {
+   "old": 609,
+   "new": 460,
+   "match": 0.839,
+   "inliers": 479,
+   "fit": 0.634,
+   "status": "ok",
+   "H": [
+    1.032149,
+    0.017579,
+    -7.036356,
+    0.015776,
+    1.061336,
+    21.316188,
+    3e-06,
+    3.4e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 467,
+   "new": 467,
+   "match": 0.461,
+   "inliers": 54,
+   "fit": 0.041,
+   "status": "poor-fit"
+  },
+  {
+   "old": 468,
+   "new": 468,
+   "match": 0.411,
+   "inliers": 36,
+   "fit": 0.056,
+   "status": "poor-fit"
+  },
+  {
    "old": 614,
    "new": 482,
    "match": 0.206,
@@ -95,7 +205,6 @@
   1,
   2,
   3,
-  4,
   5,
   6,
   7,
@@ -167,7 +276,6 @@
   73,
   74,
   75,
-  76,
   77,
   78,
   79,
@@ -348,7 +456,6 @@
   257,
   258,
   259,
-  260,
   261,
   262,
   263,
@@ -447,7 +554,6 @@
   356,
   357,
   358,
-  359,
   360,
   361,
   362,
@@ -555,8 +661,6 @@
   464,
   465,
   466,
-  467,
-  468,
   469,
   470,
   471,
@@ -602,7 +706,6 @@
   511,
   512,
   513,
-  514,
   515,
   516,
   517,
@@ -694,7 +797,6 @@
   606,
   607,
   608,
-  609,
   610,
   611,
   612,
@@ -844,13 +946,10 @@
   133,
   134,
   135,
-  136,
   137,
-  138,
   139,
   140,
   141,
-  142,
   143,
   144,
   145,
@@ -1102,7 +1201,6 @@
   394,
   395,
   396,
-  397,
   398,
   399,
   400,
@@ -1125,7 +1223,6 @@
   417,
   418,
   419,
-  420,
   422,
   423,
   424,
@@ -1162,15 +1259,12 @@
   457,
   458,
   459,
-  460,
   461,
   462,
   463,
   464,
   465,
   466,
-  467,
-  468,
   469,
   470,
   471,
@@ -1193,31 +1287,6 @@
   489
  ],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "ennedy Assassination",
-   "chars": 20,
-   "words": 2,
-   "bbox_new": [
-    708,
-    1227,
-    247,
-    16
-   ],
-   "bbox_old": [
-    777,
-    1278,
-    244,
-    18
-   ],
-   "conf": 90.5,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 0,
    "page_old": 0,
@@ -1289,31 +1358,6 @@
    "conf": 0.0,
    "salience": 13,
    "band": 0
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Act of 1992",
-   "chars": 11,
-   "words": 3,
-   "bbox_new": [
-    1040,
-    1341,
-    130,
-    11
-   ],
-   "bbox_old": [
-    1106,
-    1393,
-    129,
-    10
-   ],
-   "conf": 92.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -1415,9 +1459,9 @@
  "summary": {
   "pages_old": 623,
   "pages_new": 490,
-  "pages_matched": 8,
-  "pages_ok": 1,
-  "ocr_pages": 2,
+  "pages_matched": 16,
+  "pages_ok": 3,
+  "ocr_pages": 6,
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
@@ -1425,7 +1469,7 @@
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 5,
+   "0": 3,
    "1": 4,
    "2": 0,
    "3": 0

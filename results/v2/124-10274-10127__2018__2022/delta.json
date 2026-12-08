@@ -18,8 +18,42 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
+  {
+   "old": 359,
+   "new": 136,
+   "match": 0.593,
+   "inliers": 471,
+   "fit": 0.813,
+   "status": "ok",
+   "H": [
+    1.000317,
+    -0.004751,
+    -3.203574,
+    0.003126,
+    1.015759,
+    -12.086592,
+    -2e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 41
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 360,
+   "new": 138,
+   "match": 0.453,
+   "inliers": 347,
+   "fit": 0.341,
+   "status": "poor-fit"
+  },
   {
    "old": 142,
    "new": 142,
@@ -61,6 +95,14 @@
    "status": "poor-fit"
   },
   {
+   "old": 514,
+   "new": 397,
+   "match": 0.863,
+   "inliers": 435,
+   "fit": 0.475,
+   "status": "poor-fit"
+  },
+  {
    "old": 533,
    "new": 421,
    "match": 0.85,
@@ -99,6 +141,30 @@
    "match": 0.246,
    "inliers": 8,
    "fit": 0.062,
+   "status": "poor-fit"
+  },
+  {
+   "old": 609,
+   "new": 460,
+   "match": 0.83,
+   "inliers": 493,
+   "fit": 0.471,
+   "status": "poor-fit"
+  },
+  {
+   "old": 467,
+   "new": 467,
+   "match": 0.462,
+   "inliers": 48,
+   "fit": 0.071,
+   "status": "poor-fit"
+  },
+  {
+   "old": 468,
+   "new": 468,
+   "match": 0.81,
+   "inliers": 64,
+   "fit": 0.152,
    "status": "poor-fit"
   }
  ],
@@ -457,8 +523,6 @@
   356,
   357,
   358,
-  359,
-  360,
   361,
   362,
   363,
@@ -565,8 +629,6 @@
   464,
   465,
   466,
-  467,
-  468,
   469,
   470,
   471,
@@ -612,7 +674,6 @@
   511,
   512,
   513,
-  514,
   515,
   516,
   517,
@@ -704,7 +765,6 @@
   606,
   607,
   608,
-  609,
   610,
   611,
   612,
@@ -856,9 +916,7 @@
   133,
   134,
   135,
-  136,
   137,
-  138,
   139,
   140,
   141,
@@ -1112,7 +1170,6 @@
   394,
   395,
   396,
-  397,
   398,
   399,
   400,
@@ -1172,15 +1229,12 @@
   457,
   458,
   459,
-  460,
   461,
   462,
   463,
   464,
   465,
   466,
-  467,
-  468,
   469,
   470,
   471,
@@ -1203,26 +1257,75 @@
   488,
   489
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 136,
+   "page_old": 359,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "7 of",
+   "chars": 4,
+   "words": 2,
+   "bbox_new": [
+    185,
+    196,
+    72,
+    34
+   ],
+   "bbox_old": [
+    189,
+    204,
+    72,
+    33
+   ],
+   "conf": 59.5,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 136,
+   "page_old": 359,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    319,
+    16,
+    273,
+    98
+   ],
+   "bbox_old": [
+    322,
+    25,
+    272,
+    97
+   ],
+   "conf": 0.0,
+   "salience": 23,
+   "band": 1
+  }
+ ],
  "summary": {
   "pages_old": 623,
   "pages_new": 490,
-  "pages_matched": 8,
-  "pages_ok": 1,
-  "ocr_pages": 2,
+  "pages_matched": 14,
+  "pages_ok": 2,
+  "ocr_pages": 4,
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 0,
+  "hidden_spans": 1,
   "hidden_chars": 0,
-  "image_spans": 0,
+  "image_spans": 1,
   "bands": {
-   "0": 0,
-   "1": 0,
+   "0": 1,
+   "1": 1,
    "2": 0,
    "3": 0
   },
-  "top_salience": 0,
+  "top_salience": 23,
   "reason_labels": []
  },
  "rescored": true

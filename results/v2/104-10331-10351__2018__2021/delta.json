@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 777,
    "fit": 0.996,
    "status": "ok",
+   "H": [
+    0.992556,
+    -0.013589,
+    -1.975458,
+    0.015084,
+    1.008755,
+    -13.143649,
+    -1e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 1,
     "hide": 2
@@ -46,6 +58,17 @@
    "inliers": 900,
    "fit": 0.983,
    "status": "ok",
+   "H": [
+    0.985518,
+    -0.008832,
+    1.810853,
+    0.007747,
+    1.001286,
+    -2.382606,
+    -2e-06,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 2,
     "hide": 5
@@ -60,24 +83,103 @@
    "inliers": 779,
    "fit": 0.979,
    "status": "ok",
+   "H": [
+    0.985943,
+    -0.009321,
+    3.239933,
+    0.0078,
+    1.009666,
+    -6.836627,
+    -5e-06,
+    6e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 5,
     "hide": 3
    },
    "revealed": 0,
    "hidden": 0
+  },
+  {
+   "old": 0,
+   "new": 4,
+   "match": 0.801,
+   "inliers": 1059,
+   "fit": 0.964,
+   "status": "ok",
+   "H": [
+    0.985976,
+    -0.008032,
+    1.118095,
+    0.007226,
+    1.006907,
+    -10.401004,
+    -7e-06,
+    6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 5,
+   "match": 0.771,
+   "inliers": 824,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    0.986659,
+    -0.018166,
+    0.046844,
+    0.015409,
+    1.002609,
+    -14.893641,
+    -3e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 6,
+   "match": 0.802,
+   "inliers": 699,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    0.985234,
+    -0.023814,
+    10.359854,
+    0.021983,
+    1.002188,
+    -21.622937,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  0,
-  1,
-  2
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
-  0,
-  4,
-  5,
-  6
+  0
  ],
  "spans": [
   {
@@ -108,9 +210,9 @@
  "summary": {
   "pages_old": 6,
   "pages_new": 7,
-  "pages_matched": 3,
-  "pages_ok": 3,
-  "ocr_pages": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
   "contents": "same",
   "revealed_spans": 0,
   "revealed_chars": 0,

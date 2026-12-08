@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 440,
    "fit": 0.773,
    "status": "ok",
+   "H": [
+    0.910983,
+    0.000956,
+    58.337832,
+    -0.000301,
+    0.912106,
+    72.201776,
+    0.0,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 8
    },
    "revealed": 1,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 1,
@@ -46,6 +58,17 @@
    "inliers": 585,
    "fit": 0.928,
    "status": "ok",
+   "H": [
+    0.910898,
+    0.002208,
+    56.213965,
+    -0.002546,
+    0.921078,
+    65.862756,
+    -2e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 6,
     "hide": 4
@@ -97,31 +120,6 @@
    "conf": 96.0,
    "salience": 15,
    "band": 1
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Records",
-   "chars": 7,
-   "words": 1,
-   "bbox_new": [
-    983,
-    258,
-    76,
-    10
-   ],
-   "bbox_old": [
-    1016,
-    205,
-    84,
-    12
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   }
  ],
  "summary": {
@@ -137,7 +135,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 0,
    "1": 1,
    "2": 0,
    "3": 0

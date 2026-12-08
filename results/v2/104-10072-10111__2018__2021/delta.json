@@ -23,8 +23,34 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.5,
+   "inliers": 1379,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    1.000144,
+    -3e-06,
+    -73.164565,
+    0.000316,
+    1.01687,
+    6.106358,
+    3e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
   {
    "old": 0,
    "new": 2,
@@ -32,12 +58,23 @@
    "inliers": 1197,
    "fit": 0.985,
    "status": "ok",
+   "H": [
+    0.997429,
+    0.00051,
+    -70.020391,
+    -0.001369,
+    1.009758,
+    4.448787,
+    3e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 5,
     "hide": 3
    },
    "revealed": 1,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 1,
@@ -46,6 +83,17 @@
    "inliers": 1022,
    "fit": 0.942,
    "status": "ok",
+   "H": [
+    1.002315,
+    0.002207,
+    -71.024088,
+    -0.001392,
+    1.014355,
+    3.841503,
+    4e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 13,
     "hide": 20
@@ -54,12 +102,9 @@
    "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  2
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
-  0,
-  1
+  0
  ],
  "spans": [
   {
@@ -85,31 +130,6 @@
    "conf": 95.5,
    "salience": 12,
    "band": 0
-  },
-  {
-   "page_new": 2,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "104-10072-10111",
-   "chars": 15,
-   "words": 1,
-   "bbox_new": [
-    -58,
-    18,
-    101,
-    17
-   ],
-   "bbox_old": [
-    12,
-    14,
-    102,
-    17
-   ],
-   "conf": 74.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 3,
@@ -283,9 +303,9 @@
  "summary": {
   "pages_old": 3,
   "pages_new": 4,
-  "pages_matched": 2,
-  "pages_ok": 2,
-  "ocr_pages": 4,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
   "contents": "same",
   "revealed_spans": 2,
   "revealed_chars": 46,
@@ -293,7 +313,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 7,
+   "0": 6,
    "1": 2,
    "2": 0,
    "3": 0

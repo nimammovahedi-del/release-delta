@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,11 +33,22 @@
    "inliers": 1110,
    "fit": 0.975,
    "status": "ok",
+   "H": [
+    0.993306,
+    -0.006493,
+    -54.961072,
+    0.003793,
+    0.995107,
+    -120.133251,
+    -1e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 23,
     "hide": 21
    },
-   "revealed": 12,
+   "revealed": 10,
    "hidden": 0
   },
   {
@@ -46,6 +58,17 @@
    "inliers": 504,
    "fit": 0.993,
    "status": "ok",
+   "H": [
+    0.996449,
+    0.007139,
+    -54.892156,
+    -0.00844,
+    1.000521,
+    -86.352736,
+    -0.0,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 17,
     "hide": 2
@@ -60,6 +83,17 @@
    "inliers": 726,
    "fit": 0.984,
    "status": "ok",
+   "H": [
+    0.996647,
+    -0.002218,
+    -56.331756,
+    0.001648,
+    1.005819,
+    -111.017843,
+    -0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 10,
     "hide": 3
@@ -74,6 +108,17 @@
    "inliers": 771,
    "fit": 0.988,
    "status": "ok",
+   "H": [
+    0.99029,
+    -0.013574,
+    -48.439583,
+    0.009258,
+    0.997498,
+    -122.441829,
+    -2e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 8,
     "hide": 2
@@ -87,31 +132,6 @@
   0
  ],
  "spans": [
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "20-30-18 General Lazaro Cardenas del",
-   "chars": 36,
-   "words": 5,
-   "bbox_new": [
-    372,
-    709,
-    557,
-    17
-   ],
-   "bbox_old": [
-    434,
-    827,
-    558,
-    19
-   ],
-   "conf": 93.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 1,
    "page_old": 0,
@@ -135,31 +155,6 @@
    "conf": 89.0,
    "salience": 29,
    "band": 1
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "24-18-18 Braulio Maldonado Sandez",
-   "chars": 33,
-   "words": 4,
-   "bbox_new": [
-    372,
-    766,
-    514,
-    18
-   ],
-   "bbox_old": [
-    434,
-    884,
-    515,
-    20
-   ],
-   "conf": 90.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -487,7 +482,7 @@
   "hidden_chars": 0,
   "image_spans": 3,
   "bands": {
-   "0": 3,
+   "0": 1,
    "1": 9,
    "2": 4,
    "3": 0

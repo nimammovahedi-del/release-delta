@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -27,11 +28,47 @@
    "inliers": 1049,
    "fit": 0.996,
    "status": "ok",
+   "H": [
+    1.041264,
+    -0.009214,
+    -19.941777,
+    0.007123,
+    1.032725,
+    -44.795364,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 9,
     "hide": 0
    },
    "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 2,
+   "match": 0.672,
+   "inliers": 1268,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.035577,
+    -0.013127,
+    -18.598858,
+    0.008432,
+    1.027381,
+    -38.244336,
+    -2e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 5
+   },
+   "revealed": 2,
    "hidden": 0
   },
   {
@@ -41,6 +78,17 @@
    "inliers": 689,
    "fit": 0.939,
    "status": "ok",
+   "H": [
+    1.040547,
+    -0.00727,
+    -17.271888,
+    0.005966,
+    1.037662,
+    -47.04563,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 20,
     "hide": 15
@@ -55,6 +103,17 @@
    "inliers": 918,
    "fit": 0.985,
    "status": "ok",
+   "H": [
+    1.039057,
+    -0.01108,
+    -17.902641,
+    0.00788,
+    1.033072,
+    -40.499671,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 11,
     "hide": 7
@@ -69,6 +128,17 @@
    "inliers": 1152,
    "fit": 0.935,
    "status": "ok",
+   "H": [
+    1.043612,
+    -0.00653,
+    -19.372909,
+    0.005176,
+    1.035249,
+    -39.669162,
+    2e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 18,
     "hide": 4
@@ -77,12 +147,9 @@
    "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  4
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
   1,
-  2,
   6,
   7,
   8,
@@ -120,6 +187,54 @@
    ],
    "conf": 0.0,
    "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "CHARLES R,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    940,
+    801,
+    145,
+    19
+   ],
+   "bbox_old": [
+    932,
+    805,
+    139,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ASHMANN,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    141,
+    829,
+    116,
+    21
+   ],
+   "bbox_old": [
+    164,
+    839,
+    111,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 44,
    "band": 2
   },
   {
@@ -486,19 +601,19 @@
  "summary": {
   "pages_old": 5,
   "pages_new": 19,
-  "pages_matched": 4,
-  "pages_ok": 4,
-  "ocr_pages": 7,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 9,
   "contents": "same",
-  "revealed_spans": 16,
-  "revealed_chars": 137,
+  "revealed_spans": 18,
+  "revealed_chars": 155,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
    "0": 0,
    "1": 1,
-   "2": 15,
+   "2": 17,
    "3": 0
   },
   "top_salience": 49,

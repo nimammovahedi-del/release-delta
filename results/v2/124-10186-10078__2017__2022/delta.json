@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -59,6 +60,14 @@
    "match": 0.22,
    "inliers": 37,
    "fit": 0.211,
+   "status": "poor-fit"
+  },
+  {
+   "old": 352,
+   "new": 61,
+   "match": 0.546,
+   "inliers": 538,
+   "fit": 0.558,
    "status": "poor-fit"
   },
   {
@@ -4386,6 +4395,81 @@
    "hidden": 0
   },
   {
+   "old": 857,
+   "new": 341,
+   "match": 0.746,
+   "inliers": 1344,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    1.000439,
+    0.000312,
+    1.148826,
+    -0.001412,
+    1.000508,
+    -10.397863,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 859,
+   "new": 342,
+   "match": 0.793,
+   "inliers": 1684,
+   "fit": 0.904,
+   "status": "ok",
+   "H": [
+    1.009259,
+    0.001874,
+    -0.278658,
+    -0.000196,
+    1.006288,
+    -1.529367,
+    2e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 858,
+   "new": 343,
+   "match": 0.718,
+   "inliers": 1370,
+   "fit": 0.951,
+   "status": "ok",
+   "H": [
+    1.005354,
+    -0.00033,
+    6.401205,
+    0.001824,
+    1.003395,
+    -1.098811,
+    2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 769,
    "new": 344,
    "match": 0.754,
@@ -7094,11 +7178,69 @@
    "hidden": 0
   },
   {
+   "old": 1075,
+   "new": 523,
+   "match": 0.365,
+   "inliers": 99,
+   "fit": 0.631,
+   "status": "ok",
+   "H": [
+    0.999027,
+    0.013852,
+    46.04006,
+    -0.004457,
+    1.011758,
+    7.277881,
+    -3e-06,
+    1.2e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 37,
+    "hide": 27
+   },
+   "revealed": 27,
+   "hidden": 1
+  },
+  {
+   "old": 1077,
+   "new": 526,
+   "match": 0.907,
+   "inliers": 1541,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.000133,
+    0.000264,
+    -0.133319,
+    -0.000289,
+    1.001481,
+    -1.885277,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 1076,
    "new": 725,
    "match": 0.4,
    "inliers": 26,
    "fit": 0.026,
+   "status": "poor-fit"
+  },
+  {
+   "old": 380,
+   "new": 792,
+   "match": 0.436,
+   "inliers": 8,
+   "fit": 0.029,
    "status": "poor-fit"
   },
   {
@@ -7461,7 +7603,6 @@
   349,
   350,
   351,
-  352,
   353,
   354,
   355,
@@ -7489,7 +7630,6 @@
   377,
   378,
   379,
-  380,
   381,
   382,
   383,
@@ -7706,9 +7846,6 @@
   819,
   851,
   856,
-  857,
-  858,
-  859,
   885,
   886,
   887,
@@ -7899,8 +8036,6 @@
   1072,
   1073,
   1074,
-  1075,
-  1077,
   1078,
   1079,
   1080,
@@ -8219,7 +8354,6 @@
   58,
   59,
   60,
-  61,
   84,
   85,
   86,
@@ -8324,9 +8458,6 @@
   332,
   333,
   334,
-  341,
-  342,
-  343,
   396,
   397,
   398,
@@ -8397,10 +8528,8 @@
   520,
   521,
   522,
-  523,
   524,
   525,
-  526,
   527,
   528,
   529,
@@ -8665,7 +8794,6 @@
   789,
   790,
   791,
-  792,
   793,
   794,
   795,
@@ -9574,27 +9702,699 @@
    "conf": 80.0,
    "salience": 66,
    "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "were",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    709,
+    715,
+    60,
+    16
+   ],
+   "bbox_old": [
+    658,
+    707,
+    60,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "March on Washington.\u201d",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    573,
+    734,
+    316,
+    28
+   ],
+   "bbox_old": [
+    521,
+    725,
+    318,
+    28
+   ],
+   "conf": 91.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "noted that the lengthy document being delivered",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    376,
+    785,
+    709,
+    27
+   ],
+   "bbox_old": [
+    322,
+    776,
+    713,
+    28
+   ],
+   "conf": 93.1,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USA, Question,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    588,
+    811,
+    298,
+    33
+   ],
+   "bbox_old": [
+    536,
+    803,
+    300,
+    33
+   ],
+   "conf": 94.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Influence in. Racial Matters\u201d was prepared as a working pal er",
+   "chars": 62,
+   "words": 11,
+   "bbox_new": [
+    169,
+    832,
+    918,
+    54
+   ],
+   "bbox_old": [
+    112,
+    823,
+    925,
+    56
+   ],
+   "conf": 92.9,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "April, and December, 196,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    588,
+    861,
+    452,
+    25
+   ],
+   "bbox_old": [
+    535,
+    853,
+    455,
+    26
+   ],
+   "conf": 89.5,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "date with amended",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    840,
+    880,
+    260,
+    57
+   ],
+   "bbox_old": [
+    789,
+    873,
+    261,
+    57
+   ],
+   "conf": 95.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pages, exp. the etter 3",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    166,
+    915,
+    754,
+    43
+   ],
+   "bbox_old": [
+    108,
+    907,
+    761,
+    44
+   ],
+   "conf": 84.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Memorandwa from Mr. W. C. Sullivan to Mr. A. H. dated",
+   "chars": 53,
+   "words": 11,
+   "bbox_new": [
+    164,
+    914,
+    921,
+    73
+   ],
+   "bbox_old": [
+    106,
+    906,
+    929,
+    75
+   ],
+   "conf": 89.7,
+   "salience": 98,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "April 29, 1966, this document.",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    166,
+    961,
+    598,
+    47
+   ],
+   "bbox_old": [
+    108,
+    953,
+    604,
+    48
+   ],
+   "conf": 81.6,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. J. to Mr. W. C. Sullivan.dated May",
+   "chars": 38,
+   "words": 8,
+   "bbox_new": [
+    165,
+    987,
+    800,
+    26
+   ],
+   "bbox_old": [
+    107,
+    980,
+    808,
+    27
+   ],
+   "conf": 90.4,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the in initial amended pages. Memorandum from",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    303,
+    989,
+    647,
+    53
+   ],
+   "bbox_old": [
+    246,
+    982,
+    653,
+    54
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Baumgardner to Mr. Sullivan dated December 1, 1965, covered",
+   "chars": 63,
+   "words": 10,
+   "bbox_new": [
+    164,
+    1035,
+    951,
+    28
+   ],
+   "bbox_old": [
+    105,
+    1028,
+    961,
+    29
+   ],
+   "conf": 93.1,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the last amended pages inserted. memoranda which merely",
+   "chars": 55,
+   "words": 8,
+   "bbox_new": [
+    167,
+    1062,
+    959,
+    30
+   ],
+   "bbox_old": [
+    108,
+    1056,
+    969,
+    31
+   ],
+   "conf": 88.9,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "enclosed amended ded Pages during the not being",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    166,
+    1084,
+    908,
+    55
+   ],
+   "bbox_old": [
+    106,
+    1078,
+    918,
+    57
+   ],
+   "conf": 92.2,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "delivered with agreement between",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    166,
+    1112,
+    888,
+    32
+   ],
+   "bbox_old": [
+    106,
+    1106,
+    898,
+    33
+   ],
+   "conf": 94.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Epstein, SSC M\u00e9mber, and representatives",
+   "chars": 40,
+   "words": 5,
+   "bbox_new": [
+    384,
+    1129,
+    684,
+    39
+   ],
+   "bbox_old": [
+    327,
+    1124,
+    691,
+    40
+   ],
+   "conf": 90.4,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "With raspect to the excisions tn materials being",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    284,
+    1194,
+    725,
+    48
+   ],
+   "bbox_old": [
+    225,
+    1190,
+    734,
+    49
+   ],
+   "conf": 92.1,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "delivered herewith, where no notation appears as to reason for",
+   "chars": 62,
+   "words": 10,
+   "bbox_new": [
+    162,
+    1216,
+    936,
+    49
+   ],
+   "bbox_old": [
+    101,
+    1212,
+    948,
+    50
+   ],
+   "conf": 95.5,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "excision, the wae made for the reason that the infur-",
+   "chars": 53,
+   "words": 10,
+   "bbox_new": [
+    165,
+    1262,
+    931,
+    26
+   ],
+   "bbox_old": [
+    103,
+    1259,
+    943,
+    27
+   ],
+   "conf": 89.1,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mation actually summarizes or quotes from monitored",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    163,
+    1290,
+    981,
+    26
+   ],
+   "bbox_old": [
+    101,
+    1288,
+    994,
+    27
+   ],
+   "conf": 94.9,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "during electronic surveillances of Ring. In some cases it can",
+   "chars": 61,
+   "words": 10,
+   "bbox_new": [
+    164,
+    1312,
+    935,
+    41
+   ],
+   "bbox_old": [
+    102,
+    1310,
+    948,
+    42
+   ],
+   "conf": 90.4,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORIGINAL AND ONE CC TO AG",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    453,
+    1381,
+    376,
+    20
+   ],
+   "bbox_old": [
+    395,
+    1381,
+    381,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "This document is prepared in response to your request and is not for dissemi-",
+   "chars": 77,
+   "words": 14,
+   "bbox_new": [
+    271,
+    1423,
+    796,
+    31
+   ],
+   "bbox_old": [
+    209,
+    1423,
+    808,
+    32
+   ],
+   "conf": 94.6,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "outside official proceedings by",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    348,
+    1446,
+    720,
+    25
+   ],
+   "bbox_old": [
+    287,
+    1447,
+    731,
+    25
+   ],
+   "conf": 89.2,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "your Committee and the cont\u00e9nt may nut be disclosed to un authorized person-",
+   "chars": 76,
+   "words": 13,
+   "bbox_new": [
+    273,
+    1469,
+    796,
+    27
+   ],
+   "bbox_old": [
+    211,
+    1471,
+    808,
+    27
+   ],
+   "conf": 90.8,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "without the express approval. of the FBI",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    314,
+    1494,
+    448,
+    34
+   ],
+   "bbox_old": [
+    252,
+    1496,
+    455,
+    34
+   ],
+   "conf": 86.1,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 523,
+   "page_old": 1075,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    362,
+    658,
+    388,
+    111
+   ],
+   "bbox_old": [
+    308,
+    649,
+    391,
+    112
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
   }
  ],
  "summary": {
   "pages_old": 1337,
   "pages_new": 1048,
-  "pages_matched": 289,
-  "pages_ok": 281,
-  "ocr_pages": 562,
+  "pages_matched": 296,
+  "pages_ok": 286,
+  "ocr_pages": 572,
   "contents": "same",
-  "revealed_spans": 10,
-  "revealed_chars": 41,
-  "hidden_spans": 5,
+  "revealed_spans": 36,
+  "revealed_chars": 1177,
+  "hidden_spans": 6,
   "hidden_chars": 23,
-  "image_spans": 10,
+  "image_spans": 11,
   "bands": {
-   "0": 12,
-   "1": 4,
-   "2": 9,
-   "3": 2
+   "0": 13,
+   "1": 10,
+   "2": 20,
+   "3": 12
   },
-  "top_salience": 68,
+  "top_salience": 100,
   "reason_labels": []
  },
  "rescored": true

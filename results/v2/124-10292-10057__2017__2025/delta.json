@@ -20,6 +20,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -29,12 +30,23 @@
    "inliers": 541,
    "fit": 0.8,
    "status": "ok",
+   "H": [
+    0.912362,
+    0.00034,
+    56.729862,
+    0.000225,
+    0.911319,
+    72.044326,
+    0.0,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 8
    },
    "revealed": 1,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 1,
@@ -43,6 +55,17 @@
    "inliers": 625,
    "fit": 0.855,
    "status": "ok",
+   "H": [
+    0.907421,
+    0.002323,
+    53.973064,
+    0.000842,
+    0.912011,
+    69.053351,
+    2e-06,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 12,
     "hide": 2
@@ -57,17 +80,51 @@
    "inliers": 574,
    "fit": 0.977,
    "status": "ok",
+   "H": [
+    0.914242,
+    0.003483,
+    52.140086,
+    0.000918,
+    0.912465,
+    69.049646,
+    3e-06,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 16,
     "hide": 10
    },
    "revealed": 0,
    "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 10,
+   "match": 0.637,
+   "inliers": 599,
+   "fit": 0.879,
+   "status": "ok",
+   "H": [
+    0.907576,
+    0.00209,
+    52.773725,
+    -0.000402,
+    0.912424,
+    68.864456,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  2
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
   1,
   3,
@@ -76,7 +133,6 @@
   6,
   7,
   8,
-  10,
   11,
   12,
   13,
@@ -109,31 +165,6 @@
    "band": 2
   },
   {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Act of 1992",
-   "chars": 11,
-   "words": 3,
-   "bbox_new": [
-    933,
-    279,
-    121,
-    10
-   ],
-   "bbox_old": [
-    962,
-    228,
-    132,
-    12
-   ],
-   "conf": 95.7,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
    "page_new": 9,
    "page_old": 3,
    "kind": "reason-label",
@@ -156,29 +187,102 @@
    "conf": 86.0,
    "salience": 0,
    "band": 0
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WHITE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    534,
+    499,
+    69,
+    17
+   ],
+   "bbox_old": [
+    529,
+    471,
+    76,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EARL FINDLING",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    672,
+    568,
+    178,
+    16
+   ],
+   "bbox_old": [
+    681,
+    547,
+    196,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    919,
+    473,
+    91,
+    13
+   ],
+   "bbox_old": [
+    955,
+    444,
+    101,
+    15
+   ],
+   "conf": 93.5,
+   "salience": 0,
+   "band": 0
   }
  ],
  "summary": {
   "pages_old": 4,
   "pages_new": 16,
-  "pages_matched": 3,
-  "pages_ok": 3,
-  "ocr_pages": 6,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
   "contents": "same",
-  "revealed_spans": 1,
-  "revealed_chars": 0,
+  "revealed_spans": 3,
+  "revealed_chars": 18,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
    "0": 2,
    "1": 0,
-   "2": 1,
+   "2": 3,
    "3": 0
   },
   "top_salience": 50,
   "reason_labels": [
-   "Grand Jury [JFK Act 10(a)2]"
+   "Grand Jury [JFK Act 10(a)2]",
+   "JFK Act"
   ]
  },
  "rescored": true

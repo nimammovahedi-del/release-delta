@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -53,6 +54,31 @@
    "status": "poor-fit"
   },
   {
+   "old": 4,
+   "new": 225,
+   "match": 0.761,
+   "inliers": 99,
+   "fit": 0.794,
+   "status": "ok",
+   "H": [
+    1.018067,
+    -0.00181,
+    -29.68773,
+    -0.00085,
+    0.873153,
+    -70.309932,
+    5e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 49,
+    "hide": 49
+   },
+   "revealed": 2,
+   "hidden": 5
+  },
+  {
    "old": 398,
    "new": 241,
    "match": 0.232,
@@ -69,6 +95,14 @@
    "status": "poor-fit"
   },
   {
+   "old": 109,
+   "new": 253,
+   "match": 0.613,
+   "inliers": 18,
+   "fit": 0.208,
+   "status": "poor-fit"
+  },
+  {
    "old": 433,
    "new": 260,
    "match": 0.235,
@@ -82,7 +116,6 @@
   1,
   2,
   3,
-  4,
   5,
   6,
   7,
@@ -184,7 +217,6 @@
   106,
   107,
   108,
-  109,
   110,
   111,
   112,
@@ -934,7 +966,6 @@
   222,
   223,
   224,
-  225,
   226,
   227,
   228,
@@ -960,7 +991,6 @@
   250,
   251,
   252,
-  253,
   254,
   255,
   256,
@@ -1077,26 +1107,200 @@
   368,
   369
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "APPENDIX",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    507,
+    110,
+    122,
+    18
+   ],
+   "bbox_old": [
+    528,
+    207,
+    120,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "officers,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    979,
+    977,
+    130,
+    23
+   ],
+   "bbox_old": [
+    994,
+    1202,
+    128,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "(Revised 2/24/75)",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    680,
+    90,
+    250,
+    22
+   ],
+   "bbox_old": [
+    700,
+    186,
+    247,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "BLACK PANTHER PARTY",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    448,
+    181,
+    286,
+    17
+   ],
+   "bbox_old": [
+    471,
+    289,
+    283,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "FORMERLY KNOWN AS FOR SELF-DEFENSE",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    127,
+    207,
+    880,
+    20
+   ],
+   "bbox_old": [
+    155,
+    319,
+    869,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "George",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1008,
+    365,
+    89,
+    21
+   ],
+   "bbox_old": [
+    1024,
+    502,
+    89,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 225,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "arrested",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    994,
+    953,
+    120,
+    17
+   ],
+   "bbox_old": [
+    1010,
+    1176,
+    119,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
  "summary": {
   "pages_old": 640,
   "pages_new": 370,
-  "pages_matched": 7,
-  "pages_ok": 0,
-  "ocr_pages": 0,
+  "pages_matched": 9,
+  "pages_ok": 1,
+  "ocr_pages": 2,
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 0,
-  "hidden_chars": 0,
+  "hidden_spans": 5,
+  "hidden_chars": 84,
   "image_spans": 0,
   "bands": {
-   "0": 0,
-   "1": 0,
+   "0": 2,
+   "1": 5,
    "2": 0,
    "3": 0
   },
-  "top_salience": 0,
+  "top_salience": 20,
   "reason_labels": []
  },
  "rescored": true
