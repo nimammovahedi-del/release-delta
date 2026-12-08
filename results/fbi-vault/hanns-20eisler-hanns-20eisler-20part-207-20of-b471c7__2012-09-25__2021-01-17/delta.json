@@ -1,0 +1,205 @@
+{
+ "version": 2,
+ "old": {
+  "file": "hanns-20eisler-hanns-20eisler-20part-207-20of-b471c7~2012-09-25.pdf",
+  "format": "PDF 1.4",
+  "title": "Hanns Eisler Part 7 of 9",
+  "author": "FBI",
+  "creator": "FBI",
+  "producer": "Acrobat PDFWriter 2.01 for Windows; modified using iText 2.1.7 by 1T3XT",
+  "creationDate": "D:19991208134344",
+  "modDate": "D:20111107203017-05'00'",
+  "page_count": 15,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "hanns-20eisler-hanns-20eisler-20part-207-20of-b471c7~2021-01-17.pdf",
+  "format": "PDF 1.4",
+  "page_count": 15,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.346,
+   "inliers": 15,
+   "fit": 0.493,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.328,
+   "inliers": 4,
+   "fit": 0.252,
+   "status": "poor-fit"
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.513,
+   "inliers": 34,
+   "fit": 0.851,
+   "status": "ok",
+   "H": [
+    1.011555,
+    0.00062,
+    -2.579635,
+    0.006688,
+    1.008975,
+    -5.195164,
+    8e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 97,
+    "hide": 105
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.256,
+   "inliers": 5,
+   "fit": 0.394,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "unmatched_new_pages": [
+  3,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    158,
+    1377,
+    528,
+    104
+   ],
+   "bbox_old": [
+    158,
+    1374,
+    527,
+    106
+   ],
+   "conf": 0.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "It",
+   "chars": 2,
+   "words": 1,
+   "bbox_new": [
+    1089,
+    837,
+    20,
+    16
+   ],
+   "bbox_old": [
+    1091,
+    837,
+    21,
+    17
+   ],
+   "conf": 82.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "to",
+   "chars": 2,
+   "words": 1,
+   "bbox_new": [
+    651,
+    1260,
+    22,
+    20
+   ],
+   "bbox_old": [
+    651,
+    1260,
+    23,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 15,
+  "pages_new": 15,
+  "pages_matched": 4,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "different",
+  "revealed_spans": 1,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 16,
+  "reason_labels": [
+   "It",
+   "to"
+  ]
+ },
+ "rescored": true
+}
