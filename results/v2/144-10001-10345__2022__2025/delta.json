@@ -1,0 +1,463 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221338+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.931,
+   "inliers": 4536,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -1e-06,
+    0.000614,
+    -1e-06,
+    0.999997,
+    0.000885,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.87,
+   "inliers": 2968,
+   "fit": 0.87,
+   "status": "ok",
+   "H": [
+    0.999978,
+    -2.4e-05,
+    0.01814,
+    -0.0,
+    0.999975,
+    -0.001186,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 12
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.924,
+   "inliers": 4069,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    1.000008,
+    1e-06,
+    -0.00188,
+    5e-06,
+    1.000009,
+    -0.006102,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6879020 Doc",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    115,
+    48,
+    304,
+    14
+   ],
+   "bbox_old": [
+    114,
+    47,
+    304,
+    14
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TURK",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    291,
+    594,
+    58,
+    21
+   ],
+   "bbox_old": [
+    291,
+    594,
+    58,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1615,
+    333,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1615,
+    333,
+    14
+   ],
+   "conf": 94.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6879020 Doc Ref ID: A4269368",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    115,
+    49,
+    466,
+    14
+   ],
+   "bbox_old": [
+    114,
+    49,
+    466,
+    14
+   ],
+   "conf": 93.4,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TURK",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    195,
+    438,
+    64,
+    18
+   ],
+   "bbox_old": [
+    194,
+    438,
+    64,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Embassy",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    196,
+    527,
+    364,
+    24
+   ],
+   "bbox_old": [
+    195,
+    527,
+    364,
+    24
+   ],
+   "conf": 87.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Ankara: Foreign Ministry",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    196,
+    557,
+    440,
+    24
+   ],
+   "bbox_old": [
+    195,
+    557,
+    440,
+    24
+   ],
+   "conf": 93.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TUDB 00301 1858Z",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    471,
+    1270,
+    691,
+    24
+   ],
+   "bbox_old": [
+    471,
+    1269,
+    690,
+    24
+   ],
+   "conf": 91.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    196,
+    1331,
+    109,
+    19
+   ],
+   "bbox_old": [
+    196,
+    1330,
+    108,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order OF JFK, SEN.",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    147,
+    1583,
+    1098,
+    15
+   ],
+   "bbox_old": [
+    147,
+    1582,
+    1097,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6879020 Doc Ref ID: A4269368",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    43,
+    49,
+    538,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    537,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ankara",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    377,
+    437,
+    91,
+    18
+   ],
+   "bbox_old": [
+    376,
+    437,
+    90,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    46,
+    1605,
+    333,
+    14
+   ],
+   "bbox_old": [
+    46,
+    1604,
+    332,
+    14
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    446,
+    553,
+    357,
+    34
+   ],
+   "bbox_old": [
+    445,
+    553,
+    357,
+    34
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 232,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 5,
+   "3": 3
+  },
+  "top_salience": 80,
+  "reason_labels": []
+ },
+ "rescored": true
+}

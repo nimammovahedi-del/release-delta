@@ -1,0 +1,470 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125353-05'00'",
+  "modDate": "D:20221207125353-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614163039-04'00'",
+  "modDate": "D:20230614163039-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4996,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000003,
+    1e-06,
+    -0.000682,
+    2e-06,
+    1.000005,
+    -0.002402,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.982,
+   "inliers": 4715,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -1e-06,
+    0.000558,
+    -0.0,
+    0.999997,
+    0.000577,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.942,
+   "inliers": 2897,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    0.99999,
+    -4e-06,
+    0.005148,
+    -6e-06,
+    0.999989,
+    0.008566,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Prague to a Czech leader,",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    726,
+    1258,
+    325,
+    22
+   ],
+   "bbox_old": [
+    725,
+    1257,
+    324,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "black letters, primarily from third countries.",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    536,
+    1315,
+    581,
+    22
+   ],
+   "bbox_old": [
+    535,
+    1314,
+    580,
+    22
+   ],
+   "conf": 94.8,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to represent that the item was originally mailed in a denied area,",
+   "chars": 66,
+   "words": 12,
+   "bbox_new": [
+    308,
+    228,
+    826,
+    27
+   ],
+   "bbox_old": [
+    307,
+    227,
+    826,
+    27
+   ],
+   "conf": 95.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018In other words, you want the recipient to believe that his letter came",
+   "chars": 71,
+   "words": 13,
+   "bbox_new": [
+    294,
+    256,
+    889,
+    27
+   ],
+   "bbox_old": [
+    293,
+    255,
+    889,
+    27
+   ],
+   "conf": 94.2,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "from the Chinese Communists so you make it appear as if it had",
+   "chars": 62,
+   "words": 13,
+   "bbox_new": [
+    307,
+    285,
+    828,
+    30
+   ],
+   "bbox_old": [
+    306,
+    284,
+    828,
+    30
+   ],
+   "conf": 94.9,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "China.",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    539,
+    317,
+    75,
+    18
+   ],
+   "bbox_old": [
+    538,
+    316,
+    75,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "surreptitious opening of a letter and the insert of some",
+   "chars": 56,
+   "words": 10,
+   "bbox_new": [
+    467,
+    406,
+    708,
+    23
+   ],
+   "bbox_old": [
+    466,
+    405,
+    708,
+    23
+   ],
+   "conf": 93.6,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "additional material,",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    305,
+    431,
+    246,
+    19
+   ],
+   "bbox_old": [
+    304,
+    430,
+    246,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mternational tie mail system you know that",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    279,
+    1036,
+    862,
+    34
+   ],
+   "bbox_old": [
+    278,
+    1035,
+    862,
+    34
+   ],
+   "conf": 87.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mail from Communist China transits Panama for onward distribution",
+   "chars": 65,
+   "words": 9,
+   "bbox_new": [
+    293,
+    1066,
+    875,
+    25
+   ],
+   "bbox_old": [
+    292,
+    1065,
+    875,
+    25
+   ],
+   "conf": 95.7,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Latin America; through liaison or independent contacts you insert",
+   "chars": 68,
+   "words": 10,
+   "bbox_new": [
+    292,
+    1094,
+    866,
+    30
+   ],
+   "bbox_old": [
+    292,
+    1093,
+    866,
+    30
+   ],
+   "conf": 96.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "your bundles in the sack from Peking and then it is given routine onward",
+   "chars": 72,
+   "words": 14,
+   "bbox_new": [
+    292,
+    1123,
+    916,
+    28
+   ],
+   "bbox_old": [
+    292,
+    1122,
+    915,
+    28
+   ],
+   "conf": 95.9,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "distribution through the regular mail system).",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    293,
+    1151,
+    580,
+    27
+   ],
+   "bbox_old": [
+    293,
+    1150,
+    580,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 619,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 62,
+  "reason_labels": []
+ },
+ "rescored": true
+}

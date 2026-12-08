@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106150743-05'00'",
+  "modDate": "D:20171106150743-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1698,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.000538,
+    -0.000284,
+    0.058404,
+    -0.000102,
+    0.999926,
+    -2.293614,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.976,
+   "inliers": 2238,
+   "fit": 0.976,
+   "status": "ok",
+   "H": [
+    1.00229,
+    -0.000106,
+    -0.119891,
+    -6.4e-05,
+    1.001486,
+    -2.450287,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.948,
+   "inliers": 2194,
+   "fit": 0.948,
+   "status": "ok",
+   "H": [
+    1.002801,
+    -0.000623,
+    -0.275314,
+    0.000393,
+    1.001951,
+    -2.750151,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIGUEL ANTONIO SANCHEZ RAMOS,",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    431,
+    618,
+    434,
+    23
+   ],
+   "bbox_old": [
+    430,
+    619,
+    433,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SANCHEZ",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    281,
+    946,
+    104,
+    20
+   ],
+   "bbox_old": [
+    280,
+    947,
+    103,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SANCHEZ",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    724,
+    366,
+    104,
+    19
+   ],
+   "bbox_old": [
+    722,
+    367,
+    103,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1176,
+    369,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1174,
+    371,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

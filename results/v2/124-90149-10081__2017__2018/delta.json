@@ -1,0 +1,395 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.897,
+   "inliers": 4112,
+   "fit": 0.897,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.987,
+   "inliers": 4908,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.000008,
+    -3e-06,
+    -0.002128,
+    -2e-06,
+    1.000009,
+    -0.000898,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.937,
+   "inliers": 4657,
+   "fit": 0.937,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.000213,
+    0.0,
+    0.999999,
+    8.7e-05,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.931,
+   "inliers": 4416,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    0.999992,
+    0.0,
+    0.000228,
+    -4e-06,
+    0.999994,
+    0.002908,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.875,
+   "inliers": 4153,
+   "fit": 0.875,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -2.1e-05,
+    0.002456,
+    -3e-06,
+    0.999971,
+    0.007852,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    53,
+    666,
+    131,
+    16
+   ],
+   "bbox_old": [
+    53,
+    665,
+    130,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    859,
+    1268,
+    101,
+    15
+   ],
+   "bbox_old": [
+    860,
+    1268,
+    101,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FLORIO ISABELLA,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    388,
+    816,
+    238,
+    24
+   ],
+   "bbox_old": [
+    387,
+    816,
+    238,
+    24
+   ],
+   "conf": 90.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES W, CARIOTA,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    390,
+    1218,
+    254,
+    24
+   ],
+   "bbox_old": [
+    389,
+    1218,
+    253,
+    23
+   ],
+   "conf": 86.3,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARMEN MITCHELL,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    382,
+    322,
+    237,
+    24
+   ],
+   "bbox_old": [
+    382,
+    321,
+    237,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH SANTINO,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    380,
+    523,
+    221,
+    25
+   ],
+   "bbox_old": [
+    380,
+    523,
+    221,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HELEN DANDO,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    388,
+    232,
+    177,
+    24
+   ],
+   "bbox_old": [
+    388,
+    231,
+    176,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM NEVINS,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    387,
+    307,
+    223,
+    25
+   ],
+   "bbox_old": [
+    387,
+    306,
+    222,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 91,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 43,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

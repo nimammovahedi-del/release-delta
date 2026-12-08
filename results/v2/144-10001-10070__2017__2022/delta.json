@@ -1,0 +1,200 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103102622-04'00'",
+  "modDate": "D:20171103102622-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.855,
+   "inliers": 4043,
+   "fit": 0.855,
+   "status": "ok",
+   "H": [
+    0.99999,
+    2e-06,
+    0.001868,
+    -7e-06,
+    0.999998,
+    0.005412,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.931,
+   "inliers": 2997,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    1.000007,
+    8e-06,
+    -0.00358,
+    6e-06,
+    1.000012,
+    -0.004134,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 24
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ACTIVITY",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    321,
+    728,
+    119,
+    21
+   ],
+   "bbox_old": [
+    320,
+    727,
+    119,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598197",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    39,
+    143,
+    23
+   ],
+   "bbox_old": [
+    42,
+    39,
+    144,
+    23
+   ],
+   "conf": 92.7,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 130",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    232,
+    351,
+    184,
+    24
+   ],
+   "bbox_old": [
+    231,
+    350,
+    183,
+    24
+   ],
+   "conf": 94.3,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[2 gr G]",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    469,
+    534,
+    109,
+    26
+   ],
+   "bbox_old": [
+    468,
+    533,
+    108,
+    26
+   ],
+   "conf": 92.7,
+   "salience": 22,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 27,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 37,
+  "reason_labels": []
+ },
+ "rescored": true
+}

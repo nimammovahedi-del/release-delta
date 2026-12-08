@@ -1,0 +1,318 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.824,
+   "inliers": 2011,
+   "fit": 0.824,
+   "status": "ok",
+   "H": [
+    1.002557,
+    0.00012,
+    -0.379376,
+    0.000417,
+    1.001756,
+    -2.294536,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2082,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002031,
+    -5.5e-05,
+    -0.14728,
+    0.000267,
+    1.001515,
+    -2.263885,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.924,
+   "inliers": 1835,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    1.001874,
+    7.8e-05,
+    -0.170317,
+    4.7e-05,
+    1.001349,
+    -2.008637,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 17
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1818,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002064,
+    -0.000207,
+    -0.135366,
+    0.000633,
+    1.001086,
+    -2.20087,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    636,
+    1126,
+    319,
+    81
+   ],
+   "bbox_old": [
+    635,
+    1126,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES SALE",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    403,
+    469,
+    149,
+    18
+   ],
+   "bbox_old": [
+    402,
+    470,
+    148,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PHILLIP STEIN",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    401,
+    543,
+    197,
+    18
+   ],
+   "bbox_old": [
+    400,
+    544,
+    196,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WINKLE",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    553,
+    743,
+    90,
+    19
+   ],
+   "bbox_old": [
+    552,
+    744,
+    89,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARTHUR WILLIAMS, JR.",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    403,
+    894,
+    299,
+    24
+   ],
+   "bbox_old": [
+    402,
+    894,
+    298,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAL BEATY",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    480,
+    1144,
+    136,
+    22
+   ],
+   "bbox_old": [
+    479,
+    1144,
+    135,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1203,
+    102,
+    70,
+    190
+   ],
+   "bbox_old": [
+    1201,
+    103,
+    70,
+    189
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 58,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ },
+ "rescored": true
+}

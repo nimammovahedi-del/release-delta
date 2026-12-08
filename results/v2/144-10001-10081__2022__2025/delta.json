@@ -1,0 +1,342 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205006+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.894,
+   "inliers": 3737,
+   "fit": 0.894,
+   "status": "ok",
+   "H": [
+    0.999928,
+    -9e-06,
+    0.020614,
+    -2.4e-05,
+    0.999966,
+    0.012674,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 26
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.812,
+   "inliers": 3113,
+   "fit": 0.812,
+   "status": "ok",
+   "H": [
+    0.999991,
+    -7.7e-05,
+    0.038854,
+    1.7e-05,
+    0.999966,
+    -0.005979,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 7
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc\u2019 ID: 6878899",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    43,
+    38,
+    144,
+    35
+   ],
+   "bbox_old": [
+    42,
+    37,
+    144,
+    35
+   ],
+   "conf": 69.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. JR.",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    37,
+    1620,
+    333,
+    13
+   ],
+   "bbox_old": [
+    36,
+    1619,
+    333,
+    13
+   ],
+   "conf": 94.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    33,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Argentine ARDV-3",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    171,
+    83,
+    314,
+    23
+   ],
+   "bbox_old": [
+    170,
+    83,
+    314,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Budapest:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    176,
+    347,
+    188,
+    20
+   ],
+   "bbox_old": [
+    175,
+    347,
+    188,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Buenos Aires:",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    175,
+    375,
+    249,
+    18
+   ],
+   "bbox_old": [
+    174,
+    375,
+    249,
+    18
+   ],
+   "conf": 95.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    616,
+    1259,
+    40,
+    16
+   ],
+   "bbox_old": [
+    616,
+    1258,
+    39,
+    15
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Argentine",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    181,
+    1321,
+    133,
+    22
+   ],
+   "bbox_old": [
+    181,
+    1320,
+    132,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to Executive DECLASS. RECORDS CONC. THE OF PRES. JFK, SEN",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    35,
+    1562,
+    1192,
+    26
+   ],
+   "bbox_old": [
+    35,
+    1561,
+    1191,
+    26
+   ],
+   "conf": 94.5,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1598,
+    333,
+    13
+   ],
+   "bbox_old": [
+    35,
+    1597,
+    332,
+    13
+   ],
+   "conf": 94.7,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 155,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 3,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ },
+ "rescored": true
+}

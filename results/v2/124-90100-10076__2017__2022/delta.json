@@ -1,0 +1,255 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106125029-05'00'",
+  "modDate": "D:20171106125029-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 1626,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.003349,
+    -9.7e-05,
+    -0.636574,
+    0.00055,
+    1.001408,
+    -2.640761,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 1842,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002488,
+    -2.5e-05,
+    -0.44133,
+    0.000195,
+    1.001139,
+    -2.500546,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1807,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.003168,
+    -9.3e-05,
+    -0.281383,
+    0.00054,
+    1.001926,
+    -2.743142,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1669,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.003059,
+    9e-05,
+    -0.461071,
+    0.000457,
+    1.001602,
+    -2.60666,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.971,
+   "inliers": 1819,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    1.002822,
+    -0.000116,
+    -0.348491,
+    0.000388,
+    1.001025,
+    -2.411453,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WARREN",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    189,
+    936,
+    92,
+    18
+   ],
+   "bbox_old": [
+    188,
+    937,
+    91,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WHITE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    189,
+    961,
+    77,
+    19
+   ],
+   "bbox_old": [
+    188,
+    962,
+    76,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    38,
+    996,
+    76,
+    15
+   ],
+   "bbox_old": [
+    39,
+    997,
+    76,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": [
+   "OTHER"
+  ]
+ },
+ "rescored": true
+}

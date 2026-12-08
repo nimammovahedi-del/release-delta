@@ -1,0 +1,345 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.898,
+   "inliers": 4166,
+   "fit": 0.898,
+   "status": "ok",
+   "H": [
+    0.999987,
+    -4e-06,
+    0.00766,
+    -3e-06,
+    0.999993,
+    0.003008,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.902,
+   "inliers": 4152,
+   "fit": 0.902,
+   "status": "ok",
+   "H": [
+    1.000011,
+    -0.0,
+    -0.003484,
+    4e-06,
+    1.000006,
+    -0.002742,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.987,
+   "inliers": 4828,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY JOHN WISE, JR.,",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    383,
+    850,
+    343,
+    23
+   ],
+   "bbox_old": [
+    383,
+    849,
+    342,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES BURGART,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    396,
+    1000,
+    252,
+    21
+   ],
+   "bbox_old": [
+    396,
+    999,
+    251,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH R. MEROLA,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    336,
+    1049,
+    252,
+    22
+   ],
+   "bbox_old": [
+    336,
+    1048,
+    251,
+    22
+   ],
+   "conf": 90.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEROLA,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    456,
+    1125,
+    101,
+    20
+   ],
+   "bbox_old": [
+    456,
+    1124,
+    100,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EDWARD J. BURKE,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    396,
+    1250,
+    236,
+    22
+   ],
+   "bbox_old": [
+    396,
+    1249,
+    235,
+    22
+   ],
+   "conf": 95.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOE MEROLA,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    555,
+    360,
+    162,
+    21
+   ],
+   "bbox_old": [
+    555,
+    360,
+    162,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    912,
+    211,
+    130,
+    16
+   ],
+   "bbox_old": [
+    912,
+    211,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 88,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

@@ -1,0 +1,129 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101435-04'00'",
+  "modDate": "D:20171103101435-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185037+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.865,
+   "inliers": 4551,
+   "fit": 0.865,
+   "status": "ok",
+   "H": [
+    1.000005,
+    1e-06,
+    0.001401,
+    4e-06,
+    0.999998,
+    -0.001725,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.841,
+   "inliers": 3117,
+   "fit": 0.841,
+   "status": "ok",
+   "H": [
+    1.000009,
+    -8e-06,
+    0.004049,
+    -4e-06,
+    0.999994,
+    0.004325,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 24
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 85)",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    159,
+    464,
+    167,
+    25
+   ],
+   "bbox_old": [
+    158,
+    463,
+    166,
+    25
+   ],
+   "conf": 84.7,
+   "salience": 21,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 21,
+  "reason_labels": []
+ },
+ "rescored": true
+}

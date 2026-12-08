@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204912+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.869,
+   "inliers": 3863,
+   "fit": 0.869,
+   "status": "ok",
+   "H": [
+    1.000025,
+    -5e-06,
+    -0.003729,
+    9e-06,
+    1.0,
+    0.000456,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 20
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.885,
+   "inliers": 4089,
+   "fit": 0.885,
+   "status": "ok",
+   "H": [
+    1.000009,
+    1e-06,
+    -0.002214,
+    -2e-06,
+    1.000009,
+    -0.002528,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 14
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.964,
+   "inliers": 4770,
+   "fit": 0.964,
+   "status": "ok",
+   "H": [
+    0.999974,
+    -3.1e-05,
+    0.020584,
+    -1e-06,
+    0.999959,
+    0.008463,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.916,
+   "inliers": 4006,
+   "fit": 0.916,
+   "status": "ok",
+   "H": [
+    1.000104,
+    -4.2e-05,
+    -0.017444,
+    3.1e-05,
+    0.999942,
+    0.016535,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 2
+   },
+   "revealed": 3,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878862",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    49,
+    144,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    143,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE NETHERLANDS,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    53,
+    722,
+    232,
+    24
+   ],
+   "bbox_old": [
+    53,
+    721,
+    231,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    16,
+    1607,
+    333,
+    14
+   ],
+   "bbox_old": [
+    16,
+    1606,
+    332,
+    14
+   ],
+   "conf": 93.3,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NEDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    411,
+    198,
+    59,
+    18
+   ],
+   "bbox_old": [
+    410,
+    198,
+    58,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: KORTEWEG, 3900 16th",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    184,
+    439,
+    544,
+    26
+   ],
+   "bbox_old": [
+    184,
+    439,
+    543,
+    26
+   ],
+   "conf": 93.4,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO The Hague: GEPEDE((A))",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    183,
+    499,
+    403,
+    26
+   ],
+   "bbox_old": [
+    183,
+    498,
+    402,
+    26
+   ],
+   "conf": 93.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released PRES. JFK, SEN.",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    20,
+    1583,
+    1199,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1582,
+    1199,
+    14
+   ],
+   "conf": 95.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE DR. MLK,",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    20,
+    1605,
+    288,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1605,
+    287,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE REV. DR. MLK, JR.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    122,
+    1605,
+    231,
+    14
+   ],
+   "bbox_old": [
+    122,
+    1604,
+    230,
+    13
+   ],
+   "conf": 94.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268711",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    192,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    463,
+    1328,
+    42,
+    19
+   ],
+   "bbox_old": [
+    463,
+    1328,
+    41,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    20,
+    1605,
+    288,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1604,
+    287,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "4 USC 21",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    735,
+    665,
+    102,
+    18
+   ],
+   "bbox_old": [
+    735,
+    666,
+    103,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 226,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

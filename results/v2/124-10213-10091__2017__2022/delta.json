@@ -1,0 +1,420 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 10,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.776,
+   "inliers": 1701,
+   "fit": 0.776,
+   "status": "ok",
+   "H": [
+    1.003705,
+    0.000603,
+    -0.949552,
+    0.000654,
+    1.00267,
+    -2.605465,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2141,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001643,
+    -0.001257,
+    0.532938,
+    0.00078,
+    0.99912,
+    -1.384045,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1891,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00284,
+    4.7e-05,
+    -0.449988,
+    0.000885,
+    1.00221,
+    -2.888543,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1983,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001888,
+    -0.000229,
+    -0.090243,
+    3.7e-05,
+    1.000997,
+    -1.958936,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.896,
+   "inliers": 1964,
+   "fit": 0.896,
+   "status": "ok",
+   "H": [
+    1.00175,
+    3e-06,
+    -0.202478,
+    -8.1e-05,
+    1.0013,
+    -2.066035,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1904,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002113,
+    -0.000219,
+    -0.089921,
+    0.000519,
+    1.001438,
+    -2.359679,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.998,
+   "inliers": 1763,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001643,
+    -7.9e-05,
+    -0.14026,
+    8e-06,
+    1.001099,
+    -2.108642,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.998,
+   "inliers": 1868,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00237,
+    -0.000569,
+    -0.042711,
+    0.000683,
+    1.000836,
+    -2.137845,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.998,
+   "inliers": 1827,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002417,
+    -9.6e-05,
+    -0.206195,
+    0.000549,
+    1.0017,
+    -2.401189,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.997,
+   "inliers": 2016,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001194,
+    -0.000416,
+    0.209519,
+    -0.000247,
+    1.000367,
+    -1.594922,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    708,
+    1173,
+    318,
+    81
+   ],
+   "bbox_old": [
+    706,
+    1173,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr. ANTHONY P. PERZIA,",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    291,
+    341,
+    325,
+    21
+   ],
+   "bbox_old": [
+    290,
+    342,
+    324,
+    20
+   ],
+   "conf": 92.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIO. CESAR CAPAZ,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    289,
+    441,
+    267,
+    21
+   ],
+   "bbox_old": [
+    288,
+    442,
+    266,
+    20
+   ],
+   "conf": 71.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE ANKERMAN,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    289,
+    617,
+    238,
+    21
+   ],
+   "bbox_old": [
+    288,
+    618,
+    237,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK J. FALSONE, SR.,",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    305,
+    665,
+    327,
+    23
+   ],
+   "bbox_old": [
+    304,
+    666,
+    326,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 57,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 10,
+  "pages_matched": 10,
+  "pages_ok": 10,
+  "ocr_pages": 20,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 79,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": []
+ },
+ "rescored": true
+}

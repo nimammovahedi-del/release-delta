@@ -1,0 +1,899 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205653+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 4358,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    1.000036,
+    2.1e-05,
+    -0.015873,
+    9e-06,
+    1.000046,
+    -0.013568,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.692,
+   "inliers": 2083,
+   "fit": 0.692,
+   "status": "ok",
+   "H": [
+    0.999991,
+    -1e-06,
+    0.004889,
+    1e-06,
+    0.999993,
+    -0.000817,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 14
+   },
+   "revealed": 9,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.624,
+   "inliers": 2294,
+   "fit": 0.624,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -0.0,
+    0.000381,
+    1e-06,
+    0.999997,
+    0.001154,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 7
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.606,
+   "inliers": 1945,
+   "fit": 0.606,
+   "status": "ok",
+   "H": [
+    1.0,
+    1e-06,
+    -0.00108,
+    -0.0,
+    0.999994,
+    0.002155,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 11
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878955 Doc",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    42,
+    48,
+    377,
+    15
+   ],
+   "bbox_old": [
+    42,
+    48,
+    376,
+    15
+   ],
+   "conf": 93.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    52,
+    593,
+    147,
+    21
+   ],
+   "bbox_old": [
+    52,
+    592,
+    146,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1175,
+    1592,
+    40,
+    11
+   ],
+   "bbox_old": [
+    1175,
+    1592,
+    40,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE DR. MLK,",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    16,
+    1614,
+    288,
+    13
+   ],
+   "bbox_old": [
+    15,
+    1614,
+    288,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "44USC2107(5)(g)(2)(D)",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    814,
+    331,
+    214,
+    20
+   ],
+   "bbox_old": [
+    814,
+    331,
+    215,
+    20
+   ],
+   "conf": 56.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268781",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    193,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEKANA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    127,
+    141,
+    94,
+    22
+   ],
+   "bbox_old": [
+    126,
+    141,
+    94,
+    22
+   ],
+   "conf": 82.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN VENY",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    96,
+    1154,
+    313,
+    19
+   ],
+   "bbox_old": [
+    95,
+    1154,
+    313,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NEZUELAN,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    127,
+    1252,
+    125,
+    31
+   ],
+   "bbox_old": [
+    126,
+    1252,
+    125,
+    31
+   ],
+   "conf": 68.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM BOLIVAR 9391537",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    189,
+    1432,
+    894,
+    29
+   ],
+   "bbox_old": [
+    188,
+    1431,
+    894,
+    29
+   ],
+   "conf": 77.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUEL4",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    266,
+    1585,
+    134,
+    20
+   ],
+   "bbox_old": [
+    265,
+    1585,
+    134,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Order 14176, DECLASS.",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    124,
+    1616,
+    479,
+    16
+   ],
+   "bbox_old": [
+    123,
+    1616,
+    479,
+    16
+   ],
+   "conf": 94.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, JR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    23,
+    1638,
+    333,
+    14
+   ],
+   "bbox_old": [
+    22,
+    1638,
+    333,
+    14
+   ],
+   "conf": 90.5,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1183,
+    1617,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1182,
+    1616,
+    38,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    676,
+    284,
+    471,
+    338
+   ],
+   "bbox_old": [
+    675,
+    284,
+    471,
+    338
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268781",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    193,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    193,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NR go AA AAA OFL S/N ASA 92 63 BT",
+   "chars": 33,
+   "words": 10,
+   "bbox_new": [
+    103,
+    818,
+    697,
+    28
+   ],
+   "bbox_old": [
+    102,
+    818,
+    696,
+    28
+   ],
+   "conf": 84.8,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VEMY 7JU DE 3ZZ, 2391532",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    274,
+    1298,
+    575,
+    24
+   ],
+   "bbox_old": [
+    273,
+    1298,
+    574,
+    24
+   ],
+   "conf": 83.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NVJ DE CX",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    107,
+    1401,
+    134,
+    20
+   ],
+   "bbox_old": [
+    106,
+    1401,
+    133,
+    20
+   ],
+   "conf": 82.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NR 81 OFL NR 61264 DE CX (8/ 221924 P R TUNES P GR",
+   "chars": 50,
+   "words": 14,
+   "bbox_new": [
+    109,
+    1479,
+    880,
+    23
+   ],
+   "bbox_old": [
+    108,
+    1479,
+    879,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "29 BY",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    110,
+    1548,
+    161,
+    31
+   ],
+   "bbox_old": [
+    109,
+    1548,
+    160,
+    31
+   ],
+   "conf": 74.5,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    16,
+    1613,
+    333,
+    14
+   ],
+   "bbox_old": [
+    15,
+    1613,
+    332,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268781",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    36,
+    193,
+    39
+   ],
+   "bbox_old": [
+    386,
+    35,
+    193,
+    39
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VEMY 59104/VENB 5 02",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    147,
+    176,
+    545,
+    40
+   ],
+   "bbox_old": [
+    147,
+    175,
+    544,
+    40
+   ],
+   "conf": 72.2,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NR ga AA AAA OFL S/N AAA 92 2015 63 BT",
+   "chars": 38,
+   "words": 11,
+   "bbox_new": [
+    28,
+    356,
+    695,
+    37
+   ],
+   "bbox_old": [
+    28,
+    355,
+    694,
+    37
+   ],
+   "conf": 87.6,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VEMY 7JU DE",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    200,
+    841,
+    269,
+    21
+   ],
+   "bbox_old": [
+    200,
+    841,
+    268,
+    21
+   ],
+   "conf": 90.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DE Cx",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    97,
+    945,
+    71,
+    19
+   ],
+   "bbox_old": [
+    97,
+    945,
+    70,
+    19
+   ],
+   "conf": 87.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NR 81 OFL NR 61264 DE CX (8/ 221924 QR PR P GR",
+   "chars": 46,
+   "words": 13,
+   "bbox_new": [
+    37,
+    1020,
+    878,
+    25
+   ],
+   "bbox_old": [
+    37,
+    1020,
+    877,
+    25
+   ],
+   "conf": 89.2,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "29 BT",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    37,
+    1097,
+    148,
+    25
+   ],
+   "bbox_old": [
+    37,
+    1097,
+    147,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENB 59191, NVJ DE DX,",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    208,
+    1426,
+    326,
+    25
+   ],
+   "bbox_old": [
+    207,
+    1425,
+    325,
+    25
+   ],
+   "conf": 89.6,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK, JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    71,
+    1614,
+    278,
+    14
+   ],
+   "bbox_old": [
+    70,
+    1613,
+    277,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 25,
+  "revealed_chars": 531,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 5,
+   "1": 8,
+   "2": 11,
+   "3": 7
+  },
+  "top_salience": 88,
+  "reason_labels": [
+   "44USC2107(5)(g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

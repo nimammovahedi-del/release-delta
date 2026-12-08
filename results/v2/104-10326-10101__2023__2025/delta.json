@@ -1,0 +1,279 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614154327-04'00'",
+  "modDate": "D:20230614154327-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318033851-04'00'",
+  "modDate": "D:20250318033851-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4709,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999996,
+    9e-06,
+    -0.006146,
+    -9e-06,
+    1.000012,
+    -0.00433,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 4921,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4930,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999996,
+    1e-06,
+    -5.4e-05,
+    -2e-06,
+    0.999998,
+    0.00091,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 4924,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -3e-06,
+    0.001848,
+    4e-06,
+    0.999993,
+    0.002211,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 4733,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VILNIUS.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    178,
+    546,
+    96,
+    15
+   ],
+   "bbox_old": [
+    178,
+    546,
+    96,
+    15
+   ],
+   "conf": 62.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VILNIUS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    235,
+    737,
+    87,
+    15
+   ],
+   "bbox_old": [
+    235,
+    737,
+    87,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VILNIUS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    236,
+    759,
+    86,
+    14
+   ],
+   "bbox_old": [
+    236,
+    758,
+    86,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VILNIUS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    320,
+    566,
+    86,
+    12
+   ],
+   "bbox_old": [
+    320,
+    566,
+    86,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 29,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 40,
+  "reason_labels": []
+ },
+ "rescored": true
+}

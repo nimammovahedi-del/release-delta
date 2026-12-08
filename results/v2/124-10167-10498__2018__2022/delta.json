@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 55,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125026-05'00'",
+  "modDate": "D:20221207125026-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 38,
+   "new": 0,
+   "match": 0.521,
+   "inliers": 745,
+   "fit": 0.965,
+   "status": "ok",
+   "H": [
+    0.977363,
+    -0.0032,
+    37.434749,
+    0.005991,
+    0.988621,
+    62.814841,
+    2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 48,
+   "new": 1,
+   "match": 0.391,
+   "inliers": 684,
+   "fit": 0.978,
+   "status": "ok",
+   "H": [
+    0.986236,
+    -0.001087,
+    38.409968,
+    0.002769,
+    0.998878,
+    64.377425,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 51,
+   "new": 2,
+   "match": 0.661,
+   "inliers": 1021,
+   "fit": 0.969,
+   "status": "ok",
+   "H": [
+    0.996658,
+    0.002118,
+    33.650282,
+    0.000125,
+    1.010837,
+    64.41729,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  49,
+  50,
+  52,
+  53,
+  54
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 48,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "i\u20acSearches of Diplomatic Shipments",
+   "chars": 34,
+   "words": 4,
+   "bbox_new": [
+    57,
+    337,
+    500,
+    24
+   ],
+   "bbox_old": [
+    19,
+    271,
+    507,
+    25
+   ],
+   "conf": 89.2,
+   "salience": 23,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 55,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 23,
+  "reason_labels": []
+ },
+ "rescored": true
+}

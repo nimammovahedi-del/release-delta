@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106124403-05'00'",
+  "modDate": "D:20171106124403-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1775,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.003993,
+    0.000191,
+    -0.765124,
+    0.000621,
+    1.002164,
+    -2.791837,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.986,
+   "inliers": 1363,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.005261,
+    -0.000215,
+    0.257106,
+    -0.000119,
+    1.005047,
+    -1.42595,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1681,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.006703,
+    -0.000179,
+    -0.035098,
+    0.00032,
+    1.006845,
+    -2.363896,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONRAD M, RIZER,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    303,
+    637,
+    236,
+    24
+   ],
+   "bbox_old": [
+    301,
+    634,
+    234,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1172,
+    637,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1165,
+    635,
+    85,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 16,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

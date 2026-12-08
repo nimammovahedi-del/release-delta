@@ -1,0 +1,274 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Manager 5.0.21 #S1500",
+  "producer": "Adobe PDF Scan Library 3.1",
+  "creationDate": "D:20171102075205-04'00'",
+  "modDate": "D:20171102075205-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.601,
+   "inliers": 675,
+   "fit": 0.925,
+   "status": "ok",
+   "H": [
+    1.054986,
+    0.000428,
+    -12.856128,
+    0.000533,
+    1.020276,
+    -40.536814,
+    1e-05,
+    -6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.313,
+   "inliers": 584,
+   "fit": 0.922,
+   "status": "ok",
+   "H": [
+    1.053326,
+    -0.004644,
+    -101.761486,
+    0.008154,
+    1.024832,
+    -46.033793,
+    8e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 11
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    797,
+    486,
+    319,
+    80
+   ],
+   "bbox_old": [
+    770,
+    517,
+    307,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "JLSON, Brian",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    104,
+    232,
+    146,
+    21
+   ],
+   "bbox_old": [
+    196,
+    269,
+    139,
+    21
+   ],
+   "conf": 80.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "2255005",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    134,
+    240,
+    104,
+    48
+   ],
+   "bbox_old": [
+    225,
+    276,
+    99,
+    47
+   ],
+   "conf": 56.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "L. 23 Ruth Street,",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    212,
+    507,
+    739,
+    25
+   ],
+   "bbox_old": [
+    300,
+    534,
+    707,
+    27
+   ],
+   "conf": 92.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "\"23 Ruth St",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    690,
+    584,
+    137,
+    21
+   ],
+   "bbox_old": [
+    757,
+    610,
+    131,
+    20
+   ],
+   "conf": 87.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "L. Bulson",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    787,
+    1133,
+    114,
+    18
+   ],
+   "bbox_old": [
+    851,
+    1147,
+    109,
+    17
+   ],
+   "conf": 80.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Brian",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    296,
+    1181,
+    63,
+    17
+   ],
+   "bbox_old": [
+    382,
+    1193,
+    59,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 41,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

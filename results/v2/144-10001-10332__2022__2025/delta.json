@@ -1,0 +1,559 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221256+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.93,
+   "inliers": 4430,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    1.0,
+    -4e-06,
+    0.003876,
+    3e-06,
+    1.000006,
+    -0.002962,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.808,
+   "inliers": 3104,
+   "fit": 0.808,
+   "status": "ok",
+   "H": [
+    1.000018,
+    -2e-05,
+    0.0069,
+    2.1e-05,
+    1.000015,
+    -0.02752,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 15
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.765,
+   "inliers": 2582,
+   "fit": 0.765,
+   "status": "ok",
+   "H": [
+    0.999889,
+    -0.000244,
+    0.087023,
+    6.7e-05,
+    0.99933,
+    0.174158,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 11
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SOUTH KOREAN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    307,
+    590,
+    176,
+    21
+   ],
+   "bbox_old": [
+    306,
+    589,
+    176,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    23,
+    1604,
+    288,
+    14
+   ],
+   "bbox_old": [
+    23,
+    1604,
+    288,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:,6879012 Doc Ref ID: A4269354",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    42,
+    49,
+    539,
+    19
+   ],
+   "bbox_old": [
+    41,
+    49,
+    538,
+    19
+   ],
+   "conf": 88.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    193,
+    180,
+    290,
+    18
+   ],
+   "bbox_old": [
+    192,
+    180,
+    289,
+    18
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    216,
+    208,
+    96,
+    25
+   ],
+   "bbox_old": [
+    215,
+    208,
+    95,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SOUTH KOREAN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    198,
+    331,
+    179,
+    18
+   ],
+   "bbox_old": [
+    197,
+    331,
+    178,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul: Vice",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    197,
+    390,
+    241,
+    19
+   ],
+   "bbox_old": [
+    196,
+    390,
+    240,
+    19
+   ],
+   "conf": 94.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Bureau of",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    294,
+    419,
+    144,
+    24
+   ],
+   "bbox_old": [
+    293,
+    419,
+    143,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "First Section)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    289,
+    449,
+    206,
+    24
+   ],
+   "bbox_old": [
+    288,
+    449,
+    205,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: Minister",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    197,
+    480,
+    347,
+    20
+   ],
+   "bbox_old": [
+    196,
+    480,
+    346,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    201,
+    1336,
+    208,
+    33
+   ],
+   "bbox_old": [
+    201,
+    1335,
+    207,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1025,
+    1582,
+    197,
+    12
+   ],
+   "bbox_old": [
+    1025,
+    1581,
+    197,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    23,
+    1604,
+    41,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1603,
+    40,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6879012 Doc Ref ID: A4269354",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    48,
+    539,
+    14
+   ],
+   "bbox_old": [
+    41,
+    47,
+    539,
+    14
+   ],
+   "conf": 91.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    195,
+    183,
+    207,
+    25
+   ],
+   "bbox_old": [
+    194,
+    182,
+    207,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador BERGER's arrival in Seoul",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    481,
+    246,
+    544,
+    20
+   ],
+   "bbox_old": [
+    480,
+    245,
+    544,
+    20
+   ],
+   "conf": 94.6,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    482,
+    277,
+    86,
+    24
+   ],
+   "bbox_old": [
+    481,
+    276,
+    86,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    23,
+    1604,
+    333,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1603,
+    332,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 280,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 8,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

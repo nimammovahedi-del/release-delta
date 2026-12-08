@@ -1,0 +1,345 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185040+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221327+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.924,
+   "inliers": 4647,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    0.999996,
+    0.0,
+    0.002673,
+    -3e-06,
+    1.000004,
+    0.002129,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.729,
+   "inliers": 2832,
+   "fit": 0.729,
+   "status": "ok",
+   "H": [
+    1.000026,
+    8e-06,
+    -0.01221,
+    -2.5e-05,
+    0.999965,
+    0.0408,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 10
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    33,
+    14
+   ],
+   "conf": 78.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    29,
+    1623,
+    40,
+    14
+   ],
+   "bbox_old": [
+    28,
+    1623,
+    40,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    292,
+    508,
+    668,
+    66
+   ],
+   "bbox_old": [
+    291,
+    507,
+    668,
+    66
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268854",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian ITDO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    194,
+    203,
+    287,
+    20
+   ],
+   "bbox_old": [
+    194,
+    202,
+    286,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Damascus: PERRONE CAPANO",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    193,
+    424,
+    442,
+    19
+   ],
+   "bbox_old": [
+    193,
+    423,
+    441,
+    19
+   ],
+   "conf": 92.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome; Foreign Ministry",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    193,
+    454,
+    413,
+    25
+   ],
+   "bbox_old": [
+    193,
+    453,
+    412,
+    25
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKA-175 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    247,
+    1336,
+    273,
+    21
+   ],
+   "bbox_old": [
+    246,
+    1336,
+    272,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    203,
+    1398,
+    106,
+    20
+   ],
+   "bbox_old": [
+    202,
+    1398,
+    105,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    37,
+    1601,
+    40,
+    13
+   ],
+   "bbox_old": [
+    36,
+    1601,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 103,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 5,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ },
+ "rescored": true
+}

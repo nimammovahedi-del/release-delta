@@ -1,0 +1,755 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221209+00'00'",
+  "page_count": 5,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.95,
+   "inliers": 4871,
+   "fit": 0.95,
+   "status": "ok",
+   "H": [
+    0.999999,
+    0.0,
+    0.000213,
+    -0.0,
+    1.0,
+    -5e-06,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.912,
+   "inliers": 3614,
+   "fit": 0.912,
+   "status": "ok",
+   "H": [
+    1.000003,
+    1e-06,
+    -0.001835,
+    2e-06,
+    0.999999,
+    -0.000597,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 26
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.967,
+   "inliers": 4541,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    0.999993,
+    1e-06,
+    0.000786,
+    -2e-06,
+    0.999996,
+    0.002159,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.967,
+   "inliers": 4683,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -1e-06,
+    -0.000175,
+    1e-06,
+    1.0,
+    -0.000292,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.977,
+   "inliers": 4216,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    0.999978,
+    -4e-06,
+    0.005022,
+    -8e-06,
+    0.999986,
+    0.003381,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: Doc Ref ID: A4268798",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    42,
+    48,
+    539,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    539,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    38,
+    1610,
+    232,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1610,
+    232,
+    13
+   ],
+   "conf": 95.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6878976 Doc Ref ID:",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    115,
+    49,
+    371,
+    14
+   ],
+   "bbox_old": [
+    115,
+    48,
+    370,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Diplomatic",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    1023,
+    478,
+    122,
+    21
+   ],
+   "bbox_old": [
+    1023,
+    477,
+    122,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Circuit Between Moscow and",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    332,
+    501,
+    326,
+    17
+   ],
+   "bbox_old": [
+    332,
+    501,
+    325,
+    17
+   ],
+   "conf": 94.2,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frankfurt",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    485,
+    1006,
+    111,
+    16
+   ],
+   "bbox_old": [
+    484,
+    1006,
+    110,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CANTAT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    535,
+    1231,
+    75,
+    16
+   ],
+   "bbox_old": [
+    534,
+    1231,
+    74,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1142,
+    1590,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1141,
+    1590,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    38,
+    1612,
+    41,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1611,
+    40,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6878976",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    145,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268798",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    658,
+    480,
+    34,
+    17
+   ],
+   "bbox_old": [
+    658,
+    479,
+    34,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE OF PRES. JFK,",
+   "chars": 87,
+   "words": 14,
+   "bbox_new": [
+    42,
+    1595,
+    1144,
+    16
+   ],
+   "bbox_old": [
+    41,
+    1594,
+    1144,
+    16
+   ],
+   "conf": 94.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE DR. MLK, JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    42,
+    1617,
+    333,
+    14
+   ],
+   "bbox_old": [
+    41,
+    1617,
+    333,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6878976 Doc Ref ID: A4268798",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    42,
+    49,
+    539,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    538,
+    14
+   ],
+   "conf": 94.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dip",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1018,
+    587,
+    37,
+    21
+   ],
+   "bbox_old": [
+    1018,
+    587,
+    37,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE OF PRES. JFK, SEN.",
+   "chars": 92,
+   "words": 15,
+   "bbox_new": [
+    23,
+    1598,
+    1200,
+    15
+   ],
+   "bbox_old": [
+    23,
+    1597,
+    1199,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    23,
+    1620,
+    333,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1619,
+    332,
+    13
+   ],
+   "conf": 94.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6878976",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    145,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268798",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to DECLASS. OF RECORDS OF PRES. JFK,",
+   "chars": 54,
+   "words": 9,
+   "bbox_new": [
+    38,
+    1590,
+    1144,
+    16
+   ],
+   "bbox_old": [
+    38,
+    1589,
+    1143,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    38,
+    1612,
+    333,
+    14
+   ],
+   "bbox_old": [
+    38,
+    1612,
+    333,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "NSA FORM A1847 REV JUL 63 NOV",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    180,
+    1580,
+    516,
+    13
+   ],
+   "bbox_old": [
+    181,
+    1581,
+    516,
+    12
+   ],
+   "conf": 94.6,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "CLASSIFICATION",
+   "chars": 14,
+   "words": 1,
+   "bbox_new": [
+    917,
+    1582,
+    133,
+    10
+   ],
+   "bbox_old": [
+    918,
+    1582,
+    133,
+    10
+   ],
+   "conf": 89.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 19,
+  "revealed_chars": 524,
+  "hidden_spans": 2,
+  "hidden_chars": 43,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 10,
+   "2": 5,
+   "3": 6
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ },
+ "rescored": true
+}

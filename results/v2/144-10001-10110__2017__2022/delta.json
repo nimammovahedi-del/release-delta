@@ -1,0 +1,757 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103412-04'00'",
+  "modDate": "D:20171103103412-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.852,
+   "inliers": 4350,
+   "fit": 0.852,
+   "status": "ok",
+   "H": [
+    0.999998,
+    -3e-06,
+    0.002229,
+    -1e-06,
+    0.999994,
+    0.001876,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.766,
+   "inliers": 2251,
+   "fit": 0.766,
+   "status": "ok",
+   "H": [
+    0.999983,
+    9e-06,
+    0.000639,
+    -4e-06,
+    1.000006,
+    -0.001465,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 25
+   },
+   "revealed": 17,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.643,
+   "inliers": 2418,
+   "fit": 0.643,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -5e-06,
+    -0.000397,
+    5e-06,
+    0.999982,
+    0.001737,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAMBODIA,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    60,
+    727,
+    127,
+    24
+   ],
+   "bbox_old": [
+    60,
+    726,
+    126,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598232",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    36,
+    144,
+    37
+   ],
+   "bbox_old": [
+    42,
+    36,
+    145,
+    38
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cambodian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    239,
+    47,
+    134,
+    19
+   ],
+   "bbox_old": [
+    239,
+    47,
+    134,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York: NONG",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    238,
+    291,
+    284,
+    19
+   ],
+   "bbox_old": [
+    238,
+    290,
+    284,
+    19
+   ],
+   "conf": 93.5,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Phnom Penh: MINAFERES",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    300,
+    322,
+    321,
+    19
+   ],
+   "bbox_old": [
+    300,
+    321,
+    321,
+    19
+   ],
+   "conf": 91.3,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    237,
+    353,
+    101,
+    30
+   ],
+   "bbox_old": [
+    237,
+    353,
+    101,
+    30
+   ],
+   "conf": 95.5,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018have the honor to inform you that Ambassador YOST, on",
+   "chars": 54,
+   "words": 10,
+   "bbox_new": [
+    337,
+    414,
+    774,
+    27
+   ],
+   "bbox_old": [
+    337,
+    413,
+    773,
+    27
+   ],
+   "conf": 95.5,
+   "salience": 92,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "from the State told me that",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    434,
+    444,
+    561,
+    22
+   ],
+   "bbox_old": [
+    434,
+    443,
+    560,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "morning",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    235,
+    475,
+    104,
+    23
+   ],
+   "bbox_old": [
+    234,
+    475,
+    104,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador YOST consequently expressed the",
+   "chars": 42,
+   "words": 5,
+   "bbox_new": [
+    308,
+    749,
+    612,
+    28
+   ],
+   "bbox_old": [
+    307,
+    748,
+    612,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "I replied that I reserve my opinion for the moment, since I",
+   "chars": 59,
+   "words": 12,
+   "bbox_new": [
+    311,
+    966,
+    854,
+    27
+   ],
+   "bbox_old": [
+    310,
+    965,
+    854,
+    27
+   ],
+   "conf": 93.1,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "do not hold the text of the statement. Nevertheless, I pointed",
+   "chars": 62,
+   "words": 11,
+   "bbox_new": [
+    234,
+    997,
+    917,
+    27
+   ],
+   "bbox_old": [
+    233,
+    996,
+    917,
+    27
+   ],
+   "conf": 95.7,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "out to Ambassador YOST that His Royal Highness and the Royal",
+   "chars": 60,
+   "words": 11,
+   "bbox_new": [
+    233,
+    1026,
+    873,
+    30
+   ],
+   "bbox_old": [
+    232,
+    1025,
+    873,
+    30
+   ],
+   "conf": 95.3,
+   "salience": 97,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Government: gave of their esteem and respect for President",
+   "chars": 58,
+   "words": 9,
+   "bbox_new": [
+    232,
+    1055,
+    918,
+    34
+   ],
+   "bbox_old": [
+    231,
+    1054,
+    918,
+    34
+   ],
+   "conf": 92.4,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KENNEDY by.\u2019sending Prime Minister KANTOL to Washington to attend",
+   "chars": 65,
+   "words": 9,
+   "bbox_new": [
+    233,
+    1088,
+    932,
+    28
+   ],
+   "bbox_old": [
+    232,
+    1087,
+    932,
+    28
+   ],
+   "conf": 91.2,
+   "salience": 97,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the funeral, I also told him that our people enjoy a long history",
+   "chars": 65,
+   "words": 13,
+   "bbox_new": [
+    233,
+    1119,
+    962,
+    29
+   ],
+   "bbox_old": [
+    232,
+    1118,
+    962,
+    29
+   ],
+   "conf": 94.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of culture, civilization and religion. Therefore, I rejected",
+   "chars": 60,
+   "words": 8,
+   "bbox_new": [
+    232,
+    1146,
+    890,
+    31
+   ],
+   "bbox_old": [
+    231,
+    1145,
+    890,
+    31
+   ],
+   "conf": 93.2,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "categorically the expression \"barbaric declaration\" used by",
+   "chars": 59,
+   "words": 7,
+   "bbox_new": [
+    233,
+    1180,
+    859,
+    28
+   ],
+   "bbox_old": [
+    232,
+    1179,
+    859,
+    28
+   ],
+   "conf": 95.0,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Camb\u00e9dian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    233,
+    1243,
+    134,
+    46
+   ],
+   "bbox_old": [
+    232,
+    1243,
+    134,
+    46
+   ],
+   "conf": 60.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598232",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    48,
+    143,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "conf": 88.7,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "}44USC2107(5)(g)(2)(D",
+   "chars": 21,
+   "words": 1,
+   "bbox_new": [
+    1103,
+    715,
+    160,
+    16
+   ],
+   "bbox_old": [
+    1103,
+    715,
+    160,
+    16
+   ],
+   "conf": 67.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cambodian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    229,
+    34,
+    133,
+    34
+   ],
+   "bbox_old": [
+    229,
+    33,
+    133,
+    34
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador informed me that Ambassador SPROUSE will",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    227,
+    98,
+    890,
+    20
+   ],
+   "bbox_old": [
+    227,
+    97,
+    890,
+    20
+   ],
+   "conf": 94.6,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "seek an audience His Royal Highness on this matter.",
+   "chars": 51,
+   "words": 9,
+   "bbox_new": [
+    230,
+    128,
+    811,
+    25
+   ],
+   "bbox_old": [
+    230,
+    127,
+    811,
+    25
+   ],
+   "conf": 95.6,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRAND PATRON in text,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    362,
+    372,
+    304,
+    20
+   ],
+   "bbox_old": [
+    362,
+    372,
+    304,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doe 6598232",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    41,
+    48,
+    144,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    145,
+    14
+   ],
+   "conf": 88.5,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 21,
+  "revealed_chars": 813,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 4,
+   "2": 7,
+   "3": 10
+  },
+  "top_salience": 97,
+  "reason_labels": [
+   "}44USC2107(5)(g)(2)(D"
+  ]
+ },
+ "rescored": true
+}

@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107122115-05'00'",
+  "modDate": "D:20171107122115-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1630,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.002586,
+    -0.00017,
+    -0.329444,
+    0.00032,
+    1.001351,
+    -2.581907,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 1908,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.002542,
+    -0.00022,
+    -0.221676,
+    0.000559,
+    1.001002,
+    -2.674364,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.963,
+   "inliers": 2221,
+   "fit": 0.963,
+   "status": "ok",
+   "H": [
+    1.00292,
+    0.000193,
+    -0.469184,
+    0.000274,
+    1.002131,
+    -2.705452,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    692,
+    1050,
+    319,
+    80
+   ],
+   "bbox_old": [
+    690,
+    1051,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK D. PALERMO, JRe,",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    221,
+    1197,
+    327,
+    23
+   ],
+   "bbox_old": [
+    220,
+    1197,
+    326,
+    23
+   ],
+   "conf": 83.0,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PALERMO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    304,
+    446,
+    104,
+    17
+   ],
+   "bbox_old": [
+    303,
+    447,
+    103,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    411,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    413,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 29,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 63,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

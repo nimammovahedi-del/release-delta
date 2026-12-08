@@ -1,0 +1,681 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185116+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221353+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.923,
+   "inliers": 4478,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -1e-06,
+    0.002012,
+    -2e-06,
+    0.999998,
+    0.001351,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.691,
+   "inliers": 1414,
+   "fit": 0.691,
+   "status": "ok",
+   "H": [
+    0.999927,
+    1.6e-05,
+    0.00331,
+    -6.2e-05,
+    0.999961,
+    0.046014,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 37,
+    "hide": 44
+   },
+   "revealed": 16,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.852,
+   "inliers": 3619,
+   "fit": 0.852,
+   "status": "ok",
+   "H": [
+    0.999959,
+    -7.2e-05,
+    0.025447,
+    4e-06,
+    0.999859,
+    0.030257,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    33,
+    14
+   ],
+   "conf": 84.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TOKYO",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    306,
+    592,
+    73,
+    21
+   ],
+   "bbox_old": [
+    305,
+    592,
+    73,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    20,
+    1619,
+    287,
+    14
+   ],
+   "bbox_old": [
+    19,
+    1619,
+    287,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269343",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    193,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese JADA-3",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    149,
+    175,
+    315,
+    34
+   ],
+   "bbox_old": [
+    149,
+    174,
+    315,
+    34
+   ],
+   "conf": 86.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TOKYO",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    149,
+    333,
+    76,
+    19
+   ],
+   "bbox_old": [
+    149,
+    332,
+    76,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Tokyo: OHIRA",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    151,
+    392,
+    254,
+    24
+   ],
+   "bbox_old": [
+    151,
+    391,
+    254,
+    24
+   ],
+   "conf": 89.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO United Nations; Japanese Delegation",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    150,
+    422,
+    606,
+    24
+   ],
+   "bbox_old": [
+    150,
+    421,
+    606,
+    24
+   ],
+   "conf": 94.4,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japan\"",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    151,
+    723,
+    90,
+    26
+   ],
+   "bbox_old": [
+    150,
+    722,
+    90,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IGY OKAZAKI's",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    833,
+    754,
+    297,
+    22
+   ],
+   "bbox_old": [
+    833,
+    753,
+    296,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "two rockets in",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    349,
+    877,
+    302,
+    20
+   ],
+   "bbox_old": [
+    349,
+    877,
+    302,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lambda",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    696,
+    907,
+    90,
+    20
+   ],
+   "bbox_old": [
+    696,
+    907,
+    89,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "180",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    199,
+    937,
+    42,
+    19
+   ],
+   "bbox_old": [
+    198,
+    937,
+    42,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lambda 10",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    153,
+    1119,
+    253,
+    19
+   ],
+   "bbox_old": [
+    152,
+    1119,
+    253,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tests relay by",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    698,
+    1180,
+    420,
+    23
+   ],
+   "bbox_old": [
+    698,
+    1180,
+    419,
+    23
+   ],
+   "conf": 95.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "satellite Japan and the United",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    155,
+    1208,
+    572,
+    25
+   ],
+   "bbox_old": [
+    154,
+    1208,
+    572,
+    25
+   ],
+   "conf": 95.6,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Iwo tests on each date.) The second test",
+   "chars": 41,
+   "words": 8,
+   "bbox_new": [
+    158,
+    1238,
+    628,
+    23
+   ],
+   "bbox_old": [
+    157,
+    1238,
+    628,
+    23
+   ],
+   "conf": 88.8,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    153,
+    1378,
+    119,
+    22
+   ],
+   "bbox_old": [
+    152,
+    1378,
+    119,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK,",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    33,
+    1602,
+    288,
+    14
+   ],
+   "bbox_old": [
+    32,
+    1602,
+    288,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269343",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    194,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    157,
+    165,
+    120,
+    22
+   ],
+   "bbox_old": [
+    156,
+    164,
+    120,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1602,
+    333,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1601,
+    332,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1137,
+    1580,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1136,
+    1579,
+    94,
+    13
+   ],
+   "conf": 93.5,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 313,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 9,
+   "2": 6,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

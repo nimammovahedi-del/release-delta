@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107103723-05'00'",
+  "modDate": "D:20171107103723-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.97,
+   "inliers": 1477,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.000006,
+    -0.000823,
+    0.230937,
+    -0.000768,
+    0.997955,
+    -1.378075,
+    -2e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.935,
+   "inliers": 1860,
+   "fit": 0.935,
+   "status": "ok",
+   "H": [
+    0.999822,
+    -0.002752,
+    1.636154,
+    -3.1e-05,
+    0.996,
+    -0.627256,
+    -0.0,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    766,
+    433,
+    318,
+    80
+   ],
+   "bbox_old": [
+    764,
+    434,
+    316,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANN MC MANUS",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    116,
+    427,
+    178,
+    19
+   ],
+   "bbox_old": [
+    115,
+    428,
+    177,
+    19
+   ],
+   "conf": 95.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH CARUSO",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    117,
+    501,
+    193,
+    19
+   ],
+   "bbox_old": [
+    116,
+    502,
+    192,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    433,
+    85,
+    12
+   ],
+   "bbox_old": [
+    1179,
+    435,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

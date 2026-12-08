@@ -1,0 +1,416 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318233134+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.96,
+   "inliers": 4794,
+   "fit": 0.96,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.963,
+   "inliers": 4956,
+   "fit": 0.963,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -4.3e-05,
+    -0.0,
+    1.0,
+    9e-06,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4839,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -3e-06,
+    -0.0,
+    1.0,
+    -6.6e-05,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.909,
+   "inliers": 3329,
+   "fit": 0.909,
+   "status": "ok",
+   "H": [
+    0.999993,
+    -9e-06,
+    0.008645,
+    1.2e-05,
+    0.999973,
+    0.009327,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 28
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    42,
+    49,
+    65,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    65,
+    14
+   ],
+   "conf": 90.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1491,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1491,
+    333,
+    14
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe ID: 6879069 Doc Ref ID: A4274863",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    43,
+    38,
+    537,
+    25
+   ],
+   "bbox_old": [
+    43,
+    37,
+    536,
+    25
+   ],
+   "conf": 90.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    2056,
+    332,
+    13
+   ],
+   "bbox_old": [
+    36,
+    2056,
+    332,
+    13
+   ],
+   "conf": 94.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    37,
+    2057,
+    231,
+    13
+   ],
+   "bbox_old": [
+    36,
+    2057,
+    231,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Do\u00e9 ID: 6879069 Doc Ref ID: A4274863",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    43,
+    37,
+    537,
+    25
+   ],
+   "bbox_old": [
+    42,
+    36,
+    537,
+    25
+   ],
+   "conf": 88.4,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "117",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    373,
+    969,
+    43,
+    20
+   ],
+   "bbox_old": [
+    372,
+    969,
+    43,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "link",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1041,
+    1548,
+    56,
+    18
+   ],
+   "bbox_old": [
+    1040,
+    1548,
+    56,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN SUBVERSIVE ELEMENTS",
+   "chars": 30,
+   "words": 3,
+   "bbox_new": [
+    669,
+    1782,
+    441,
+    25
+   ],
+   "bbox_old": [
+    668,
+    1781,
+    440,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A message on 22 Nevember 1963 frem General ef",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    307,
+    1876,
+    802,
+    24
+   ],
+   "bbox_old": [
+    307,
+    1875,
+    801,
+    24
+   ],
+   "conf": 92.9,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    2057,
+    332,
+    13
+   ],
+   "bbox_old": [
+    37,
+    2056,
+    331,
+    13
+   ],
+   "conf": 91.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 258,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 4,
+   "3": 4
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

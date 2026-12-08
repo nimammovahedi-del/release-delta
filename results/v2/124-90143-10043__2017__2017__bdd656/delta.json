@@ -1,0 +1,208 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20171101164924-04'00'",
+  "modDate": "D:20171101164946-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.297,
+   "inliers": 301,
+   "fit": 0.703,
+   "status": "ok",
+   "H": [
+    1.086543,
+    -0.012167,
+    -14.916297,
+    0.015209,
+    1.076772,
+    -45.94193,
+    9e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 5
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.286,
+   "inliers": 289,
+   "fit": 0.576,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [
+  2
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK System would not allow full highlighting.",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    519,
+    799,
+    570,
+    26
+   ],
+   "bbox_old": [
+    501,
+    776,
+    530,
+    26
+   ],
+   "conf": 95.6,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "All names and addresses should be",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    639,
+    840,
+    409,
+    23
+   ],
+   "bbox_old": [
+    613,
+    814,
+    381,
+    24
+   ],
+   "conf": 95.3,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "withheld. No change from original",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    646,
+    874,
+    390,
+    36
+   ],
+   "bbox_old": [
+    620,
+    847,
+    363,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "redactions.",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    652,
+    934,
+    124,
+    20
+   ],
+   "bbox_old": [
+    626,
+    903,
+    115,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "32338625",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    410,
+    1608,
+    154,
+    24
+   ],
+   "bbox_old": [
+    408,
+    1527,
+    142,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 4,
+  "hidden_chars": 122,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 4
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

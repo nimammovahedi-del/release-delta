@@ -1,0 +1,149 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.934,
+   "inliers": 2248,
+   "fit": 0.934,
+   "status": "ok",
+   "H": [
+    0.994845,
+    0.010124,
+    -13.526879,
+    -0.01149,
+    0.995506,
+    10.897062,
+    -1e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 1533,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    0.995071,
+    -0.052289,
+    -38.164033,
+    0.048908,
+    0.996161,
+    -247.749438,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.992,
+   "inliers": 2176,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    1.000406,
+    0.001325,
+    -0.831371,
+    -0.0008,
+    1.001245,
+    1.055567,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.987,
+   "inliers": 1435,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    0.999423,
+    -0.000207,
+    -0.197875,
+    0.000112,
+    0.999695,
+    -0.120634,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

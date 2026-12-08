@@ -1,0 +1,344 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20250401085214-04'00'",
+  "modDate": "D:20250401085229-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.847,
+   "inliers": 825,
+   "fit": 0.847,
+   "status": "ok",
+   "H": [
+    0.973519,
+    -0.001056,
+    24.949676,
+    0.004398,
+    0.967191,
+    35.887672,
+    7e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 18
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.718,
+   "inliers": 499,
+   "fit": 0.718,
+   "status": "ok",
+   "H": [
+    0.956782,
+    1.3e-05,
+    23.644619,
+    -0.002143,
+    0.956201,
+    31.549809,
+    -1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.619,
+   "inliers": 374,
+   "fit": 0.619,
+   "status": "ok",
+   "H": [
+    0.96263,
+    -0.002644,
+    28.911099,
+    0.001542,
+    0.958092,
+    39.022416,
+    2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 21
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUN-3250",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    380,
+    518,
+    115,
+    22
+   ],
+   "bbox_old": [
+    367,
+    499,
+    119,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    828,
+    1412,
+    345,
+    89
+   ],
+   "bbox_old": [
+    837,
+    1437,
+    362,
+    96
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YEX AAH",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    157,
+    137,
+    87,
+    33
+   ],
+   "bbox_old": [
+    139,
+    110,
+    90,
+    34
+   ],
+   "conf": 69.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YORZKN",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    159,
+    194,
+    86,
+    18
+   ],
+   "bbox_old": [
+    141,
+    170,
+    89,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SURABAJA",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    432,
+    1229,
+    113,
+    19
+   ],
+   "bbox_old": [
+    425,
+    1249,
+    117,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3 3 P60 P70",
+   "chars": 11,
+   "words": 4,
+   "bbox_new": [
+    174,
+    415,
+    790,
+    22
+   ],
+   "bbox_old": [
+    151,
+    391,
+    822,
+    23
+   ],
+   "conf": 82.2,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "16524 KCS 8 30362",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    201,
+    468,
+    748,
+    24
+   ],
+   "bbox_old": [
+    180,
+    446,
+    778,
+    25
+   ],
+   "conf": 71.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONES IAN",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    63,
+    1163,
+    137,
+    42
+   ],
+   "bbox_old": [
+    38,
+    1172,
+    142,
+    43
+   ],
+   "conf": 86.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONES IAN",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    194,
+    1221,
+    140,
+    32
+   ],
+   "bbox_old": [
+    174,
+    1232,
+    145,
+    33
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 79,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": []
+ },
+ "rescored": true
+}

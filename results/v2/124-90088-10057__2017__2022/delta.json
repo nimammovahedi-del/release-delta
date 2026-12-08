@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107081017-05'00'",
+  "modDate": "D:20171107081017-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 1571,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.001438,
+    -0.000112,
+    -0.236225,
+    0.00016,
+    1.000384,
+    -2.390164,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.951,
+   "inliers": 1599,
+   "fit": 0.951,
+   "status": "ok",
+   "H": [
+    1.003323,
+    -0.00056,
+    -0.286333,
+    0.000998,
+    1.000955,
+    -2.614167,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    775,
+    1134,
+    319,
+    81
+   ],
+   "bbox_old": [
+    773,
+    1133,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D. M. CAREY",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    471,
+    666,
+    166,
+    19
+   ],
+   "bbox_old": [
+    470,
+    667,
+    165,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAL U.",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    833,
+    920,
+    85,
+    19
+   ],
+   "bbox_old": [
+    831,
+    921,
+    84,
+    18
+   ],
+   "conf": 90.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC CORMACK,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    153,
+    935,
+    160,
+    24
+   ],
+   "bbox_old": [
+    153,
+    936,
+    159,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1180,
+    280,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    282,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 28,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

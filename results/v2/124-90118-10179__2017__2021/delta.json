@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105113207-05'00'",
+  "modDate": "D:20171105113207-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.958,
+   "inliers": 1409,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    1.000297,
+    -0.00038,
+    0.064345,
+    -0.000217,
+    0.99976,
+    -2.263324,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.99,
+   "inliers": 1651,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.002412,
+    -5e-05,
+    -0.317654,
+    0.000551,
+    1.000528,
+    -2.085743,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1622,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003887,
+    0.000213,
+    -0.81395,
+    0.000735,
+    1.002093,
+    -2.608842,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    37,
+    37,
+    318,
+    80
+   ],
+   "bbox_old": [
+    36,
+    39,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DORIS HOWARD,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    251,
+    643,
+    191,
+    26
+   ],
+   "bbox_old": [
+    250,
+    644,
+    190,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 39,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 13,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ },
+ "rescored": true
+}

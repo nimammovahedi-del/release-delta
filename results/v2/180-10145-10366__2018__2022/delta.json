@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10145-10366.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310141043-05'00'",
+  "modDate": "D:20180310141043-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123927-04'00'",
+  "modDate": "D:20221014123927-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 3919,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.000005,
+    -5e-06,
+    -0.00058,
+    -2e-06,
+    1.000001,
+    0.001844,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 3999,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    0.999941,
+    -4e-06,
+    0.008813,
+    -6e-06,
+    0.999932,
+    0.024109,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.957,
+   "inliers": 3885,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.00005,
+    1e-05,
+    -0.02481,
+    2.6e-05,
+    1.000037,
+    -0.024381,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 3939,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000016,
+    9e-06,
+    -0.015172,
+    1.6e-05,
+    1.00002,
+    -0.015962,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 3912,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000032,
+    -2.3e-05,
+    0.00401,
+    2.4e-05,
+    0.999989,
+    -0.003425,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOND.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    911,
+    1211,
+    85,
+    20
+   ],
+   "bbox_old": [
+    911,
+    1211,
+    85,
+    19
+   ],
+   "conf": 68.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tane",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    604,
+    729,
+    85,
+    35
+   ],
+   "bbox_old": [
+    604,
+    728,
+    84,
+    35
+   ],
+   "conf": 87.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 5,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 25,
+  "reason_labels": []
+ },
+ "rescored": true
+}

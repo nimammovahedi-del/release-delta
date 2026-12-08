@@ -1,0 +1,585 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185410+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221547+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.913,
+   "inliers": 4849,
+   "fit": 0.913,
+   "status": "ok",
+   "H": [
+    0.999998,
+    1e-06,
+    -0.000687,
+    -1e-06,
+    1.0,
+    0.00028,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.824,
+   "inliers": 2512,
+   "fit": 0.824,
+   "status": "ok",
+   "H": [
+    0.99996,
+    -1.4e-05,
+    0.02089,
+    -0.0,
+    0.999949,
+    0.01463,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 41
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.707,
+   "inliers": 1684,
+   "fit": 0.707,
+   "status": "ok",
+   "H": [
+    0.999963,
+    -2.8e-05,
+    0.022729,
+    -1.6e-05,
+    0.999954,
+    0.028295,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 34
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1610,
+    332,
+    13
+   ],
+   "bbox_old": [
+    34,
+    1610,
+    332,
+    13
+   ],
+   "conf": 92.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN AIR",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    296,
+    707,
+    209,
+    18
+   ],
+   "bbox_old": [
+    295,
+    707,
+    209,
+    18
+   ],
+   "conf": 83.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    475,
+    738,
+    148,
+    18
+   ],
+   "bbox_old": [
+    474,
+    738,
+    148,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Venezuelan \"Capri\" air",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    160,
+    825,
+    328,
+    25
+   ],
+   "bbox_old": [
+    159,
+    825,
+    328,
+    25
+   ],
+   "conf": 85.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Venezuelan",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    369,
+    888,
+    150,
+    19
+   ],
+   "bbox_old": [
+    368,
+    888,
+    150,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "stationed at Coro (11-25N",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    161,
+    918,
+    371,
+    27
+   ],
+   "bbox_old": [
+    160,
+    918,
+    371,
+    27
+   ],
+   "conf": 94.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Falcon state",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    936,
+    1012,
+    178,
+    20
+   ],
+   "bbox_old": [
+    936,
+    1012,
+    178,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GUINEAN:",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    291,
+    1288,
+    116,
+    18
+   ],
+   "bbox_old": [
+    290,
+    1288,
+    116,
+    18
+   ],
+   "conf": 72.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guinean BANGOURA in Peking",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    290,
+    1347,
+    613,
+    25
+   ],
+   "bbox_old": [
+    289,
+    1346,
+    612,
+    25
+   ],
+   "conf": 94.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chilean",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    960,
+    1737,
+    103,
+    21
+   ],
+   "bbox_old": [
+    959,
+    1736,
+    102,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    3,
+    2046,
+    332,
+    14
+   ],
+   "bbox_old": [
+    3,
+    2045,
+    331,
+    14
+   ],
+   "conf": 92.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Por",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    552,
+    468,
+    40,
+    16
+   ],
+   "bbox_old": [
+    552,
+    467,
+    40,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Luanda",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    282,
+    525,
+    88,
+    18
+   ],
+   "bbox_old": [
+    281,
+    524,
+    88,
+    18
+   ],
+   "conf": 86.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2 (Commardo)",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    685,
+    706,
+    337,
+    24
+   ],
+   "bbox_old": [
+    685,
+    705,
+    336,
+    24
+   ],
+   "conf": 80.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "iiassabi.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    847,
+    768,
+    126,
+    27
+   ],
+   "bbox_old": [
+    847,
+    767,
+    125,
+    27
+   ],
+   "conf": 56.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LRA bomber",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    338,
+    1105,
+    149,
+    19
+   ],
+   "bbox_old": [
+    338,
+    1105,
+    149,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Weather",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    334,
+    1198,
+    106,
+    19
+   ],
+   "bbox_old": [
+    334,
+    1198,
+    106,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    31,
+    1951,
+    333,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1951,
+    333,
+    14
+   ],
+   "conf": 95.1,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    312,
+    369,
+    552,
+    35
+   ],
+   "bbox_old": [
+    311,
+    368,
+    552,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 217,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 7,
+   "1": 6,
+   "2": 3,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

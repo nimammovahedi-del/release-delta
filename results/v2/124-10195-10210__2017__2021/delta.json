@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107161902-05'00'",
+  "modDate": "D:20171107161902-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1746,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.002296,
+    -4.2e-05,
+    -0.425191,
+    0.000527,
+    1.00095,
+    -2.637916,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 2586,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.001565,
+    -0.000307,
+    0.30182,
+    -0.000365,
+    1.000597,
+    -1.877439,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1508,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002121,
+    -0.000336,
+    -0.089192,
+    0.000249,
+    1.00054,
+    -2.247895,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.977,
+   "inliers": 2504,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    1.001864,
+    -0.000216,
+    -0.026922,
+    0.000118,
+    1.000832,
+    -2.357873,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2014,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003545,
+    -0.000348,
+    -0.170625,
+    0.001215,
+    1.00237,
+    -3.265154,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    789,
+    409,
+    319,
+    81
+   ],
+   "bbox_old": [
+    787,
+    410,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARY KAY MC ALLISTER",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    224,
+    561,
+    300,
+    23
+   ],
+   "bbox_old": [
+    223,
+    562,
+    299,
+    23
+   ],
+   "conf": 91.8,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 20,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ },
+ "rescored": true
+}

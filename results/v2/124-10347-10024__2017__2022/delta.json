@@ -1,0 +1,513 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.717,
+   "inliers": 1063,
+   "fit": 0.717,
+   "status": "ok",
+   "H": [
+    1.001969,
+    -7e-06,
+    -0.300067,
+    0.000157,
+    1.001001,
+    -2.116581,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.845,
+   "inliers": 2978,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    1.005011,
+    0.001776,
+    -2.027298,
+    -0.002068,
+    1.009859,
+    -6.853127,
+    -2e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 2136,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001155,
+    -0.000453,
+    0.219664,
+    0.000151,
+    1.000087,
+    -1.683026,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.993,
+   "inliers": 2189,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.001697,
+    -0.000119,
+    0.017765,
+    3.5e-05,
+    1.001206,
+    -2.013697,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.955,
+   "inliers": 2133,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.003405,
+    1.4e-05,
+    -0.365789,
+    0.000874,
+    1.002802,
+    -2.814659,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.848,
+   "inliers": 2024,
+   "fit": 0.848,
+   "status": "ok",
+   "H": [
+    1.002103,
+    -5.9e-05,
+    -0.163257,
+    0.000161,
+    1.001586,
+    -2.291103,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 9
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.901,
+   "inliers": 2172,
+   "fit": 0.901,
+   "status": "ok",
+   "H": [
+    1.002508,
+    0.000174,
+    -0.309844,
+    0.000387,
+    1.002056,
+    -2.402181,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "107",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    705,
+    1178,
+    27,
+    14
+   ],
+   "bbox_old": [
+    703,
+    1178,
+    26,
+    13
+   ],
+   "conf": 82.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAROLD CRAGLE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    390,
+    1101,
+    195,
+    26
+   ],
+   "bbox_old": [
+    389,
+    1101,
+    194,
+    26
+   ],
+   "conf": 74.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES VINCENT DI ANGELIS",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    313,
+    626,
+    358,
+    33
+   ],
+   "bbox_old": [
+    312,
+    627,
+    357,
+    32
+   ],
+   "conf": 85.8,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES J,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    317,
+    713,
+    113,
+    22
+   ],
+   "bbox_old": [
+    316,
+    714,
+    112,
+    21
+   ],
+   "conf": 82.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dre KANB",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    317,
+    733,
+    210,
+    27
+   ],
+   "bbox_old": [
+    316,
+    734,
+    209,
+    26
+   ],
+   "conf": 85.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAVID",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    322,
+    867,
+    74,
+    19
+   ],
+   "bbox_old": [
+    321,
+    867,
+    73,
+    18
+   ],
+   "conf": 69.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RUSSELL GARLIN",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    324,
+    885,
+    210,
+    26
+   ],
+   "bbox_old": [
+    323,
+    885,
+    209,
+    25
+   ],
+   "conf": 84.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SYLVESTER F",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    327,
+    912,
+    163,
+    25
+   ],
+   "bbox_old": [
+    326,
+    912,
+    162,
+    24
+   ],
+   "conf": 77.5,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FELOMAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    432,
+    935,
+    106,
+    22
+   ],
+   "bbox_old": [
+    431,
+    935,
+    105,
+    21
+   ],
+   "conf": 76.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HELEN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    337,
+    1167,
+    75,
+    19
+   ],
+   "bbox_old": [
+    336,
+    1167,
+    74,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LEONARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    326,
+    384,
+    103,
+    22
+   ],
+   "bbox_old": [
+    325,
+    385,
+    102,
+    21
+   ],
+   "conf": 75.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOUIS TRESCESTA",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    337,
+    606,
+    222,
+    28
+   ],
+   "bbox_old": [
+    336,
+    607,
+    221,
+    27
+   ],
+   "conf": 80.5,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 117,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 9,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ },
+ "rescored": true
+}

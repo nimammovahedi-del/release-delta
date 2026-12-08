@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107084921-05'00'",
+  "modDate": "D:20171107084921-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.991,
+   "inliers": 1822,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    1.003504,
+    0.000189,
+    -0.748161,
+    0.00026,
+    1.001402,
+    -2.494359,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2719,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.00263,
+    -8.7e-05,
+    -0.231357,
+    0.000464,
+    1.001569,
+    -2.75392,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.982,
+   "inliers": 2237,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.002293,
+    -0.000193,
+    -0.114492,
+    0.000274,
+    1.001026,
+    -2.381687,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.967,
+   "inliers": 2011,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    1.003308,
+    0.000158,
+    -0.605726,
+    0.000523,
+    1.002019,
+    -2.699668,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY RESIGNO,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    374,
+    1304,
+    238,
+    23
+   ],
+   "bbox_old": [
+    373,
+    1304,
+    237,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LOUIS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    388,
+    446,
+    75,
+    18
+   ],
+   "bbox_old": [
+    387,
+    447,
+    74,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 21,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "SESMALLWOOD",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107135124-05'00'",
+  "modDate": "D:20171107135124-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1701,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.004182,
+    0.000481,
+    -0.959227,
+    0.00075,
+    1.002592,
+    -2.946132,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.955,
+   "inliers": 1698,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.002713,
+    -0.000302,
+    -0.29721,
+    0.000452,
+    1.000715,
+    -2.30087,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "i John",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    803,
+    1116,
+    49,
+    9
+   ],
+   "bbox_old": [
+    801,
+    1117,
+    48,
+    9
+   ],
+   "conf": 71.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Records Collect",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    772,
+    1131,
+    111,
+    14
+   ],
+   "bbox_old": [
+    770,
+    1132,
+    110,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN DUNN,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    320,
+    610,
+    147,
+    22
+   ],
+   "bbox_old": [
+    319,
+    611,
+    146,
+    21
+   ],
+   "conf": 94.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RALPH MATKIN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    320,
+    1035,
+    181,
+    19
+   ],
+   "bbox_old": [
+    319,
+    1036,
+    180,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1176,
+    605,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1174,
+    607,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 37,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

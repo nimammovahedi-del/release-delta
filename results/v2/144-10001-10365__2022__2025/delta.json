@@ -1,0 +1,727 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221304+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.97,
+   "inliers": 4719,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.000039,
+    1.6e-05,
+    -0.013068,
+    1e-05,
+    1.000045,
+    -0.011305,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.772,
+   "inliers": 2576,
+   "fit": 0.772,
+   "status": "ok",
+   "H": [
+    1.000007,
+    -0.000114,
+    0.042887,
+    4.6e-05,
+    0.999891,
+    -0.004363,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 31
+   },
+   "revealed": 12,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.819,
+   "inliers": 2293,
+   "fit": 0.819,
+   "status": "ok",
+   "H": [
+    0.999909,
+    -2e-05,
+    0.03083,
+    -3.3e-05,
+    0.99982,
+    0.108341,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 25
+   },
+   "revealed": 11,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878969 Doc Ref ID: A4269398",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    34,
+    33,
+    547,
+    30
+   ],
+   "bbox_old": [
+    34,
+    33,
+    546,
+    30
+   ],
+   "conf": 86.1,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1609,
+    333,
+    13
+   ],
+   "bbox_old": [
+    24,
+    1609,
+    333,
+    13
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "iD: 6878969 ID:",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    84,
+    32,
+    402,
+    31
+   ],
+   "bbox_old": [
+    83,
+    31,
+    402,
+    31
+   ],
+   "conf": 88.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indonesia (DSB) UKF-200, AUA-375,",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    377,
+    569,
+    742,
+    21
+   ],
+   "bbox_old": [
+    376,
+    569,
+    742,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUN-325",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    870,
+    599,
+    103,
+    17
+   ],
+   "bbox_old": [
+    870,
+    599,
+    103,
+    17
+   ],
+   "conf": 83.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZIL",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    194,
+    1008,
+    89,
+    21
+   ],
+   "bbox_old": [
+    194,
+    1007,
+    88,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rio de Janeiro.",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    602,
+    1062,
+    206,
+    17
+   ],
+   "bbox_old": [
+    601,
+    1061,
+    205,
+    17
+   ],
+   "conf": 83.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "high command",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    854,
+    1090,
+    179,
+    23
+   ],
+   "bbox_old": [
+    853,
+    1089,
+    178,
+    23
+   ],
+   "conf": 83.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cPLANALTO\u201c high ranking government officials",
+   "chars": 44,
+   "words": 5,
+   "bbox_new": [
+    256,
+    1147,
+    850,
+    21
+   ],
+   "bbox_old": [
+    256,
+    1146,
+    849,
+    21
+   ],
+   "conf": 91.2,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "including President and the armed forces,",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    197,
+    1175,
+    875,
+    22
+   ],
+   "bbox_old": [
+    197,
+    1174,
+    874,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Military in COS,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    192,
+    1233,
+    970,
+    21
+   ],
+   "bbox_old": [
+    192,
+    1232,
+    969,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pirst Army of Region",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    194,
+    1261,
+    795,
+    21
+   ],
+   "bbox_old": [
+    194,
+    1260,
+    794,
+    21
+   ],
+   "conf": 93.2,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    870,
+    1290,
+    44,
+    16
+   ],
+   "bbox_old": [
+    869,
+    1289,
+    43,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1632,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1631,
+    332,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878969 Doc Ref ID:",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    42,
+    43,
+    444,
+    19
+   ],
+   "bbox_old": [
+    41,
+    42,
+    444,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZIL",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    193,
+    207,
+    87,
+    15
+   ],
+   "bbox_old": [
+    192,
+    206,
+    87,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GOULART siege",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    192,
+    318,
+    585,
+    22
+   ],
+   "bbox_old": [
+    191,
+    317,
+    585,
+    22
+   ],
+   "conf": 93.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cCRUZ\" and \u201cEXTRAORDINAIRIO\".",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    497,
+    347,
+    427,
+    19
+   ],
+   "bbox_old": [
+    497,
+    346,
+    427,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Phnom Penh (2030.1).",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    449,
+    521,
+    295,
+    21
+   ],
+   "bbox_old": [
+    449,
+    520,
+    295,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indian",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    902,
+    1240,
+    87,
+    17
+   ],
+   "bbox_old": [
+    901,
+    1240,
+    86,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of Military Intelligence",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    193,
+    1269,
+    346,
+    24
+   ],
+   "bbox_old": [
+    192,
+    1269,
+    345,
+    24
+   ],
+   "conf": 94.3,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tibet Military",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    961,
+    1298,
+    207,
+    22
+   ],
+   "bbox_old": [
+    960,
+    1298,
+    206,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is substantiated by recent.reappearance of practice traffic",
+   "chars": 59,
+   "words": 7,
+   "bbox_new": [
+    301,
+    1327,
+    852,
+    22
+   ],
+   "bbox_old": [
+    301,
+    1327,
+    851,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on groups serving military authorities in the area. Practice",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    195,
+    1355,
+    913,
+    24
+   ],
+   "bbox_old": [
+    194,
+    1355,
+    912,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1631,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1631,
+    332,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 22,
+  "revealed_chars": 575,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 9,
+   "2": 10,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

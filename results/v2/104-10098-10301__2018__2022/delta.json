@@ -246,8 +246,8 @@
   {
    "page_new": 2,
    "page_old": 2,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Hom of",
    "chars": 6,
    "words": 2,
@@ -264,7 +264,7 @@
     34
    ],
    "conf": 67.5,
-   "salience": 9,
+   "salience": 0,
    "band": 0
   },
   {
@@ -288,7 +288,7 @@
     33
    ],
    "conf": 67.0,
-   "salience": 41,
+   "salience": 44,
    "band": 2
   },
   {
@@ -312,7 +312,7 @@
     53
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   },
   {
@@ -336,7 +336,7 @@
     52
    ],
    "conf": 0.0,
-   "salience": 48,
+   "salience": 53,
    "band": 2
   }
  ],
@@ -358,8 +358,10 @@
    "2": 8,
    "3": 0
   },
-  "top_salience": 48,
-  "reason_labels": []
+  "top_salience": 53,
+  "reason_labels": [
+   "Hom of"
+  ]
  },
  "rescored": true
 }

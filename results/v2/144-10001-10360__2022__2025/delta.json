@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185341+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221413+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.921,
+   "inliers": 4566,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    1.000002,
+    1e-06,
+    -0.000829,
+    0.0,
+    1.000001,
+    -0.000222,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.845,
+   "inliers": 2741,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    1.000023,
+    -3.3e-05,
+    0.011481,
+    1e-06,
+    0.999904,
+    0.074762,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 17
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    32,
+    14
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    23,
+    1611,
+    333,
+    14
+   ],
+   "bbox_old": [
+    22,
+    1611,
+    332,
+    14
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269393",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    194,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish PLDX-16",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    157,
+    405,
+    296,
+    36
+   ],
+   "bbox_old": [
+    156,
+    404,
+    295,
+    36
+   ],
+   "conf": 78.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York: Polish Mission to the UN",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    158,
+    592,
+    491,
+    18
+   ],
+   "bbox_old": [
+    158,
+    591,
+    490,
+    18
+   ],
+   "conf": 92.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Warsaw: Ministry of Affairs",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    159,
+    617,
+    501,
+    25
+   ],
+   "bbox_old": [
+    159,
+    616,
+    500,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAPACKT",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    261,
+    694,
+    86,
+    17
+   ],
+   "bbox_old": [
+    261,
+    693,
+    85,
+    17
+   ],
+   "conf": 78.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LACHS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    852,
+    745,
+    61,
+    17
+   ],
+   "bbox_old": [
+    852,
+    745,
+    61,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LEWANDOWSKI",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    727,
+    1276,
+    136,
+    17
+   ],
+   "bbox_old": [
+    727,
+    1276,
+    135,
+    17
+   ],
+   "conf": 83.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1129,
+    1573,
+    96,
+    13
+   ],
+   "bbox_old": [
+    1129,
+    1573,
+    96,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, JR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    25,
+    1594,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1593,
+    332,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 171,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161823-04'00'",
+  "modDate": "D:20230614161823-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034452-04'00'",
+  "modDate": "D:20250318034452-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.995,
+   "inliers": 4372,
+   "fit": 0.995,
+   "status": "ok",
+   "H": [
+    1.000004,
+    -2e-06,
+    0.00034,
+    5e-06,
+    0.999997,
+    0.000774,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3 JULY 1942",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    468,
+    886,
+    134,
+    17
+   ],
+   "bbox_old": [
+    467,
+    885,
+    133,
+    17
+   ],
+   "conf": 84.3,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CYNTHIA,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    831,
+    1120,
+    92,
+    48
+   ],
+   "bbox_old": [
+    830,
+    1120,
+    92,
+    48
+   ],
+   "conf": 75.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHLEBICKI,",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    193,
+    1170,
+    119,
+    19
+   ],
+   "bbox_old": [
+    193,
+    1170,
+    118,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "11 EAST 151 ST, HARVEY, ILL..",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    576,
+    1209,
+    345,
+    52
+   ],
+   "bbox_old": [
+    575,
+    1209,
+    345,
+    52
+   ],
+   "conf": 86.5,
+   "salience": 76,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 58,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ },
+ "rescored": true
+}

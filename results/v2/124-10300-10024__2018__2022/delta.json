@@ -1,0 +1,971 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125005-05'00'",
+  "modDate": "D:20221207125005-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.788,
+   "inliers": 2570,
+   "fit": 0.788,
+   "status": "ok",
+   "H": [
+    0.999978,
+    -5.2e-05,
+    0.048862,
+    -0.000122,
+    0.99978,
+    0.155367,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.97,
+   "inliers": 3412,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    0.99963,
+    4.6e-05,
+    0.087047,
+    -0.000184,
+    0.999935,
+    0.125573,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.93,
+   "inliers": 2755,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    0.99986,
+    0.000103,
+    -0.005262,
+    -4.4e-05,
+    1.000034,
+    0.015143,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 22
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.901,
+   "inliers": 2034,
+   "fit": 0.901,
+   "status": "ok",
+   "H": [
+    0.999745,
+    9e-06,
+    0.046453,
+    -0.000113,
+    0.999881,
+    0.095052,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 41
+   },
+   "revealed": 18,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.956,
+   "inliers": 2896,
+   "fit": 0.956,
+   "status": "ok",
+   "H": [
+    0.999688,
+    4.6e-05,
+    0.085253,
+    -0.000121,
+    0.999948,
+    0.10578,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SERGIO OSWALDO COLLAZO,",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    488,
+    787,
+    504,
+    43
+   ],
+   "bbox_old": [
+    488,
+    786,
+    504,
+    43
+   ],
+   "conf": 88.7,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Betancourt",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    431,
+    1225,
+    159,
+    21
+   ],
+   "bbox_old": [
+    430,
+    1224,
+    159,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    323,
+    260,
+    147,
+    17
+   ],
+   "bbox_old": [
+    323,
+    259,
+    147,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    322,
+    561,
+    148,
+    17
+   ],
+   "bbox_old": [
+    321,
+    560,
+    148,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "interv",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    730,
+    811,
+    86,
+    17
+   ],
+   "bbox_old": [
+    730,
+    810,
+    86,
+    17
+   ],
+   "conf": 79.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "this",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    444,
+    836,
+    57,
+    17
+   ],
+   "bbox_old": [
+    443,
+    835,
+    57,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    322,
+    885,
+    150,
+    18
+   ],
+   "bbox_old": [
+    321,
+    884,
+    150,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    473,
+    1034,
+    149,
+    18
+   ],
+   "bbox_old": [
+    472,
+    1033,
+    149,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT's",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    278,
+    1108,
+    179,
+    18
+   ],
+   "bbox_old": [
+    277,
+    1107,
+    179,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    519,
+    984,
+    148,
+    18
+   ],
+   "bbox_old": [
+    518,
+    983,
+    148,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    624,
+    1209,
+    149,
+    17
+   ],
+   "bbox_old": [
+    623,
+    1208,
+    149,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    174,
+    1260,
+    149,
+    17
+   ],
+   "bbox_old": [
+    173,
+    1260,
+    149,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    834,
+    1133,
+    149,
+    18
+   ],
+   "bbox_old": [
+    834,
+    1132,
+    149,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    300,
+    245,
+    149,
+    17
+   ],
+   "bbox_old": [
+    300,
+    244,
+    149,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT\u2019s",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    584,
+    319,
+    179,
+    19
+   ],
+   "bbox_old": [
+    584,
+    318,
+    179,
+    19
+   ],
+   "conf": 74.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    989,
+    396,
+    149,
+    21
+   ],
+   "bbox_old": [
+    989,
+    396,
+    148,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT BETANCOURT",
+   "chars": 21,
+   "words": 2,
+   "bbox_new": [
+    239,
+    493,
+    734,
+    20
+   ],
+   "bbox_old": [
+    239,
+    492,
+    734,
+    20
+   ],
+   "conf": 89.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    283,
+    543,
+    149,
+    18
+   ],
+   "bbox_old": [
+    283,
+    542,
+    149,
+    18
+   ],
+   "conf": 74.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT (BETANCOURT",
+   "chars": 22,
+   "words": 2,
+   "bbox_new": [
+    208,
+    619,
+    720,
+    22
+   ],
+   "bbox_old": [
+    207,
+    618,
+    720,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    763,
+    696,
+    150,
+    17
+   ],
+   "bbox_old": [
+    763,
+    695,
+    150,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    508,
+    745,
+    149,
+    17
+   ],
+   "bbox_old": [
+    508,
+    744,
+    149,
+    17
+   ],
+   "conf": 88.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    974,
+    847,
+    148,
+    19
+   ],
+   "bbox_old": [
+    974,
+    846,
+    147,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    811,
+    896,
+    146,
+    18
+   ],
+   "bbox_old": [
+    811,
+    895,
+    146,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT's,",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    613,
+    919,
+    190,
+    23
+   ],
+   "bbox_old": [
+    613,
+    918,
+    190,
+    23
+   ],
+   "conf": 57.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    657,
+    970,
+    150,
+    18
+   ],
+   "bbox_old": [
+    657,
+    969,
+    150,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT's",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    612,
+    1045,
+    179,
+    18
+   ],
+   "bbox_old": [
+    612,
+    1044,
+    179,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    147,
+    1093,
+    149,
+    17
+   ],
+   "bbox_old": [
+    146,
+    1093,
+    149,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    297,
+    1168,
+    149,
+    17
+   ],
+   "bbox_old": [
+    297,
+    1168,
+    149,
+    17
+   ],
+   "conf": 85.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    297,
+    1242,
+    149,
+    18
+   ],
+   "bbox_old": [
+    297,
+    1242,
+    149,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    627,
+    1319,
+    149,
+    17
+   ],
+   "bbox_old": [
+    627,
+    1318,
+    149,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT,",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    145,
+    1391,
+    160,
+    22
+   ],
+   "bbox_old": [
+    144,
+    1391,
+    160,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETANCOURT",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    319,
+    285,
+    149,
+    18
+   ],
+   "bbox_old": [
+    318,
+    284,
+    149,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"SERGIO OSWALDO BETANCOURT COLLAZO,",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    423,
+    661,
+    520,
+    24
+   ],
+   "bbox_old": [
+    423,
+    660,
+    520,
+    24
+   ],
+   "conf": 87.8,
+   "salience": 58,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 30,
+  "revealed_chars": 371,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 25,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ },
+ "rescored": true
+}

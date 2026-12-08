@@ -1,0 +1,277 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10147-10188.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310141501-05'00'",
+  "modDate": "D:20180310141501-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 1,
+   "match": 0.698,
+   "inliers": 364,
+   "fit": 0.624,
+   "status": "ok",
+   "H": [
+    0.979724,
+    -0.001161,
+    -38.724734,
+    0.008843,
+    0.972331,
+    35.042739,
+    -3e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 21
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.566,
+   "inliers": 670,
+   "fit": 0.823,
+   "status": "ok",
+   "H": [
+    0.979159,
+    -0.011282,
+    -35.668662,
+    0.024404,
+    0.980667,
+    22.198389,
+    -6e-06,
+    8e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.709,
+   "inliers": 554,
+   "fit": 0.853,
+   "status": "ok",
+   "H": [
+    0.972804,
+    -0.009972,
+    5.99567,
+    0.017518,
+    0.967521,
+    26.678046,
+    -7e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.603,
+   "inliers": 705,
+   "fit": 0.917,
+   "status": "ok",
+   "H": [
+    0.973937,
+    -0.003653,
+    -43.990133,
+    0.015212,
+    0.969445,
+    -25.532866,
+    -1.1e-05,
+    9e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    875,
+    65,
+    279,
+    108
+   ],
+   "bbox_old": [
+    929,
+    19,
+    283,
+    113
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    60,
+    98,
+    156,
+    97
+   ],
+   "bbox_old": [
+    100,
+    62,
+    159,
+    101
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    923,
+    1433,
+    289,
+    144
+   ],
+   "bbox_old": [
+    982,
+    1424,
+    294,
+    152
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dan Neiscuir,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    516,
+    134,
+    194,
+    33
+   ],
+   "bbox_old": [
+    563,
+    94,
+    197,
+    38
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    47,
+    1563,
+    1183,
+    39
+   ],
+   "bbox_old": [
+    58,
+    1550,
+    1204,
+    75
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 5,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 13,
+  "hidden_spans": 4,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 30,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124859-05'00'",
+  "modDate": "D:20221207124859-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161551-04'00'",
+  "modDate": "D:20230614161551-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3565,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.99986,
+    3.2e-05,
+    0.034637,
+    6.7e-05,
+    1.000194,
+    -0.062861,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3061,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.999932,
+    -1.5e-05,
+    0.023184,
+    1.1e-05,
+    1.000035,
+    -0.003305,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 1
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "liaison",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    275,
+    507,
+    103,
+    18
+   ],
+   "bbox_old": [
+    275,
+    506,
+    103,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "via liaison",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    426,
+    633,
+    162,
+    18
+   ],
+   "bbox_old": [
+    426,
+    632,
+    162,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "source of",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    590,
+    683,
+    135,
+    23
+   ],
+   "bbox_old": [
+    590,
+    682,
+    135,
+    23
+   ],
+   "conf": 87.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "through liaison",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    573,
+    1037,
+    223,
+    22
+   ],
+   "bbox_old": [
+    573,
+    1037,
+    223,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an official of Time",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    225,
+    1083,
+    283,
+    22
+   ],
+   "bbox_old": [
+    225,
+    1082,
+    283,
+    22
+   ],
+   "conf": 88.2,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 12,
+  "reason_labels": []
+ },
+ "rescored": true
+}

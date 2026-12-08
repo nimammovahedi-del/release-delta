@@ -1,0 +1,464 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184920+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221251+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.912,
+   "inliers": 4320,
+   "fit": 0.912,
+   "status": "ok",
+   "H": [
+    1.000006,
+    1.6e-05,
+    -0.008673,
+    -4e-06,
+    1.000018,
+    -0.002271,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.789,
+   "inliers": 2353,
+   "fit": 0.789,
+   "status": "ok",
+   "H": [
+    1.000068,
+    1e-06,
+    -0.006465,
+    5.2e-05,
+    1.000055,
+    -0.043041,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 18
+   },
+   "revealed": 11,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    32,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOLIVIAN",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    291,
+    593,
+    119,
+    21
+   ],
+   "bbox_old": [
+    291,
+    592,
+    119,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1129,
+    1592,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1129,
+    1592,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. MLK, JR.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    25,
+    1614,
+    333,
+    13
+   ],
+   "bbox_old": [
+    24,
+    1614,
+    333,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268810",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    194,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg 313",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    154,
+    568,
+    185,
+    25
+   ],
+   "bbox_old": [
+    153,
+    568,
+    184,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    356,
+    508,
+    106,
+    24
+   ],
+   "bbox_old": [
+    355,
+    508,
+    105,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAZ",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    795,
+    693,
+    43,
+    19
+   ],
+   "bbox_old": [
+    794,
+    693,
+    43,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    435,
+    1261,
+    43,
+    19
+   ],
+   "bbox_old": [
+    434,
+    1260,
+    43,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivian BVDY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    158,
+    1322,
+    291,
+    21
+   ],
+   "bbox_old": [
+    157,
+    1321,
+    290,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "22482",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    768,
+    1260,
+    72,
+    21
+   ],
+   "bbox_old": [
+    767,
+    1260,
+    72,
+    21
+   ],
+   "conf": 76.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176,",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    121,
+    1592,
+    377,
+    15
+   ],
+   "bbox_old": [
+    120,
+    1591,
+    376,
+    15
+   ],
+   "conf": 95.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1614,
+    332,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1613,
+    331,
+    14
+   ],
+   "conf": 92.1,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASS. OF RECORDS CONC.",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    515,
+    1593,
+    276,
+    11
+   ],
+   "bbox_old": [
+    514,
+    1593,
+    276,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1180,
+    1593,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1180,
+    1593,
+    39,
+    11
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 166,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 6,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

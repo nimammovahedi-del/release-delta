@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171108081843-05'00'",
+  "modDate": "D:20171108081843-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1601,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.002409,
+    -2.8e-05,
+    -0.415403,
+    0.00026,
+    1.001324,
+    -2.607682,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1834,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002571,
+    -4.3e-05,
+    -0.4078,
+    0.000294,
+    1.000958,
+    -2.429936,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1599,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001884,
+    -6.8e-05,
+    -0.221833,
+    -0.001005,
+    1.001173,
+    -2.167069,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.985,
+   "inliers": 1623,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.003128,
+    -2e-05,
+    -0.414902,
+    0.000591,
+    1.001825,
+    -2.800886,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    810,
+    386,
+    318,
+    80
+   ],
+   "bbox_old": [
+    808,
+    387,
+    316,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BEN LIPKIN",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    629,
+    851,
+    152,
+    21
+   ],
+   "bbox_old": [
+    627,
+    852,
+    151,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 10,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ },
+ "rescored": true
+}

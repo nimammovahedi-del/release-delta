@@ -1,0 +1,278 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "mtmurphy",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20250820143256-04'00'",
+  "modDate": "D:20250820143256-04'00'",
+  "page_count": 22,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.652,
+   "inliers": 1366,
+   "fit": 0.772,
+   "status": "ok",
+   "H": [
+    0.997537,
+    0.000424,
+    -0.571358,
+    0.000499,
+    0.997609,
+    -2.374592,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.743,
+   "inliers": 882,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.049683,
+    -0.00019,
+    -4.550642,
+    0.00537,
+    1.052859,
+    -5.344985,
+    5e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.643,
+   "inliers": 917,
+   "fit": 0.787,
+   "status": "ok",
+   "H": [
+    1.054804,
+    -0.000254,
+    -5.001041,
+    0.002419,
+    1.055233,
+    -5.987703,
+    7e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 7,
+   "match": 0.593,
+   "inliers": 1204,
+   "fit": 0.562,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  4,
+  5,
+  6,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    479,
+    1120,
+    223,
+    80
+   ],
+   "bbox_old": [
+    480,
+    1126,
+    223,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    269,
+    1595,
+    309,
+    29
+   ],
+   "bbox_old": [
+    269,
+    1602,
+    310,
+    29
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32288942",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    436,
+    1599,
+    156,
+    22
+   ],
+   "bbox_old": [
+    420,
+    1522,
+    149,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BATTISTI LORA",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    606,
+    515,
+    203,
+    19
+   ],
+   "bbox_old": [
+    581,
+    494,
+    194,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32288942",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    429,
+    1600,
+    164,
+    21
+   ],
+   "bbox_old": [
+    413,
+    1527,
+    156,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 22,
+  "pages_matched": 4,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 29,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

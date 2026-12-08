@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20180306162207-05'00'",
+  "modDate": "D:20180306162207-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.98,
+   "inliers": 1570,
+   "fit": 0.98,
+   "status": "ok",
+   "H": [
+    1.000971,
+    -4.8e-05,
+    -0.256236,
+    -0.000234,
+    1.000117,
+    -2.266999,
+    -2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.977,
+   "inliers": 2258,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    1.002103,
+    -8e-06,
+    -0.116514,
+    -3.5e-05,
+    1.001502,
+    -2.497123,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.995,
+   "inliers": 1885,
+   "fit": 0.995,
+   "status": "ok",
+   "H": [
+    1.00245,
+    -0.000134,
+    -0.296012,
+    0.00024,
+    0.999956,
+    -1.927413,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201c03-20",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    942,
+    493,
+    43,
+    11
+   ],
+   "bbox_old": [
+    939,
+    494,
+    42,
+    11
+   ],
+   "conf": 65.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERTO ROCA ROSILLO",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    259,
+    1022,
+    300,
+    20
+   ],
+   "bbox_old": [
+    258,
+    1023,
+    299,
+    19
+   ],
+   "conf": 93.7,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 26,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ },
+ "rescored": true
+}

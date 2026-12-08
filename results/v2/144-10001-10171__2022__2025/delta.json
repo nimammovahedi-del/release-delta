@@ -1,0 +1,271 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318232949+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 4686,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    1.000004,
+    2e-06,
+    -0.003435,
+    0.0,
+    1.000002,
+    -0.000708,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 550,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    0.999139,
+    0.000112,
+    0.173435,
+    -0.001349,
+    1.000166,
+    0.307177,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 81,
+    "hide": 33
+   },
+   "revealed": 4,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    43,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    32,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    31,
+    1337,
+    326,
+    13
+   ],
+   "bbox_old": [
+    31,
+    1337,
+    325,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe ID: 6879072 Doc Ref",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    42,
+    49,
+    411,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    411,
+    14
+   ],
+   "conf": 91.8,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    826,
+    197,
+    370,
+    109
+   ],
+   "bbox_old": [
+    825,
+    197,
+    369,
+    109
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    825,
+    448,
+    186,
+    120
+   ],
+   "bbox_old": [
+    824,
+    448,
+    185,
+    120
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    848,
+    931,
+    182,
+    106
+   ],
+   "bbox_old": [
+    848,
+    931,
+    181,
+    106
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    865,
+    78,
+    381,
+    147
+   ],
+   "bbox_old": [
+    864,
+    78,
+    380,
+    147
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 52,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

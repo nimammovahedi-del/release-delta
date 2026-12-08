@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185037+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221132+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.919,
+   "inliers": 4547,
+   "fit": 0.919,
+   "status": "ok",
+   "H": [
+    1.000008,
+    -1e-06,
+    -0.001574,
+    4e-06,
+    1.000007,
+    -0.004116,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.882,
+   "inliers": 3557,
+   "fit": 0.882,
+   "status": "ok",
+   "H": [
+    1.000016,
+    2.8e-05,
+    -0.020049,
+    -1e-05,
+    1.000064,
+    -0.026304,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 17
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.878,
+   "inliers": 3853,
+   "fit": 0.878,
+   "status": "ok",
+   "H": [
+    0.999968,
+    -2.4e-05,
+    0.01609,
+    -5e-06,
+    0.999959,
+    0.009741,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 9
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1127,
+    1592,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1127,
+    1592,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, JR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    23,
+    1614,
+    333,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1613,
+    332,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268847",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Iranian IRDE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    121,
+    178,
+    287,
+    19
+   ],
+   "bbox_old": [
+    121,
+    178,
+    286,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: Iranian Embassy,",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    122,
+    389,
+    497,
+    24
+   ],
+   "bbox_old": [
+    122,
+    389,
+    496,
+    24
+   ],
+   "conf": 89.8,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Teheran: Foreign Office",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    121,
+    419,
+    425,
+    25
+   ],
+   "bbox_old": [
+    121,
+    419,
+    424,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1127,
+    1584,
+    96,
+    13
+   ],
+   "bbox_old": [
+    1127,
+    1584,
+    96,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    23,
+    1605,
+    41,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1605,
+    41,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268847",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Iranian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    128,
+    155,
+    105,
+    20
+   ],
+   "bbox_old": [
+    127,
+    154,
+    105,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{Foreign Minister ARAM]",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    453,
+    1071,
+    340,
+    25
+   ],
+   "bbox_old": [
+    453,
+    1070,
+    339,
+    24
+   ],
+   "conf": 88.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKF-120 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    174,
+    1359,
+    273,
+    20
+   ],
+   "bbox_old": [
+    174,
+    1358,
+    272,
+    19
+   ],
+   "conf": 80.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK,",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    23,
+    1605,
+    288,
+    13
+   ],
+   "bbox_old": [
+    23,
+    1604,
+    287,
+    12
+   ],
+   "conf": 95.8,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1183,
+    1583,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1182,
+    1582,
+    38,
+    10
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 203,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 7,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,395 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 9,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.798,
+   "inliers": 1638,
+   "fit": 0.798,
+   "status": "ok",
+   "H": [
+    1.002779,
+    -2.1e-05,
+    -0.426344,
+    0.000413,
+    1.001692,
+    -2.326003,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2680,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001468,
+    -5.5e-05,
+    -0.004551,
+    -2.8e-05,
+    1.001156,
+    -2.024375,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.996,
+   "inliers": 1848,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.000875,
+    0.000397,
+    -0.034201,
+    -0.00128,
+    1.001943,
+    -1.835464,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.983,
+   "inliers": 2058,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.001732,
+    -0.000347,
+    0.119052,
+    4.9e-05,
+    1.001032,
+    -2.042381,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 1802,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001737,
+    -0.000105,
+    -0.140153,
+    -8.4e-05,
+    1.001101,
+    -2.030206,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.985,
+   "inliers": 1909,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.002321,
+    -0.000373,
+    -0.054902,
+    0.000612,
+    1.001301,
+    -2.456105,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.994,
+   "inliers": 2041,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    1.004242,
+    0.000796,
+    -0.986201,
+    0.0009,
+    1.003948,
+    -3.114158,
+    1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.95,
+   "inliers": 1807,
+   "fit": 0.95,
+   "status": "ok",
+   "H": [
+    1.002088,
+    0.000163,
+    -0.32498,
+    0.000139,
+    1.00166,
+    -2.263269,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.997,
+   "inliers": 2592,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.00141,
+    -6.4e-05,
+    -0.022604,
+    -0.000202,
+    1.000992,
+    -1.914592,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    634,
+    1203,
+    607,
+    39
+   ],
+   "bbox_old": [
+    632,
+    1203,
+    606,
+    39
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "former PCI)",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    321,
+    461,
+    162,
+    25
+   ],
+   "bbox_old": [
+    320,
+    462,
+    161,
+    24
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTONINO MIRABILE.",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    356,
+    710,
+    267,
+    21
+   ],
+   "bbox_old": [
+    355,
+    711,
+    266,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIRABILE",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    749,
+    739,
+    119,
+    19
+   ],
+   "bbox_old": [
+    747,
+    740,
+    118,
+    18
+   ],
+   "conf": 82.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIRABILE's",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    355,
+    759,
+    149,
+    19
+   ],
+   "bbox_old": [
+    354,
+    760,
+    148,
+    18
+   ],
+   "conf": 88.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 9,
+  "pages_new": 9,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 18,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 47,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -242,8 +242,8 @@
   {
    "page_new": 2,
    "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Grand Jury [JFK Law",
    "chars": 19,
    "words": 4,
@@ -260,8 +260,8 @@
     15
    ],
    "conf": 91.2,
-   "salience": 49,
-   "band": 2
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 2,
@@ -284,7 +284,7 @@
     19
    ],
    "conf": 96.0,
-   "salience": 15,
+   "salience": 20,
    "band": 1
   },
   {
@@ -415,19 +415,21 @@
   "pages_ok": 4,
   "ocr_pages": 8,
   "contents": "same",
-  "revealed_spans": 9,
-  "revealed_chars": 102,
+  "revealed_spans": 8,
+  "revealed_chars": 83,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 1,
   "bands": {
-   "0": 2,
+   "0": 3,
    "1": 4,
-   "2": 5,
+   "2": 4,
    "3": 0
   },
   "top_salience": 56,
-  "reason_labels": []
+  "reason_labels": [
+   "Grand Jury [JFK Law"
+  ]
  },
  "rescored": true
 }

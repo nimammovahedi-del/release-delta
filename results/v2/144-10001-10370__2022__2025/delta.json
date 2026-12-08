@@ -1,0 +1,753 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185409+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221423+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.92,
+   "inliers": 4496,
+   "fit": 0.92,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.00011,
+    1e-06,
+    1.000003,
+    -0.001427,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.758,
+   "inliers": 2483,
+   "fit": 0.758,
+   "status": "ok",
+   "H": [
+    0.999967,
+    -3.2e-05,
+    0.026798,
+    -2e-06,
+    0.999917,
+    0.040017,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 27
+   },
+   "revealed": 12,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.691,
+   "inliers": 2203,
+   "fit": 0.691,
+   "status": "ok",
+   "H": [
+    1.000017,
+    -6e-06,
+    0.001185,
+    5e-06,
+    1.000015,
+    -0.00861,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 14
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    33,
+    14
+   ],
+   "conf": 75.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    563,
+    593,
+    43,
+    21
+   ],
+   "bbox_old": [
+    563,
+    592,
+    43,
+    21
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1136,
+    1601,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1136,
+    1601,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    33,
+    1623,
+    40,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1623,
+    40,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269403",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    163,
+    203,
+    290,
+    19
+   ],
+   "bbox_old": [
+    162,
+    202,
+    290,
+    19
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(south)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    183,
+    227,
+    102,
+    27
+   ],
+   "bbox_old": [
+    182,
+    226,
+    102,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Washington:",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    226,
+    416,
+    162,
+    24
+   ],
+   "bbox_old": [
+    225,
+    415,
+    162,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Seoul:",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    228,
+    446,
+    85,
+    18
+   ],
+   "bbox_old": [
+    227,
+    445,
+    85,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and AAACC((A))",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    256,
+    471,
+    211,
+    28
+   ],
+   "bbox_old": [
+    255,
+    470,
+    211,
+    28
+   ],
+   "conf": 91.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "KIM and Consul HAN PYO'NG KI from and KIM,",
+   "chars": 42,
+   "words": 9,
+   "bbox_new": [
+    168,
+    869,
+    932,
+    25
+   ],
+   "bbox_old": [
+    168,
+    869,
+    931,
+    25
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Minister SONG, and Secretary",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    166,
+    901,
+    425,
+    23
+   ],
+   "bbox_old": [
+    166,
+    901,
+    424,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    441,
+    1024,
+    90,
+    17
+   ],
+   "bbox_old": [
+    441,
+    1024,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    169,
+    1394,
+    210,
+    28
+   ],
+   "bbox_old": [
+    169,
+    1393,
+    209,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1189,
+    1577,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1188,
+    1576,
+    38,
+    10
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. JR.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    29,
+    1598,
+    332,
+    14
+   ],
+   "bbox_old": [
+    29,
+    1597,
+    331,
+    14
+   ],
+   "conf": 90.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269403",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    193,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    181,
+    191,
+    211,
+    27
+   ],
+   "bbox_old": [
+    180,
+    191,
+    210,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador's The",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    484,
+    439,
+    559,
+    22
+   ],
+   "bbox_old": [
+    483,
+    439,
+    558,
+    21
+   ],
+   "conf": 93.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Public Information Director LEE, PAK KYO'NG",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    182,
+    470,
+    891,
+    25
+   ],
+   "bbox_old": [
+    181,
+    470,
+    890,
+    25
+   ],
+   "conf": 94.8,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Secretary CHO, Telephone number",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    183,
+    501,
+    483,
+    24
+   ],
+   "bbox_old": [
+    182,
+    501,
+    482,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Shoreham SIN CHIK SU,",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    487,
+    562,
+    553,
+    25
+   ],
+   "bbox_old": [
+    486,
+    562,
+    553,
+    25
+   ],
+   "conf": 94.2,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chief CHO'NG, Telephone 234-0700, Rooms D412 and D415.",
+   "chars": 54,
+   "words": 8,
+   "bbox_new": [
+    183,
+    590,
+    933,
+    26
+   ],
+   "bbox_old": [
+    182,
+    590,
+    932,
+    26
+   ],
+   "conf": 90.2,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Seoul,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    411,
+    745,
+    85,
+    22
+   ],
+   "bbox_old": [
+    410,
+    744,
+    84,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROK CIA.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    606,
+    869,
+    118,
+    19
+   ],
+   "bbox_old": [
+    605,
+    868,
+    117,
+    19
+   ],
+   "conf": 79.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    29,
+    1598,
+    332,
+    14
+   ],
+   "bbox_old": [
+    29,
+    1597,
+    331,
+    14
+   ],
+   "conf": 92.3,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 19,
+  "revealed_chars": 386,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 7,
+   "1": 7,
+   "2": 8,
+   "3": 4
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ },
+ "rescored": true
+}

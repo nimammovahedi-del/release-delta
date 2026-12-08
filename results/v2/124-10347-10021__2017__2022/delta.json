@@ -1,0 +1,416 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.706,
+   "inliers": 1120,
+   "fit": 0.706,
+   "status": "ok",
+   "H": [
+    1.002753,
+    -0.000135,
+    -0.399827,
+    0.000156,
+    1.001384,
+    -2.08194,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 1937,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.001571,
+    -0.000269,
+    -0.010633,
+    0.000464,
+    1.000294,
+    -1.758183,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.956,
+   "inliers": 1707,
+   "fit": 0.956,
+   "status": "ok",
+   "H": [
+    1.002779,
+    0.000117,
+    -0.534086,
+    0.000624,
+    1.002208,
+    -2.79397,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.942,
+   "inliers": 1709,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    1.002293,
+    -0.000413,
+    -0.123322,
+    0.000371,
+    1.001041,
+    -2.095422,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.913,
+   "inliers": 1849,
+   "fit": 0.913,
+   "status": "ok",
+   "H": [
+    1.001452,
+    -0.000201,
+    0.022837,
+    -1e-05,
+    1.000699,
+    -1.872428,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.997,
+   "inliers": 1874,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002563,
+    3.6e-05,
+    -0.385407,
+    0.000259,
+    1.001819,
+    -2.346378,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LILLIAN WILLIAMS,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    325,
+    292,
+    252,
+    23
+   ],
+   "bbox_old": [
+    324,
+    293,
+    251,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D. ROBERT",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    264,
+    642,
+    135,
+    19
+   ],
+   "bbox_old": [
+    263,
+    643,
+    134,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "W. W. CORNELL,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    265,
+    1090,
+    208,
+    21
+   ],
+   "bbox_old": [
+    264,
+    1090,
+    207,
+    20
+   ],
+   "conf": 88.7,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LILLIAN WILLIAMS,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    344,
+    338,
+    252,
+    21
+   ],
+   "bbox_old": [
+    343,
+    339,
+    251,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D. ROBERT CHARLES,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    282,
+    686,
+    270,
+    22
+   ],
+   "bbox_old": [
+    281,
+    687,
+    269,
+    21
+   ],
+   "conf": 93.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    302,
+    296,
+    107,
+    18
+   ],
+   "bbox_old": [
+    301,
+    297,
+    106,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JULIUS GINSBERG,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    305,
+    347,
+    236,
+    22
+   ],
+   "bbox_old": [
+    304,
+    348,
+    235,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY FALZONE,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    302,
+    395,
+    239,
+    22
+   ],
+   "bbox_old": [
+    301,
+    396,
+    238,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ORLANDO LOMPO,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    305,
+    444,
+    206,
+    23
+   ],
+   "bbox_old": [
+    304,
+    445,
+    205,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 128,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,321 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.826,
+   "inliers": 1856,
+   "fit": 0.826,
+   "status": "ok",
+   "H": [
+    1.001958,
+    -0.000276,
+    -0.153624,
+    0.000393,
+    1.000941,
+    -2.185616,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2462,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.001142,
+    -0.000423,
+    0.335433,
+    -0.000318,
+    1.000295,
+    -1.407823,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.966,
+   "inliers": 2113,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.002032,
+    -0.000166,
+    -0.190572,
+    -0.000164,
+    1.00131,
+    -1.987201,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.877,
+   "inliers": 2024,
+   "fit": 0.877,
+   "status": "ok",
+   "H": [
+    1.00237,
+    -0.000167,
+    -0.158471,
+    0.000566,
+    1.001277,
+    -2.215151,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Collec!",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1045,
+    1170,
+    43,
+    14
+   ],
+   "bbox_old": [
+    1043,
+    1170,
+    42,
+    13
+   ],
+   "conf": 61.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FREDDIE MOORE,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    525,
+    1197,
+    208,
+    33
+   ],
+   "bbox_old": [
+    524,
+    1197,
+    207,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    1015,
+    652,
+    130,
+    16
+   ],
+   "bbox_old": [
+    1014,
+    654,
+    130,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RUBY BROWN,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    532,
+    726,
+    162,
+    27
+   ],
+   "bbox_old": [
+    531,
+    727,
+    161,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES BENJAMIN,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    534,
+    903,
+    222,
+    22
+   ],
+   "bbox_old": [
+    533,
+    903,
+    221,
+    21
+   ],
+   "conf": 87.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOYLE NORWOOD MULLINS.",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    534,
+    1002,
+    329,
+    20
+   ],
+   "bbox_old": [
+    533,
+    1002,
+    328,
+    20
+   ],
+   "conf": 92.3,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "\u201cJFK Act 6",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    1047,
+    611,
+    136,
+    18
+   ],
+   "bbox_old": [
+    1046,
+    613,
+    136,
+    18
+   ],
+   "conf": 82.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 62,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 61,
+  "reason_labels": [
+   "JFK Act 6",
+   "\u201cJFK Act 6"
+  ]
+ },
+ "rescored": true
+}

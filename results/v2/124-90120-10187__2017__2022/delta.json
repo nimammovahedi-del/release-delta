@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107093036-05'00'",
+  "modDate": "D:20171107093036-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 1713,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.001482,
+    -2.1e-05,
+    -0.324242,
+    -0.001189,
+    1.000921,
+    -2.274221,
+    -2e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 1575,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    1.002547,
+    -0.000171,
+    -0.246413,
+    0.000473,
+    1.000781,
+    -2.247677,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MANUEL ALVAREZ DE LA CAMPA,",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    622,
+    830,
+    406,
+    27
+   ],
+   "bbox_old": [
+    620,
+    831,
+    405,
+    26
+   ],
+   "conf": 91.2,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Traffic Supervisor,",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    155,
+    856,
+    284,
+    24
+   ],
+   "bbox_old": [
+    154,
+    857,
+    283,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    830,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    832,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 46,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

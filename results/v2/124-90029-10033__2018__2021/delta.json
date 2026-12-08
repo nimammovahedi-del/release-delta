@@ -1,0 +1,2170 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.823,
+   "inliers": 1487,
+   "fit": 0.823,
+   "status": "ok",
+   "H": [
+    1.002195,
+    0.000103,
+    -0.418535,
+    1e-05,
+    1.000957,
+    -2.027404,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 1763,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    1.001942,
+    -0.000222,
+    -0.024774,
+    7.6e-05,
+    1.001259,
+    -2.030013,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 22
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.893,
+   "inliers": 1552,
+   "fit": 0.893,
+   "status": "ok",
+   "H": [
+    1.002246,
+    -0.000465,
+    -0.085035,
+    0.000491,
+    1.000807,
+    -2.054452,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 29
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.817,
+   "inliers": 1079,
+   "fit": 0.817,
+   "status": "ok",
+   "H": [
+    1.001208,
+    -0.000211,
+    0.127796,
+    -7.6e-05,
+    1.000694,
+    -1.842336,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 57
+   },
+   "revealed": 19,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.833,
+   "inliers": 1028,
+   "fit": 0.833,
+   "status": "ok",
+   "H": [
+    1.001699,
+    -0.000266,
+    0.052168,
+    5.2e-05,
+    1.000963,
+    -2.029418,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 59
+   },
+   "revealed": 15,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.848,
+   "inliers": 1261,
+   "fit": 0.848,
+   "status": "ok",
+   "H": [
+    1.002153,
+    3.3e-05,
+    -0.245395,
+    0.000281,
+    1.001688,
+    -2.266152,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 39
+   },
+   "revealed": 12,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.785,
+   "inliers": 1035,
+   "fit": 0.785,
+   "status": "ok",
+   "H": [
+    1.001531,
+    -0.000111,
+    -0.004745,
+    -6.7e-05,
+    1.00109,
+    -1.953378,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 41,
+    "hide": 74
+   },
+   "revealed": 19,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.883,
+   "inliers": 1306,
+   "fit": 0.883,
+   "status": "ok",
+   "H": [
+    1.002903,
+    8.2e-05,
+    -0.576405,
+    0.000172,
+    1.001846,
+    -2.141115,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 41
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Act off",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1033,
+    175,
+    43,
+    29
+   ],
+   "bbox_old": [
+    1031,
+    176,
+    42,
+    28
+   ],
+   "conf": 94.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kingston, Pennsylvania",
+   "chars": 22,
+   "words": 2,
+   "bbox_new": [
+    142,
+    327,
+    268,
+    20
+   ],
+   "bbox_old": [
+    141,
+    328,
+    267,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dossier",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    146,
+    351,
+    80,
+    16
+   ],
+   "bbox_old": [
+    145,
+    352,
+    79,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frank Noel",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    973,
+    1053,
+    124,
+    16
+   ],
+   "bbox_old": [
+    971,
+    1053,
+    123,
+    15
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGH",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    764,
+    1174,
+    49,
+    15
+   ],
+   "bbox_old": [
+    762,
+    1174,
+    48,
+    14
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Erank J. Sgt Ra 13163949",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    330,
+    249,
+    324,
+    24
+   ],
+   "bbox_old": [
+    329,
+    250,
+    323,
+    24
+   ],
+   "conf": 75.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGH",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    213,
+    442,
+    49,
+    16
+   ],
+   "bbox_old": [
+    212,
+    443,
+    48,
+    15
+   ],
+   "conf": 78.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thomag\\Peasner,",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    140,
+    625,
+    178,
+    39
+   ],
+   "bbox_old": [
+    140,
+    626,
+    177,
+    38
+   ],
+   "conf": 78.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bobby",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    380,
+    1269,
+    63,
+    19
+   ],
+   "bbox_old": [
+    379,
+    1269,
+    62,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John Ford",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    380,
+    1318,
+    111,
+    25
+   ],
+   "bbox_old": [
+    379,
+    1318,
+    110,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John Charles",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    675,
+    1345,
+    319,
+    18
+   ],
+   "bbox_old": [
+    673,
+    1345,
+    318,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "C8054070",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    922,
+    203,
+    97,
+    24
+   ],
+   "bbox_old": [
+    920,
+    204,
+    96,
+    23
+   ],
+   "conf": 80.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frenk J. Sgt RA",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    345,
+    228,
+    209,
+    21
+   ],
+   "bbox_old": [
+    344,
+    229,
+    208,
+    20
+   ],
+   "conf": 88.8,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jack",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    834,
+    303,
+    51,
+    16
+   ],
+   "bbox_old": [
+    832,
+    304,
+    50,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frank J.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    774,
+    326,
+    93,
+    17
+   ],
+   "bbox_old": [
+    772,
+    327,
+    92,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vaughn. Richard\u2019",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    222,
+    345,
+    259,
+    22
+   ],
+   "bbox_old": [
+    221,
+    346,
+    258,
+    21
+   ],
+   "conf": 77.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "June",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    219,
+    562,
+    49,
+    29
+   ],
+   "bbox_old": [
+    218,
+    563,
+    48,
+    28
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sam7Banuelos",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    220,
+    617,
+    146,
+    26
+   ],
+   "bbox_old": [
+    219,
+    618,
+    145,
+    25
+   ],
+   "conf": 77.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ABarley (fnu)",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    202,
+    666,
+    162,
+    24
+   ],
+   "bbox_old": [
+    201,
+    667,
+    161,
+    23
+   ],
+   "conf": 74.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Clyde",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    220,
+    689,
+    60,
+    29
+   ],
+   "bbox_old": [
+    219,
+    690,
+    59,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Donald",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    219,
+    719,
+    74,
+    15
+   ],
+   "bbox_old": [
+    218,
+    720,
+    73,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Arthur Miller",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    219,
+    742,
+    197,
+    26
+   ],
+   "bbox_old": [
+    218,
+    743,
+    196,
+    25
+   ],
+   "conf": 92.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Frank J. PAGE Vrable.",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    220,
+    792,
+    439,
+    20
+   ],
+   "bbox_old": [
+    219,
+    793,
+    438,
+    19
+   ],
+   "conf": 85.8,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Peterson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    144,
+    864,
+    99,
+    17
+   ],
+   "bbox_old": [
+    143,
+    864,
+    98,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Richard R. Tenneson",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    218,
+    1009,
+    235,
+    18
+   ],
+   "bbox_old": [
+    217,
+    1009,
+    234,
+    17
+   ],
+   "conf": 91.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    379,
+    1133,
+    97,
+    16
+   ],
+   "bbox_old": [
+    378,
+    1133,
+    96,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    872,
+    1162,
+    97,
+    16
+   ],
+   "bbox_old": [
+    870,
+    1162,
+    96,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    860,
+    1210,
+    97,
+    16
+   ],
+   "bbox_old": [
+    858,
+    1210,
+    96,
+    15
+   ],
+   "conf": 78.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    983,
+    1235,
+    97,
+    16
+   ],
+   "bbox_old": [
+    981,
+    1235,
+    96,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    145,
+    1277,
+    97,
+    16
+   ],
+   "bbox_old": [
+    144,
+    1277,
+    96,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bobby DeGraw,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    211,
+    397,
+    158,
+    19
+   ],
+   "bbox_old": [
+    210,
+    398,
+    157,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DeGraw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    420,
+    447,
+    74,
+    22
+   ],
+   "bbox_old": [
+    419,
+    448,
+    73,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DeGraw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    910,
+    476,
+    75,
+    16
+   ],
+   "bbox_old": [
+    908,
+    477,
+    74,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DeGraw",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    321,
+    518,
+    74,
+    17
+   ],
+   "bbox_old": [
+    320,
+    519,
+    73,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DeGraw PAGE",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    455,
+    544,
+    591,
+    21
+   ],
+   "bbox_old": [
+    454,
+    545,
+    589,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miller, PAGS, Morris, Gorka, Wills, Vrable, Reese, Adelmann,",
+   "chars": 60,
+   "words": 8,
+   "bbox_new": [
+    209,
+    610,
+    734,
+    31
+   ],
+   "bbox_old": [
+    208,
+    611,
+    732,
+    30
+   ],
+   "conf": 89.6,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vaughn, Ford and Bowers,",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    137,
+    637,
+    290,
+    25
+   ],
+   "bbox_old": [
+    136,
+    638,
+    289,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "John McMillen Patterson",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    626,
+    690,
+    480,
+    20
+   ],
+   "bbox_old": [
+    624,
+    691,
+    479,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thomas Peasner, Pata and",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    223,
+    710,
+    329,
+    23
+   ],
+   "bbox_old": [
+    222,
+    711,
+    328,
+    22
+   ],
+   "conf": 84.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson, Wills, Ford PAGE",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    210,
+    782,
+    613,
+    22
+   ],
+   "bbox_old": [
+    209,
+    783,
+    611,
+    21
+   ],
+   "conf": 95.5,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018Wills PAGE,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    448,
+    954,
+    591,
+    25
+   ],
+   "bbox_old": [
+    447,
+    954,
+    589,
+    24
+   ],
+   "conf": 82.5,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DeGraw, McMillen Thomas Davis",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    207,
+    1024,
+    404,
+    19
+   ],
+   "bbox_old": [
+    206,
+    1024,
+    403,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Clyde R. Farmer, Charles C.",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    724,
+    1127,
+    326,
+    20
+   ],
+   "bbox_old": [
+    722,
+    1127,
+    325,
+    19
+   ],
+   "conf": 87.8,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Madison, Charles I. .Loutitt.",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    131,
+    1145,
+    390,
+    20
+   ],
+   "bbox_old": [
+    130,
+    1145,
+    389,
+    19
+   ],
+   "conf": 78.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGH",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    697,
+    1250,
+    49,
+    17
+   ],
+   "bbox_old": [
+    695,
+    1250,
+    48,
+    16
+   ],
+   "conf": 87.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    604,
+    355,
+    96,
+    15
+   ],
+   "bbox_old": [
+    603,
+    356,
+    95,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGH",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    429,
+    647,
+    52,
+    17
+   ],
+   "bbox_old": [
+    428,
+    648,
+    51,
+    16
+   ],
+   "conf": 72.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Raymond L. Frazier",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    221,
+    719,
+    222,
+    19
+   ],
+   "bbox_old": [
+    220,
+    720,
+    221,
+    18
+   ],
+   "conf": 90.3,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thompson Lively",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    222,
+    791,
+    184,
+    20
+   ],
+   "bbox_old": [
+    221,
+    791,
+    183,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vernon S. Rea, A. P. Miller",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    358,
+    815,
+    491,
+    21
+   ],
+   "bbox_old": [
+    357,
+    815,
+    490,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lively Miller",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    617,
+    841,
+    343,
+    19
+   ],
+   "bbox_old": [
+    616,
+    841,
+    342,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Lively's PAGE Lively.",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    445,
+    865,
+    685,
+    21
+   ],
+   "bbox_old": [
+    444,
+    865,
+    683,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Harry W. Fulks",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    222,
+    912,
+    172,
+    20
+   ],
+   "bbox_old": [
+    221,
+    912,
+    171,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hughes",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    542,
+    962,
+    72,
+    20
+   ],
+   "bbox_old": [
+    541,
+    962,
+    71,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hughes",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    640,
+    987,
+    72,
+    20
+   ],
+   "bbox_old": [
+    639,
+    987,
+    71,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Donald.R. Bittner Goodburlet",
+   "chars": 28,
+   "words": 3,
+   "bbox_new": [
+    221,
+    1110,
+    492,
+    19
+   ],
+   "bbox_old": [
+    220,
+    1110,
+    491,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bobby Rains",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    221,
+    1306,
+    172,
+    20
+   ],
+   "bbox_old": [
+    220,
+    1306,
+    171,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Woods",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    217,
+    284,
+    60,
+    16
+   ],
+   "bbox_old": [
+    216,
+    285,
+    59,
+    15
+   ],
+   "conf": 60.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Carter Wilred J. Ruff",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    218,
+    355,
+    380,
+    18
+   ],
+   "bbox_old": [
+    217,
+    356,
+    379,
+    17
+   ],
+   "conf": 90.8,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flowers",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    634,
+    455,
+    84,
+    16
+   ],
+   "bbox_old": [
+    633,
+    456,
+    83,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miller, PAGE, Morris, Vaughn, Adelmann Tenneson:",
+   "chars": 48,
+   "words": 6,
+   "bbox_new": [
+    449,
+    478,
+    634,
+    21
+   ],
+   "bbox_old": [
+    448,
+    479,
+    632,
+    20
+   ],
+   "conf": 91.3,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Flowers Albert Richard K. Makua, Andrew Mendoza",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    216,
+    524,
+    762,
+    22
+   ],
+   "bbox_old": [
+    215,
+    525,
+    760,
+    21
+   ],
+   "conf": 90.4,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Beaver",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    215,
+    548,
+    74,
+    16
+   ],
+   "bbox_old": [
+    214,
+    549,
+    73,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vaughn",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1027,
+    679,
+    72,
+    19
+   ],
+   "bbox_old": [
+    1025,
+    680,
+    71,
+    18
+   ],
+   "conf": 78.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vaughn",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    744,
+    724,
+    73,
+    23
+   ],
+   "bbox_old": [
+    742,
+    725,
+    72,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Beavers, Mendoza",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    141,
+    748,
+    198,
+    18
+   ],
+   "bbox_old": [
+    140,
+    749,
+    197,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Jimmy South",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    216,
+    822,
+    135,
+    20
+   ],
+   "bbox_old": [
+    215,
+    822,
+    134,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "South",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    425,
+    873,
+    60,
+    16
+   ],
+   "bbox_old": [
+    424,
+    873,
+    59,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018South",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    770,
+    900,
+    60,
+    17
+   ],
+   "bbox_old": [
+    768,
+    900,
+    59,
+    16
+   ],
+   "conf": 77.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "South",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1004,
+    951,
+    60,
+    15
+   ],
+   "bbox_old": [
+    1002,
+    951,
+    59,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cadelmann, William War\u00e9en, Noble",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    693,
+    1020,
+    393,
+    21
+   ],
+   "bbox_old": [
+    691,
+    1020,
+    392,
+    20
+   ],
+   "conf": 81.8,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Peasner",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    190,
+    1040,
+    86,
+    16
+   ],
+   "bbox_old": [
+    189,
+    1040,
+    85,
+    15
+   ],
+   "conf": 89.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Collins PAGE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    216,
+    1090,
+    601,
+    21
+   ],
+   "bbox_old": [
+    215,
+    1090,
+    599,
+    20
+   ],
+   "conf": 86.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Collins)",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    144,
+    1110,
+    103,
+    22
+   ],
+   "bbox_old": [
+    143,
+    1110,
+    102,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Collins",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    141,
+    1161,
+    84,
+    16
+   ],
+   "bbox_old": [
+    140,
+    1161,
+    83,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tenneson Miller PAG\"",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    288,
+    1333,
+    725,
+    23
+   ],
+   "bbox_old": [
+    287,
+    1333,
+    723,
+    22
+   ],
+   "conf": 83.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "C8054070",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    946,
+    180,
+    96,
+    24
+   ],
+   "bbox_old": [
+    944,
+    181,
+    95,
+    23
+   ],
+   "conf": 69.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGH, Frank J, Sgt RA 13163949",
+   "chars": 30,
+   "words": 6,
+   "bbox_new": [
+    270,
+    203,
+    403,
+    24
+   ],
+   "bbox_old": [
+    269,
+    204,
+    402,
+    23
+   ],
+   "conf": 87.8,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAGS.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    562,
+    473,
+    58,
+    17
+   ],
+   "bbox_old": [
+    561,
+    474,
+    57,
+    16
+   ],
+   "conf": 81.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wills",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    327,
+    1227,
+    59,
+    16
+   ],
+   "bbox_old": [
+    326,
+    1227,
+    58,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 43,
+  "revealed_chars": 836,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 37,
+   "1": 14,
+   "2": 22,
+   "3": 7
+  },
+  "top_salience": 96,
+  "reason_labels": []
+ },
+ "rescored": true
+}

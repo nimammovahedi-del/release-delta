@@ -1,0 +1,1693 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184809+00'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318233107+00'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.927,
+   "inliers": 4768,
+   "fit": 0.927,
+   "status": "ok",
+   "H": [
+    1.000008,
+    0.0,
+    0.000479,
+    5e-06,
+    1.000018,
+    -0.005988,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.856,
+   "inliers": 3738,
+   "fit": 0.856,
+   "status": "ok",
+   "H": [
+    0.999971,
+    -2e-06,
+    0.006584,
+    -6e-06,
+    0.999965,
+    0.010492,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.739,
+   "inliers": 796,
+   "fit": 0.739,
+   "status": "ok",
+   "H": [
+    0.99995,
+    -6.9e-05,
+    0.030024,
+    -1.7e-05,
+    0.999938,
+    0.021865,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 8
+   },
+   "revealed": 33,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.656,
+   "inliers": 1474,
+   "fit": 0.656,
+   "status": "ok",
+   "H": [
+    1.000011,
+    7e-06,
+    -0.003621,
+    8e-06,
+    1.000013,
+    -0.006498,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 18,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.999,
+   "inliers": 4973,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 1
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.992,
+   "inliers": 4682,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    0.999977,
+    -3e-06,
+    0.007005,
+    -6e-06,
+    0.999992,
+    0.002311,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269458",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES. JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    105,
+    1561,
+    512,
+    14
+   ],
+   "bbox_old": [
+    105,
+    1561,
+    512,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "17 April 1962. We",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    779,
+    481,
+    266,
+    21
+   ],
+   "bbox_old": [
+    779,
+    480,
+    265,
+    21
+   ],
+   "conf": 94.8,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2014continued to intercept the communications through the end of the period,",
+   "chars": 73,
+   "words": 11,
+   "bbox_new": [
+    0,
+    506,
+    1117,
+    21
+   ],
+   "bbox_old": [
+    0,
+    505,
+    1117,
+    21
+   ],
+   "conf": 93.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "but a communications change on 31 May 1964 rendered the messages unreadable.",
+   "chars": 76,
+   "words": 12,
+   "bbox_new": [
+    24,
+    532,
+    1137,
+    21
+   ],
+   "bbox_old": [
+    23,
+    531,
+    1137,
+    21
+   ],
+   "conf": 95.5,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES. JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    54,
+    1285,
+    512,
+    14
+   ],
+   "bbox_old": [
+    53,
+    1284,
+    511,
+    14
+   ],
+   "conf": 94.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    565,
+    259,
+    338,
+    35
+   ],
+   "bbox_old": [
+    565,
+    258,
+    338,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Whenever possible, they operated",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    670,
+    223,
+    479,
+    21
+   ],
+   "bbox_old": [
+    669,
+    222,
+    478,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "under diplomatic cover, getting instructions and communicating through",
+   "chars": 70,
+   "words": 8,
+   "bbox_new": [
+    100,
+    247,
+    1049,
+    22
+   ],
+   "bbox_old": [
+    99,
+    246,
+    1048,
+    22
+   ],
+   "conf": 95.9,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban missions.",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    100,
+    273,
+    218,
+    17
+   ],
+   "bbox_old": [
+    99,
+    272,
+    218,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in with agents in Florida, Puerto",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    415,
+    522,
+    703,
+    21
+   ],
+   "bbox_old": [
+    415,
+    521,
+    702,
+    21
+   ],
+   "conf": 96.2,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rico, Central America,:.and Ecuador, all areas in which diplomatic",
+   "chars": 66,
+   "words": 9,
+   "bbox_new": [
+    99,
+    547,
+    974,
+    22
+   ],
+   "bbox_old": [
+    99,
+    546,
+    973,
+    22
+   ],
+   "conf": 91.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "cover was not available. The DGI expanded its clandestine contacts",
+   "chars": 66,
+   "words": 10,
+   "bbox_new": [
+    100,
+    572,
+    1003,
+    21
+   ],
+   "bbox_old": [
+    100,
+    571,
+    1002,
+    21
+   ],
+   "conf": 94.9,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as more Western Hemisphere countries severed diplomatic relations.",
+   "chars": 66,
+   "words": 8,
+   "bbox_new": [
+    100,
+    597,
+    983,
+    21
+   ],
+   "bbox_old": [
+    100,
+    596,
+    982,
+    21
+   ],
+   "conf": 95.4,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The DGI maintained contact with its agents by all the routine under-",
+   "chars": 68,
+   "words": 12,
+   "bbox_new": [
+    99,
+    672,
+    1017,
+    22
+   ],
+   "bbox_old": [
+    99,
+    671,
+    1016,
+    22
+   ],
+   "conf": 94.7,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "cover means (e.g., personal contact, prearranged signaling, secret",
+   "chars": 66,
+   "words": 8,
+   "bbox_new": [
+    98,
+    698,
+    990,
+    21
+   ],
+   "bbox_old": [
+    98,
+    697,
+    989,
+    21
+   ],
+   "conf": 95.1,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "writing, hidden meanings. in innocuous appearing mail and telegrams,",
+   "chars": 68,
+   "words": 9,
+   "bbox_new": [
+    96,
+    722,
+    1019,
+    22
+   ],
+   "bbox_old": [
+    96,
+    721,
+    1018,
+    22
+   ],
+   "conf": 93.2,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "microdots, radio, and clandestine mail drops).",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    97,
+    747,
+    686,
+    22
+   ],
+   "bbox_old": [
+    97,
+    746,
+    685,
+    22
+   ],
+   "conf": 95.3,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "In 1962, the DGI was in direct or indirect contact with at least",
+   "chars": 64,
+   "words": 13,
+   "bbox_new": [
+    175,
+    799,
+    957,
+    19
+   ],
+   "bbox_old": [
+    175,
+    798,
+    956,
+    19
+   ],
+   "conf": 95.3,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "35 covernames/covernumbers/pseudonyms believed to represent separate",
+   "chars": 68,
+   "words": 6,
+   "bbox_new": [
+    100,
+    822,
+    1017,
+    23
+   ],
+   "bbox_old": [
+    100,
+    821,
+    1016,
+    23
+   ],
+   "conf": 94.2,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "agents; in 1963 this number grew to 49 and in 1964 the number was",
+   "chars": 65,
+   "words": 14,
+   "bbox_new": [
+    99,
+    849,
+    972,
+    21
+   ],
+   "bbox_old": [
+    99,
+    848,
+    971,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "back to 24. Agent locations for the period were New York, Miami,",
+   "chars": 64,
+   "words": 12,
+   "bbox_new": [
+    98,
+    874,
+    971,
+    21
+   ],
+   "bbox_old": [
+    98,
+    873,
+    970,
+    21
+   ],
+   "conf": 95.2,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Puerto Rico, Costa Rica, Ecuador, Colombia, La Paz, Guatemala, Mexico,",
+   "chars": 70,
+   "words": 10,
+   "bbox_new": [
+    99,
+    898,
+    1043,
+    21
+   ],
+   "bbox_old": [
+    99,
+    897,
+    1042,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chile, Ottawa, Lima and possibly the Dominican Republic.",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    99,
+    923,
+    833,
+    22
+   ],
+   "bbox_old": [
+    99,
+    922,
+    832,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "During the period for which we have information (1962-1964),",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    174,
+    973,
+    895,
+    21
+   ],
+   "bbox_old": [
+    174,
+    972,
+    894,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban agents were tasked with performing a wide range and variety of",
+   "chars": 68,
+   "words": 12,
+   "bbox_new": [
+    99,
+    998,
+    1017,
+    21
+   ],
+   "bbox_old": [
+    99,
+    997,
+    1016,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tasks. With the exceptions of a task levied in 1962, possibly in",
+   "chars": 64,
+   "words": 12,
+   "bbox_new": [
+    98,
+    1022,
+    973,
+    22
+   ],
+   "bbox_old": [
+    98,
+    1021,
+    972,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ecuador, for the sabotage of any U.S. property and attacks and raids",
+   "chars": 68,
+   "words": 12,
+   "bbox_new": [
+    98,
+    1047,
+    1018,
+    22
+   ],
+   "bbox_old": [
+    98,
+    1046,
+    1017,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of ANTONIO VECIANA, Puerto Rican spokesman for ALPHA 66, and",
+   "chars": 60,
+   "words": 10,
+   "bbox_new": [
+    97,
+    1097,
+    901,
+    21
+   ],
+   "bbox_old": [
+    97,
+    1096,
+    900,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GERONIMO ESTEVEZ, a Cuban exile in Puerto Rico, all information on",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    98,
+    1121,
+    988,
+    20
+   ],
+   "bbox_old": [
+    98,
+    1120,
+    987,
+    20
+   ],
+   "conf": 95.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DGI-associated activities fell into the categories of recruiting,",
+   "chars": 65,
+   "words": 8,
+   "bbox_new": [
+    98,
+    1146,
+    969,
+    21
+   ],
+   "bbox_old": [
+    98,
+    1145,
+    968,
+    21
+   ],
+   "conf": 94.6,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "gathering information and reporting, spreading propaganda, and pure",
+   "chars": 67,
+   "words": 8,
+   "bbox_new": [
+    98,
+    1170,
+    1003,
+    22
+   ],
+   "bbox_old": [
+    98,
+    1169,
+    1002,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "logistics.",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    98,
+    1195,
+    143,
+    22
+   ],
+   "bbox_old": [
+    98,
+    1194,
+    143,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Agents in Miami, Costa Rica, and Guatemala were to establish and",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    172,
+    1246,
+    959,
+    22
+   ],
+   "bbox_old": [
+    172,
+    1245,
+    958,
+    22
+   ],
+   "conf": 95.9,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "maintain contacts with Cuban exiles and report on any counter-revolu-",
+   "chars": 69,
+   "words": 10,
+   "bbox_new": [
+    96,
+    1272,
+    1034,
+    22
+   ],
+   "bbox_old": [
+    96,
+    1271,
+    1033,
+    22
+   ],
+   "conf": 92.9,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tionary activities. The DGI directed that agents procure and send to",
+   "chars": 68,
+   "words": 11,
+   "bbox_new": [
+    98,
+    1297,
+    1032,
+    23
+   ],
+   "bbox_old": [
+    98,
+    1296,
+    1031,
+    23
+   ],
+   "conf": 95.2,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuba maps of their respective countries and guides to major cities.",
+   "chars": 67,
+   "words": 11,
+   "bbox_new": [
+    97,
+    1323,
+    999,
+    22
+   ],
+   "bbox_old": [
+    97,
+    1322,
+    998,
+    22
+   ],
+   "conf": 95.4,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "All agents were furnished secure mail drop addresses in Havana and",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    97,
+    1348,
+    990,
+    22
+   ],
+   "bbox_old": [
+    97,
+    1347,
+    989,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "intermediate cities outside of Cuba through which they could submit",
+   "chars": 67,
+   "words": 10,
+   "bbox_new": [
+    98,
+    1374,
+    1003,
+    22
+   ],
+   "bbox_old": [
+    98,
+    1373,
+    1002,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "reports, either in cable form or by secret writing using invisible",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    97,
+    1399,
+    988,
+    22
+   ],
+   "bbox_old": [
+    97,
+    1398,
+    987,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "inks on innocent appearing letters.",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    100,
+    127,
+    518,
+    21
+   ],
+   "bbox_old": [
+    100,
+    127,
+    517,
+    21
+   ],
+   "conf": 95.6,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Agents in Costa Rica and Puerto Rico were to collect order-of-",
+   "chars": 62,
+   "words": 11,
+   "bbox_new": [
+    173,
+    376,
+    928,
+    21
+   ],
+   "bbox_old": [
+    172,
+    375,
+    928,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "battle information on U.S. forces, vessels and aircraft in Panama and",
+   "chars": 69,
+   "words": 11,
+   "bbox_new": [
+    97,
+    402,
+    1036,
+    20
+   ],
+   "bbox_old": [
+    96,
+    401,
+    1036,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Puerto Rico, to establish activity norms and report any significant",
+   "chars": 67,
+   "words": 10,
+   "bbox_new": [
+    98,
+    427,
+    1005,
+    21
+   ],
+   "bbox_old": [
+    97,
+    426,
+    1005,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "deviations from the norm. Agent AMAPOLA in Miami was charged with",
+   "chars": 65,
+   "words": 11,
+   "bbox_new": [
+    99,
+    451,
+    988,
+    22
+   ],
+   "bbox_old": [
+    98,
+    450,
+    988,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "reporting on alert status of U.S. forces at Fort Bragg, Fort Benning",
+   "chars": 68,
+   "words": 12,
+   "bbox_new": [
+    99,
+    477,
+    1018,
+    21
+   ],
+   "bbox_old": [
+    98,
+    476,
+    1018,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and Homestead Air Force Base. The field agents were to either",
+   "chars": 61,
+   "words": 11,
+   "bbox_new": [
+    99,
+    502,
+    929,
+    22
+   ],
+   "bbox_old": [
+    98,
+    501,
+    929,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "personally collect the information or cultivate and subvert individuals",
+   "chars": 71,
+   "words": 9,
+   "bbox_new": [
+    98,
+    527,
+    1063,
+    21
+   ],
+   "bbox_old": [
+    97,
+    526,
+    1063,
+    21
+   ],
+   "conf": 95.9,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "who had access to it.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    96,
+    552,
+    311,
+    17
+   ],
+   "bbox_old": [
+    95,
+    551,
+    310,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Where possible, agents attempted to work with or through Communist",
+   "chars": 66,
+   "words": 10,
+   "bbox_new": [
+    173,
+    603,
+    989,
+    22
+   ],
+   "bbox_old": [
+    172,
+    602,
+    989,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "parties in their countries. The Costa Rican Communist Party was used",
+   "chars": 68,
+   "words": 11,
+   "bbox_new": [
+    98,
+    627,
+    1035,
+    23
+   ],
+   "bbox_old": [
+    97,
+    626,
+    1035,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by the Cuban agent there as an information collection organization, but",
+   "chars": 71,
+   "words": 11,
+   "bbox_new": [
+    98,
+    653,
+    1064,
+    21
+   ],
+   "bbox_old": [
+    97,
+    652,
+    1064,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Agent BRUNO in La Paz encountered problems in dealing with the Bolivian",
+   "chars": 71,
+   "words": 12,
+   "bbox_new": [
+    97,
+    678,
+    1065,
+    22
+   ],
+   "bbox_old": [
+    96,
+    677,
+    1065,
+    22
+   ],
+   "conf": 95.9,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Communist Party. Agent PAMELA in Puerto Rico cultivated and encouraged",
+   "chars": 70,
+   "words": 10,
+   "bbox_new": [
+    98,
+    703,
+    1065,
+    22
+   ],
+   "bbox_old": [
+    97,
+    702,
+    1065,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the activities of JUAN ANGEL SILEN ACEVEDO, Assistant Secretary General",
+   "chars": 71,
+   "words": 10,
+   "bbox_new": [
+    99,
+    728,
+    1062,
+    21
+   ],
+   "bbox_old": [
+    98,
+    727,
+    1062,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of the Puerto Rican Independent Party.",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    97,
+    753,
+    565,
+    22
+   ],
+   "bbox_old": [
+    96,
+    752,
+    564,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES.",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    43,
+    1349,
+    51,
+    11
+   ],
+   "bbox_old": [
+    42,
+    1348,
+    50,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 40,
+   "words": 9,
+   "bbox_new": [
+    110,
+    1349,
+    445,
+    14
+   ],
+   "bbox_old": [
+    109,
+    1348,
+    445,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    31,
+    117,
+    11,
+    78
+   ],
+   "bbox_old": [
+    31,
+    117,
+    11,
+    78
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    31,
+    267,
+    11,
+    39
+   ],
+   "bbox_old": [
+    31,
+    267,
+    11,
+    39
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REV. DR. MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    44,
+    1324,
+    28,
+    146
+   ],
+   "bbox_old": [
+    44,
+    1324,
+    28,
+    146
+   ],
+   "conf": 95.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 35,
+   "words": 8,
+   "bbox_new": [
+    19,
+    1301,
+    388,
+    14
+   ],
+   "bbox_old": [
+    18,
+    1301,
+    388,
+    14
+   ],
+   "conf": 93.9,
+   "salience": 78,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 58,
+  "revealed_chars": 3296,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 8,
+   "2": 21,
+   "3": 30
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ },
+ "rescored": true
+}

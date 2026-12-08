@@ -1,0 +1,487 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205030+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.91,
+   "inliers": 4064,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    1.000064,
+    1.2e-05,
+    -0.020187,
+    1.3e-05,
+    1.000038,
+    -0.009807,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 21
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.904,
+   "inliers": 3490,
+   "fit": 0.904,
+   "status": "ok",
+   "H": [
+    1.000014,
+    4.3e-05,
+    -0.027557,
+    -4.8e-05,
+    1.000092,
+    -0.015226,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 18
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.908,
+   "inliers": 3261,
+   "fit": 0.908,
+   "status": "ok",
+   "H": [
+    0.999706,
+    -4e-05,
+    0.089225,
+    -5.8e-05,
+    0.999774,
+    0.063031,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878904",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    43,
+    48,
+    144,
+    14
+   ],
+   "bbox_old": [
+    43,
+    48,
+    143,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLAND,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    54,
+    726,
+    86,
+    21
+   ],
+   "bbox_old": [
+    54,
+    725,
+    85,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1139,
+    1591,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1139,
+    1591,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    35,
+    1613,
+    40,
+    13
+   ],
+   "bbox_old": [
+    35,
+    1613,
+    39,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878904 Doc Ref ID: A4268720",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    36,
+    539,
+    39
+   ],
+   "bbox_old": [
+    42,
+    36,
+    538,
+    39
+   ],
+   "conf": 88.1,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    188,
+    431,
+    74,
+    18
+   ],
+   "bbox_old": [
+    188,
+    430,
+    74,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Warsaw: Ministry of Foreign Affairs",
+   "chars": 38,
+   "words": 6,
+   "bbox_new": [
+    186,
+    610,
+    493,
+    22
+   ],
+   "bbox_old": [
+    186,
+    609,
+    492,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO New York: Polish Mission to the UN",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    186,
+    635,
+    482,
+    18
+   ],
+   "bbox_old": [
+    186,
+    634,
+    481,
+    18
+   ],
+   "conf": 95.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIURUS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    423,
+    763,
+    74,
+    17
+   ],
+   "bbox_old": [
+    423,
+    762,
+    74,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    179,
+    1374,
+    75,
+    18
+   ],
+   "bbox_old": [
+    178,
+    1374,
+    75,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1613,
+    333,
+    13
+   ],
+   "bbox_old": [
+    34,
+    1613,
+    333,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878904 Doc Ref ID: A4268720",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    38,
+    38,
+    543,
+    35
+   ],
+   "bbox_old": [
+    37,
+    37,
+    543,
+    35
+   ],
+   "conf": 94.1,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Polish",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    185,
+    265,
+    74,
+    18
+   ],
+   "bbox_old": [
+    184,
+    264,
+    74,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WINIEWICZ",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    736,
+    548,
+    113,
+    17
+   ],
+   "bbox_old": [
+    736,
+    547,
+    112,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1614,
+    333,
+    14
+   ],
+   "bbox_old": [
+    34,
+    1613,
+    333,
+    14
+   ],
+   "conf": 95.1,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 257,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 3,
+   "2": 7,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

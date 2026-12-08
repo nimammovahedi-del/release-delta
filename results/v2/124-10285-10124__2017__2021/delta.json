@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106115828-05'00'",
+  "modDate": "D:20171106115828-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.993,
+   "inliers": 1800,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.003063,
+    0.000169,
+    -0.500935,
+    -0.000159,
+    1.002104,
+    -2.533681,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.955,
+   "inliers": 1811,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.002985,
+    1e-06,
+    -0.427697,
+    0.000345,
+    1.001634,
+    -2.501563,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    882,
+    523,
+    318,
+    81
+   ],
+   "bbox_old": [
+    880,
+    524,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC CANN",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    330,
+    573,
+    105,
+    18
+   ],
+   "bbox_old": [
+    329,
+    574,
+    104,
+    17
+   ],
+   "conf": 77.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC CANN",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    284,
+    623,
+    105,
+    18
+   ],
+   "bbox_old": [
+    283,
+    624,
+    104,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC CANN",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    753,
+    800,
+    105,
+    18
+   ],
+   "bbox_old": [
+    751,
+    801,
+    104,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MC CANN",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    463,
+    1297,
+    105,
+    18
+   ],
+   "bbox_old": [
+    462,
+    1297,
+    104,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1147,
+    295,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1145,
+    297,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 28,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

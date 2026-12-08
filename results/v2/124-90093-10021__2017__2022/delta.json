@@ -1,0 +1,349 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103103444-04'00'",
+  "modDate": "D:20171103103444-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1554,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.002144,
+    4.7e-05,
+    -0.44359,
+    -0.000377,
+    1.000763,
+    -2.047343,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.919,
+   "inliers": 1492,
+   "fit": 0.919,
+   "status": "ok",
+   "H": [
+    1.00328,
+    -0.00033,
+    -0.350585,
+    0.000918,
+    1.000931,
+    -2.520037,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.974,
+   "inliers": 1464,
+   "fit": 0.974,
+   "status": "ok",
+   "H": [
+    1.004202,
+    9.1e-05,
+    -0.838685,
+    0.00105,
+    1.002211,
+    -3.002055,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    863,
+    1151,
+    318,
+    81
+   ],
+   "bbox_old": [
+    860,
+    1151,
+    316,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT L. PILSBURY,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    504,
+    871,
+    281,
+    22
+   ],
+   "bbox_old": [
+    503,
+    872,
+    280,
+    21
+   ],
+   "conf": 89.7,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT L. PILSBUHY,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    533,
+    997,
+    282,
+    21
+   ],
+   "bbox_old": [
+    531,
+    998,
+    281,
+    20
+   ],
+   "conf": 85.7,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALOYSIUS DARGIS:",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    353,
+    1219,
+    236,
+    18
+   ],
+   "bbox_old": [
+    352,
+    1219,
+    235,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    869,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    871,
+    85,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    990,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    992,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    1209,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    1211,
+    85,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND ROLLING:",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    365,
+    315,
+    236,
+    19
+   ],
+   "bbox_old": [
+    364,
+    316,
+    235,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    307,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    309,
+    85,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 70,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

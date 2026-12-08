@@ -1,0 +1,326 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145634-04'00'",
+  "modDate": "D:20250925145634-04'00'",
+  "page_count": 8,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.488,
+   "inliers": 470,
+   "fit": 0.813,
+   "status": "ok",
+   "H": [
+    0.909637,
+    0.0004,
+    56.839448,
+    -0.000112,
+    0.909604,
+    73.917223,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.581,
+   "inliers": 590,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    0.91039,
+    -4.6e-05,
+    56.878851,
+    0.000111,
+    0.909413,
+    73.950918,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.757,
+   "inliers": 526,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.910111,
+    0.000208,
+    56.839751,
+    -0.000406,
+    0.909735,
+    73.99471,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.75,
+   "inliers": 458,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.91014,
+    -0.000118,
+    57.16586,
+    0.00034,
+    0.909594,
+    73.840141,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.764,
+   "inliers": 540,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.909742,
+    3.3e-05,
+    57.101853,
+    -4.5e-05,
+    0.909702,
+    73.90745,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 6,
+   "match": 0.767,
+   "inliers": 636,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.909206,
+    -0.000255,
+    57.206634,
+    -0.000486,
+    0.908563,
+    74.238574,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 7,
+   "match": 0.682,
+   "inliers": 650,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.910122,
+    0.000512,
+    56.635295,
+    7e-06,
+    0.909126,
+    74.12485,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  3
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    830,
+    251,
+    292,
+    55
+   ],
+   "bbox_old": [
+    849,
+    194,
+    320,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    675,
+    1084,
+    292,
+    74
+   ],
+   "bbox_old": [
+    678,
+    1110,
+    320,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHARON EILEEN WHITCOMB,",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    230,
+    872,
+    304,
+    20
+   ],
+   "bbox_old": [
+    190,
+    877,
+    333,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRICIA SUMMERS,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    270,
+    916,
+    223,
+    21
+   ],
+   "bbox_old": [
+    234,
+    925,
+    244,
+    23
+   ],
+   "conf": 77.5,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 8,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 40,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

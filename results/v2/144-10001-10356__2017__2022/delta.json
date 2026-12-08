@@ -1,0 +1,297 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094330-04'00'",
+  "modDate": "D:20171103094330-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185342+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.836,
+   "inliers": 4511,
+   "fit": 0.836,
+   "status": "ok",
+   "H": [
+    1.0,
+    -3e-06,
+    0.002081,
+    0.0,
+    0.999996,
+    0.00186,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.73,
+   "inliers": 2916,
+   "fit": 0.73,
+   "status": "ok",
+   "H": [
+    1.000022,
+    1.2e-05,
+    -0.006468,
+    1.1e-05,
+    1.000046,
+    -0.021888,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 21
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAIGON",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    291,
+    593,
+    88,
+    22
+   ],
+   "bbox_old": [
+    290,
+    592,
+    87,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vietnamese",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    191,
+    202,
+    152,
+    32
+   ],
+   "bbox_old": [
+    191,
+    202,
+    151,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    229,
+    236,
+    97,
+    25
+   ],
+   "bbox_old": [
+    229,
+    236,
+    96,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAIGON",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    196,
+    345,
+    91,
+    18
+   ],
+   "bbox_old": [
+    195,
+    345,
+    90,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR MINAE",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    194,
+    390,
+    274,
+    18
+   ],
+   "bbox_old": [
+    193,
+    390,
+    273,
+    18
+   ],
+   "conf": 93.5,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Seoul((A)): Ambassador",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    195,
+    418,
+    410,
+    25
+   ],
+   "bbox_old": [
+    194,
+    418,
+    409,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 713/C/MAE",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    195,
+    447,
+    274,
+    26
+   ],
+   "bbox_old": [
+    194,
+    447,
+    273,
+    26
+   ],
+   "conf": 92.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vietnamese (South)",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    198,
+    1386,
+    270,
+    25
+   ],
+   "bbox_old": [
+    197,
+    1385,
+    270,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 90,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

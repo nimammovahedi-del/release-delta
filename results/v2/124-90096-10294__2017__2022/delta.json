@@ -1,0 +1,278 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107104425-05'00'",
+  "modDate": "D:20171107104425-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.987,
+   "inliers": 1544,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.003074,
+    7e-06,
+    -0.57949,
+    0.000222,
+    1.001323,
+    -2.417942,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 2048,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.00231,
+    -0.000146,
+    -0.157077,
+    0.000114,
+    1.001358,
+    -2.518514,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.926,
+   "inliers": 1332,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    1.004962,
+    -0.00018,
+    -0.882408,
+    0.001474,
+    1.00162,
+    -2.849323,
+    3e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.984,
+   "inliers": 2091,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.002431,
+    -1.6e-05,
+    -0.335689,
+    0.000148,
+    1.00125,
+    -2.521893,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    689,
+    1100,
+    319,
+    80
+   ],
+   "bbox_old": [
+    687,
+    1101,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH McGLINCHEY,",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    369,
+    1032,
+    266,
+    21
+   ],
+   "bbox_old": [
+    368,
+    1033,
+    265,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    378,
+    499,
+    104,
+    17
+   ],
+   "bbox_old": [
+    377,
+    500,
+    103,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POLCARI",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    485,
+    524,
+    103,
+    17
+   ],
+   "bbox_old": [
+    483,
+    525,
+    102,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    270,
+    772,
+    138,
+    24
+   ],
+   "bbox_old": [
+    269,
+    773,
+    137,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

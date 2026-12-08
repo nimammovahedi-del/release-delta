@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184812+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318233318+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.889,
+   "inliers": 4764,
+   "fit": 0.889,
+   "status": "ok",
+   "H": [
+    1.000003,
+    3e-06,
+    5.2e-05,
+    9e-06,
+    1.000018,
+    -0.008448,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.911,
+   "inliers": 4482,
+   "fit": 0.911,
+   "status": "ok",
+   "H": [
+    0.999992,
+    -3e-06,
+    0.004909,
+    -2e-06,
+    0.999999,
+    3.6e-05,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269482",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    195,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE DR. MLK,",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    20,
+    1544,
+    288,
+    14
+   ],
+   "bbox_old": [
+    19,
+    1544,
+    288,
+    14
+   ],
+   "conf": 95.2,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN. RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 35,
+   "words": 8,
+   "bbox_new": [
+    21,
+    1544,
+    388,
+    14
+   ],
+   "bbox_old": [
+    21,
+    1543,
+    388,
+    14
+   ],
+   "conf": 93.2,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1124,
+    1523,
+    39,
+    14
+   ],
+   "bbox_old": [
+    1124,
+    1522,
+    39,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    655,
+    112,
+    339,
+    35
+   ],
+   "bbox_old": [
+    654,
+    112,
+    339,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 80,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 1
+  },
+  "top_salience": 78,
+  "reason_labels": []
+ },
+ "rescored": true
+}

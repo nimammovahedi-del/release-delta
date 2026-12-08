@@ -1,0 +1,296 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20180322094548-04'00'",
+  "modDate": "D:20180322094758-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.857,
+   "inliers": 324,
+   "fit": 0.857,
+   "status": "ok",
+   "H": [
+    1.407333,
+    -0.006713,
+    -17.565817,
+    0.018316,
+    1.385969,
+    -69.094823,
+    1.3e-05,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 36,
+    "hide": 25
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.945,
+   "inliers": 231,
+   "fit": 0.945,
+   "status": "ok",
+   "H": [
+    1.372778,
+    -0.010258,
+    -108.809949,
+    -0.003946,
+    1.367157,
+    -108.436572,
+    1e-06,
+    -1.1e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 93,
+    "hide": 36
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.955,
+   "inliers": 216,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.390406,
+    -0.011201,
+    -115.936556,
+    0.005476,
+    1.369922,
+    -107.283241,
+    6e-06,
+    -1.2e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 65,
+    "hide": 25
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "9.23.20)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1175,
+    1597,
+    69,
+    14
+   ],
+   "bbox_old": [
+    858,
+    1197,
+    49,
+    10
+   ],
+   "conf": 63.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    248,
+    2072,
+    1433,
+    13
+   ],
+   "bbox_old": [
+    195,
+    1536,
+    1030,
+    15
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "66754",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    77,
+    2131,
+    72,
+    21
+   ],
+   "bbox_old": [
+    146,
+    1611,
+    51,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    719,
+    1871,
+    298,
+    105
+   ],
+   "bbox_old": [
+    605,
+    1429,
+    213,
+    75
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "66754",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    77,
+    2131,
+    72,
+    21
+   ],
+   "bbox_old": [
+    150,
+    1604,
+    50,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1181,
+    1938,
+    456,
+    140
+   ],
+   "bbox_old": [
+    933,
+    1471,
+    326,
+    100
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    733,
+    44,
+    300,
+    157
+   ],
+   "bbox_old": [
+    612,
+    107,
+    217,
+    115
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ },
+ "rescored": true
+}

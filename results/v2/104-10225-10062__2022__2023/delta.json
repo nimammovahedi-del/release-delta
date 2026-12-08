@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207130134-05'00'",
+  "modDate": "D:20221207130134-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230315142728-04'00'",
+  "modDate": "D:20230315142728-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4685,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -1e-06,
+    -0.00011,
+    0.0,
+    0.999999,
+    0.001495,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATION LIAISONS",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    601,
+    929,
+    188,
+    16
+   ],
+   "bbox_old": [
+    600,
+    929,
+    187,
+    16
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETWEEN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    789,
+    1009,
+    81,
+    15
+   ],
+   "bbox_old": [
+    788,
+    1009,
+    81,
+    15
+   ],
+   "conf": 74.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SERVICES",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    151,
+    1053,
+    91,
+    15
+   ],
+   "bbox_old": [
+    151,
+    1052,
+    90,
+    15
+   ],
+   "conf": 93.0,
+   "salience": 29,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 1,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 31,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ },
+ "rescored": true
+}

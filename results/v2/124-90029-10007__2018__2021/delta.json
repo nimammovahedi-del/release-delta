@@ -1,0 +1,461 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.779,
+   "inliers": 1618,
+   "fit": 0.779,
+   "status": "ok",
+   "H": [
+    1.002007,
+    -0.00012,
+    -0.207784,
+    0.000229,
+    1.001059,
+    -2.135886,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.926,
+   "inliers": 1468,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    1.001881,
+    -0.000151,
+    -0.042281,
+    0.00025,
+    1.001428,
+    -2.272015,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 16
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.896,
+   "inliers": 1083,
+   "fit": 0.896,
+   "status": "ok",
+   "H": [
+    1.002271,
+    1.5e-05,
+    -0.257719,
+    0.000246,
+    1.001603,
+    -2.194191,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 20
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    750,
+    397,
+    319,
+    80
+   ],
+   "bbox_old": [
+    748,
+    398,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SNER, 4943 St.,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    535,
+    320,
+    273,
+    28
+   ],
+   "bbox_old": [
+    534,
+    321,
+    272,
+    28
+   ],
+   "conf": 91.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thomas 323 089,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    609,
+    371,
+    412,
+    29
+   ],
+   "bbox_old": [
+    608,
+    372,
+    411,
+    29
+   ],
+   "conf": 89.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    837,
+    826,
+    86,
+    17
+   ],
+   "bbox_old": [
+    835,
+    826,
+    85,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    266,
+    1207,
+    90,
+    42
+   ],
+   "bbox_old": [
+    265,
+    1207,
+    89,
+    41
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    468,
+    1375,
+    86,
+    17
+   ],
+   "bbox_old": [
+    467,
+    1375,
+    85,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(PEASNER)",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    784,
+    1426,
+    105,
+    24
+   ],
+   "bbox_old": [
+    782,
+    1426,
+    104,
+    23
+   ],
+   "conf": 64.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NOBLE PEASNER",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    436,
+    292,
+    438,
+    23
+   ],
+   "bbox_old": [
+    435,
+    293,
+    437,
+    23
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    311,
+    348,
+    97,
+    23
+   ],
+   "bbox_old": [
+    310,
+    349,
+    96,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    400,
+    399,
+    86,
+    17
+   ],
+   "bbox_old": [
+    399,
+    400,
+    85,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    913,
+    649,
+    87,
+    17
+   ],
+   "bbox_old": [
+    911,
+    650,
+    86,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    173,
+    847,
+    87,
+    17
+   ],
+   "bbox_old": [
+    172,
+    847,
+    86,
+    16
+   ],
+   "conf": 77.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    938,
+    951,
+    86,
+    17
+   ],
+   "bbox_old": [
+    936,
+    951,
+    85,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBESON FAST, and GATES",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    447,
+    999,
+    401,
+    24
+   ],
+   "bbox_old": [
+    446,
+    999,
+    400,
+    24
+   ],
+   "conf": 96.2,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 14,
+  "revealed_chars": 132,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 10,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

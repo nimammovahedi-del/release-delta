@@ -1,0 +1,181 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10225-10023.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028213920-04'00'",
+  "modDate": "D:20171028213920-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10225-10023.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315141042-04'00'",
+  "modDate": "D:20180315141042-04'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.966,
+   "inliers": 4020,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.0,
+    1e-06,
+    -0.00187,
+    -5e-06,
+    1.0,
+    -0.000224,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SANTIAGO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    404,
+    799,
+    96,
+    17
+   ],
+   "bbox_old": [
+    403,
+    799,
+    95,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RIO DE JANEIRO",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    223,
+    837,
+    166,
+    17
+   ],
+   "bbox_old": [
+    223,
+    837,
+    165,
+    17
+   ],
+   "conf": 95.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NATIONAL SECURITY CHIEFS",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    327,
+    998,
+    284,
+    18
+   ],
+   "bbox_old": [
+    327,
+    997,
+    283,
+    18
+   ],
+   "conf": 95.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "R10:",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    227,
+    1117,
+    44,
+    15
+   ],
+   "bbox_old": [
+    227,
+    1117,
+    43,
+    15
+   ],
+   "conf": 90.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 1,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 46,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 38,
+  "reason_labels": []
+ },
+ "rescored": true
+}

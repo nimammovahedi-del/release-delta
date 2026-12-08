@@ -1,0 +1,344 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185037+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221141+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.923,
+   "inliers": 4370,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    1.000005,
+    2e-06,
+    -0.004037,
+    2e-06,
+    1.000004,
+    -0.002303,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.76,
+   "inliers": 3048,
+   "fit": 0.76,
+   "status": "ok",
+   "H": [
+    1.000082,
+    5.6e-05,
+    -0.045066,
+    2.3e-05,
+    1.000178,
+    -0.088664,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 16
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    14,
+    1625,
+    40,
+    13
+   ],
+   "bbox_old": [
+    14,
+    1625,
+    40,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268834",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guinean GADB-1 [French]",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    157,
+    191,
+    391,
+    24
+   ],
+   "bbox_old": [
+    157,
+    191,
+    390,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Peking: AMBAGUINEE",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    160,
+    404,
+    348,
+    24
+   ],
+   "bbox_old": [
+    160,
+    404,
+    347,
+    24
+   ],
+   "conf": 93.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Conakry: President of the Republic",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    159,
+    434,
+    591,
+    25
+   ],
+   "bbox_old": [
+    159,
+    434,
+    590,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MOMO BANGOURA",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    709,
+    1121,
+    197,
+    19
+   ],
+   "bbox_old": [
+    709,
+    1120,
+    197,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKN-227 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    208,
+    1331,
+    273,
+    20
+   ],
+   "bbox_old": [
+    207,
+    1331,
+    273,
+    20
+   ],
+   "conf": 86.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guinean",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    162,
+    1392,
+    106,
+    19
+   ],
+   "bbox_old": [
+    161,
+    1392,
+    106,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    21,
+    1608,
+    326,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1608,
+    326,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1182,
+    1587,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1182,
+    1587,
+    39,
+    11
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 162,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

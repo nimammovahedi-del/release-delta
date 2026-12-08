@@ -1,0 +1,488 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184921+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205628+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.97,
+   "inliers": 4689,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.000005,
+    8e-06,
+    -0.002297,
+    2e-06,
+    1.000024,
+    -0.005181,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.726,
+   "inliers": 2148,
+   "fit": 0.726,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -1e-05,
+    0.007297,
+    -3e-06,
+    1.000004,
+    -0.000502,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 53
+   },
+   "revealed": 15,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1613,
+    332,
+    14
+   ],
+   "bbox_old": [
+    19,
+    1613,
+    332,
+    14
+   ],
+   "conf": 92.1,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268788",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    194,
+    14
+   ],
+   "conf": 93.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CEDA-5",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    355,
+    219,
+    89,
+    32
+   ],
+   "bbox_old": [
+    354,
+    219,
+    89,
+    31
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[French]",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    374,
+    253,
+    112,
+    24
+   ],
+   "bbox_old": [
+    373,
+    253,
+    112,
+    24
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Manila: Embassy; MONISSARA",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    155,
+    407,
+    453,
+    25
+   ],
+   "bbox_old": [
+    154,
+    406,
+    453,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Philippine LOPEZ.",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    201,
+    558,
+    506,
+    25
+   ],
+   "bbox_old": [
+    200,
+    557,
+    506,
+    25
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Philippine",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    395,
+    711,
+    149,
+    25
+   ],
+   "bbox_old": [
+    395,
+    711,
+    149,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MACAPAGAL LOPEZ",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    376,
+    833,
+    347,
+    19
+   ],
+   "bbox_old": [
+    376,
+    833,
+    347,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Manila.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    346,
+    893,
+    102,
+    21
+   ],
+   "bbox_old": [
+    346,
+    893,
+    102,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Philippine",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    903,
+    986,
+    147,
+    24
+   ],
+   "bbox_old": [
+    903,
+    985,
+    147,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FAROLAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    753,
+    1017,
+    105,
+    19
+   ],
+   "bbox_old": [
+    753,
+    1017,
+    105,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Saigon. FAROLAN's",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    150,
+    1046,
+    480,
+    25
+   ],
+   "bbox_old": [
+    150,
+    1046,
+    480,
+    25
+   ],
+   "conf": 92.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hong Kong.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    195,
+    1079,
+    146,
+    23
+   ],
+   "bbox_old": [
+    195,
+    1079,
+    146,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKF-120 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    193,
+    1340,
+    271,
+    21
+   ],
+   "bbox_old": [
+    193,
+    1340,
+    271,
+    21
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1613,
+    332,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1613,
+    332,
+    14
+   ],
+   "conf": 92.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1123,
+    1592,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1123,
+    1592,
+    95,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 44,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 201,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 7,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

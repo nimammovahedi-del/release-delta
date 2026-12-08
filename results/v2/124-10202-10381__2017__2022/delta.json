@@ -1,0 +1,343 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.83,
+   "inliers": 1832,
+   "fit": 0.83,
+   "status": "ok",
+   "H": [
+    1.000606,
+    -0.000433,
+    0.131512,
+    -0.000698,
+    0.999854,
+    -1.535545,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.968,
+   "inliers": 2503,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    1.002016,
+    5.5e-05,
+    -0.269201,
+    8.6e-05,
+    1.001619,
+    -2.302232,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.902,
+   "inliers": 2231,
+   "fit": 0.902,
+   "status": "ok",
+   "H": [
+    1.001323,
+    -0.000151,
+    0.107778,
+    -0.00025,
+    1.00076,
+    -1.54293,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 17
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    745,
+    1143,
+    319,
+    81
+   ],
+   "bbox_old": [
+    743,
+    1142,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND ROLLING",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    284,
+    923,
+    272,
+    19
+   ],
+   "bbox_old": [
+    283,
+    923,
+    271,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NORMA WALLACE,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    287,
+    1038,
+    205,
+    37
+   ],
+   "bbox_old": [
+    286,
+    1038,
+    204,
+    36
+   ],
+   "conf": 89.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A. DARGIS",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    435,
+    397,
+    134,
+    19
+   ],
+   "bbox_old": [
+    434,
+    398,
+    133,
+    19
+   ],
+   "conf": 78.5,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH, ALBERT _PORETTO",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    361,
+    482,
+    314,
+    44
+   ],
+   "bbox_old": [
+    360,
+    483,
+    313,
+    44
+   ],
+   "conf": 73.7,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018JOSEPH HEGEMAN",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    350,
+    748,
+    218,
+    19
+   ],
+   "bbox_old": [
+    349,
+    748,
+    217,
+    19
+   ],
+   "conf": 77.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERBERT TROXLER,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    296,
+    787,
+    283,
+    37
+   ],
+   "bbox_old": [
+    295,
+    787,
+    282,
+    36
+   ],
+   "conf": 80.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES, EDWARD",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    296,
+    838,
+    215,
+    47
+   ],
+   "bbox_old": [
+    295,
+    838,
+    214,
+    46
+   ],
+   "conf": 89.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 6 (4)",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    1031,
+    451,
+    128,
+    19
+   ],
+   "bbox_old": [
+    1030,
+    453,
+    128,
+    19
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 107,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": [
+   "Act 6 (4)"
+  ]
+ },
+ "rescored": true
+}

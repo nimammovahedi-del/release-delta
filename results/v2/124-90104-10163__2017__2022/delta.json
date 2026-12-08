@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106124703-05'00'",
+  "modDate": "D:20171106124703-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.991,
+   "inliers": 1712,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    1.002657,
+    0.000238,
+    -0.580184,
+    -9.6e-05,
+    1.001377,
+    -2.402765,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.965,
+   "inliers": 1793,
+   "fit": 0.965,
+   "status": "ok",
+   "H": [
+    1.002728,
+    -0.000132,
+    -0.381591,
+    0.000406,
+    1.00098,
+    -2.497456,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ie John",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    877,
+    1116,
+    49,
+    9
+   ],
+   "bbox_old": [
+    874,
+    1116,
+    48,
+    9
+   ],
+   "conf": 74.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Records Collect",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    846,
+    1131,
+    111,
+    14
+   ],
+   "bbox_old": [
+    843,
+    1131,
+    110,
+    14
+   ],
+   "conf": 90.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LILLIAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    576,
+    547,
+    105,
+    17
+   ],
+   "bbox_old": [
+    574,
+    548,
+    104,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COHEN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    247,
+    647,
+    72,
+    16
+   ],
+   "bbox_old": [
+    246,
+    648,
+    71,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COHEN",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    248,
+    821,
+    71,
+    17
+   ],
+   "bbox_old": [
+    247,
+    822,
+    70,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    824,
+    360,
+    119,
+    18
+   ],
+   "bbox_old": [
+    823,
+    362,
+    119,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

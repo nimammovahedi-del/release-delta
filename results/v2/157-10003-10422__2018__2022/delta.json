@@ -1,0 +1,441 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.814,
+   "inliers": 973,
+   "fit": 0.814,
+   "status": "ok",
+   "H": [
+    1.002292,
+    -1.1e-05,
+    -0.363493,
+    0.000529,
+    1.001805,
+    -2.454544,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2076,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001637,
+    -0.000279,
+    0.018568,
+    9.8e-05,
+    1.000782,
+    -1.915188,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.985,
+   "inliers": 2192,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.002195,
+    0.001695,
+    -0.965789,
+    -0.00015,
+    1.002634,
+    -2.306402,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1904,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002953,
+    -0.000261,
+    -0.48757,
+    0.000476,
+    1.001715,
+    -2.374047,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2144,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002539,
+    -0.000139,
+    -0.284587,
+    0.000447,
+    1.000271,
+    -0.310962,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.945,
+   "inliers": 1489,
+   "fit": 0.945,
+   "status": "ok",
+   "H": [
+    1.002713,
+    0.00029,
+    -0.669618,
+    0.00028,
+    1.002435,
+    -2.613575,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 15
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.986,
+   "inliers": 2115,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.004431,
+    0.002415,
+    -1.870413,
+    0.00045,
+    1.004684,
+    -3.090315,
+    1e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "09-22-20",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1058,
+    1376,
+    61,
+    11
+   ],
+   "bbox_old": [
+    1056,
+    1376,
+    60,
+    11
+   ],
+   "conf": 88.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    555,
+    1446,
+    336,
+    31
+   ],
+   "bbox_old": [
+    554,
+    1445,
+    335,
+    31
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    515,
+    1506,
+    257,
+    50
+   ],
+   "bbox_old": [
+    514,
+    1505,
+    256,
+    50
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AGUSTIN NAVARRO, Chief of the",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    713,
+    803,
+    442,
+    28
+   ],
+   "bbox_old": [
+    711,
+    803,
+    441,
+    27
+   ],
+   "conf": 95.8,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Secret Service of the Guadalajara Police Department,",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    271,
+    816,
+    788,
+    47
+   ],
+   "bbox_old": [
+    270,
+    816,
+    786,
+    47
+   ],
+   "conf": 95.7,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guadalajara,",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    268,
+    842,
+    178,
+    27
+   ],
+   "bbox_old": [
+    267,
+    842,
+    177,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. GUADALUPE BAROCIO, Chief of",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    413,
+    1124,
+    474,
+    32
+   ],
+   "bbox_old": [
+    412,
+    1124,
+    473,
+    32
+   ],
+   "conf": 93.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Guadalajara,",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    259,
+    1145,
+    179,
+    27
+   ],
+   "bbox_old": [
+    258,
+    1145,
+    178,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    471,
+    211,
+    384,
+    37
+   ],
+   "bbox_old": [
+    470,
+    212,
+    383,
+    36
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 120,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 3,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 5,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

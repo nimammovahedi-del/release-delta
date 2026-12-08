@@ -1,0 +1,393 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.826,
+   "inliers": 1890,
+   "fit": 0.826,
+   "status": "ok",
+   "H": [
+    1.002725,
+    0.000162,
+    -0.442604,
+    0.000437,
+    1.001839,
+    -2.329302,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 2355,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.001589,
+    -6.4e-05,
+    -0.080922,
+    -0.000252,
+    1.000979,
+    -1.800817,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.839,
+   "inliers": 1972,
+   "fit": 0.839,
+   "status": "ok",
+   "H": [
+    1.001742,
+    -3.5e-05,
+    -0.172854,
+    0.000155,
+    1.001035,
+    -2.06006,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.995,
+   "inliers": 2293,
+   "fit": 0.995,
+   "status": "ok",
+   "H": [
+    1.002452,
+    0.000499,
+    -0.396148,
+    -5.7e-05,
+    1.003079,
+    -2.561188,
+    -0.0,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    744,
+    1111,
+    318,
+    80
+   ],
+   "bbox_old": [
+    742,
+    1111,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND L, ROLLING",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    387,
+    986,
+    271,
+    27
+   ],
+   "bbox_old": [
+    386,
+    986,
+    270,
+    26
+   ],
+   "conf": 84.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    712,
+    903,
+    130,
+    16
+   ],
+   "bbox_old": [
+    711,
+    904,
+    130,
+    16
+   ],
+   "conf": 89.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NORMA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    383,
+    340,
+    75,
+    18
+   ],
+   "bbox_old": [
+    382,
+    341,
+    74,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALOYSIUS A.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    383,
+    389,
+    162,
+    19
+   ],
+   "bbox_old": [
+    382,
+    390,
+    161,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH ALBERT",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    385,
+    489,
+    196,
+    23
+   ],
+   "bbox_old": [
+    384,
+    490,
+    195,
+    22
+   ],
+   "conf": 71.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EDDIE",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    384,
+    539,
+    75,
+    19
+   ],
+   "bbox_old": [
+    383,
+    540,
+    74,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH EDWARD DWYER",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    395,
+    885,
+    309,
+    32
+   ],
+   "bbox_old": [
+    394,
+    885,
+    308,
+    31
+   ],
+   "conf": 94.3,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OCTAVE MARTINOLICH",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    386,
+    939,
+    273,
+    22
+   ],
+   "bbox_old": [
+    385,
+    939,
+    272,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 6 (4)",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    1059,
+    478,
+    128,
+    19
+   ],
+   "bbox_old": [
+    1058,
+    480,
+    128,
+    19
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 89,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 61,
+  "reason_labels": [
+   "Act 6 (4)",
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

@@ -1,0 +1,249 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103102207-04'00'",
+  "modDate": "D:20171103102207-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.871,
+   "inliers": 4192,
+   "fit": 0.871,
+   "status": "ok",
+   "H": [
+    0.999998,
+    -1e-06,
+    -0.000467,
+    -1e-06,
+    0.999999,
+    0.000822,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.964,
+   "inliers": 3445,
+   "fit": 0.964,
+   "status": "ok",
+   "H": [
+    1.0,
+    1e-06,
+    -0.002246,
+    -5e-06,
+    0.999997,
+    0.002159,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 22
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4 USC",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    552,
+    681,
+    89,
+    32
+   ],
+   "bbox_old": [
+    552,
+    680,
+    88,
+    32
+   ],
+   "conf": 81.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO, DIPLOMATIC ACTIVITY",
+   "chars": 27,
+   "words": 3,
+   "bbox_new": [
+    52,
+    751,
+    404,
+    24
+   ],
+   "bbox_old": [
+    52,
+    750,
+    404,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598175",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    41,
+    48,
+    143,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    144,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 887",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    176,
+    437,
+    183,
+    26
+   ],
+   "bbox_old": [
+    176,
+    436,
+    182,
+    26
+   ],
+   "conf": 88.7,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "message",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    616,
+    553,
+    103,
+    18
+   ],
+   "bbox_old": [
+    615,
+    553,
+    102,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6598175,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    116,
+    40,
+    73,
+    31
+   ],
+   "bbox_old": [
+    117,
+    40,
+    73,
+    31
+   ],
+   "conf": 72.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ },
+ "rescored": true
+}

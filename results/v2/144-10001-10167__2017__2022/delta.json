@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103940-04'00'",
+  "modDate": "D:20171103103940-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184551+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.856,
+   "inliers": 4639,
+   "fit": 0.856,
+   "status": "ok",
+   "H": [
+    1.000006,
+    -1e-06,
+    0.002495,
+    4e-06,
+    1.000005,
+    -0.001578,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.764,
+   "inliers": 3447,
+   "fit": 0.764,
+   "status": "ok",
+   "H": [
+    1.000029,
+    -7e-06,
+    -0.004699,
+    2.4e-05,
+    1.000005,
+    -0.015164,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Foreign",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    381,
+    534,
+    104,
+    20
+   ],
+   "bbox_old": [
+    380,
+    534,
+    103,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Havana:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    245,
+    535,
+    100,
+    15
+   ],
+   "bbox_old": [
+    245,
+    535,
+    99,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    395,
+    1294,
+    60,
+    15
+   ],
+   "bbox_old": [
+    395,
+    1293,
+    59,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    177,
+    1097,
+    339,
+    35
+   ],
+   "bbox_old": [
+    177,
+    1096,
+    338,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 4,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

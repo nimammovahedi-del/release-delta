@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "176-10036-10022.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310175606-05'00'",
+  "modDate": "D:20180310175606-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125316-05'00'",
+  "modDate": "D:20221207125316-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 4187,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.000003,
+    2.8e-05,
+    -0.011099,
+    -7e-06,
+    1.000024,
+    -0.006198,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.981,
+   "inliers": 3776,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    0.999966,
+    -1.3e-05,
+    0.007877,
+    -3.4e-05,
+    0.999976,
+    0.020059,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.973,
+   "inliers": 3868,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    0.999966,
+    -8e-06,
+    0.010156,
+    1e-05,
+    0.999959,
+    0.007557,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ACL",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    951,
+    558,
+    35,
+    13
+   ],
+   "bbox_old": [
+    951,
+    558,
+    34,
+    13
+   ],
+   "conf": 64.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ACL 1007 1003",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    401,
+    547,
+    523,
+    36
+   ],
+   "bbox_old": [
+    401,
+    546,
+    523,
+    36
+   ],
+   "conf": 87.7,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 16,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ },
+ "rescored": true
+}

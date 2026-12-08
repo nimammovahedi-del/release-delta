@@ -1,0 +1,257 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.7",
+  "title": "HighView Image",
+  "author": "Flotree, Cheyenne",
+  "producer": "Microsoft: Print To PDF",
+  "creationDate": "D:20250806085420-04'00'",
+  "modDate": "D:20250925144755-04'00'",
+  "page_count": 9,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.439,
+   "inliers": 429,
+   "fit": 0.799,
+   "status": "ok",
+   "H": [
+    0.911612,
+    -0.00035,
+    58.656203,
+    -0.000117,
+    0.911181,
+    72.158328,
+    2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.555,
+   "inliers": 591,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    0.913961,
+    -0.001088,
+    54.388105,
+    0.004041,
+    0.923541,
+    88.375672,
+    -0.0,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.706,
+   "inliers": 541,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    0.912148,
+    -0.011391,
+    57.43528,
+    0.012005,
+    0.920298,
+    64.187135,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.442,
+   "inliers": 796,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    0.915169,
+    0.002291,
+    52.921851,
+    -3.4e-05,
+    0.921217,
+    63.820732,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 8,
+   "match": 0.688,
+   "inliers": 423,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    0.912398,
+    0.005237,
+    55.611815,
+    -0.004011,
+    0.922251,
+    65.738675,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  3,
+  5,
+  6,
+  7
+ ],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOROTHY SCHWEITZER,",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    359,
+    492,
+    327,
+    20
+   ],
+   "bbox_old": [
+    333,
+    465,
+    357,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CECILIA FULTON,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    514,
+    568,
+    200,
+    20
+   ],
+   "bbox_old": [
+    499,
+    547,
+    219,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FULTON",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    610,
+    706,
+    82,
+    16
+   ],
+   "bbox_old": [
+    604,
+    697,
+    89,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 9,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

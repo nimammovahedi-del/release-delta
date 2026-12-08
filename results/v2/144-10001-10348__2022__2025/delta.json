@@ -1,0 +1,296 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185243+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221403+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.929,
+   "inliers": 4529,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    0.999994,
+    -3e-06,
+    0.003789,
+    -0.0,
+    1.000002,
+    -0.000431,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.806,
+   "inliers": 2552,
+   "fit": 0.806,
+   "status": "ok",
+   "H": [
+    0.999747,
+    3.9e-05,
+    0.051529,
+    -0.000187,
+    0.999945,
+    0.090623,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 11
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK, JR",
+   "chars": 24,
+   "words": 6,
+   "bbox_new": [
+    85,
+    1615,
+    270,
+    14
+   ],
+   "bbox_old": [
+    85,
+    1615,
+    270,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269373",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    194,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    180,
+    157,
+    107,
+    17
+   ],
+   "bbox_old": [
+    179,
+    156,
+    107,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Rabat: KEMAHLI",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    182,
+    446,
+    287,
+    17
+   ],
+   "bbox_old": [
+    181,
+    445,
+    287,
+    17
+   ],
+   "conf": 89.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Ankara: Foreign Ministry",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    182,
+    475,
+    439,
+    21
+   ],
+   "bbox_old": [
+    181,
+    474,
+    439,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TUDB $9114 98162",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    625,
+    1340,
+    542,
+    42
+   ],
+   "bbox_old": [
+    625,
+    1339,
+    541,
+    42
+   ],
+   "conf": 86.7,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Turkish",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    185,
+    1401,
+    106,
+    17
+   ],
+   "bbox_old": [
+    184,
+    1401,
+    106,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1603,
+    333,
+    14
+   ],
+   "bbox_old": [
+    26,
+    1603,
+    333,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 134,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,197 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.813,
+   "inliers": 1739,
+   "fit": 0.813,
+   "status": "ok",
+   "H": [
+    1.002853,
+    0.000223,
+    -0.547112,
+    0.000419,
+    1.001918,
+    -2.316755,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.978,
+   "inliers": 1876,
+   "fit": 0.978,
+   "status": "ok",
+   "H": [
+    1.00199,
+    -0.000281,
+    -0.001791,
+    0.000247,
+    1.001186,
+    -2.130133,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2001,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001551,
+    -0.000221,
+    0.072954,
+    -7.6e-05,
+    1.00121,
+    -2.074499,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    722,
+    1087,
+    319,
+    81
+   ],
+   "bbox_old": [
+    720,
+    1087,
+    318,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DANIEL R. VASQUEZ,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    505,
+    963,
+    268,
+    22
+   ],
+   "bbox_old": [
+    504,
+    963,
+    267,
+    22
+   ],
+   "conf": 83.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAULINE",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    506,
+    1039,
+    105,
+    18
+   ],
+   "bbox_old": [
+    505,
+    1039,
+    104,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

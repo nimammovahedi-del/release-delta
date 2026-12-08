@@ -1,0 +1,495 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 11,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.894,
+   "inliers": 4153,
+   "fit": 0.894,
+   "status": "ok",
+   "H": [
+    1.0,
+    1.7e-05,
+    -0.006961,
+    3e-06,
+    1.000021,
+    -0.006843,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.91,
+   "inliers": 3041,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    0.999883,
+    -2e-06,
+    0.032349,
+    -4.5e-05,
+    0.999913,
+    0.036774,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 22
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.968,
+   "inliers": 4667,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    0.999845,
+    -6.8e-05,
+    0.093512,
+    -3.6e-05,
+    0.999796,
+    0.109026,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.931,
+   "inliers": 4168,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -2e-06,
+    0.000831,
+    1e-06,
+    0.999999,
+    -0.000863,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 10
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.985,
+   "inliers": 4839,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.000003,
+    2e-06,
+    -0.002349,
+    0.0,
+    1.000003,
+    -0.001222,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.985,
+   "inliers": 4064,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    0.999953,
+    4e-06,
+    0.014286,
+    -7.9e-05,
+    0.999986,
+    0.043428,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.983,
+   "inliers": 4920,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.000006,
+    -4e-06,
+    -0.002904,
+    4e-06,
+    0.999987,
+    0.002409,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.99,
+   "inliers": 4573,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    0.999938,
+    9e-06,
+    0.017954,
+    -2.7e-05,
+    0.999987,
+    0.011475,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.966,
+   "inliers": 4549,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -4e-06,
+    0.000668,
+    -1e-06,
+    1.0,
+    0.000709,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"ZIP\" ZAPPA,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    253,
+    485,
+    283,
+    26
+   ],
+   "bbox_old": [
+    252,
+    485,
+    282,
+    26
+   ],
+   "conf": 93.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENRY J, BARBER,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    253,
+    638,
+    235,
+    23
+   ],
+   "bbox_old": [
+    252,
+    638,
+    234,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss MARIAN FOGEL,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    251,
+    812,
+    267,
+    24
+   ],
+   "bbox_old": [
+    251,
+    812,
+    266,
+    24
+   ],
+   "conf": 93.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERMAN ISRAEL,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    249,
+    1217,
+    206,
+    22
+   ],
+   "bbox_old": [
+    249,
+    1217,
+    205,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM A. DOBKIN,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    258,
+    282,
+    266,
+    23
+   ],
+   "bbox_old": [
+    258,
+    282,
+    265,
+    23
+   ],
+   "conf": 89.3,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JEK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    920,
+    218,
+    102,
+    15
+   ],
+   "bbox_old": [
+    921,
+    219,
+    101,
+    15
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"MOON\" MESSER,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    321,
+    736,
+    312,
+    25
+   ],
+   "bbox_old": [
+    321,
+    735,
+    311,
+    25
+   ],
+   "conf": 93.7,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 11,
+  "pages_new": 11,
+  "pages_matched": 11,
+  "pages_ok": 11,
+  "ocr_pages": 18,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 106,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 45,
+  "reason_labels": [
+   "JEK Act"
+  ]
+ },
+ "rescored": true
+}

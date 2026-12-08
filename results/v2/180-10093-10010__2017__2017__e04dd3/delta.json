@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10093-10010.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171029002756-04'00'",
+  "modDate": "D:20171029002756-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.828,
+   "inliers": 2732,
+   "fit": 0.828,
+   "status": "ok",
+   "H": [
+    1.000582,
+    2.4e-05,
+    -0.092105,
+    -8.4e-05,
+    0.999968,
+    0.063081,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 3851,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999801,
+    -1e-05,
+    0.078213,
+    -4.1e-05,
+    0.999948,
+    0.029119,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 2389,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999913,
+    9e-05,
+    0.11398,
+    -0.000371,
+    0.999901,
+    0.139293,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 2729,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.00041,
+    -0.00012,
+    -0.003649,
+    -0.000227,
+    0.999826,
+    0.102318,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 2717,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999689,
+    -9.7e-05,
+    0.240101,
+    -0.000359,
+    0.999362,
+    0.364124,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.968,
+   "inliers": 2945,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    1.000177,
+    0.000124,
+    -0.083628,
+    3.3e-05,
+    1.000323,
+    -0.05415,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "CIA memo dated deleted",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    193,
+    817,
+    460,
+    17
+   ],
+   "bbox_old": [
+    193,
+    817,
+    462,
+    18
+   ],
+   "conf": 90.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "CIA advised",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    551,
+    943,
+    162,
+    17
+   ],
+   "bbox_old": [
+    552,
+    943,
+    163,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 33,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ },
+ "rescored": true
+}

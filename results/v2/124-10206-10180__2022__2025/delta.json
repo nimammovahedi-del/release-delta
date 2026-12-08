@@ -292,8 +292,8 @@
   {
    "page_new": 6,
    "page_old": 3,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Grand Jury [JFK Law 10(a)2]",
    "chars": 27,
    "words": 5,
@@ -310,8 +310,8 @@
     15
    ],
    "conf": 94.4,
-   "salience": 50,
-   "band": 2
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 6,
@@ -545,19 +545,21 @@
   "pages_ok": 11,
   "ocr_pages": 22,
   "contents": "same",
-  "revealed_spans": 3,
-  "revealed_chars": 65,
+  "revealed_spans": 2,
+  "revealed_chars": 38,
   "hidden_spans": 10,
   "hidden_chars": 0,
   "image_spans": 10,
   "bands": {
-   "0": 0,
+   "0": 1,
    "1": 10,
-   "2": 3,
+   "2": 2,
    "3": 0
   },
   "top_salience": 50,
-  "reason_labels": []
+  "reason_labels": [
+   "Grand Jury [JFK Law 10(a)2]"
+  ]
  },
  "rescored": true
 }

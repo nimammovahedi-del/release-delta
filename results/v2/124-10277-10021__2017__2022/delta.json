@@ -1,0 +1,980 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 18,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 18,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.825,
+   "inliers": 1635,
+   "fit": 0.825,
+   "status": "ok",
+   "H": [
+    1.004723,
+    -0.000127,
+    -0.754965,
+    0.002197,
+    1.002496,
+    -3.022476,
+    3e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2336,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003055,
+    -7.5e-05,
+    -0.256667,
+    0.000871,
+    1.002651,
+    -2.92049,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.976,
+   "inliers": 1825,
+   "fit": 0.976,
+   "status": "ok",
+   "H": [
+    1.00149,
+    -0.000263,
+    0.016657,
+    -8.2e-05,
+    1.000905,
+    -1.958449,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1898,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002512,
+    0.000151,
+    -0.64507,
+    0.000354,
+    1.001429,
+    -2.264774,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.992,
+   "inliers": 1879,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    1.00219,
+    -5.4e-05,
+    -0.221472,
+    0.000259,
+    1.001327,
+    -2.10985,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1741,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001431,
+    7e-06,
+    -0.144905,
+    -0.000334,
+    1.001162,
+    -1.995852,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.998,
+   "inliers": 1714,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001926,
+    -0.000538,
+    -0.008903,
+    0.000723,
+    1.000274,
+    -2.079527,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.998,
+   "inliers": 1501,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001628,
+    -0.000296,
+    0.02686,
+    0.000138,
+    1.00095,
+    -2.027604,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.998,
+   "inliers": 1920,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002025,
+    4.7e-05,
+    -0.217616,
+    -0.000117,
+    1.002042,
+    -2.4565,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.998,
+   "inliers": 1869,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001565,
+    -0.000199,
+    -0.057692,
+    9.4e-05,
+    1.000756,
+    -1.978232,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.997,
+   "inliers": 1971,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001683,
+    -0.000308,
+    0.116597,
+    0.000147,
+    1.001081,
+    -2.083572,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.998,
+   "inliers": 1498,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001884,
+    -0.000149,
+    -0.2438,
+    1.7e-05,
+    1.001105,
+    -2.126085,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.998,
+   "inliers": 1651,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002369,
+    -0.000358,
+    -0.120677,
+    0.000604,
+    1.001145,
+    -2.27789,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 0.987,
+   "inliers": 1384,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.002145,
+    -0.000267,
+    -0.201802,
+    0.000126,
+    1.001286,
+    -2.16721,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 14,
+   "new": 14,
+   "match": 0.96,
+   "inliers": 1596,
+   "fit": 0.96,
+   "status": "ok",
+   "H": [
+    1.000625,
+    -0.000227,
+    0.213664,
+    -0.000435,
+    0.999879,
+    -1.362932,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 14
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 15,
+   "new": 15,
+   "match": 0.966,
+   "inliers": 1959,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.002294,
+    -8.1e-05,
+    -0.288157,
+    0.000177,
+    1.001524,
+    -2.158731,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 16,
+   "new": 16,
+   "match": 0.983,
+   "inliers": 2207,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.002019,
+    -0.000451,
+    0.046144,
+    0.000243,
+    1.000846,
+    -1.929944,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 17,
+   "new": 17,
+   "match": 0.984,
+   "inliers": 1113,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.0023,
+    -0.000153,
+    -0.213411,
+    0.000425,
+    1.00137,
+    -2.237265,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    733,
+    1155,
+    177,
+    21
+   ],
+   "bbox_old": [
+    731,
+    1155,
+    176,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C, POST,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    417,
+    1284,
+    205,
+    21
+   ],
+   "bbox_old": [
+    416,
+    1284,
+    204,
+    20
+   ],
+   "conf": 84.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED ANDERSON.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    137,
+    527,
+    208,
+    18
+   ],
+   "bbox_old": [
+    136,
+    528,
+    207,
+    17
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 13,
+   "page_old": 13,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    891,
+    581,
+    73,
+    18
+   ],
+   "bbox_old": [
+    889,
+    582,
+    72,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 13,
+   "page_old": 13,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    164,
+    602,
+    59,
+    18
+   ],
+   "bbox_old": [
+    163,
+    603,
+    58,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 13,
+   "page_old": 13,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    603,
+    754,
+    58,
+    18
+   ],
+   "bbox_old": [
+    602,
+    755,
+    57,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C. POST",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    751,
+    597,
+    196,
+    19
+   ],
+   "bbox_old": [
+    749,
+    598,
+    195,
+    19
+   ],
+   "conf": 81.7,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    752,
+    622,
+    58,
+    18
+   ],
+   "bbox_old": [
+    750,
+    623,
+    57,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIAN C, POST,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    250,
+    725,
+    222,
+    21
+   ],
+   "bbox_old": [
+    249,
+    726,
+    221,
+    20
+   ],
+   "conf": 85.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    389,
+    800,
+    59,
+    17
+   ],
+   "bbox_old": [
+    388,
+    801,
+    58,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    482,
+    949,
+    68,
+    21
+   ],
+   "bbox_old": [
+    481,
+    949,
+    67,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    982,
+    995,
+    59,
+    18
+   ],
+   "bbox_old": [
+    980,
+    995,
+    58,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    255,
+    1077,
+    58,
+    17
+   ],
+   "bbox_old": [
+    254,
+    1077,
+    57,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 15,
+   "page_old": 15,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    273,
+    297,
+    176,
+    20
+   ],
+   "bbox_old": [
+    272,
+    298,
+    175,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 15,
+   "page_old": 15,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE MESSER,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    275,
+    422,
+    210,
+    20
+   ],
+   "bbox_old": [
+    274,
+    423,
+    209,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 15,
+   "page_old": 15,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCES PRIAM,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    281,
+    796,
+    206,
+    20
+   ],
+   "bbox_old": [
+    280,
+    796,
+    205,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 16,
+   "page_old": 16,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    145,
+    501,
+    177,
+    21
+   ],
+   "bbox_old": [
+    144,
+    502,
+    176,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 17,
+   "page_old": 17,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST, JAMES",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    183,
+    662,
+    163,
+    22
+   ],
+   "bbox_old": [
+    182,
+    663,
+    162,
+    21
+   ],
+   "conf": 94.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 17,
+   "page_old": 17,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST, JAMES C.",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    184,
+    687,
+    203,
+    22
+   ],
+   "bbox_old": [
+    183,
+    688,
+    202,
+    21
+   ],
+   "conf": 88.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 17,
+   "page_old": 17,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    184,
+    713,
+    67,
+    21
+   ],
+   "bbox_old": [
+    183,
+    714,
+    66,
+    20
+   ],
+   "conf": 84.0,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 18,
+  "pages_new": 18,
+  "pages_matched": 18,
+  "pages_ok": 18,
+  "ocr_pages": 36,
+  "contents": "same",
+  "revealed_spans": 20,
+  "revealed_chars": 184,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 19,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

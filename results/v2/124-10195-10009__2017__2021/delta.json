@@ -1,0 +1,227 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107161330-05'00'",
+  "modDate": "D:20171107161330-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 1586,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.002957,
+    0.0004,
+    -0.739363,
+    0.000423,
+    1.001537,
+    -2.609025,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.975,
+   "inliers": 1863,
+   "fit": 0.975,
+   "status": "ok",
+   "H": [
+    1.002121,
+    -0.000285,
+    -0.034856,
+    -8.8e-05,
+    1.000851,
+    -2.297339,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1506,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.003275,
+    0.000185,
+    -0.563266,
+    0.000716,
+    1.001907,
+    -2.918299,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    808,
+    426,
+    318,
+    81
+   ],
+   "bbox_old": [
+    806,
+    427,
+    316,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELLIS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    977,
+    616,
+    74,
+    17
+   ],
+   "bbox_old": [
+    974,
+    617,
+    73,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BERNSTEIN\"",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    171,
+    628,
+    151,
+    35
+   ],
+   "bbox_old": [
+    170,
+    629,
+    150,
+    34
+   ],
+   "conf": 91.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELLIS BERNSTEIN,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    325,
+    687,
+    237,
+    23
+   ],
+   "bbox_old": [
+    324,
+    688,
+    236,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 31,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": []
+ },
+ "rescored": true
+}

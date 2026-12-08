@@ -1,0 +1,330 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124913-05'00'",
+  "modDate": "D:20221215094503-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161558-04'00'",
+  "modDate": "D:20230614161558-04'00'",
+  "page_count": 31,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.962,
+   "inliers": 3618,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000014,
+    -0.0,
+    -0.003827,
+    1.7e-05,
+    1.00011,
+    -0.032013,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.909,
+   "inliers": 3595,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.999816,
+    5.5e-05,
+    -0.015965,
+    1e-06,
+    0.999924,
+    0.034258,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.784,
+   "inliers": 3427,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999788,
+    -7e-06,
+    0.06049,
+    -6.3e-05,
+    1.00004,
+    0.011435,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.881,
+   "inliers": 3021,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000023,
+    4.8e-05,
+    -0.035055,
+    3e-05,
+    1.000201,
+    -0.056664,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.708,
+   "inliers": 3037,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000081,
+    -3.2e-05,
+    0.009941,
+    0.000135,
+    1.000117,
+    -0.079669,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.886,
+   "inliers": 2837,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.99989,
+    9.6e-05,
+    -0.045358,
+    1.3e-05,
+    1.000045,
+    -0.001953,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ith",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1171,
+    1377,
+    16,
+    15
+   ],
+   "bbox_old": [
+    1171,
+    1377,
+    16,
+    15
+   ],
+   "conf": 57.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA to ascertain whether or not PATTON, in view",
+   "chars": 47,
+   "words": 9,
+   "bbox_new": [
+    405,
+    640,
+    706,
+    22
+   ],
+   "bbox_old": [
+    405,
+    639,
+    706,
+    22
+   ],
+   "conf": 95.6,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of his travels abroad and\u201csecret\u201d clearanc",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    407,
+    662,
+    614,
+    27
+   ],
+   "bbox_old": [
+    407,
+    661,
+    614,
+    27
+   ],
+   "conf": 88.8,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Navy, is being utilized as a source by",
+   "chars": 38,
+   "words": 8,
+   "bbox_new": [
+    406,
+    690,
+    570,
+    22
+   ],
+   "bbox_old": [
+    406,
+    689,
+    570,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 31,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 127,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,326 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125025-05'00'",
+  "modDate": "D:20221207125025-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162804-04'00'",
+  "modDate": "D:20230614162804-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3405,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999819,
+    -4.4e-05,
+    0.052561,
+    3e-06,
+    0.999916,
+    0.009442,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 3523,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.999828,
+    -6e-06,
+    0.031101,
+    -1.5e-05,
+    0.999997,
+    0.035369,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3378,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999628,
+    -5.2e-05,
+    0.138981,
+    -4.7e-05,
+    0.999811,
+    0.086459,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 2683,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999807,
+    1.3e-05,
+    0.033634,
+    5e-05,
+    0.999984,
+    -0.00115,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OPTIONAL NO.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    198,
+    55,
+    116,
+    8
+   ],
+   "bbox_old": [
+    199,
+    55,
+    117,
+    8
+   ],
+   "conf": 77.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[to the tisfaction",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    766,
+    729,
+    295,
+    30
+   ],
+   "bbox_old": [
+    766,
+    728,
+    295,
+    30
+   ],
+   "conf": 83.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of C who recruited him during that year, (0)",
+   "chars": 44,
+   "words": 9,
+   "bbox_new": [
+    251,
+    745,
+    858,
+    40
+   ],
+   "bbox_old": [
+    251,
+    744,
+    858,
+    40
+   ],
+   "conf": 88.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised GARCIA_was still of operational",
+   "chars": 39,
+   "words": 5,
+   "bbox_new": [
+    386,
+    784,
+    584,
+    21
+   ],
+   "bbox_old": [
+    386,
+    783,
+    584,
+    21
+   ],
+   "conf": 94.2,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "interest to this agency",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    252,
+    811,
+    339,
+    23
+   ],
+   "bbox_old": [
+    251,
+    810,
+    339,
+    23
+   ],
+   "conf": 94.8,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[of operational interest to CIA and presumably",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    236,
+    950,
+    690,
+    44
+   ],
+   "bbox_old": [
+    235,
+    949,
+    690,
+    44
+   ],
+   "conf": 91.3,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is still in contact with this",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    253,
+    985,
+    431,
+    18
+   ],
+   "bbox_old": [
+    252,
+    984,
+    431,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 158,
+  "hidden_spans": 1,
+  "hidden_chars": 12,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ },
+ "rescored": true
+}

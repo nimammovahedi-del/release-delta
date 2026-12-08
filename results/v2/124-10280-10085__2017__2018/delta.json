@@ -1,0 +1,255 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10280-10085.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234219-04'00'",
+  "modDate": "D:20171028234219-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10280-10085.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130735-05'00'",
+  "modDate": "D:20180310130735-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.971,
+   "inliers": 3835,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    0.999999,
+    1e-06,
+    0.001242,
+    -6e-06,
+    0.999995,
+    0.005264,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VENEZUELAN BUSINESSMAN WITH A WIDE RANGE OF",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    281,
+    960,
+    632,
+    22
+   ],
+   "bbox_old": [
+    280,
+    959,
+    631,
+    22
+   ],
+   "conf": 93.6,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WITH VENEZUELAN SECURITY OFFICIALS\u00bb HIS RELIABILITY",
+   "chars": 51,
+   "words": 6,
+   "bbox_new": [
+    252,
+    1009,
+    750,
+    24
+   ],
+   "bbox_old": [
+    251,
+    1008,
+    749,
+    24
+   ],
+   "conf": 92.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAS NOT BEEN ESTABLISHED, THIS INFORMATION IS NOT TO",
+   "chars": 52,
+   "words": 9,
+   "bbox_new": [
+    252,
+    1058,
+    762,
+    23
+   ],
+   "bbox_old": [
+    251,
+    1057,
+    761,
+    23
+   ],
+   "conf": 90.6,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BE DISCUSSED WITH ANY INCLUDING TH",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    252,
+    1107,
+    780,
+    22
+   ],
+   "bbox_old": [
+    251,
+    1106,
+    779,
+    22
+   ],
+   "conf": 89.7,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EZUELAN SECURITY",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    254,
+    1208,
+    230,
+    18
+   ],
+   "bbox_old": [
+    253,
+    1207,
+    229,
+    18
+   ],
+   "conf": 83.0,
+   "salience": 40,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 196,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ },
+ "rescored": true
+}

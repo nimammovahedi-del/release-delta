@@ -1,0 +1,373 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125316-05'00'",
+  "modDate": "D:20221207125316-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230413103053-04'00'",
+  "modDate": "D:20230413103053-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.99,
+   "inliers": 4122,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.000005,
+    -5e-06,
+    -1e-06,
+    3e-06,
+    0.999995,
+    0.000158,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 4541,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000003,
+    -0.0,
+    -2.3e-05,
+    0.0,
+    1.000003,
+    -0.000549,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A QUALIFIED AMERICAN OBSERVER FROM A CONGOLESE POLITICAL LEAOER",
+   "chars": 63,
+   "words": 9,
+   "bbox_new": [
+    201,
+    608,
+    848,
+    15
+   ],
+   "bbox_old": [
+    201,
+    608,
+    847,
+    15
+   ],
+   "conf": 88.7,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GOOD CONTACTS CONGOLESE NATIONAL ARMY.",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    200,
+    634,
+    557,
+    13
+   ],
+   "bbox_old": [
+    200,
+    634,
+    556,
+    13
+   ],
+   "conf": 93.6,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WITHIN THE CONGOLESE",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    843,
+    724,
+    281,
+    47
+   ],
+   "bbox_old": [
+    842,
+    724,
+    280,
+    47
+   ],
+   "conf": 93.7,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CNA",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    982,
+    793,
+    44,
+    19
+   ],
+   "bbox_old": [
+    981,
+    793,
+    43,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEMBERS, AS WELL AS THE WIVES OF CNA SOLDIERS NOW",
+   "chars": 49,
+   "words": 10,
+   "bbox_new": [
+    169,
+    843,
+    736,
+    26
+   ],
+   "bbox_old": [
+    169,
+    843,
+    735,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATIONED IN THE KATANGA,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    169,
+    896,
+    370,
+    24
+   ],
+   "bbox_old": [
+    169,
+    896,
+    369,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEMBERS OF THE MILITARY",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    481,
+    1097,
+    344,
+    18
+   ],
+   "bbox_old": [
+    481,
+    1097,
+    343,
+    18
+   ],
+   "conf": 95.8,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": ".CNA MEMBERS",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    546,
+    236,
+    169,
+    45
+   ],
+   "bbox_old": [
+    545,
+    236,
+    168,
+    44
+   ],
+   "conf": 76.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE SOLDIERS:",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    162,
+    404,
+    177,
+    20
+   ],
+   "bbox_old": [
+    161,
+    403,
+    176,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cIN THE. ARMY",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    157,
+    553,
+    168,
+    24
+   ],
+   "bbox_old": [
+    156,
+    552,
+    167,
+    24
+   ],
+   "conf": 81.7,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 259,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 90,
+  "reason_labels": []
+ },
+ "rescored": true
+}

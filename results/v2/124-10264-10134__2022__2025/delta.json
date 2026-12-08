@@ -1,0 +1,258 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925144816-04'00'",
+  "modDate": "D:20250925144816-04'00'",
+  "page_count": 9,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.479,
+   "inliers": 627,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    0.907761,
+    0.000134,
+    57.939409,
+    -0.000479,
+    0.908158,
+    75.257863,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.273,
+   "inliers": 742,
+   "fit": 0.972,
+   "status": "ok",
+   "H": [
+    0.904309,
+    -0.000186,
+    57.164609,
+    -0.000204,
+    0.905591,
+    74.005287,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.582,
+   "inliers": 667,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    0.90442,
+    -0.000165,
+    57.116672,
+    -3.1e-05,
+    0.90516,
+    74.035361,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    751,
+    1284,
+    450,
+    55
+   ],
+   "bbox_old": [
+    762,
+    1330,
+    495,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAWRENCE EDWARD GRAY",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    363,
+    310,
+    273,
+    16
+   ],
+   "bbox_old": [
+    338,
+    260,
+    301,
+    17
+   ],
+   "conf": 95.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 5 (g)(2)(D)",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    682,
+    216,
+    94,
+    19
+   ],
+   "bbox_old": [
+    691,
+    158,
+    104,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LARRY GRAY.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    313,
+    611,
+    149,
+    17
+   ],
+   "bbox_old": [
+    283,
+    593,
+    164,
+    18
+   ],
+   "conf": 82.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    694,
+    581,
+    49,
+    33
+   ],
+   "bbox_old": [
+    705,
+    561,
+    55,
+    37
+   ],
+   "conf": 77.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 9,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 31,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": [
+   "Act 5 (g)(2)(D)",
+   "JFK Act"
+  ]
+ },
+ "rescored": true
+}

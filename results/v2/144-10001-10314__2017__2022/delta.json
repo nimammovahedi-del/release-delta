@@ -1,0 +1,155 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103101120-04'00'",
+  "modDate": "D:20171103101120-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185040+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.866,
+   "inliers": 4570,
+   "fit": 0.866,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -1e-06,
+    0.001314,
+    3e-06,
+    1.000001,
+    -0.001565,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.81,
+   "inliers": 3416,
+   "fit": 0.81,
+   "status": "ok",
+   "H": [
+    1.000028,
+    1e-06,
+    -0.010884,
+    8e-06,
+    1.000015,
+    -0.007108,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 19
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 1662",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    185,
+    395,
+    199,
+    27
+   ],
+   "bbox_old": [
+    185,
+    395,
+    198,
+    26
+   ],
+   "conf": 94.3,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "44USC2107(5)(g)(2)(D)|",
+   "chars": 22,
+   "words": 1,
+   "bbox_new": [
+    1077,
+    407,
+    171,
+    16
+   ],
+   "bbox_old": [
+    1077,
+    407,
+    172,
+    16
+   ],
+   "conf": 81.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 12,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 28,
+  "reason_labels": [
+   "44USC2107(5)(g)(2)(D)|"
+  ]
+ },
+ "rescored": true
+}

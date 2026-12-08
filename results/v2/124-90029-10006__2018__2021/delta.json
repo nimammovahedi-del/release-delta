@@ -1,0 +1,846 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.788,
+   "inliers": 1523,
+   "fit": 0.788,
+   "status": "ok",
+   "H": [
+    1.001262,
+    -0.000145,
+    -0.06457,
+    4.5e-05,
+    1.000573,
+    -1.922337,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.878,
+   "inliers": 2608,
+   "fit": 0.878,
+   "status": "ok",
+   "H": [
+    1.001516,
+    -5.4e-05,
+    -0.018239,
+    -0.000144,
+    1.001181,
+    -1.940228,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 29
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.605,
+   "inliers": 871,
+   "fit": 0.605,
+   "status": "ok",
+   "H": [
+    1.001292,
+    -0.000134,
+    -0.059905,
+    -0.000267,
+    1.000393,
+    -1.539864,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 35
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.767,
+   "inliers": 1298,
+   "fit": 0.767,
+   "status": "ok",
+   "H": [
+    1.001481,
+    3e-05,
+    -0.082683,
+    -0.000291,
+    1.001217,
+    -1.917864,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HEITKAMP",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    362,
+    352,
+    99,
+    16
+   ],
+   "bbox_old": [
+    361,
+    353,
+    98,
+    15
+   ],
+   "conf": 78.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rural Route 5, ie,",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    424,
+    602,
+    310,
+    22
+   ],
+   "bbox_old": [
+    423,
+    603,
+    309,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 23,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"BOBBY DE\\GRAW and UGS",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    385,
+    933,
+    386,
+    27
+   ],
+   "bbox_old": [
+    384,
+    933,
+    385,
+    26
+   ],
+   "conf": 76.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BEAVES",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    370,
+    1111,
+    73,
+    16
+   ],
+   "bbox_old": [
+    369,
+    1111,
+    72,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOBBY Df GRAW, LOUIE GRI",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    520,
+    1158,
+    301,
+    23
+   ],
+   "bbox_old": [
+    519,
+    1158,
+    300,
+    22
+   ],
+   "conf": 88.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and FRAN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    408,
+    1184,
+    96,
+    16
+   ],
+   "bbox_old": [
+    407,
+    1184,
+    95,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"THOMAS PEASNER, BEAVES, BOBBY LOULE",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    384,
+    1230,
+    689,
+    30
+   ],
+   "bbox_old": [
+    383,
+    1230,
+    687,
+    29
+   ],
+   "conf": 83.4,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY d MASNEKA",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    340,
+    1257,
+    556,
+    20
+   ],
+   "bbox_old": [
+    339,
+    1257,
+    555,
+    19
+   ],
+   "conf": 82.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMAS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    459,
+    1034,
+    73,
+    23
+   ],
+   "bbox_old": [
+    458,
+    1034,
+    72,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMA",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    282,
+    1060,
+    61,
+    16
+   ],
+   "bbox_old": [
+    281,
+    1060,
+    60,
+    15
+   ],
+   "conf": 67.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEASNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    658,
+    1086,
+    88,
+    15
+   ],
+   "bbox_old": [
+    657,
+    1086,
+    87,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"THOMAS PEASNER, THOMAS BOBBY DE GRAW, LOUIE GRIGGS,",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    342,
+    337,
+    751,
+    23
+   ],
+   "bbox_old": [
+    341,
+    338,
+    749,
+    23
+   ],
+   "conf": 89.5,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY BIERS, EUGENE 5, and FRANK MASNEKA",
+   "chars": 41,
+   "words": 7,
+   "bbox_new": [
+    153,
+    356,
+    579,
+    27
+   ],
+   "bbox_old": [
+    152,
+    357,
+    578,
+    27
+   ],
+   "conf": 90.0,
+   "salience": 94,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"THOMAS R, PEASVER, THOMAS BEAVES, BOBBY DE GRAW, LOUIE",
+   "chars": 55,
+   "words": 9,
+   "bbox_new": [
+    344,
+    435,
+    689,
+    34
+   ],
+   "bbox_old": [
+    343,
+    436,
+    687,
+    34
+   ],
+   "conf": 87.7,
+   "salience": 94,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRIGGS, WESLEY BIERS, EUGENE POWERS and FRANK MASNEKA",
+   "chars": 53,
+   "words": 8,
+   "bbox_new": [
+    155,
+    464,
+    664,
+    21
+   ],
+   "bbox_old": [
+    154,
+    465,
+    662,
+    21
+   ],
+   "conf": 88.8,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMAS BEAVES, BOBBY DE GRAW, LOUIE",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    556,
+    589,
+    439,
+    22
+   ],
+   "bbox_old": [
+    555,
+    590,
+    438,
+    22
+   ],
+   "conf": 92.5,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY BIERS, EUGENE POWERS, and FRANK MASNEKA",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    151,
+    602,
+    580,
+    33
+   ],
+   "bbox_old": [
+    150,
+    603,
+    579,
+    33
+   ],
+   "conf": 89.3,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"THOMAS PEASNER, THOMAS BEAVES, BOBBY DE LOUIE",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    344,
+    690,
+    650,
+    21
+   ],
+   "bbox_old": [
+    343,
+    691,
+    648,
+    21
+   ],
+   "conf": 88.6,
+   "salience": 94,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY BIERS, EUGENE POWERS, and FRANK MASNEKA",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    151,
+    699,
+    579,
+    42
+   ],
+   "bbox_old": [
+    150,
+    700,
+    577,
+    42
+   ],
+   "conf": 94.0,
+   "salience": 94,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"BOBBY DE GRAW and LOUIE GRIGGS",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    342,
+    815,
+    385,
+    16
+   ],
+   "bbox_old": [
+    341,
+    815,
+    384,
+    16
+   ],
+   "conf": 89.7,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"THOMAS gR, THOMAS BEAVES, BOBBY DE GRAW, LOUIE GRIGGS,",
+   "chars": 55,
+   "words": 9,
+   "bbox_new": [
+    341,
+    915,
+    785,
+    21
+   ],
+   "bbox_old": [
+    340,
+    915,
+    783,
+    21
+   ],
+   "conf": 88.7,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY BIERS, EUGENE POWERS, and FRANK MASNEKA",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    149,
+    938,
+    578,
+    24
+   ],
+   "bbox_old": [
+    148,
+    938,
+    576,
+    24
+   ],
+   "conf": 89.0,
+   "salience": 93,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOBBY DE GRAW and LOUIE GRIGGS,",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    390,
+    1243,
+    386,
+    20
+   ],
+   "bbox_old": [
+    389,
+    1243,
+    385,
+    19
+   ],
+   "conf": 93.3,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCIS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    150,
+    1367,
+    86,
+    29
+   ],
+   "bbox_old": [
+    149,
+    1367,
+    85,
+    28
+   ],
+   "conf": 87.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "5 4,06 Kickapoo Street, Jacksonville; Texas",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    494,
+    1441,
+    523,
+    24
+   ],
+   "bbox_old": [
+    493,
+    1441,
+    521,
+    23
+   ],
+   "conf": 86.8,
+   "salience": 91,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Route 2, Box 251, Portageville, Mississippi",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    526,
+    335,
+    538,
+    26
+   ],
+   "bbox_old": [
+    525,
+    336,
+    536,
+    26
+   ],
+   "conf": 94.8,
+   "salience": 94,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Route 2, Box 166 D, Lancaster, Texas",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    639,
+    386,
+    450,
+    24
+   ],
+   "bbox_old": [
+    638,
+    387,
+    449,
+    24
+   ],
+   "conf": 94.7,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "or 4,616 Gaston Avenue, Dallas, Texas",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    401,
+    411,
+    450,
+    25
+   ],
+   "bbox_old": [
+    400,
+    412,
+    449,
+    25
+   ],
+   "conf": 91.3,
+   "salience": 89,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WESLEY Route 2, Box 136, Kimberly West Virginia",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    339,
+    460,
+    715,
+    33
+   ],
+   "bbox_old": [
+    338,
+    461,
+    713,
+    33
+   ],
+   "conf": 95.2,
+   "salience": 88,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 29,
+  "revealed_chars": 906,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 6,
+   "2": 5,
+   "3": 18
+  },
+  "top_salience": 96,
+  "reason_labels": []
+ },
+ "rescored": true
+}

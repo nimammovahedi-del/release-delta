@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106073042-05'00'",
+  "modDate": "D:20171106073042-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1808,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.002425,
+    -2.7e-05,
+    -0.419909,
+    0.000376,
+    1.001044,
+    -2.547289,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2232,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002439,
+    5e-06,
+    -0.279802,
+    0.000139,
+    1.001555,
+    -2.596627,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.927,
+   "inliers": 1537,
+   "fit": 0.927,
+   "status": "ok",
+   "H": [
+    1.003214,
+    0.000111,
+    -0.620342,
+    0.000106,
+    1.001926,
+    -2.589308,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT JAMES FESSLER,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    444,
+    497,
+    313,
+    24
+   ],
+   "bbox_old": [
+    443,
+    498,
+    312,
+    23
+   ],
+   "conf": 94.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mrs. DONALD DRINKHOUSE,",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    442,
+    672,
+    344,
+    25
+   ],
+   "bbox_old": [
+    441,
+    673,
+    343,
+    25
+   ],
+   "conf": 93.7,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EDWARD M. BURKE,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    442,
+    771,
+    238,
+    22
+   ],
+   "bbox_old": [
+    441,
+    772,
+    237,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAROL SMITH,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    456,
+    1122,
+    176,
+    21
+   ],
+   "bbox_old": [
+    455,
+    1122,
+    175,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    942,
+    446,
+    119,
+    18
+   ],
+   "bbox_old": [
+    940,
+    448,
+    119,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 72,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

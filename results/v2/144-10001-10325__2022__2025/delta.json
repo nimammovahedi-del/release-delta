@@ -1,0 +1,367 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221409+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 4418,
+   "fit": 0.916,
+   "status": "ok",
+   "H": [
+    1.000005,
+    2e-06,
+    -0.000564,
+    5e-06,
+    1.000009,
+    -0.005019,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.726,
+   "inliers": 2232,
+   "fit": 0.726,
+   "status": "ok",
+   "H": [
+    1.000054,
+    4.3e-05,
+    -0.041852,
+    7e-06,
+    1.000029,
+    0.004074,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 30
+   },
+   "revealed": 7,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doe ID: 6879006 Doc Ret",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    42,
+    49,
+    412,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    411,
+    14
+   ],
+   "conf": 77.6,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHAIRMAN PAK",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    306,
+    592,
+    179,
+    21
+   ],
+   "bbox_old": [
+    305,
+    591,
+    179,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE REV. DR. MLK, UR.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    136,
+    1608,
+    231,
+    13
+   ],
+   "bbox_old": [
+    135,
+    1607,
+    231,
+    13
+   ],
+   "conf": 88.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6879006 Doc Ref ID: A4269347",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    49,
+    539,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    538,
+    14
+   ],
+   "conf": 92.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHAIRMAN PAK",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    206,
+    407,
+    182,
+    19
+   ],
+   "bbox_old": [
+    206,
+    406,
+    181,
+    19
+   ],
+   "conf": 85.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul:",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    206,
+    468,
+    147,
+    20
+   ],
+   "bbox_old": [
+    206,
+    467,
+    146,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO SO'NG",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    206,
+    497,
+    407,
+    21
+   ],
+   "bbox_old": [
+    206,
+    496,
+    406,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAK CHO'NG",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    479,
+    573,
+    149,
+    21
+   ],
+   "bbox_old": [
+    479,
+    572,
+    148,
+    21
+   ],
+   "conf": 87.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South) KODY",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    210,
+    1328,
+    317,
+    25
+   ],
+   "bbox_old": [
+    209,
+    1328,
+    317,
+    25
+   ],
+   "conf": 87.3,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    44,
+    1606,
+    333,
+    13
+   ],
+   "bbox_old": [
+    43,
+    1606,
+    333,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "B4 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    395,
+    242,
+    70,
+    16
+   ],
+   "bbox_old": [
+    396,
+    242,
+    70,
+    16
+   ],
+   "conf": 79.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 163,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 6,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

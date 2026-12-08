@@ -1,0 +1,5234 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 144,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 144,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 4111,
+   "fit": 0.916,
+   "status": "ok",
+   "H": [
+    1.000036,
+    -1e-06,
+    -0.009473,
+    1.6e-05,
+    1.000018,
+    -0.009697,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.913,
+   "inliers": 3674,
+   "fit": 0.913,
+   "status": "ok",
+   "H": [
+    0.999982,
+    -6e-06,
+    0.006133,
+    -1e-05,
+    0.999979,
+    0.011276,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 0
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 14,
+   "new": 14,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 15,
+   "new": 15,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 16,
+   "new": 16,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 17,
+   "new": 17,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 18,
+   "new": 18,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 19,
+   "new": 19,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 20,
+   "new": 20,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 21,
+   "new": 21,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 22,
+   "new": 22,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 23,
+   "new": 23,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 24,
+   "new": 24,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 25,
+   "new": 25,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 26,
+   "new": 26,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 27,
+   "new": 27,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 28,
+   "new": 28,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 29,
+   "new": 29,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 30,
+   "new": 30,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 31,
+   "new": 31,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 32,
+   "new": 32,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 33,
+   "new": 33,
+   "match": 0.924,
+   "inliers": 1723,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    1.000031,
+    3e-06,
+    0.005728,
+    -3e-06,
+    1.000045,
+    -0.008499,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 25,
+   "hidden": 0
+  },
+  {
+   "old": 34,
+   "new": 34,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 35,
+   "new": 35,
+   "match": 0.832,
+   "inliers": 1933,
+   "fit": 0.832,
+   "status": "ok",
+   "H": [
+    0.999989,
+    -1e-05,
+    0.014024,
+    -9e-06,
+    1.000027,
+    -0.008646,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 23,
+   "hidden": 0
+  },
+  {
+   "old": 36,
+   "new": 36,
+   "match": 0.961,
+   "inliers": 4773,
+   "fit": 0.961,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -3e-06,
+    0.001295,
+    4e-06,
+    0.999996,
+    -0.000465,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 37,
+   "new": 37,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 38,
+   "new": 38,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 39,
+   "new": 39,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 40,
+   "new": 40,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 41,
+   "new": 41,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 42,
+   "new": 42,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 43,
+   "new": 43,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 44,
+   "new": 44,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 45,
+   "new": 45,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 46,
+   "new": 46,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 47,
+   "new": 47,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 48,
+   "new": 48,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 49,
+   "new": 49,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 50,
+   "new": 50,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 51,
+   "new": 51,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 52,
+   "new": 52,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 53,
+   "new": 53,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 54,
+   "new": 54,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 55,
+   "new": 55,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 56,
+   "new": 56,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 57,
+   "new": 57,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 58,
+   "new": 58,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 59,
+   "new": 59,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 60,
+   "new": 60,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 61,
+   "new": 61,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 62,
+   "new": 62,
+   "match": 1.0,
+   "inliers": 4996,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 63,
+   "new": 63,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 64,
+   "new": 64,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 65,
+   "new": 65,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 66,
+   "new": 66,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 67,
+   "new": 67,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 68,
+   "new": 68,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 69,
+   "new": 69,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 70,
+   "new": 70,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 71,
+   "new": 71,
+   "match": 1.0,
+   "inliers": 4996,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 72,
+   "new": 72,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 73,
+   "new": 73,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 74,
+   "new": 74,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 75,
+   "new": 75,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 76,
+   "new": 76,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 77,
+   "new": 77,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 78,
+   "new": 78,
+   "match": 1.0,
+   "inliers": 4967,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 79,
+   "new": 79,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 80,
+   "new": 80,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 81,
+   "new": 81,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 82,
+   "new": 82,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 83,
+   "new": 83,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 84,
+   "new": 84,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 85,
+   "new": 85,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 86,
+   "new": 86,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 87,
+   "new": 87,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 88,
+   "new": 88,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 89,
+   "new": 89,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 90,
+   "new": 90,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 91,
+   "new": 91,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 92,
+   "new": 92,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 93,
+   "new": 93,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 94,
+   "new": 94,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 95,
+   "new": 95,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 96,
+   "new": 96,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 97,
+   "new": 97,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 98,
+   "new": 98,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 99,
+   "new": 99,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 100,
+   "new": 100,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 101,
+   "new": 101,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 102,
+   "new": 102,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 103,
+   "new": 103,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 104,
+   "new": 104,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 105,
+   "new": 105,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 106,
+   "new": 106,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 107,
+   "new": 107,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 108,
+   "new": 108,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 109,
+   "new": 109,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 110,
+   "new": 110,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 111,
+   "new": 111,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 112,
+   "new": 112,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 113,
+   "new": 113,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 114,
+   "new": 114,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 115,
+   "new": 115,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 116,
+   "new": 116,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 117,
+   "new": 117,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 118,
+   "new": 118,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 119,
+   "new": 119,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 120,
+   "new": 120,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 121,
+   "new": 121,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 122,
+   "new": 122,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 123,
+   "new": 123,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 124,
+   "new": 124,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 125,
+   "new": 125,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 126,
+   "new": 126,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 127,
+   "new": 127,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 128,
+   "new": 128,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 129,
+   "new": 129,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 130,
+   "new": 130,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 131,
+   "new": 131,
+   "match": 0.97,
+   "inliers": 4273,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.000007,
+    -3e-06,
+    0.001675,
+    5e-06,
+    1.000002,
+    -0.001534,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 16
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 132,
+   "new": 132,
+   "match": 0.984,
+   "inliers": 4661,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.000002,
+    1e-06,
+    -0.001415,
+    -1e-06,
+    1.000001,
+    0.000455,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 133,
+   "new": 133,
+   "match": 0.968,
+   "inliers": 4709,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    1.000007,
+    0.0,
+    -0.002801,
+    3e-06,
+    1.000005,
+    -0.002644,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 134,
+   "new": 134,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 135,
+   "new": 135,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 136,
+   "new": 136,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 137,
+   "new": 137,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 138,
+   "new": 138,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 139,
+   "new": 139,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 140,
+   "new": 140,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 141,
+   "new": 141,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 142,
+   "new": 142,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 143,
+   "new": 143,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    73,
+    1320,
+    1178,
+    52
+   ],
+   "bbox_old": [
+    73,
+    1319,
+    1178,
+    52
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "We discussed the various means of electronic exploitation in the",
+   "chars": 64,
+   "words": 10,
+   "bbox_new": [
+    261,
+    850,
+    813,
+    23
+   ],
+   "bbox_old": [
+    261,
+    850,
+    812,
+    23
+   ],
+   "conf": 95.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "foreign intelligence field including the(Orkid similar programs,",
+   "chars": 64,
+   "words": 7,
+   "bbox_new": [
+    132,
+    868,
+    968,
+    42
+   ],
+   "bbox_old": [
+    132,
+    868,
+    967,
+    42
+   ],
+   "conf": 94.1,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "electronic wiretaps, microphones, electronic penetration of",
+   "chars": 59,
+   "words": 6,
+   "bbox_new": [
+    134,
+    907,
+    902,
+    26
+   ],
+   "bbox_old": [
+    134,
+    907,
+    901,
+    26
+   ],
+   "conf": 95.8,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "communications equipment.) We pointed out that there were varying degrees",
+   "chars": 73,
+   "words": 10,
+   "bbox_new": [
+    134,
+    930,
+    963,
+    40
+   ],
+   "bbox_old": [
+    134,
+    930,
+    962,
+    40
+   ],
+   "conf": 93.3,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of sensitivity involved and each type of surveillance would have to be individually",
+   "chars": 83,
+   "words": 13,
+   "bbox_new": [
+    135,
+    963,
+    1018,
+    27
+   ],
+   "bbox_old": [
+    135,
+    963,
+    1017,
+    27
+   ],
+   "conf": 95.8,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "considered as to the degree of disclosure which could be made to the Committee.",
+   "chars": 79,
+   "words": 14,
+   "bbox_new": [
+    135,
+    992,
+    1021,
+    26
+   ],
+   "bbox_old": [
+    135,
+    991,
+    1020,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cointelpro was mentioned as well as the",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    265,
+    1307,
+    504,
+    21
+   ],
+   "bbox_old": [
+    265,
+    1307,
+    503,
+    21
+   ],
+   "conf": 89.7,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Buchen inquired of unavailable Government",
+   "chars": 45,
+   "words": 6,
+   "bbox_new": [
+    223,
+    1364,
+    834,
+    26
+   ],
+   "bbox_old": [
+    223,
+    1363,
+    833,
+    26
+   ],
+   "conf": 94.7,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "records and we mentioned Bureau Source 4, Social Security records, as an",
+   "chars": 72,
+   "words": 12,
+   "bbox_new": [
+    135,
+    1392,
+    952,
+    26
+   ],
+   "bbox_old": [
+    135,
+    1391,
+    951,
+    26
+   ],
+   "conf": 95.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "example.",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    137,
+    1424,
+    107,
+    24
+   ],
+   "bbox_old": [
+    137,
+    1424,
+    107,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "James J. Angleton,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    800,
+    632,
+    265,
+    22
+   ],
+   "bbox_old": [
+    799,
+    631,
+    265,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "former Chief, Count\u00e9rintelligence Operations, Central Intellisence",
+   "chars": 66,
+   "words": 6,
+   "bbox_new": [
+    146,
+    657,
+    984,
+    24
+   ],
+   "bbox_old": [
+    145,
+    656,
+    984,
+    24
+   ],
+   "conf": 92.5,
+   "salience": 100,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Agency (CIA), advised the FBI on 3/26/75 that he appeared",
+   "chars": 57,
+   "words": 10,
+   "bbox_new": [
+    144,
+    681,
+    851,
+    25
+   ],
+   "bbox_old": [
+    143,
+    680,
+    851,
+    25
+   ],
+   "conf": 90.6,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Senate Select Committee (SSC) and in response to",
+   "chars": 52,
+   "words": 9,
+   "bbox_new": [
+    147,
+    708,
+    772,
+    22
+   ],
+   "bbox_old": [
+    146,
+    707,
+    772,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised SSC_he only had secondhand and fragmentary informa",
+   "chars": 58,
+   "words": 8,
+   "bbox_new": [
+    146,
+    733,
+    859,
+    23
+   ],
+   "bbox_old": [
+    145,
+    732,
+    859,
+    23
+   ],
+   "conf": 92.4,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(israeli capabilities to conduct intelligence collec",
+   "chars": 52,
+   "words": 6,
+   "bbox_new": [
+    301,
+    749,
+    770,
+    38
+   ],
+   "bbox_old": [
+    300,
+    748,
+    770,
+    38
+   ],
+   "conf": 88.8,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in the United States, including information.) He advised",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    147,
+    778,
+    952,
+    29
+   ],
+   "bbox_old": [
+    146,
+    777,
+    952,
+    29
+   ],
+   "conf": 89.6,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the SSC that questions concerning this matter might more properly",
+   "chars": 65,
+   "words": 10,
+   "bbox_new": [
+    147,
+    808,
+    968,
+    24
+   ],
+   "bbox_old": [
+    146,
+    807,
+    968,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "be directed to itive technical source coverage by",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    146,
+    833,
+    940,
+    22
+   ],
+   "bbox_old": [
+    145,
+    832,
+    940,
+    22
+   ],
+   "conf": 89.5,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "February, 1969, ani ctober, developed information showing",
+   "chars": 57,
+   "words": 7,
+   "bbox_new": [
+    145,
+    884,
+    956,
+    25
+   ],
+   "bbox_old": [
+    144,
+    883,
+    956,
+    25
+   ],
+   "conf": 90.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that Angleton, during this period in his official capaci a",
+   "chars": 58,
+   "words": 10,
+   "bbox_new": [
+    147,
+    910,
+    894,
+    25
+   ],
+   "bbox_old": [
+    146,
+    909,
+    894,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIA, had frequent personal liaison contacts with",
+   "chars": 48,
+   "words": 7,
+   "bbox_new": [
+    147,
+    936,
+    713,
+    24
+   ],
+   "bbox_old": [
+    146,
+    935,
+    713,
+    24
+   ],
+   "conf": 95.9,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Israeli Intelligence Service (IIS) representatives",
+   "chars": 50,
+   "words": 5,
+   "bbox_new": [
+    266,
+    961,
+    745,
+    23
+   ],
+   "bbox_old": [
+    265,
+    960,
+    745,
+    23
+   ],
+   "conf": 95.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exchange of extremely information. Currently the 3",
+   "chars": 50,
+   "words": 7,
+   "bbox_new": [
+    206,
+    975,
+    965,
+    35
+   ],
+   "bbox_old": [
+    205,
+    974,
+    965,
+    35
+   ],
+   "conf": 94.7,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u00a5BI has no pending investigation involving Israeli intelligence",
+   "chars": 63,
+   "words": 8,
+   "bbox_new": [
+    146,
+    1011,
+    940,
+    25
+   ],
+   "bbox_old": [
+    145,
+    1010,
+    940,
+    25
+   ],
+   "conf": 93.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "collection capabilities in the United States. The most current",
+   "chars": 62,
+   "words": 9,
+   "bbox_new": [
+    148,
+    1037,
+    939,
+    25
+   ],
+   "bbox_old": [
+    147,
+    1036,
+    939,
+    25
+   ],
+   "conf": 94.9,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "information in FBI this matter involved the\u2019",
+   "chars": 44,
+   "words": 7,
+   "bbox_new": [
+    148,
+    1062,
+    904,
+    20
+   ],
+   "bbox_old": [
+    147,
+    1061,
+    904,
+    20
+   ],
+   "conf": 84.3,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "investigation based on concerning",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    149,
+    1088,
+    954,
+    24
+   ],
+   "bbox_old": [
+    148,
+    1087,
+    954,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the establishment at of",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    149,
+    1113,
+    968,
+    20
+   ],
+   "bbox_old": [
+    148,
+    1112,
+    968,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "an Israeli technical intelligence network. Also under investi-",
+   "chars": 62,
+   "words": 8,
+   "bbox_new": [
+    148,
+    1139,
+    939,
+    23
+   ],
+   "bbox_old": [
+    147,
+    1138,
+    939,
+    23
+   ],
+   "conf": 92.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "gation during this period at New York City was an IIS to",
+   "chars": 56,
+   "words": 12,
+   "bbox_new": [
+    148,
+    1165,
+    955,
+    23
+   ],
+   "bbox_old": [
+    147,
+    1164,
+    955,
+    23
+   ],
+   "conf": 95.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "penetrate United Nations and official Arab establishments by the",
+   "chars": 64,
+   "words": 9,
+   "bbox_new": [
+    148,
+    1189,
+    954,
+    25
+   ],
+   "bbox_old": [
+    147,
+    1188,
+    954,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "use of live sources. FBI files also reflect presentatives",
+   "chars": 57,
+   "words": 9,
+   "bbox_new": [
+    148,
+    1214,
+    1031,
+    25
+   ],
+   "bbox_old": [
+    147,
+    1213,
+    1031,
+    25
+   ],
+   "conf": 89.9,
+   "salience": 92,
+   "band": 3
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "periodically have operated in the 4",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    147,
+    1230,
+    920,
+    41
+   ],
+   "bbox_old": [
+    146,
+    1229,
+    920,
+    41
+   ],
+   "conf": 92.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 33,
+   "page_old": 33,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1 CONTINUED OVER",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    148,
+    1288,
+    820,
+    19
+   ],
+   "bbox_old": [
+    147,
+    1287,
+    820,
+    19
+   ],
+   "conf": 93.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ensti verage by the FBI of the",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    296,
+    696,
+    760,
+    23
+   ],
+   "bbox_old": [
+    295,
+    695,
+    759,
+    23
+   ],
+   "conf": 92.4,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "between February, 1969, and",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    697,
+    723,
+    403,
+    23
+   ],
+   "bbox_old": [
+    697,
+    722,
+    402,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "rmine ngleton, in his official capacity",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    414,
+    733,
+    687,
+    42
+   ],
+   "bbox_old": [
+    414,
+    732,
+    686,
+    42
+   ],
+   "conf": 81.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at CIA, frequent personal liaison contacts wi",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    134,
+    752,
+    726,
+    43
+   ],
+   "bbox_old": [
+    133,
+    751,
+    726,
+    43
+   ],
+   "conf": 91.9,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Servic I representatives at the",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    326,
+    798,
+    534,
+    23
+   ],
+   "bbox_old": [
+    326,
+    797,
+    534,
+    23
+   ],
+   "conf": 92.6,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exchange or",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    742,
+    788,
+    163,
+    58
+   ],
+   "bbox_old": [
+    742,
+    787,
+    163,
+    58
+   ],
+   "conf": 84.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "sensitive information, This special relationship was confirmed",
+   "chars": 62,
+   "words": 7,
+   "bbox_new": [
+    134,
+    849,
+    937,
+    23
+   ],
+   "bbox_old": [
+    133,
+    848,
+    937,
+    23
+   ],
+   "conf": 94.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by Angleton and other CIA officials during a meeting with an FBI",
+   "chars": 64,
+   "words": 12,
+   "bbox_new": [
+    133,
+    872,
+    952,
+    25
+   ],
+   "bbox_old": [
+    132,
+    871,
+    952,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "representative on 4/3/69. At this meeting CIA representatives",
+   "chars": 61,
+   "words": 8,
+   "bbox_new": [
+    133,
+    897,
+    924,
+    26
+   ],
+   "bbox_old": [
+    132,
+    896,
+    924,
+    26
+   ],
+   "conf": 93.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "stated that this liaison with known by the White House",
+   "chars": 54,
+   "words": 10,
+   "bbox_new": [
+    134,
+    923,
+    923,
+    24
+   ],
+   "bbox_old": [
+    133,
+    922,
+    923,
+    24
+   ],
+   "conf": 95.6,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and the 8, State Department.",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    134,
+    948,
+    455,
+    24
+   ],
+   "bbox_old": [
+    133,
+    947,
+    455,
+    24
+   ],
+   "conf": 92.2,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The most current information in FBI files concerning",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    280,
+    1099,
+    777,
+    20
+   ],
+   "bbox_old": [
+    280,
+    1098,
+    777,
+    20
+   ],
+   "conf": 95.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "volved the investigation",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    339,
+    1125,
+    356,
+    22
+   ],
+   "bbox_old": [
+    339,
+    1124,
+    356,
+    22
+   ],
+   "conf": 94.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "concerning the establishment a",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    355,
+    1151,
+    444,
+    18
+   ],
+   "bbox_old": [
+    355,
+    1150,
+    444,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Israeli technical",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    626,
+    1177,
+    248,
+    18
+   ],
+   "bbox_old": [
+    626,
+    1176,
+    248,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "network directed by Avraham Hermoni, Scientific Counselor. Hermoni,",
+   "chars": 67,
+   "words": 8,
+   "bbox_new": [
+    134,
+    1200,
+    1008,
+    26
+   ],
+   "bbox_old": [
+    134,
+    1199,
+    1008,
+    26
+   ],
+   "conf": 89.6,
+   "salience": 92,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "prior to his assignment as Scientific Counselor in Washington,",
+   "chars": 62,
+   "words": 9,
+   "bbox_new": [
+    132,
+    1225,
+    920,
+    26
+   ],
+   "bbox_old": [
+    132,
+    1224,
+    920,
+    26
+   ],
+   "conf": 95.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D. C., was involved in the weapons The",
+   "chars": 38,
+   "words": 8,
+   "bbox_new": [
+    132,
+    1250,
+    954,
+    25
+   ],
+   "bbox_old": [
+    132,
+    1249,
+    954,
+    25
+   ],
+   "conf": 91.9,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "activities and contacts of Hermoni and colleagues at the Embassy",
+   "chars": 64,
+   "words": 10,
+   "bbox_new": [
+    132,
+    1275,
+    953,
+    26
+   ],
+   "bbox_old": [
+    132,
+    1274,
+    953,
+    26
+   ],
+   "conf": 94.9,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "were investigated through 1972, The investigations of these",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    131,
+    1300,
+    895,
+    25
+   ],
+   "bbox_old": [
+    131,
+    1299,
+    895,
+    25
+   ],
+   "conf": 95.6,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "individuals were discontinued as no specific information was",
+   "chars": 60,
+   "words": 8,
+   "bbox_new": [
+    133,
+    1325,
+    894,
+    25
+   ],
+   "bbox_old": [
+    133,
+    1324,
+    894,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "developed to indicate that they had acted unlawfully or outside",
+   "chars": 63,
+   "words": 10,
+   "bbox_new": [
+    131,
+    1350,
+    940,
+    25
+   ],
+   "bbox_old": [
+    131,
+    1349,
+    940,
+    25
+   ],
+   "conf": 95.8,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 35,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the scope of their official duties. (5)",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    133,
+    1371,
+    568,
+    41
+   ],
+   "bbox_old": [
+    133,
+    1370,
+    568,
+    41
+   ],
+   "conf": 89.6,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 36,
+   "page_old": 36,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "technical source coverage",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    143,
+    621,
+    369,
+    19
+   ],
+   "bbox_old": [
+    142,
+    621,
+    368,
+    19
+   ],
+   "conf": 90.7,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 131,
+   "page_old": 131,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and Messrs. Hotchkiss Lee, Stanley O'Shinsky and",
+   "chars": 48,
+   "words": 7,
+   "bbox_new": [
+    107,
+    505,
+    980,
+    25
+   ],
+   "bbox_old": [
+    106,
+    504,
+    979,
+    25
+   ],
+   "conf": 90.4,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 131,
+   "page_old": 131,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss Blanco Stevens,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    816,
+    480,
+    298,
+    22
+   ],
+   "bbox_old": [
+    815,
+    479,
+    298,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 131,
+   "page_old": 131,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thomas Pacl, Jr.",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    107,
+    533,
+    235,
+    23
+   ],
+   "bbox_old": [
+    106,
+    532,
+    234,
+    23
+   ],
+   "conf": 92.3,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 132,
+   "page_old": 132,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr, Young",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    256,
+    304,
+    133,
+    23
+   ],
+   "bbox_old": [
+    256,
+    303,
+    132,
+    23
+   ],
+   "conf": 84.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 132,
+   "page_old": 132,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mr. Young",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    663,
+    685,
+    135,
+    23
+   ],
+   "bbox_old": [
+    663,
+    684,
+    134,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 133,
+   "page_old": 133,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    134,
+    488,
+    953,
+    28
+   ],
+   "bbox_old": [
+    134,
+    487,
+    952,
+    28
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 144,
+  "pages_new": 144,
+  "pages_matched": 144,
+  "pages_ok": 144,
+  "ocr_pages": 15,
+  "contents": "same",
+  "revealed_spans": 58,
+  "revealed_chars": 2847,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 7,
+   "1": 6,
+   "2": 36,
+   "3": 17
+  },
+  "top_salience": 100,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,202 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103103818-04'00'",
+  "modDate": "D:20171103103818-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.859,
+   "inliers": 4587,
+   "fit": 0.859,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -1e-06,
+    0.001247,
+    0.0,
+    0.999998,
+    0.000307,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.877,
+   "inliers": 4864,
+   "fit": 0.877,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -1e-06,
+    0.002721,
+    -1e-06,
+    0.999998,
+    0.001366,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 11
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.968,
+   "inliers": 3575,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    1.000012,
+    4e-06,
+    -0.007097,
+    1e-06,
+    1.000004,
+    -0.001063,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598278",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    38,
+    38,
+    147,
+    34
+   ],
+   "bbox_old": [
+    38,
+    38,
+    148,
+    35
+   ],
+   "conf": 95.7,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USO",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    635,
+    229,
+    34,
+    15
+   ],
+   "bbox_old": [
+    634,
+    228,
+    34,
+    15
+   ],
+   "conf": 63.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598278",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    38,
+    143,
+    25
+   ],
+   "bbox_old": [
+    42,
+    38,
+    144,
+    25
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 3,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 24,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,556 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.895,
+   "inliers": 4583,
+   "fit": 0.895,
+   "status": "ok",
+   "H": [
+    1.0,
+    5e-06,
+    -0.001034,
+    1e-06,
+    1.000002,
+    -0.001066,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.91,
+   "inliers": 2929,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    1.000009,
+    2e-06,
+    0.000815,
+    6e-06,
+    1.000015,
+    -0.005841,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 17,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "44U",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    316,
+    1150,
+    33,
+    14
+   ],
+   "bbox_old": [
+    315,
+    1150,
+    33,
+    14
+   ],
+   "conf": 78.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SC 2107 Note). 68036",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    352,
+    1150,
+    256,
+    17
+   ],
+   "bbox_old": [
+    351,
+    1150,
+    256,
+    17
+   ],
+   "conf": 86.2,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE. FOLLOWING RELATED SUBSEQUENTLY PROVIDED",
+   "chars": 44,
+   "words": 5,
+   "bbox_new": [
+    191,
+    603,
+    743,
+    24
+   ],
+   "bbox_old": [
+    190,
+    602,
+    743,
+    24
+   ],
+   "conf": 78.2,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BY AN OFFICIAL OF A JAPANESE SECURITY SERVICE: ON 11 NOVEMBER 1967,",
+   "chars": 67,
+   "words": 12,
+   "bbox_new": [
+    114,
+    628,
+    853,
+    28
+   ],
+   "bbox_old": [
+    113,
+    627,
+    853,
+    28
+   ],
+   "conf": 94.2,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE DAY OF THE BAIKAL DEPARTURE FROM JAPAN, JAPANESE POLICE CON7",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    114,
+    652,
+    830,
+    26
+   ],
+   "bbox_old": [
+    113,
+    651,
+    830,
+    26
+   ],
+   "conf": 91.1,
+   "salience": 92,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DUCTING A SURVEILLANCE PHO OGRAPHED CAR BEING LOADED",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    116,
+    678,
+    806,
+    29
+   ],
+   "bbox_old": [
+    115,
+    677,
+    806,
+    29
+   ],
+   "conf": 84.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ON THE IN THREE OF THESE PHOTOGRAPHS, CLEARLY VISIBLE ALONG",
+   "chars": 59,
+   "words": 10,
+   "bbox_new": [
+    117,
+    702,
+    858,
+    28
+   ],
+   "bbox_old": [
+    116,
+    701,
+    858,
+    28
+   ],
+   "conf": 89.1,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE RAIL IN THE BACKGROUND, ARE THE SAME TWO PERSONS SHOWN ASROARD",
+   "chars": 66,
+   "words": 12,
+   "bbox_new": [
+    115,
+    729,
+    833,
+    23
+   ],
+   "bbox_old": [
+    114,
+    728,
+    833,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 92,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE IN AN",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    115,
+    754,
+    199,
+    19
+   ],
+   "bbox_old": [
+    114,
+    753,
+    198,
+    19
+   ],
+   "conf": 92.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ASAHI GRAPH\" PHOTOGRAPH PUBLISHED IN JAPAN ON 4",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    342,
+    752,
+    579,
+    33
+   ],
+   "bbox_old": [
+    341,
+    751,
+    579,
+    33
+   ],
+   "conf": 84.8,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IFIED BY TWO OF THE DESERTERS",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    345,
+    781,
+    563,
+    21
+   ],
+   "bbox_old": [
+    344,
+    780,
+    563,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECEMBER AND DEN",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    117,
+    780,
+    211,
+    19
+   ],
+   "bbox_old": [
+    116,
+    779,
+    210,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FROM THE USS INTREPID, THE POLICE PHOTOGRAPHS WERE",
+   "chars": 50,
+   "words": 8,
+   "bbox_new": [
+    116,
+    804,
+    641,
+    22
+   ],
+   "bbox_old": [
+    115,
+    803,
+    641,
+    22
+   ],
+   "conf": 89.1,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THROU G JAPANESE CHANNELS TO THE JAPANESE FOREIGN",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    114,
+    825,
+    755,
+    34
+   ],
+   "bbox_old": [
+    113,
+    824,
+    755,
+    34
+   ],
+   "conf": 89.2,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MINISTRY BY A POLICE OFFICAL WITH THE ORAL COMMENT THAT THIS WAS",
+   "chars": 64,
+   "words": 12,
+   "bbox_new": [
+    115,
+    855,
+    805,
+    23
+   ],
+   "bbox_old": [
+    114,
+    854,
+    805,
+    23
+   ],
+   "conf": 90.6,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EVIDENCE THAT THE DESERTERS LEFT JAPAN ON THE BAIKAL.",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    256,
+    881,
+    662,
+    22
+   ],
+   "bbox_old": [
+    255,
+    880,
+    662,
+    22
+   ],
+   "conf": 91.1,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE DID NOT INFORM THE MINISTRY THAT THE PHOTO GRAPHS",
+   "chars": 53,
+   "words": 10,
+   "bbox_new": [
+    114,
+    901,
+    844,
+    35
+   ],
+   "bbox_old": [
+    113,
+    900,
+    844,
+    35
+   ],
+   "conf": 93.9,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HAD IN A SURVEILLANCE OPERATION, SUT THAT THEY",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    115,
+    931,
+    804,
+    26
+   ],
+   "bbox_old": [
+    114,
+    930,
+    804,
+    26
+   ],
+   "conf": 91.1,
+   "salience": 68,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"HAD INTO THE HANDS OF THE POLICE.\"",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    116,
+    955,
+    498,
+    22
+   ],
+   "bbox_old": [
+    115,
+    954,
+    498,
+    22
+   ],
+   "conf": 91.6,
+   "salience": 59,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 814,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 13
+  },
+  "top_salience": 92,
+  "reason_labels": []
+ },
+ "rescored": true
+}

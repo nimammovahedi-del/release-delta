@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184918+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221136+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.923,
+   "inliers": 4596,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    1.000004,
+    1e-06,
+    -0.003485,
+    -1e-06,
+    1.000002,
+    0.000533,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.716,
+   "inliers": 2354,
+   "fit": 0.716,
+   "status": "ok",
+   "H": [
+    1.000074,
+    2.8e-05,
+    -0.029971,
+    1.8e-05,
+    1.00008,
+    -0.036839,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 23
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1130,
+    1594,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1129,
+    1594,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    27,
+    1616,
+    40,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1616,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268811",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    191,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivian BVDE-1",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    179,
+    181,
+    315,
+    36
+   ],
+   "bbox_old": [
+    179,
+    181,
+    314,
+    36
+   ],
+   "conf": 93.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR La Paz:",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    180,
+    372,
+    161,
+    18
+   ],
+   "bbox_old": [
+    180,
+    372,
+    160,
+    17
+   ],
+   "conf": 94.3,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Mexico City:",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    380,
+    399,
+    186,
+    25
+   ],
+   "bbox_old": [
+    379,
+    399,
+    185,
+    24
+   ],
+   "conf": 94.5,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CEL",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    316,
+    432,
+    45,
+    19
+   ],
+   "bbox_old": [
+    316,
+    432,
+    44,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de Janeiro.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    529,
+    689,
+    160,
+    21
+   ],
+   "bbox_old": [
+    528,
+    688,
+    159,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    457,
+    1249,
+    41,
+    18
+   ],
+   "bbox_old": [
+    456,
+    1248,
+    40,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    183,
+    1315,
+    119,
+    37
+   ],
+   "bbox_old": [
+    182,
+    1314,
+    118,
+    37
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    31,
+    1611,
+    332,
+    14
+   ],
+   "bbox_old": [
+    30,
+    1610,
+    331,
+    14
+   ],
+   "conf": 92.1,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 105,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 6,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

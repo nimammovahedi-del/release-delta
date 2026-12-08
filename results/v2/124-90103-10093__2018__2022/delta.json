@@ -1,0 +1,738 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.811,
+   "inliers": 1711,
+   "fit": 0.811,
+   "status": "ok",
+   "H": [
+    1.002911,
+    0.000266,
+    -0.487991,
+    0.000314,
+    1.002156,
+    -2.237716,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 1859,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.00255,
+    0.000878,
+    -0.927906,
+    -0.000381,
+    1.003999,
+    -3.308465,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 2492,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.002295,
+    0.000271,
+    -0.682784,
+    0.000935,
+    1.000875,
+    -2.192152,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.928,
+   "inliers": 2281,
+   "fit": 0.928,
+   "status": "ok",
+   "H": [
+    1.001975,
+    -0.000954,
+    0.194933,
+    0.004655,
+    0.996351,
+    -0.408265,
+    4e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1748,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001393,
+    -0.000338,
+    0.083767,
+    9.5e-05,
+    1.00065,
+    -2.020254,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.996,
+   "inliers": 1955,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002273,
+    -0.000367,
+    -0.088725,
+    0.000902,
+    1.000635,
+    -2.070825,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.991,
+   "inliers": 2212,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    0.9994,
+    -0.000602,
+    0.854305,
+    -0.001082,
+    0.998619,
+    -0.353666,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.846,
+   "inliers": 1656,
+   "fit": 0.846,
+   "status": "ok",
+   "H": [
+    1.002545,
+    2.6e-05,
+    -0.351756,
+    0.000339,
+    1.001674,
+    -2.204239,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.924,
+   "inliers": 1957,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    1.001579,
+    -0.000324,
+    0.016524,
+    1.7e-05,
+    1.000466,
+    -1.701983,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.993,
+   "inliers": 2366,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.002598,
+    -0.000813,
+    -0.017228,
+    0.001141,
+    1.000469,
+    -2.104082,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.875,
+   "inliers": 2008,
+   "fit": 0.875,
+   "status": "ok",
+   "H": [
+    1.001424,
+    6.3e-05,
+    -0.073971,
+    -0.000438,
+    1.001474,
+    -1.968473,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.952,
+   "inliers": 2138,
+   "fit": 0.952,
+   "status": "ok",
+   "H": [
+    1.002428,
+    -0.000239,
+    -0.222592,
+    0.000203,
+    1.001383,
+    -2.11176,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.93,
+   "inliers": 2278,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    1.001681,
+    -6.1e-05,
+    -0.15495,
+    -8.8e-05,
+    1.001114,
+    -1.993373,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RALPH POLIZZIO",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    684,
+    701,
+    212,
+    19
+   ],
+   "bbox_old": [
+    682,
+    702,
+    211,
+    19
+   ],
+   "conf": 88.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH PENTANGELO",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    685,
+    801,
+    256,
+    20
+   ],
+   "bbox_old": [
+    683,
+    802,
+    255,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ATEO MOLASCHI",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    684,
+    1051,
+    194,
+    19
+   ],
+   "bbox_old": [
+    682,
+    1051,
+    193,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM V.",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    682,
+    1151,
+    146,
+    19
+   ],
+   "bbox_old": [
+    680,
+    1151,
+    145,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED CINCOTTI",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    692,
+    515,
+    196,
+    29
+   ],
+   "bbox_old": [
+    690,
+    516,
+    195,
+    28
+   ],
+   "conf": 92.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK POLUMBO",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    691,
+    900,
+    197,
+    34
+   ],
+   "bbox_old": [
+    689,
+    900,
+    196,
+    33
+   ],
+   "conf": 93.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6 (4)",
+   "chars": 13,
+   "words": 4,
+   "bbox_new": [
+    970,
+    743,
+    185,
+    19
+   ],
+   "bbox_old": [
+    969,
+    745,
+    185,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH GUCOLANO,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    644,
+    444,
+    235,
+    21
+   ],
+   "bbox_old": [
+    643,
+    445,
+    234,
+    21
+   ],
+   "conf": 86.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GERALD",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    646,
+    571,
+    90,
+    18
+   ],
+   "bbox_old": [
+    645,
+    572,
+    89,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARETATO,",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    771,
+    744,
+    130,
+    21
+   ],
+   "bbox_old": [
+    769,
+    745,
+    129,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    404,
+    277,
+    130,
+    16
+   ],
+   "bbox_old": [
+    404,
+    279,
+    130,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 11,
+   "page_old": 11,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WARREN RELFEA",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    690,
+    947,
+    199,
+    19
+   ],
+   "bbox_old": [
+    688,
+    947,
+    198,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 11,
+   "page_old": 11,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    999,
+    922,
+    131,
+    17
+   ],
+   "bbox_old": [
+    998,
+    924,
+    131,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELICK PICKNEY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    692,
+    451,
+    197,
+    20
+   ],
+   "bbox_old": [
+    690,
+    452,
+    196,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    999,
+    427,
+    131,
+    16
+   ],
+   "bbox_old": [
+    998,
+    429,
+    131,
+    16
+   ],
+   "conf": 93.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 13,
+  "pages_new": 13,
+  "pages_matched": 13,
+  "pages_ok": 13,
+  "ocr_pages": 26,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 137,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 11,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": [
+   "JFK Act 6",
+   "JFK Act 6 (4)"
+  ]
+ },
+ "rescored": true
+}

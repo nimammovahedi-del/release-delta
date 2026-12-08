@@ -1,0 +1,254 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-90065-10017.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310131010-05'00'",
+  "modDate": "D:20180310131010-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123742-04'00'",
+  "modDate": "D:20221014123742-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 4877,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.989,
+   "inliers": 4385,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.000006,
+    2e-06,
+    -0.0005,
+    2e-06,
+    1.000011,
+    -0.004054,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.991,
+   "inliers": 4611,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -0.0,
+    0.000366,
+    -0.0,
+    0.999999,
+    0.000175,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angulo Reyes, a Cuban radio",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    157,
+    720,
+    408,
+    23
+   ],
+   "bbox_old": [
+    156,
+    719,
+    407,
+    23
+   ],
+   "conf": 93.8,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angulo.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    687,
+    818,
+    103,
+    23
+   ],
+   "bbox_old": [
+    686,
+    817,
+    103,
+    23
+   ],
+   "conf": 58.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angulo",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    370,
+    845,
+    91,
+    24
+   ],
+   "bbox_old": [
+    369,
+    844,
+    91,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Oscar Angulo Reyes",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    150,
+    791,
+    272,
+    25
+   ],
+   "bbox_old": [
+    149,
+    791,
+    272,
+    25
+   ],
+   "conf": 95.3,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angulo",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    445,
+    937,
+    89,
+    22
+   ],
+   "bbox_old": [
+    445,
+    936,
+    88,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 45,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 26,
+  "reason_labels": []
+ },
+ "rescored": true
+}

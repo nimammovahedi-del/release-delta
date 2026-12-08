@@ -1,0 +1,245 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.774,
+   "inliers": 1602,
+   "fit": 0.774,
+   "status": "ok",
+   "H": [
+    1.002156,
+    -0.00083,
+    -0.126592,
+    -1.6e-05,
+    1.000323,
+    -1.94899,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 2239,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.001948,
+    -6e-06,
+    -0.157819,
+    0.000153,
+    1.001511,
+    -2.196123,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.929,
+   "inliers": 1851,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    1.001456,
+    -0.000145,
+    -0.061437,
+    -7.3e-05,
+    1.000773,
+    -1.932196,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HEAR,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    469,
+    911,
+    70,
+    22
+   ],
+   "bbox_old": [
+    468,
+    911,
+    69,
+    21
+   ],
+   "conf": 87.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    563,
+    430,
+    90,
+    17
+   ],
+   "bbox_old": [
+    562,
+    431,
+    89,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH Relations Consultant",
+   "chars": 27,
+   "words": 3,
+   "bbox_new": [
+    474,
+    751,
+    648,
+    21
+   ],
+   "bbox_old": [
+    473,
+    752,
+    646,
+    20
+   ],
+   "conf": 94.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ERNEST",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    416,
+    1155,
+    89,
+    17
+   ],
+   "bbox_old": [
+    415,
+    1155,
+    88,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MURPH",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    416,
+    1230,
+    75,
+    17
+   ],
+   "bbox_old": [
+    415,
+    1230,
+    74,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 49,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": []
+ },
+ "rescored": true
+}

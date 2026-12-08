@@ -1,0 +1,294 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.787,
+   "inliers": 1511,
+   "fit": 0.787,
+   "status": "ok",
+   "H": [
+    1.002254,
+    1.6e-05,
+    -0.297943,
+    8.5e-05,
+    1.001246,
+    -2.006335,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2248,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002249,
+    8e-05,
+    -0.323861,
+    0.000325,
+    1.001772,
+    -2.431725,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 2350,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    1.002231,
+    -0.000254,
+    -0.252883,
+    -1.1e-05,
+    1.001472,
+    -2.064376,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.979,
+   "inliers": 2363,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    1.001222,
+    -3.9e-05,
+    -0.107144,
+    -0.000314,
+    1.000508,
+    -1.551072,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    815,
+    370,
+    318,
+    81
+   ],
+   "bbox_old": [
+    813,
+    371,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "L943 Rieger",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    306,
+    1084,
+    140,
+    25
+   ],
+   "bbox_old": [
+    305,
+    1084,
+    139,
+    24
+   ],
+   "conf": 90.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "frou her husband, \u201cHA",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    144,
+    1111,
+    590,
+    23
+   ],
+   "bbox_old": [
+    144,
+    1111,
+    588,
+    23
+   ],
+   "conf": 80.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mrs.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1006,
+    1065,
+    48,
+    17
+   ],
+   "bbox_old": [
+    1004,
+    1065,
+    47,
+    16
+   ],
+   "conf": 83.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EVE PEASNER, Rieger Street,",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    142,
+    1085,
+    399,
+    23
+   ],
+   "bbox_old": [
+    141,
+    1085,
+    398,
+    22
+   ],
+   "conf": 93.5,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "from her husband, TRA",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    142,
+    1108,
+    591,
+    22
+   ],
+   "bbox_old": [
+    141,
+    1108,
+    589,
+    21
+   ],
+   "conf": 89.0,
+   "salience": 38,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 80,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 64,
+  "reason_labels": []
+ },
+ "rescored": true
+}

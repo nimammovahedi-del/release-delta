@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094558-04'00'",
+  "modDate": "D:20171103094558-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185239+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.849,
+   "inliers": 4281,
+   "fit": 0.849,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -2e-06,
+    0.000651,
+    0.0,
+    0.999999,
+    0.000497,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.834,
+   "inliers": 2971,
+   "fit": 0.834,
+   "status": "ok",
+   "H": [
+    0.999984,
+    -5e-06,
+    0.008189,
+    -6e-06,
+    0.999972,
+    0.016199,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 27
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THANT KHOMAN THAILAND",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    306,
+    593,
+    537,
+    20
+   ],
+   "bbox_old": [
+    305,
+    593,
+    536,
+    20
+   ],
+   "conf": 91.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THANAT KHOMAN THAILAND",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    209,
+    405,
+    560,
+    19
+   ],
+   "bbox_old": [
+    208,
+    404,
+    560,
+    19
+   ],
+   "conf": 92.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr; 64",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    210,
+    555,
+    167,
+    25
+   ],
+   "bbox_old": [
+    209,
+    554,
+    167,
+    25
+   ],
+   "conf": 89.7,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TEANAT KHOMAN Thailand",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    287,
+    693,
+    891,
+    19
+   ],
+   "bbox_old": [
+    286,
+    692,
+    891,
+    19
+   ],
+   "conf": 91.7,
+   "salience": 56,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 75,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ },
+ "rescored": true
+}

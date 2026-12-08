@@ -1,0 +1,513 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185040+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221316+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.925,
+   "inliers": 4602,
+   "fit": 0.925,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -1e-06,
+    -6.1e-05,
+    1e-06,
+    0.999997,
+    -5.7e-05,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.887,
+   "inliers": 3774,
+   "fit": 0.887,
+   "status": "ok",
+   "H": [
+    0.999891,
+    -6.2e-05,
+    0.065972,
+    -1.4e-05,
+    0.999843,
+    0.065683,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 11
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.772,
+   "inliers": 2861,
+   "fit": 0.772,
+   "status": "ok",
+   "H": [
+    0.999659,
+    -8.4e-05,
+    0.111788,
+    -5.9e-05,
+    0.999667,
+    0.094027,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 11
+   },
+   "revealed": 6,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1132,
+    1594,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1131,
+    1593,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    29,
+    1615,
+    288,
+    14
+   ],
+   "bbox_old": [
+    29,
+    1614,
+    287,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268850",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian ITDP",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    171,
+    162,
+    287,
+    19
+   ],
+   "bbox_old": [
+    170,
+    161,
+    287,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Paris: Embassy",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    171,
+    374,
+    289,
+    24
+   ],
+   "bbox_old": [
+    170,
+    373,
+    289,
+    24
+   ],
+   "conf": 92.3,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome: Foreign Ministry",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    171,
+    405,
+    411,
+    24
+   ],
+   "bbox_old": [
+    170,
+    404,
+    411,
+    24
+   ],
+   "conf": 94.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Signed BROSIO.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    250,
+    511,
+    208,
+    25
+   ],
+   "bbox_old": [
+    249,
+    510,
+    208,
+    25
+   ],
+   "conf": 84.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    172,
+    1345,
+    106,
+    20
+   ],
+   "bbox_old": [
+    172,
+    1344,
+    105,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    240,
+    1583,
+    996,
+    11
+   ],
+   "bbox_old": [
+    240,
+    1582,
+    995,
+    11
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    37,
+    1604,
+    40,
+    13
+   ],
+   "bbox_old": [
+    37,
+    1603,
+    39,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268850",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    167,
+    175,
+    106,
+    19
+   ],
+   "bbox_old": [
+    166,
+    174,
+    106,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITALNATO",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    489,
+    390,
+    119,
+    19
+   ],
+   "bbox_old": [
+    489,
+    390,
+    119,
+    19
+   ],
+   "conf": 74.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITDB 50101",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    444,
+    1333,
+    150,
+    20
+   ],
+   "bbox_old": [
+    444,
+    1333,
+    149,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    36,
+    1606,
+    333,
+    13
+   ],
+   "bbox_old": [
+    36,
+    1606,
+    333,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1140,
+    1584,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1139,
+    1583,
+    94,
+    14
+   ],
+   "conf": 88.0,
+   "salience": 43,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 14,
+  "revealed_chars": 194,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 6,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -68,14 +68,14 @@
     19
    ],
    "conf": 91.2,
-   "salience": 49,
+   "salience": 54,
    "band": 2
   },
   {
    "page_new": 0,
    "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "personal",
    "chars": 8,
    "words": 1,
@@ -92,7 +92,7 @@
     18
    ],
    "conf": 96.0,
-   "salience": 13,
+   "salience": 0,
    "band": 0
   },
   {
@@ -116,7 +116,7 @@
     17
    ],
    "conf": 91.7,
-   "salience": 39,
+   "salience": 44,
    "band": 2
   }
  ],
@@ -138,8 +138,10 @@
    "2": 2,
    "3": 0
   },
-  "top_salience": 49,
-  "reason_labels": []
+  "top_salience": 54,
+  "reason_labels": [
+   "personal"
+  ]
  },
  "rescored": true
 }

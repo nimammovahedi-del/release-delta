@@ -1,0 +1,463 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221302+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.926,
+   "inliers": 4602,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    1.00001,
+    0.0,
+    -0.005666,
+    3e-06,
+    1.000001,
+    -0.001228,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.882,
+   "inliers": 3791,
+   "fit": 0.882,
+   "status": "ok",
+   "H": [
+    1.000011,
+    -5e-06,
+    -0.000247,
+    1e-05,
+    0.999985,
+    0.009049,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 11
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.912,
+   "inliers": 3733,
+   "fit": 0.912,
+   "status": "ok",
+   "H": [
+    0.999979,
+    -3.1e-05,
+    0.019231,
+    -4e-06,
+    0.999951,
+    0.01936,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Order OF CONC. JFK, SEN.",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    383,
+    1592,
+    851,
+    13
+   ],
+   "bbox_old": [
+    383,
+    1591,
+    850,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1614,
+    325,
+    13
+   ],
+   "bbox_old": [
+    35,
+    1613,
+    324,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID: A4269355",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    42,
+    40,
+    538,
+    22
+   ],
+   "bbox_old": [
+    42,
+    39,
+    537,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean KODY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    184,
+    178,
+    291,
+    18
+   ],
+   "bbox_old": [
+    183,
+    177,
+    290,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    205,
+    205,
+    97,
+    25
+   ],
+   "bbox_old": [
+    204,
+    204,
+    96,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Seoul: [Foreign Minister]",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    188,
+    418,
+    449,
+    26
+   ],
+   "bbox_old": [
+    188,
+    417,
+    448,
+    26
+   ],
+   "conf": 93.8,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington: [All Missions]",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    188,
+    448,
+    465,
+    26
+   ],
+   "bbox_old": [
+    188,
+    447,
+    464,
+    26
+   ],
+   "conf": 93.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    191,
+    1387,
+    207,
+    25
+   ],
+   "bbox_old": [
+    191,
+    1387,
+    206,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive JFK, SEN.",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    262,
+    1575,
+    962,
+    14
+   ],
+   "bbox_old": [
+    262,
+    1575,
+    961,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    25,
+    1597,
+    40,
+    13
+   ],
+   "bbox_old": [
+    25,
+    1597,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6879013 Doc Ref ID: A4269355",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    42,
+    38,
+    538,
+    25
+   ],
+   "bbox_old": [
+    41,
+    37,
+    538,
+    25
+   ],
+   "conf": 94.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Korean (South)",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    190,
+    174,
+    208,
+    25
+   ],
+   "bbox_old": [
+    189,
+    173,
+    208,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    471,
+    1330,
+    41,
+    18
+   ],
+   "bbox_old": [
+    471,
+    1330,
+    40,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1598,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1597,
+    332,
+    14
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 261,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 7,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

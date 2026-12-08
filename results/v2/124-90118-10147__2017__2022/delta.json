@@ -1,0 +1,399 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105111906-05'00'",
+  "modDate": "D:20171105111906-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 1380,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.000459,
+    -0.000589,
+    0.174812,
+    -0.001527,
+    0.998733,
+    -1.271488,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2027,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003471,
+    -0.000763,
+    -0.292825,
+    0.000763,
+    1.00059,
+    -2.374517,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1857,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002653,
+    3.3e-05,
+    -0.364579,
+    0.000302,
+    0.999955,
+    -0.186055,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.961,
+   "inliers": 1224,
+   "fit": 0.961,
+   "status": "ok",
+   "H": [
+    1.003946,
+    0.00042,
+    -0.991775,
+    0.000834,
+    1.00308,
+    -3.516256,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.983,
+   "inliers": 1326,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.002992,
+    0.000808,
+    -0.772981,
+    -0.000293,
+    1.003926,
+    -2.697668,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    603,
+    1125,
+    319,
+    80
+   ],
+   "bbox_old": [
+    601,
+    1125,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DORRIS KEY BOGARD,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    526,
+    490,
+    266,
+    20
+   ],
+   "bbox_old": [
+    525,
+    491,
+    265,
+    20
+   ],
+   "conf": 91.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARTHUR NAT ROSENBERG,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    527,
+    1038,
+    312,
+    21
+   ],
+   "bbox_old": [
+    525,
+    1038,
+    311,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROSENBERG",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    378,
+    1264,
+    134,
+    18
+   ],
+   "bbox_old": [
+    377,
+    1264,
+    133,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LUTHER AUBREY MURFF, JR.,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    740,
+    1337,
+    370,
+    22
+   ],
+   "bbox_old": [
+    738,
+    1337,
+    369,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1133,
+    807,
+    90,
+    33
+   ],
+   "bbox_old": [
+    1131,
+    809,
+    90,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MURFF",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1109,
+    214,
+    73,
+    18
+   ],
+   "bbox_old": [
+    1106,
+    216,
+    72,
+    17
+   ],
+   "conf": 78.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MAX I. RUDBERG,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    524,
+    419,
+    221,
+    22
+   ],
+   "bbox_old": [
+    523,
+    420,
+    220,
+    21
+   ],
+   "conf": 92.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1131,
+    683,
+    90,
+    33
+   ],
+   "bbox_old": [
+    1129,
+    684,
+    90,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 93,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 6,
+   "3": 1
+  },
+  "top_salience": 73,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

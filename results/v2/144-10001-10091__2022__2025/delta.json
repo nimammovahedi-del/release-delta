@@ -1,0 +1,390 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205024+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 3921,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    0.999988,
+    1e-06,
+    0.001578,
+    -3e-06,
+    0.999983,
+    0.004353,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 22
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.794,
+   "inliers": 2978,
+   "fit": 0.794,
+   "status": "ok",
+   "H": [
+    1.000021,
+    -2.4e-05,
+    0.002343,
+    1.6e-05,
+    0.99997,
+    7.6e-05,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 10
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878903",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    81,
+    39,
+    105,
+    23
+   ],
+   "bbox_old": [
+    80,
+    38,
+    105,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITALY,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    53,
+    728,
+    81,
+    23
+   ],
+   "bbox_old": [
+    52,
+    728,
+    81,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1600,
+    332,
+    13
+   ],
+   "bbox_old": [
+    34,
+    1599,
+    331,
+    13
+   ],
+   "conf": 91.6,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    194,
+    132,
+    104,
+    20
+   ],
+   "bbox_old": [
+    193,
+    131,
+    103,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITDP",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    423,
+    134,
+    59,
+    18
+   ],
+   "bbox_old": [
+    422,
+    133,
+    59,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Cairo:",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    193,
+    348,
+    145,
+    20
+   ],
+   "bbox_old": [
+    193,
+    348,
+    144,
+    20
+   ],
+   "conf": 84.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome: Foreign Ministry",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    191,
+    380,
+    408,
+    25
+   ],
+   "bbox_old": [
+    191,
+    380,
+    407,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Signed:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    267,
+    487,
+    100,
+    23
+   ],
+   "bbox_old": [
+    267,
+    487,
+    99,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    187,
+    1360,
+    103,
+    20
+   ],
+   "bbox_old": [
+    187,
+    1359,
+    102,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ITDB 50113",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    462,
+    1282,
+    145,
+    21
+   ],
+   "bbox_old": [
+    462,
+    1281,
+    144,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    35,
+    1599,
+    288,
+    14
+   ],
+   "bbox_old": [
+    35,
+    1598,
+    287,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1195,
+    1578,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1194,
+    1577,
+    38,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 99,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 5,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

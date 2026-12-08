@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107092617-05'00'",
+  "modDate": "D:20171107092617-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.952,
+   "inliers": 1581,
+   "fit": 0.952,
+   "status": "ok",
+   "H": [
+    1.003865,
+    0.000251,
+    -0.563336,
+    0.000761,
+    1.003126,
+    -2.829897,
+    3e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.953,
+   "inliers": 1991,
+   "fit": 0.953,
+   "status": "ok",
+   "H": [
+    1.0022,
+    -0.000708,
+    0.399305,
+    0.000423,
+    1.000876,
+    -2.440182,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.926,
+   "inliers": 3129,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    1.008223,
+    0.004219,
+    -2.684115,
+    0.000617,
+    1.013663,
+    -5.527871,
+    3e-06,
+    7e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MAX GOLDPIN,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    413,
+    1104,
+    178,
+    22
+   ],
+   "bbox_old": [
+    412,
+    1104,
+    177,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH CANCIO,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    414,
+    1153,
+    207,
+    22
+   ],
+   "bbox_old": [
+    413,
+    1153,
+    206,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH CARUSO,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    416,
+    1353,
+    205,
+    25
+   ],
+   "bbox_old": [
+    415,
+    1353,
+    204,
+    24
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    1102,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    1104,
+    85,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

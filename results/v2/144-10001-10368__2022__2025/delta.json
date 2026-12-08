@@ -1,0 +1,585 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221404+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.928,
+   "inliers": 4579,
+   "fit": 0.928,
+   "status": "ok",
+   "H": [
+    0.999993,
+    3e-06,
+    -0.001858,
+    -5e-06,
+    0.999998,
+    0.00422,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.839,
+   "inliers": 2397,
+   "fit": 0.839,
+   "status": "ok",
+   "H": [
+    0.999807,
+    -0.000109,
+    0.118005,
+    -8.6e-05,
+    0.999746,
+    0.138711,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 12
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.957,
+   "inliers": 4798,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 5,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.937,
+   "inliers": 4677,
+   "fit": 0.937,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6879038 Doc Ref",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    115,
+    38,
+    341,
+    25
+   ],
+   "bbox_old": [
+    115,
+    37,
+    341,
+    25
+   ],
+   "conf": 91.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    21,
+    1620,
+    231,
+    13
+   ],
+   "bbox_old": [
+    20,
+    1620,
+    231,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269401",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    192,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    192,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Mandalay: Assistant Deputy",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    198,
+    479,
+    470,
+    21
+   ],
+   "bbox_old": [
+    197,
+    478,
+    470,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Inspector General",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    290,
+    507,
+    255,
+    21
+   ],
+   "bbox_old": [
+    289,
+    506,
+    255,
+    21
+   ],
+   "conf": 95.5,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rangoon: Special Branch",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    197,
+    536,
+    425,
+    21
+   ],
+   "bbox_old": [
+    196,
+    535,
+    425,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRPY $4392",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    672,
+    1261,
+    557,
+    21
+   ],
+   "bbox_old": [
+    672,
+    1260,
+    556,
+    21
+   ],
+   "conf": 81.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Burmese",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    202,
+    1321,
+    103,
+    15
+   ],
+   "bbox_old": [
+    202,
+    1320,
+    102,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive JFK, SEN",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    231,
+    1579,
+    988,
+    14
+   ],
+   "bbox_old": [
+    231,
+    1578,
+    987,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    27,
+    1601,
+    40,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1600,
+    40,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269401",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    192,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    192,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176,",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    27,
+    1577,
+    479,
+    15
+   ],
+   "bbox_old": [
+    27,
+    1577,
+    479,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1599,
+    333,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1599,
+    333,
+    13
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASS",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    522,
+    1577,
+    77,
+    12
+   ],
+   "bbox_old": [
+    522,
+    1577,
+    77,
+    12
+   ],
+   "conf": 92.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1131,
+    1577,
+    88,
+    14
+   ],
+   "bbox_old": [
+    1131,
+    1577,
+    88,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    433,
+    170,
+    591,
+    84
+   ],
+   "bbox_old": [
+    433,
+    170,
+    591,
+    84
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269401",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1600,
+    333,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1600,
+    333,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 308,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 9,
+   "2": 6,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

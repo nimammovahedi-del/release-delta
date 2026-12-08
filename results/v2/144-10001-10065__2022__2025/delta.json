@@ -1,0 +1,438 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200302+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 3883,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    1.000023,
+    4e-06,
+    -0.006608,
+    2e-06,
+    1.000007,
+    -1.3e-05,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.727,
+   "inliers": 2646,
+   "fit": 0.727,
+   "status": "ok",
+   "H": [
+    1.000056,
+    3.2e-05,
+    -0.028023,
+    -5e-06,
+    1.00011,
+    -0.0312,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 18
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878947 Doc Ref ID: A4268693",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    49,
+    538,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    537,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARBEITER-ZEITUNG",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    53,
+    728,
+    237,
+    22
+   ],
+   "bbox_old": [
+    53,
+    727,
+    236,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUSTRIA,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    53,
+    751,
+    112,
+    25
+   ],
+   "bbox_old": [
+    53,
+    750,
+    111,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. JR.",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    31,
+    1603,
+    333,
+    14
+   ],
+   "bbox_old": [
+    31,
+    1603,
+    332,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: Ref",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    85,
+    39,
+    371,
+    34
+   ],
+   "bbox_old": [
+    85,
+    39,
+    370,
+    33
+   ],
+   "conf": 77.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Austrian AUDE",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    166,
+    406,
+    269,
+    17
+   ],
+   "bbox_old": [
+    166,
+    405,
+    268,
+    17
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Vienna: Foreign",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    168,
+    633,
+    317,
+    21
+   ],
+   "bbox_old": [
+    168,
+    632,
+    316,
+    21
+   ],
+   "conf": 77.3,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Washington:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    167,
+    663,
+    238,
+    21
+   ],
+   "bbox_old": [
+    167,
+    662,
+    237,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FIELHAUER of",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    457,
+    806,
+    178,
+    17
+   ],
+   "bbox_old": [
+    456,
+    805,
+    178,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FIELHAUER",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    170,
+    839,
+    133,
+    16
+   ],
+   "bbox_old": [
+    169,
+    838,
+    132,
+    16
+   ],
+   "conf": 79.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vienna",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    441,
+    865,
+    89,
+    17
+   ],
+   "bbox_old": [
+    440,
+    864,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Austrian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    173,
+    1450,
+    120,
+    17
+   ],
+   "bbox_old": [
+    172,
+    1449,
+    120,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF PRES. JFK, SEN.",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    1033,
+    1582,
+    198,
+    13
+   ],
+   "bbox_old": [
+    1033,
+    1581,
+    198,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK,",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    87,
+    1604,
+    232,
+    13
+   ],
+   "bbox_old": [
+    86,
+    1603,
+    232,
+    13
+   ],
+   "conf": 95.8,
+   "salience": 37,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 176,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 7,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

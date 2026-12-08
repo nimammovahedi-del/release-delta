@@ -1,0 +1,183 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "176-10036-10129.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315142459-04'00'",
+  "modDate": "D:20180315142459-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125327-05'00'",
+  "modDate": "D:20221207125327-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 4211,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    1.000044,
+    1e-06,
+    -0.012675,
+    2.3e-05,
+    1.000025,
+    -0.015079,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.953,
+   "inliers": 3196,
+   "fit": 0.953,
+   "status": "ok",
+   "H": [
+    0.999992,
+    5e-06,
+    -0.001994,
+    -8e-06,
+    0.999997,
+    0.00586,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.903,
+   "inliers": 3262,
+   "fit": 0.903,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -5e-06,
+    0.002275,
+    -2e-06,
+    1.0,
+    -9.3e-05,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.76,
+   "inliers": 3216,
+   "fit": 0.76,
+   "status": "ok",
+   "H": [
+    0.999938,
+    -2.5e-05,
+    0.02804,
+    -1.1e-05,
+    0.999937,
+    0.02119,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HONOLULU",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    467,
+    176,
+    121,
+    18
+   ],
+   "bbox_old": [
+    467,
+    175,
+    121,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 35,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 8,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 35,
+  "reason_labels": []
+ },
+ "rescored": true
+}

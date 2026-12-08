@@ -1,0 +1,250 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10280-10039.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234206-04'00'",
+  "modDate": "D:20171028234206-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.808,
+   "inliers": 2776,
+   "fit": 0.808,
+   "status": "ok",
+   "H": [
+    0.999768,
+    2.6e-05,
+    0.07503,
+    1.5e-05,
+    0.999971,
+    0.019275,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.829,
+   "inliers": 2382,
+   "fit": 0.829,
+   "status": "ok",
+   "H": [
+    0.999734,
+    5.6e-05,
+    0.054545,
+    -5.7e-05,
+    1.000055,
+    0.020782,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 5
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 3498,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.99928,
+    -8.6e-05,
+    0.285616,
+    -0.000295,
+    0.999542,
+    0.322335,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Sources",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    293,
+    855,
+    103,
+    17
+   ],
+   "bbox_old": [
+    293,
+    855,
+    104,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "GINES I, RODRIGUES, confidential source of the Jacksonville",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    140,
+    867,
+    888,
+    42
+   ],
+   "bbox_old": [
+    140,
+    867,
+    890,
+    42
+   ],
+   "conf": 93.4,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Division; Source 2, Dr. ARNOLDO AZCUY, source of information",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    140,
+    903,
+    903,
+    26
+   ],
+   "bbox_old": [
+    140,
+    903,
+    905,
+    26
+   ],
+   "conf": 94.6,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "of the Jacksonville Division; and, Source 3, Dr. JOSE",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    140,
+    913,
+    798,
+    58
+   ],
+   "bbox_old": [
+    140,
+    913,
+    800,
+    58
+   ],
+   "conf": 93.0,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "GALANO.",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    136,
+    947,
+    104,
+    33
+   ],
+   "bbox_old": [
+    136,
+    947,
+    105,
+    33
+   ],
+   "conf": 91.0,
+   "salience": 65,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 5,
+  "hidden_chars": 186,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 5
+  },
+  "top_salience": 95,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124927-05'00'",
+  "modDate": "D:20221207124927-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161856-04'00'",
+  "modDate": "D:20230614161856-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3571,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999889,
+    -3.5e-05,
+    0.022331,
+    2.3e-05,
+    0.999914,
+    0.010022,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2631,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.000952,
+    0.00017,
+    -0.224974,
+    0.00031,
+    1.001218,
+    1.535966,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 1
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUTOMATIC CUIDE",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    48,
+    34,
+    349,
+    12
+   ],
+   "bbox_old": [
+    48,
+    32,
+    348,
+    12
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Young",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1055,
+    568,
+    71,
+    23
+   ],
+   "bbox_old": [
+    1054,
+    565,
+    71,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Youn,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    285,
+    713,
+    60,
+    32
+   ],
+   "bbox_old": [
+    284,
+    710,
+    59,
+    31
+   ],
+   "conf": 79.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Maurice the. local wy",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    629,
+    617,
+    575,
+    33
+   ],
+   "bbox_old": [
+    628,
+    614,
+    575,
+    33
+   ],
+   "conf": 78.2,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 15,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": []
+ },
+ "rescored": true
+}

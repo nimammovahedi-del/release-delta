@@ -1,0 +1,188 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123718-05'00'",
+  "modDate": "D:20221207123718-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 2,
+   "match": 0.618,
+   "inliers": 549,
+   "fit": 0.896,
+   "status": "ok",
+   "H": [
+    0.984894,
+    -0.004551,
+    10.215334,
+    0.001857,
+    0.99098,
+    -1.549443,
+    -1e-06,
+    -9e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 3,
+   "match": 0.67,
+   "inliers": 722,
+   "fit": 0.644,
+   "status": "ok",
+   "H": [
+    1.021493,
+    -0.029264,
+    6.446182,
+    0.072483,
+    0.969925,
+    -28.466032,
+    4.1e-05,
+    -2.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 5,
+   "match": 0.321,
+   "inliers": 422,
+   "fit": 0.8,
+   "status": "ok",
+   "H": [
+    1.009527,
+    -0.020339,
+    8.968206,
+    0.02297,
+    0.983943,
+    -20.879853,
+    2.1e-05,
+    -1.1e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 7,
+   "match": 0.573,
+   "inliers": 1247,
+   "fit": 0.959,
+   "status": "ok",
+   "H": [
+    0.987443,
+    -0.000624,
+    9.388239,
+    0.000327,
+    0.992322,
+    -1.788315,
+    -1e-06,
+    -6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  2,
+  4
+ ],
+ "unmatched_new_pages": [
+  0,
+  1,
+  4,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 0,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 5 (g)",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    402,
+    726,
+    120,
+    20
+   ],
+   "bbox_old": [
+    398,
+    728,
+    120,
+    20
+   ],
+   "conf": 81.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 8,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": [
+   "Act 5 (g)"
+  ]
+ },
+ "rescored": true
+}

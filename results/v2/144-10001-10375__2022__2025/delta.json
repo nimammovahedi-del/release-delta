@@ -1,0 +1,440 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185410+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221541+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.931,
+   "inliers": 4688,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    0.999994,
+    -1e-06,
+    0.001627,
+    -2e-06,
+    0.999994,
+    0.001746,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.854,
+   "inliers": 1960,
+   "fit": 0.854,
+   "status": "ok",
+   "H": [
+    0.999812,
+    -4.8e-05,
+    0.0681,
+    -9.8e-05,
+    0.999722,
+    0.186313,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 57
+   },
+   "revealed": 11,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    216,
+    1592,
+    995,
+    12
+   ],
+   "bbox_old": [
+    215,
+    1591,
+    994,
+    12
+   ],
+   "conf": 95.5,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    12,
+    1614,
+    333,
+    13
+   ],
+   "bbox_old": [
+    11,
+    1613,
+    332,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269430",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Multi-Channel",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    884,
+    1004,
+    162,
+    17
+   ],
+   "bbox_old": [
+    883,
+    1004,
+    161,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Moscow Hq",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    147,
+    1131,
+    150,
+    20
+   ],
+   "bbox_old": [
+    146,
+    1131,
+    150,
+    20
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Fighter-",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    920,
+    1411,
+    100,
+    21
+   ],
+   "bbox_old": [
+    919,
+    1410,
+    99,
+    21
+   ],
+   "conf": 89.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at Lonnewitz",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    298,
+    1431,
+    146,
+    21
+   ],
+   "bbox_old": [
+    298,
+    1431,
+    145,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "99 at at Merseburg",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    396,
+    1484,
+    524,
+    24
+   ],
+   "bbox_old": [
+    396,
+    1483,
+    523,
+    24
+   ],
+   "conf": 89.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "usual message format,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    808,
+    1512,
+    258,
+    23
+   ],
+   "bbox_old": [
+    807,
+    1511,
+    257,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UHF facilities; RF-5163, CB-63/959-R",
+   "chars": 36,
+   "words": 4,
+   "bbox_new": [
+    160,
+    1635,
+    449,
+    25
+   ],
+   "bbox_old": [
+    160,
+    1635,
+    448,
+    25
+   ],
+   "conf": 83.2,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UHF facilities; RF-5292,",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    160,
+    1661,
+    296,
+    25
+   ],
+   "bbox_old": [
+    160,
+    1661,
+    295,
+    25
+   ],
+   "conf": 91.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VHF facilities; BXP",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    159,
+    1676,
+    237,
+    34
+   ],
+   "bbox_old": [
+    159,
+    1676,
+    236,
+    34
+   ],
+   "conf": 87.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    14,
+    2006,
+    332,
+    13
+   ],
+   "bbox_old": [
+    14,
+    2005,
+    331,
+    13
+   ],
+   "conf": 91.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 214,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 5,
+   "2": 2,
+   "3": 3
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

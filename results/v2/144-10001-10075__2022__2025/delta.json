@@ -1,0 +1,414 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204947+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.872,
+   "inliers": 3573,
+   "fit": 0.872,
+   "status": "ok",
+   "H": [
+    0.999987,
+    -1e-06,
+    0.004976,
+    -4e-06,
+    0.999989,
+    0.003981,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 27
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.821,
+   "inliers": 2994,
+   "fit": 0.821,
+   "status": "ok",
+   "H": [
+    0.99993,
+    -6.8e-05,
+    0.061199,
+    2e-06,
+    0.999906,
+    0.024446,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 17
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878895",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    48,
+    144,
+    14
+   ],
+   "bbox_old": [
+    41,
+    47,
+    144,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRENCH BUDAPEST",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    338,
+    593,
+    357,
+    22
+   ],
+   "bbox_old": [
+    337,
+    593,
+    357,
+    22
+   ],
+   "conf": 94.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCE",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    53,
+    729,
+    87,
+    21
+   ],
+   "bbox_old": [
+    52,
+    729,
+    87,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HUNGARY,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    52,
+    745,
+    112,
+    31
+   ],
+   "bbox_old": [
+    51,
+    745,
+    112,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1123,
+    1589,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1122,
+    1588,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    20,
+    1611,
+    288,
+    13
+   ],
+   "bbox_old": [
+    19,
+    1610,
+    288,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French FRDBT",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    234,
+    126,
+    300,
+    34
+   ],
+   "bbox_old": [
+    233,
+    125,
+    300,
+    34
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRENCH BUDAPEST",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    234,
+    284,
+    357,
+    20
+   ],
+   "bbox_old": [
+    233,
+    283,
+    357,
+    20
+   ],
+   "conf": 94.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Paris:- The Department",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    232,
+    407,
+    387,
+    25
+   ],
+   "bbox_old": [
+    231,
+    406,
+    387,
+    25
+   ],
+   "conf": 90.8,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    501,
+    1278,
+    41,
+    19
+   ],
+   "bbox_old": [
+    501,
+    1277,
+    40,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "French",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    229,
+    1339,
+    89,
+    19
+   ],
+   "bbox_old": [
+    229,
+    1338,
+    88,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1123,
+    1589,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1122,
+    1588,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE DR. MLK, JR.",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    20,
+    1611,
+    332,
+    13
+   ],
+   "bbox_old": [
+    20,
+    1610,
+    331,
+    12
+   ],
+   "conf": 88.8,
+   "salience": 48,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 151,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": []
+ },
+ "rescored": true
+}

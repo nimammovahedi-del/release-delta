@@ -1,0 +1,366 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200248+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.875,
+   "inliers": 3548,
+   "fit": 0.875,
+   "status": "ok",
+   "H": [
+    1.000002,
+    6e-06,
+    -0.00405,
+    1e-06,
+    1.000013,
+    -0.003858,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 26
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.754,
+   "inliers": 2842,
+   "fit": 0.754,
+   "status": "ok",
+   "H": [
+    0.999972,
+    -2e-05,
+    0.01349,
+    -2.1e-05,
+    0.99996,
+    0.020038,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 16
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOLIVIAN UN DELEGATE",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    323,
+    589,
+    297,
+    21
+   ],
+   "bbox_old": [
+    323,
+    588,
+    297,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOLIVIA,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    53,
+    726,
+    112,
+    24
+   ],
+   "bbox_old": [
+    53,
+    726,
+    112,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    26,
+    1605,
+    133,
+    13
+   ],
+   "bbox_old": [
+    25,
+    1605,
+    133,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6878889",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    115,
+    40,
+    72,
+    23
+   ],
+   "bbox_old": [
+    114,
+    39,
+    72,
+    23
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivian BVDY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    217,
+    103,
+    286,
+    36
+   ],
+   "bbox_old": [
+    216,
+    102,
+    286,
+    36
+   ],
+   "conf": 93.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BOLIVIAN UN BOLIVIA",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    219,
+    263,
+    945,
+    24
+   ],
+   "bbox_old": [
+    218,
+    262,
+    945,
+    24
+   ],
+   "conf": 95.3,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York:",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    219,
+    325,
+    188,
+    20
+   ],
+   "bbox_old": [
+    218,
+    324,
+    188,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO La Paz:",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    218,
+    356,
+    159,
+    19
+   ],
+   "bbox_old": [
+    217,
+    355,
+    159,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivia",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    647,
+    785,
+    102,
+    21
+   ],
+   "bbox_old": [
+    646,
+    784,
+    101,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bolivian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    212,
+    1301,
+    121,
+    20
+   ],
+   "bbox_old": [
+    212,
+    1300,
+    120,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK,",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    25,
+    1581,
+    288,
+    13
+   ],
+   "bbox_old": [
+    25,
+    1580,
+    287,
+    13
+   ],
+   "conf": 95.3,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 106,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

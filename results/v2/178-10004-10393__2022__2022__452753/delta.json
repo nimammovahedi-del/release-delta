@@ -1,0 +1,677 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Home 2.6.0 #SV600",
+  "producer": "PFU PDF Library 2.0.0",
+  "creationDate": "D:20221219113214-05'00'",
+  "modDate": "D:20221219113214-05'00'",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 13,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.208,
+   "inliers": 8,
+   "fit": 0.103,
+   "status": "poor-fit"
+  },
+  {
+   "old": 2,
+   "new": 7,
+   "match": 0.758,
+   "inliers": 557,
+   "fit": 0.903,
+   "status": "ok",
+   "H": [
+    0.988561,
+    0.00128,
+    -63.759877,
+    -0.004853,
+    0.992195,
+    33.807164,
+    4e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 14
+   },
+   "revealed": 3,
+   "hidden": 2
+  },
+  {
+   "old": 3,
+   "new": 8,
+   "match": 0.802,
+   "inliers": 438,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    0.986283,
+    0.004478,
+    -70.262709,
+    -0.009076,
+    0.989721,
+    32.185487,
+    1e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 18
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 4,
+   "new": 9,
+   "match": 0.817,
+   "inliers": 630,
+   "fit": 0.939,
+   "status": "ok",
+   "H": [
+    0.984268,
+    0.001685,
+    -70.770288,
+    -0.006157,
+    0.988112,
+    32.124872,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 12
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 5,
+   "new": 10,
+   "match": 0.782,
+   "inliers": 624,
+   "fit": 0.946,
+   "status": "ok",
+   "H": [
+    0.983204,
+    0.002649,
+    -68.558682,
+    -0.008154,
+    0.983799,
+    16.541146,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 6,
+   "new": 11,
+   "match": 0.762,
+   "inliers": 563,
+   "fit": 0.938,
+   "status": "ok",
+   "H": [
+    0.986322,
+    0.006751,
+    -71.815754,
+    -0.007215,
+    0.987527,
+    28.571556,
+    3e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 12
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 7,
+   "new": 12,
+   "match": 0.721,
+   "inliers": 702,
+   "fit": 0.87,
+   "status": "ok",
+   "H": [
+    0.987205,
+    -0.003095,
+    -58.898139,
+    0.000411,
+    0.990711,
+    31.419172,
+    1e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNMARKED",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    617,
+    1486,
+    114,
+    19
+   ],
+   "bbox_old": [
+    691,
+    1478,
+    116,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MAY NATL SECURITY INFORMATION",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    455,
+    1510,
+    439,
+    30
+   ],
+   "bbox_old": [
+    526,
+    1501,
+    448,
+    35
+   ],
+   "conf": 95.2,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "R. Library",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    1069,
+    1575,
+    96,
+    28
+   ],
+   "bbox_old": [
+    1154,
+    1574,
+    98,
+    29
+   ],
+   "conf": 73.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    915,
+    40,
+    249,
+    79
+   ],
+   "bbox_old": [
+    993,
+    11,
+    254,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    116,
+    1475,
+    470,
+    117
+   ],
+   "bbox_old": [
+    180,
+    1462,
+    479,
+    124
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 8,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Library",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1161,
+    1567,
+    46,
+    17
+   ],
+   "bbox_old": [
+    1248,
+    1571,
+    46,
+    17
+   ],
+   "conf": 88.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 8,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "TAT Wows",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1144,
+    610,
+    10,
+    118
+   ],
+   "bbox_old": [
+    1232,
+    597,
+    11,
+    121
+   ],
+   "conf": 62.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    910,
+    40,
+    245,
+    83
+   ],
+   "bbox_old": [
+    994,
+    17,
+    248,
+    86
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 9,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "R. Library",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    1074,
+    1563,
+    100,
+    31
+   ],
+   "bbox_old": [
+    1163,
+    1561,
+    102,
+    32
+   ],
+   "conf": 81.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 9,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "MINT TUT",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1138,
+    687,
+    13,
+    267
+   ],
+   "bbox_old": [
+    1230,
+    672,
+    14,
+    272
+   ],
+   "conf": 71.5,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 9,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    906,
+    36,
+    250,
+    88
+   ],
+   "bbox_old": [
+    993,
+    10,
+    254,
+    90
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 10,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gerald R. Ford",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    1015,
+    1571,
+    101,
+    20
+   ],
+   "bbox_old": [
+    1100,
+    1593,
+    103,
+    21
+   ],
+   "conf": 76.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "MOT TUT",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1140,
+    670,
+    13,
+    265
+   ],
+   "bbox_old": [
+    1229,
+    676,
+    15,
+    271
+   ],
+   "conf": 68.5,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    913,
+    21,
+    242,
+    81
+   ],
+   "bbox_old": [
+    998,
+    12,
+    246,
+    84
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 11,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "trom",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1052,
+    1531,
+    31,
+    16
+   ],
+   "bbox_old": [
+    1135,
+    1539,
+    31,
+    16
+   ],
+   "conf": 69.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 11,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Gerald R. Ford",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    992,
+    1552,
+    101,
+    16
+   ],
+   "bbox_old": [
+    1073,
+    1559,
+    103,
+    17
+   ],
+   "conf": 83.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 11,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "THOT TUT",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1140,
+    684,
+    13,
+    265
+   ],
+   "bbox_old": [
+    1229,
+    677,
+    14,
+    271
+   ],
+   "conf": 69.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 11,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    907,
+    32,
+    245,
+    84
+   ],
+   "bbox_old": [
+    994,
+    10,
+    250,
+    87
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 12,
+   "page_old": 7,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    921,
+    43,
+    249,
+    83
+   ],
+   "bbox_old": [
+    993,
+    11,
+    253,
+    84
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 13,
+  "pages_matched": 7,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 85,
+  "hidden_spans": 11,
+  "hidden_chars": 31,
+  "image_spans": 7,
+  "bands": {
+   "0": 2,
+   "1": 9,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ },
+ "rescored": true
+}

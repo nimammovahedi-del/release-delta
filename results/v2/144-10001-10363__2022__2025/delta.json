@@ -1,0 +1,465 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185342+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221447+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.932,
+   "inliers": 4570,
+   "fit": 0.932,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -1e-06,
+    -0.000245,
+    2e-06,
+    1.0,
+    -0.001348,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.878,
+   "inliers": 3830,
+   "fit": 0.878,
+   "status": "ok",
+   "H": [
+    1.000006,
+    -2e-06,
+    0.00251,
+    8e-06,
+    1.000014,
+    -0.014089,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 12
+   },
+   "revealed": 9,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.95,
+   "inliers": 3996,
+   "fit": 0.95,
+   "status": "ok",
+   "H": [
+    0.999951,
+    -2.4e-05,
+    0.025279,
+    -8e-06,
+    0.999939,
+    0.01964,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    21,
+    1612,
+    41,
+    13
+   ],
+   "bbox_old": [
+    21,
+    1611,
+    40,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269396",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    195,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian GHDY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    183,
+    357,
+    286,
+    32
+   ],
+   "bbox_old": [
+    182,
+    357,
+    285,
+    32
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Kampala: GHANACOM",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    184,
+    544,
+    331,
+    24
+   ],
+   "bbox_old": [
+    183,
+    544,
+    330,
+    24
+   ],
+   "conf": 89.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Accra: AFRISEC",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    183,
+    576,
+    284,
+    19
+   ],
+   "bbox_old": [
+    182,
+    576,
+    283,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "From BUSUMIWI-SAM for Osagyefo, the repeated",
+   "chars": 44,
+   "words": 6,
+   "bbox_new": [
+    259,
+    670,
+    825,
+    25
+   ],
+   "bbox_old": [
+    258,
+    670,
+    825,
+    25
+   ],
+   "conf": 92.2,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to FOREIGN, Press",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    185,
+    702,
+    250,
+    23
+   ],
+   "bbox_old": [
+    184,
+    702,
+    249,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    176,
+    1379,
+    122,
+    33
+   ],
+   "bbox_old": [
+    175,
+    1378,
+    121,
+    32
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1125,
+    1589,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1125,
+    1588,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    21,
+    1611,
+    187,
+    13
+   ],
+   "bbox_old": [
+    21,
+    1610,
+    186,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269396",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 93.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    181,
+    364,
+    121,
+    20
+   ],
+   "bbox_old": [
+    180,
+    363,
+    121,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZGDB 50101 14402",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    448,
+    1447,
+    524,
+    21
+   ],
+   "bbox_old": [
+    448,
+    1446,
+    523,
+    21
+   ],
+   "conf": 81.3,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    21,
+    1611,
+    333,
+    14
+   ],
+   "bbox_old": [
+    21,
+    1610,
+    332,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 227,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 7,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

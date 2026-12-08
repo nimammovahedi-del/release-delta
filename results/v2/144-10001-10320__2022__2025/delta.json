@@ -1,0 +1,441 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185117+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221404+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.921,
+   "inliers": 4635,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    0.999999,
+    4e-06,
+    -0.004196,
+    -1e-06,
+    1.000002,
+    -0.000945,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.889,
+   "inliers": 3360,
+   "fit": 0.889,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -2e-05,
+    0.013875,
+    -1e-06,
+    1.000028,
+    -0.028763,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 11
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.679,
+   "inliers": 2702,
+   "fit": 0.679,
+   "status": "ok",
+   "H": [
+    1.000134,
+    0.00014,
+    -0.059781,
+    1.3e-05,
+    1.000338,
+    -0.073238,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    31,
+    1612,
+    333,
+    13
+   ],
+   "bbox_old": [
+    30,
+    1612,
+    333,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269341",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    192,
+    13
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian ITDO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    202,
+    164,
+    288,
+    20
+   ],
+   "bbox_old": [
+    201,
+    164,
+    288,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Warsaw: AILLAUD",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    203,
+    379,
+    302,
+    18
+   ],
+   "bbox_old": [
+    202,
+    379,
+    301,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rome: Foreign Ministry",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    202,
+    408,
+    409,
+    24
+   ],
+   "bbox_old": [
+    201,
+    408,
+    408,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian Embassy in Warsaw,",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    328,
+    1133,
+    387,
+    24
+   ],
+   "bbox_old": [
+    328,
+    1132,
+    386,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    207,
+    1345,
+    105,
+    19
+   ],
+   "bbox_old": [
+    207,
+    1344,
+    104,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONC. OF JFK, SEN.",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    765,
+    1581,
+    478,
+    14
+   ],
+   "bbox_old": [
+    765,
+    1580,
+    477,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. JR.",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    100,
+    1602,
+    277,
+    11
+   ],
+   "bbox_old": [
+    100,
+    1601,
+    276,
+    11
+   ],
+   "conf": 95.8,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269341",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    193,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    192,
+    13
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Italian",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    204,
+    160,
+    105,
+    20
+   ],
+   "bbox_old": [
+    204,
+    160,
+    104,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKA+175 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    250,
+    1375,
+    272,
+    22
+   ],
+   "bbox_old": [
+    249,
+    1375,
+    272,
+    22
+   ],
+   "conf": 82.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    44,
+    1601,
+    333,
+    14
+   ],
+   "bbox_old": [
+    43,
+    1601,
+    333,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 230,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 5,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

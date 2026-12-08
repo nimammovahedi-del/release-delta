@@ -1,0 +1,491 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.7",
+  "title": "HighView Image",
+  "author": "Flotree, Cheyenne",
+  "producer": "Microsoft: Print To PDF",
+  "creationDate": "D:20250806084140-04'00'",
+  "modDate": "D:20250925144606-04'00'",
+  "page_count": 51,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.539,
+   "inliers": 432,
+   "fit": 0.782,
+   "status": "ok",
+   "H": [
+    0.911031,
+    0.000281,
+    58.800075,
+    0.000481,
+    0.912144,
+    71.61736,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 9,
+   "match": 0.729,
+   "inliers": 529,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    0.911789,
+    0.0017,
+    56.817172,
+    -0.00539,
+    0.916906,
+    70.493409,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 10,
+   "match": 0.679,
+   "inliers": 671,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    0.911231,
+    0.000423,
+    58.361222,
+    0.000129,
+    0.912042,
+    71.830646,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 12,
+   "match": 0.424,
+   "inliers": 649,
+   "fit": 0.934,
+   "status": "ok",
+   "H": [
+    0.909252,
+    -0.000266,
+    59.228237,
+    -0.000117,
+    0.909962,
+    72.364052,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  11,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32293283",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    434,
+    1548,
+    140,
+    18
+   ],
+   "bbox_old": [
+    412,
+    1621,
+    154,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    430,
+    977,
+    292,
+    55
+   ],
+   "bbox_old": [
+    407,
+    993,
+    321,
+    60
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 9,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32293283",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    436,
+    1547,
+    143,
+    19
+   ],
+   "bbox_old": [
+    412,
+    1612,
+    156,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAVID ROBERTS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    383,
+    1145,
+    228,
+    22
+   ],
+   "bbox_old": [
+    356,
+    1178,
+    250,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK COLLINS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    384,
+    1168,
+    186,
+    21
+   ],
+   "bbox_old": [
+    357,
+    1203,
+    204,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM FAILLA,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    383,
+    1191,
+    200,
+    22
+   ],
+   "bbox_old": [
+    356,
+    1228,
+    219,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32293283",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    433,
+    1548,
+    141,
+    18
+   ],
+   "bbox_old": [
+    411,
+    1621,
+    155,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 12,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK COLLINS,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    328,
+    443,
+    159,
+    19
+   ],
+   "bbox_old": [
+    295,
+    407,
+    174,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAVID We",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    330,
+    558,
+    88,
+    15
+   ],
+   "bbox_old": [
+    297,
+    533,
+    96,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM FAILLA,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    328,
+    581,
+    171,
+    19
+   ],
+   "bbox_old": [
+    295,
+    558,
+    187,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK SHEPARD,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    332,
+    1199,
+    157,
+    21
+   ],
+   "bbox_old": [
+    300,
+    1237,
+    172,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32293283",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    433,
+    1548,
+    141,
+    18
+   ],
+   "bbox_old": [
+    411,
+    1620,
+    154,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 51,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 126,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 4,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

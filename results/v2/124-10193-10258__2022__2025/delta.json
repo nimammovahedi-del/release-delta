@@ -1,0 +1,365 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.837,
+   "inliers": 4224,
+   "fit": 0.837,
+   "status": "ok",
+   "H": [
+    0.999989,
+    2e-06,
+    0.000382,
+    -2e-06,
+    0.999993,
+    0.00165,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.936,
+   "inliers": 3908,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    0.999974,
+    -1e-06,
+    0.001845,
+    -9e-06,
+    0.999982,
+    0.004925,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 31
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.969,
+   "inliers": 3688,
+   "fit": 0.969,
+   "status": "ok",
+   "H": [
+    0.999963,
+    0.0,
+    0.005899,
+    -1.7e-05,
+    0.999982,
+    0.004452,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNITED ARAB REPUBLIC",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    611,
+    688,
+    247,
+    20
+   ],
+   "bbox_old": [
+    611,
+    687,
+    246,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    896,
+    470,
+    318,
+    81
+   ],
+   "bbox_old": [
+    895,
+    469,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARAB REPUBLIC",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    376,
+    356,
+    196,
+    18
+   ],
+   "bbox_old": [
+    376,
+    356,
+    196,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNITED",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    575,
+    403,
+    89,
+    18
+   ],
+   "bbox_old": [
+    575,
+    403,
+    89,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ited Arab Republic",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    304,
+    478,
+    270,
+    23
+   ],
+   "bbox_old": [
+    304,
+    478,
+    270,
+    23
+   ],
+   "conf": 93.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ambassador",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    836,
+    727,
+    150,
+    18
+   ],
+   "bbox_old": [
+    836,
+    727,
+    149,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR UAR",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    278,
+    1029,
+    455,
+    19
+   ],
+   "bbox_old": [
+    278,
+    1028,
+    455,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNITED ARAB REPUBLIC",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    202,
+    171,
+    301,
+    21
+   ],
+   "bbox_old": [
+    201,
+    171,
+    301,
+    21
+   ],
+   "conf": 69.3,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    508,
+    347,
+    44,
+    18
+   ],
+   "bbox_old": [
+    508,
+    347,
+    44,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    555,
+    389,
+    44,
+    24
+   ],
+   "bbox_old": [
+    554,
+    389,
+    43,
+    23
+   ],
+   "conf": 90.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 90,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": []
+ },
+ "rescored": true
+}

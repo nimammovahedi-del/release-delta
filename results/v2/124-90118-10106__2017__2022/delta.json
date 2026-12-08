@@ -1,0 +1,327 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105111747-05'00'",
+  "modDate": "D:20171105111747-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.982,
+   "inliers": 1460,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.003115,
+    -0.000178,
+    -0.446708,
+    0.000503,
+    1.001457,
+    -2.669589,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 2379,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.002046,
+    -0.000274,
+    0.058041,
+    0.000207,
+    1.001091,
+    -2.42892,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.97,
+   "inliers": 1472,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.003206,
+    -7.7e-05,
+    -0.385343,
+    0.000585,
+    1.00162,
+    -2.713222,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1602,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.003421,
+    -0.000161,
+    -0.419262,
+    0.000877,
+    1.001786,
+    -2.898286,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.881,
+   "inliers": 1814,
+   "fit": 0.881,
+   "status": "ok",
+   "H": [
+    1.009099,
+    0.000532,
+    -1.880779,
+    0.002284,
+    1.005362,
+    -3.68252,
+    4e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    50,
+    37,
+    318,
+    80
+   ],
+   "bbox_old": [
+    50,
+    39,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARILYN JANE MILLER",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    374,
+    924,
+    286,
+    23
+   ],
+   "bbox_old": [
+    373,
+    925,
+    285,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DORRIS KEY BOGARD",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    373,
+    949,
+    258,
+    22
+   ],
+   "bbox_old": [
+    372,
+    950,
+    257,
+    21
+   ],
+   "conf": 89.3,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1170,
+    926,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1168,
+    928,
+    86,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARILYN JANE MILLER.",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    519,
+    435,
+    297,
+    19
+   ],
+   "bbox_old": [
+    517,
+    436,
+    296,
+    19
+   ],
+   "conf": 94.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1170,
+    379,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1168,
+    381,
+    86,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 56,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 60,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

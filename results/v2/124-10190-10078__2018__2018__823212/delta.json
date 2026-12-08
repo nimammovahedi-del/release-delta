@@ -1,0 +1,159 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10190-10078_1.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310175301-05'00'",
+  "modDate": "D:20180310175301-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10190-10078_10.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310175302-05'00'",
+  "modDate": "D:20180310175302-05'00'",
+  "page_count": 1,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.579,
+   "inliers": 687,
+   "fit": 0.837,
+   "status": "ok",
+   "H": [
+    1.008692,
+    -0.005179,
+    -56.906589,
+    0.000289,
+    1.009224,
+    -32.468487,
+    -7e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 41,
+    "hide": 33
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  1
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "not be disclosed. to 11.",
+   "chars": 24,
+   "words": 5,
+   "bbox_new": [
+    527,
+    1489,
+    222,
+    21
+   ],
+   "bbox_old": [
+    584,
+    1499,
+    218,
+    22
+   ],
+   "conf": 85.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "he express approval of the FBI",
+   "chars": 30,
+   "words": 6,
+   "bbox_new": [
+    259,
+    1513,
+    349,
+    39
+   ],
+   "bbox_old": [
+    320,
+    1524,
+    344,
+    42
+   ],
+   "conf": 87.2,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "remost and is not for dissemi-",
+   "chars": 30,
+   "words": 6,
+   "bbox_new": [
+    512,
+    1411,
+    314,
+    39
+   ],
+   "bbox_old": [
+    570,
+    1423,
+    309,
+    41
+   ],
+   "conf": 86.0,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 54,
+  "hidden_spans": 1,
+  "hidden_chars": 30,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 0,
+   "3": 2
+  },
+  "top_salience": 72,
+  "reason_labels": []
+ },
+ "rescored": true
+}
