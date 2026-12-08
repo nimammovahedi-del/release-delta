@@ -453,3 +453,8 @@ a.cc:hover .st{outline-color:var(--paper)}
 .hero-copy .display,.hero-copy .display{font-size:min(16.5cqi,120px)!important;letter-spacing:-.045em}
 @media (max-width:1000px){.hero-a{grid-template-columns:1fr!important}.hero-copy{padding-bottom:28px}}
 @media (max-width:600px){.colls a span,.colls .soon span{font-size:13px!important;white-space:nowrap}}
+/* hero document: show the full page, no crop */
+.hero-doc .stage.wipe{max-height:none!important}
+.hero-doc .stagewrap{overflow:visible;align-items:center;padding:var(--pad)}
+@media (max-width:1000px){.hero-doc .stage.wipe{max-height:none!important}.hero-doc .stagewrap{padding:16px}}
+.hero-a{height:auto!important;max-height:none!important;min-height:0!important}
