@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -27,11 +28,22 @@
    "inliers": 445,
    "fit": 0.912,
    "status": "ok",
+   "H": [
+    1.277037,
+    -0.006702,
+    59.289146,
+    0.002634,
+    1.270645,
+    47.59948,
+    0.0,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 4
    },
-   "revealed": 2,
+   "revealed": 1,
    "hidden": 0
   },
   {
@@ -207,31 +219,6 @@
    "page_old": 0,
    "kind": "revealed",
    "method": "white-out",
-   "text": "ennedy Assassination",
-   "chars": 20,
-   "words": 2,
-   "bbox_new": [
-    700,
-    1541,
-    210,
-    23
-   ],
-   "bbox_old": [
-    506,
-    1169,
-    163,
-    18
-   ],
-   "conf": 93.5,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "1720",
    "chars": 4,
    "words": 1,
@@ -265,7 +252,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 1,
    "1": 0,
    "2": 0,
    "3": 0

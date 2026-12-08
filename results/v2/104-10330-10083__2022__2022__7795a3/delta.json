@@ -22,6 +22,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -473,8 +474,8 @@
     9
    ],
    "conf": 80.5,
-   "salience": 35,
-   "band": 2
+   "salience": 26,
+   "band": 1
   }
  ],
  "summary": {
@@ -491,11 +492,11 @@
   "image_spans": 1,
   "bands": {
    "0": 3,
-   "1": 1,
-   "2": 1,
+   "1": 2,
+   "2": 0,
    "3": 0
   },
-  "top_salience": 35,
+  "top_salience": 30,
   "reason_labels": [
    "5 (g)(2)(D)",
    "JEK Act"

@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -27,11 +28,22 @@
    "inliers": 523,
    "fit": 0.939,
    "status": "ok",
+   "H": [
+    1.286026,
+    0.0036,
+    39.642276,
+    -0.000657,
+    1.282506,
+    35.871039,
+    -1e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 5,
     "hide": 3
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -41,11 +53,22 @@
    "inliers": 305,
    "fit": 0.949,
    "status": "ok",
+   "H": [
+    1.336576,
+    0.00299,
+    -3.939034,
+    0.003813,
+    1.334822,
+    4.564245,
+    -5e-06,
+    5e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 68,
     "hide": 36
    },
-   "revealed": 3,
+   "revealed": 2,
    "hidden": 0
   }
  ],
@@ -55,31 +78,6 @@
  ],
  "unmatched_new_pages": [],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "under the John F.",
-   "chars": 17,
-   "words": 4,
-   "bbox_new": [
-    694,
-    1319,
-    215,
-    20
-   ],
-   "bbox_old": [
-    507,
-    1003,
-    167,
-    15
-   ],
-   "conf": 93.5,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 1,
    "page_old": 3,
@@ -190,7 +188,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 3,
+   "0": 2,
    "1": 2,
    "2": 0,
    "3": 0

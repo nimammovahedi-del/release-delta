@@ -28,6 +28,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -37,12 +38,23 @@
    "inliers": 4924,
    "fit": 0.975,
    "status": "ok",
+   "H": [
+    1.0,
+    -1e-06,
+    0.000822,
+    2e-06,
+    0.999999,
+    -0.001535,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 1,
@@ -51,12 +63,23 @@
    "inliers": 4980,
    "fit": 0.983,
    "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 2,
@@ -65,12 +88,23 @@
    "inliers": 4970,
    "fit": 0.972,
    "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 7,
@@ -79,12 +113,23 @@
    "inliers": 3929,
    "fit": 0.681,
    "status": "ok",
+   "H": [
+    0.999986,
+    5.4e-05,
+    -0.001798,
+    2.9e-05,
+    1.000103,
+    -0.019131,
+    -0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 8,
@@ -93,12 +138,23 @@
    "inliers": 4948,
    "fit": 0.924,
    "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 0,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 10,
@@ -115,12 +171,23 @@
    "inliers": 4139,
    "fit": 0.757,
    "status": "ok",
+   "H": [
+    0.999996,
+    -3e-06,
+    0.004424,
+    0.0,
+    0.999993,
+    0.000811,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 1,
     "hide": 1
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   }
  ],
  "unmatched_old_pages": [
@@ -217,158 +284,7 @@
   50,
   51
  ],
- "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "CIA Approved for Release Rel 4",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    418,
-    19,
-    438,
-    25
-   ],
-   "bbox_old": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "conf": 95.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 1,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "CIA Approved for Release Rel 4",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "bbox_old": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "conf": 95.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 2,
-   "page_old": 2,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "CIA Approved for Release Rel 4",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "bbox_old": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "conf": 95.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 7,
-   "page_old": 7,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "proved for Release Rel 4",
-   "chars": 24,
-   "words": 5,
-   "bbox_new": [
-    700,
-    20,
-    345,
-    25
-   ],
-   "bbox_old": [
-    701,
-    20,
-    344,
-    25
-   ],
-   "conf": 95.4,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 8,
-   "page_old": 8,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "CIA Approved for Release Rel 4",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    606,
-    20,
-    439,
-    25
-   ],
-   "bbox_old": [
-    606,
-    20,
-    439,
-    25
-   ],
-   "conf": 94.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 11,
-   "page_old": 11,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "CIA Approved for Release Rel 4",
-   "chars": 30,
-   "words": 6,
-   "bbox_new": [
-    418,
-    20,
-    437,
-    24
-   ],
-   "bbox_old": [
-    418,
-    20,
-    439,
-    25
-   ],
-   "conf": 95.2,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  }
- ],
+ "spans": [],
  "summary": {
   "pages_old": 52,
   "pages_new": 52,
@@ -382,7 +298,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 6,
+   "0": 0,
    "1": 0,
    "2": 0,
    "3": 0

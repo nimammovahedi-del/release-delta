@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 660,
    "fit": 0.949,
    "status": "ok",
+   "H": [
+    1.004374,
+    0.008096,
+    -74.926813,
+    -0.005192,
+    1.019559,
+    -40.890935,
+    -1e-06,
+    7e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 7,
     "hide": 9
    },
    "revealed": 1,
-   "hidden": 2
+   "hidden": 0
   },
   {
    "old": 1,
@@ -46,6 +58,17 @@
    "inliers": 706,
    "fit": 0.991,
    "status": "ok",
+   "H": [
+    1.004763,
+    0.007243,
+    -71.658944,
+    -0.005008,
+    1.011597,
+    -38.834653,
+    0.0,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 4
@@ -60,6 +83,17 @@
    "inliers": 1276,
    "fit": 0.986,
    "status": "ok",
+   "H": [
+    0.997006,
+    -0.001609,
+    -68.722287,
+    -0.002503,
+    1.00463,
+    -36.343633,
+    -2e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 4
@@ -101,56 +135,6 @@
    "band": 0
   },
   {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Background Use Only",
-   "chars": 19,
-   "words": 3,
-   "bbox_new": [
-    506,
-    1411,
-    227,
-    45
-   ],
-   "bbox_old": [
-    572,
-    1441,
-    229,
-    45
-   ],
-   "conf": 95.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "Do Not Reproduce",
-   "chars": 16,
-   "words": 3,
-   "bbox_new": [
-    523,
-    1449,
-    191,
-    25
-   ],
-   "bbox_old": [
-    589,
-    1479,
-    192,
-    25
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
    "page_new": 2,
    "page_old": 1,
    "kind": "revealed",
@@ -188,7 +172,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 4,
+   "0": 2,
    "1": 0,
    "2": 0,
    "3": 0

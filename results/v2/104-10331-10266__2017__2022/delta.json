@@ -22,6 +22,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -31,11 +32,22 @@
    "inliers": 556,
    "fit": 0.828,
    "status": "ok",
+   "H": [
+    1.005955,
+    -0.010213,
+    -3.913023,
+    0.011315,
+    1.005562,
+    -22.502233,
+    -1e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 12,
     "hide": 4
    },
-   "revealed": 18,
+   "revealed": 17,
    "hidden": 0
   }
  ],
@@ -67,31 +79,6 @@
    "conf": 93.2,
    "salience": 61,
    "band": 2
-  },
-  {
-   "page_new": 0,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "document related to the assassination of President Kennedy which",
-   "chars": 64,
-   "words": 9,
-   "bbox_new": [
-    152,
-    645,
-    984,
-    24
-   ],
-   "bbox_old": [
-    162,
-    652,
-    980,
-    35
-   ],
-   "conf": 95.4,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 0,
@@ -491,7 +478,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 0,
    "1": 0,
    "2": 13,
    "3": 4

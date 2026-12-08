@@ -20,6 +20,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -39,6 +40,14 @@
    "status": "poor-fit"
   },
   {
+   "old": 1742,
+   "new": 3,
+   "match": 0.35,
+   "inliers": 9,
+   "fit": 0.298,
+   "status": "poor-fit"
+  },
+  {
    "old": 24,
    "new": 4,
    "match": 0.62,
@@ -55,12 +64,162 @@
    "status": "poor-fit"
   },
   {
+   "old": 1897,
+   "new": 10,
+   "match": 0.75,
+   "inliers": 672,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    0.996335,
+    0.001326,
+    -14.579959,
+    -0.002313,
+    1.002025,
+    31.593959,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 14
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1898,
+   "new": 11,
+   "match": 0.379,
+   "inliers": 911,
+   "fit": 0.862,
+   "status": "ok",
+   "H": [
+    0.989907,
+    -0.001895,
+    2.916591,
+    -0.000863,
+    0.99678,
+    -50.49129,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
    "old": 80,
    "new": 14,
    "match": 0.24,
    "inliers": 10,
    "fit": 0.285,
    "status": "poor-fit"
+  },
+  {
+   "old": 1899,
+   "new": 20,
+   "match": 0.711,
+   "inliers": 620,
+   "fit": 0.904,
+   "status": "ok",
+   "H": [
+    0.996219,
+    -0.004227,
+    23.213041,
+    0.00176,
+    0.999548,
+    9.715565,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 23
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1900,
+   "new": 21,
+   "match": 0.772,
+   "inliers": 697,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    0.997258,
+    0.001632,
+    23.231475,
+    -0.00334,
+    0.998866,
+    -18.499823,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1887,
+   "new": 24,
+   "match": 0.766,
+   "inliers": 658,
+   "fit": 0.948,
+   "status": "ok",
+   "H": [
+    0.995507,
+    0.001306,
+    8.522444,
+    -0.002988,
+    0.997193,
+    1.125639,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 27
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1888,
+   "new": 25,
+   "match": 0.722,
+   "inliers": 939,
+   "fit": 0.755,
+   "status": "ok",
+   "H": [
+    0.992617,
+    0.005809,
+    -23.312645,
+    -0.002513,
+    1.000946,
+    12.611977,
+    -6e-06,
+    7e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 14
+   },
+   "revealed": 0,
+   "hidden": 1
   },
   {
    "old": 115,
@@ -127,12 +286,70 @@
    "status": "poor-fit"
   },
   {
+   "old": 1419,
+   "new": 41,
+   "match": 0.61,
+   "inliers": 7,
+   "fit": 0.096,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1914,
+   "new": 42,
+   "match": 0.662,
+   "inliers": 744,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    1.002854,
+    -0.000713,
+    -11.806323,
+    0.002881,
+    1.003895,
+    57.61304,
+    2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 143,
    "new": 44,
    "match": 0.6,
    "inliers": 17,
    "fit": 0.358,
    "status": "poor-fit"
+  },
+  {
+   "old": 1919,
+   "new": 45,
+   "match": 0.623,
+   "inliers": 382,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    0.994685,
+    -0.00037,
+    -22.453353,
+    -0.000627,
+    0.997402,
+    47.820584,
+    -5e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 43,
+    "hide": 68
+   },
+   "revealed": 7,
+   "hidden": 0
   },
   {
    "old": 153,
@@ -164,6 +381,397 @@
    "match": 0.621,
    "inliers": 30,
    "fit": 0.318,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1902,
+   "new": 62,
+   "match": 0.524,
+   "inliers": 357,
+   "fit": 0.948,
+   "status": "ok",
+   "H": [
+    0.997577,
+    0.001709,
+    -6.798466,
+    0.000225,
+    1.004571,
+    11.970308,
+    -2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1905,
+   "new": 66,
+   "match": 0.662,
+   "inliers": 565,
+   "fit": 0.893,
+   "status": "ok",
+   "H": [
+    0.998485,
+    0.003362,
+    -27.091702,
+    -0.002792,
+    1.000595,
+    36.825501,
+    -2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 37
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1906,
+   "new": 67,
+   "match": 0.654,
+   "inliers": 754,
+   "fit": 0.969,
+   "status": "ok",
+   "H": [
+    0.997319,
+    -0.000628,
+    -1.836178,
+    -0.000351,
+    1.00188,
+    5.924705,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1907,
+   "new": 68,
+   "match": 0.645,
+   "inliers": 323,
+   "fit": 0.757,
+   "status": "ok",
+   "H": [
+    1.008543,
+    -0.001561,
+    -13.260708,
+    0.005273,
+    1.004883,
+    188.452073,
+    6e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 21
+   },
+   "revealed": 12,
+   "hidden": 4
+  },
+  {
+   "old": 1908,
+   "new": 69,
+   "match": 0.657,
+   "inliers": 730,
+   "fit": 0.962,
+   "status": "ok",
+   "H": [
+    1.000264,
+    0.002345,
+    87.93682,
+    -0.003129,
+    0.999099,
+    -11.135843,
+    -2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1891,
+   "new": 70,
+   "match": 0.676,
+   "inliers": 810,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    0.995974,
+    -0.001915,
+    -10.083025,
+    -0.001003,
+    1.000715,
+    -5.488774,
+    -2e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1892,
+   "new": 71,
+   "match": 0.606,
+   "inliers": 606,
+   "fit": 0.914,
+   "status": "ok",
+   "H": [
+    0.99853,
+    0.003157,
+    -53.193012,
+    -0.0039,
+    1.004876,
+    34.985866,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 26
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1909,
+   "new": 72,
+   "match": 0.615,
+   "inliers": 586,
+   "fit": 0.956,
+   "status": "ok",
+   "H": [
+    0.997817,
+    0.002071,
+    10.614542,
+    -0.001662,
+    1.006112,
+    13.015095,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 12
+   },
+   "revealed": 18,
+   "hidden": 0
+  },
+  {
+   "old": 1911,
+   "new": 73,
+   "match": 0.674,
+   "inliers": 644,
+   "fit": 0.918,
+   "status": "ok",
+   "H": [
+    1.002294,
+    -0.000338,
+    -29.425448,
+    0.000205,
+    1.002941,
+    2.844002,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 16
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1895,
+   "new": 74,
+   "match": 0.668,
+   "inliers": 387,
+   "fit": 0.829,
+   "status": "ok",
+   "H": [
+    0.998124,
+    -0.002441,
+    -28.834646,
+    0.001373,
+    1.000381,
+    -31.654684,
+    -2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 35
+   },
+   "revealed": 5,
+   "hidden": 4
+  },
+  {
+   "old": 1915,
+   "new": 77,
+   "match": 0.675,
+   "inliers": 621,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    1.004456,
+    0.002678,
+    -3.009966,
+    -0.00265,
+    1.005179,
+    -21.707428,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 15
+   },
+   "revealed": 6,
+   "hidden": 4
+  },
+  {
+   "old": 1916,
+   "new": 78,
+   "match": 0.705,
+   "inliers": 406,
+   "fit": 0.851,
+   "status": "ok",
+   "H": [
+    1.000842,
+    -1.9e-05,
+    -2.674163,
+    0.000151,
+    1.000857,
+    204.285928,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 26
+   },
+   "revealed": 7,
+   "hidden": 3
+  },
+  {
+   "old": 1917,
+   "new": 79,
+   "match": 0.666,
+   "inliers": 592,
+   "fit": 0.947,
+   "status": "ok",
+   "H": [
+    1.006597,
+    -0.002772,
+    -23.656746,
+    0.003194,
+    1.002333,
+    -20.22063,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1918,
+   "new": 80,
+   "match": 0.669,
+   "inliers": 572,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.004315,
+    0.000403,
+    4.674939,
+    0.000173,
+    0.998919,
+    10.900406,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1885,
+   "new": 87,
+   "match": 0.688,
+   "inliers": 648,
+   "fit": 0.952,
+   "status": "ok",
+   "H": [
+    1.003195,
+    0.003381,
+    -4.946582,
+    -0.001205,
+    1.003398,
+    -19.904493,
+    2e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 13
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 119,
+   "new": 89,
+   "match": 0.603,
+   "inliers": 97,
+   "fit": 0.102,
+   "status": "poor-fit"
+  },
+  {
+   "old": 397,
+   "new": 93,
+   "match": 0.363,
+   "inliers": 9,
+   "fit": 0.296,
    "status": "poor-fit"
   },
   {
@@ -300,7 +908,7 @@
    "H": [
     0.991119,
     -0.022132,
-    32.324746,
+    32.324745,
     0.000817,
     0.976548,
     38.955951,
@@ -415,11 +1023,52 @@
    "hidden": 14
   },
   {
+   "old": 815,
+   "new": 125,
+   "match": 0.672,
+   "inliers": 705,
+   "fit": 0.909,
+   "status": "ok",
+   "H": [
+    0.996824,
+    0.000697,
+    -0.386361,
+    -0.002852,
+    1.003618,
+    -40.834923,
+    -3e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 21
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 803,
+   "new": 126,
+   "match": 0.418,
+   "inliers": 87,
+   "fit": 0.57,
+   "status": "poor-fit"
+  },
+  {
    "old": 428,
    "new": 127,
    "match": 0.454,
    "inliers": 40,
    "fit": 0.377,
+   "status": "poor-fit"
+  },
+  {
+   "old": 660,
+   "new": 128,
+   "match": 0.547,
+   "inliers": 101,
+   "fit": 0.538,
    "status": "poor-fit"
   },
   {
@@ -950,6 +1599,56 @@
    "hidden": 0
   },
   {
+   "old": 410,
+   "new": 165,
+   "match": 0.613,
+   "inliers": 216,
+   "fit": 0.754,
+   "status": "ok",
+   "H": [
+    0.994682,
+    -0.005156,
+    6.110059,
+    -0.004643,
+    1.000927,
+    -48.785611,
+    -5e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 52,
+    "hide": 35
+   },
+   "revealed": 7,
+   "hidden": 5
+  },
+  {
+   "old": 409,
+   "new": 166,
+   "match": 0.631,
+   "inliers": 596,
+   "fit": 0.941,
+   "status": "ok",
+   "H": [
+    0.996889,
+    -0.001401,
+    53.999382,
+    -0.003562,
+    0.997878,
+    -40.766302,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 671,
    "new": 167,
    "match": 0.378,
@@ -1010,7 +1709,7 @@
     27.472956,
     0.003504,
     0.995876,
-    118.623946,
+    118.623945,
     -2e-06,
     -0.0,
     1.0
@@ -1069,6 +1768,31 @@
    "inliers": 4,
    "fit": 0.25,
    "status": "poor-fit"
+  },
+  {
+   "old": 537,
+   "new": 183,
+   "match": 0.501,
+   "inliers": 643,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    0.998329,
+    -0.001833,
+    14.780468,
+    0.000818,
+    0.998888,
+    -34.648089,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
   },
   {
    "old": 808,
@@ -1151,6 +1875,14 @@
    "match": 0.474,
    "inliers": 173,
    "fit": 0.56,
+   "status": "poor-fit"
+  },
+  {
+   "old": 697,
+   "new": 192,
+   "match": 0.484,
+   "inliers": 182,
+   "fit": 0.507,
    "status": "poor-fit"
   },
   {
@@ -1331,7 +2063,6 @@
   112,
   113,
   114,
-  119,
   123,
   125,
   126,
@@ -1600,7 +2331,6 @@
   394,
   395,
   396,
-  397,
   398,
   400,
   402,
@@ -1609,8 +2339,6 @@
   406,
   407,
   408,
-  409,
-  410,
   411,
   412,
   413,
@@ -1694,7 +2422,6 @@
   534,
   535,
   536,
-  537,
   538,
   539,
   540,
@@ -1814,7 +2541,6 @@
   657,
   658,
   659,
-  660,
   661,
   662,
   663,
@@ -1849,7 +2575,6 @@
   694,
   695,
   696,
-  697,
   698,
   699,
   700,
@@ -1944,7 +2669,6 @@
   800,
   801,
   802,
-  803,
   804,
   805,
   806,
@@ -1952,7 +2676,6 @@
   810,
   813,
   814,
-  815,
   816,
   817,
   818,
@@ -2552,7 +3275,6 @@
   1416,
   1417,
   1418,
-  1419,
   1420,
   1421,
   1422,
@@ -2875,7 +3597,6 @@
   1739,
   1740,
   1741,
-  1742,
   1743,
   1744,
   1745,
@@ -3018,53 +3739,27 @@
   1882,
   1883,
   1884,
-  1885,
   1886,
-  1887,
-  1888,
   1889,
   1890,
-  1891,
-  1892,
   1893,
   1894,
-  1895,
   1896,
-  1897,
-  1898,
-  1899,
-  1900,
   1901,
-  1902,
   1903,
   1904,
-  1905,
-  1906,
-  1907,
-  1908,
-  1909,
   1910,
-  1911,
   1912,
   1913,
-  1914,
-  1915,
-  1916,
-  1917,
-  1918,
-  1919,
   1920,
   1921
  ],
  "unmatched_new_pages": [
   1,
-  3,
   5,
   6,
   8,
   9,
-  10,
-  11,
   12,
   13,
   15,
@@ -3072,12 +3767,8 @@
   17,
   18,
   19,
-  20,
-  21,
   22,
   23,
-  24,
-  25,
   26,
   27,
   28,
@@ -3085,10 +3776,7 @@
   34,
   38,
   40,
-  41,
-  42,
   43,
-  45,
   47,
   49,
   51,
@@ -3101,38 +3789,21 @@
   59,
   60,
   61,
-  62,
   63,
   64,
   65,
-  66,
-  67,
-  68,
-  69,
-  70,
-  71,
-  72,
-  73,
-  74,
   75,
   76,
-  77,
-  78,
-  79,
-  80,
   81,
   82,
   83,
   84,
   85,
   86,
-  87,
   88,
-  89,
   90,
   91,
   92,
-  93,
   94,
   95,
   96,
@@ -3150,24 +3821,2128 @@
   111,
   112,
   113,
-  125,
-  126,
-  128,
   129,
   162,
-  165,
-  166,
   180,
   181,
   182,
-  183,
   184,
   185,
   186,
-  191,
-  192
+  191
  ],
  "spans": [
+  {
+   "page_new": 11,
+   "page_old": 1898,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Labor Party",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    464,
+    542,
+    139,
+    18
+   ],
+   "bbox_old": [
+    467,
+    595,
+    141,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 20,
+   "page_old": 1899,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "force",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1134,
+    613,
+    62,
+    17
+   ],
+   "bbox_old": [
+    1116,
+    600,
+    62,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 20,
+   "page_old": 1899,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "their rights under the Constitution.)",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    578,
+    678,
+    470,
+    20
+   ],
+   "bbox_old": [
+    560,
+    667,
+    472,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 25,
+   "page_old": 1888,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1208,
+    369,
+    67,
+    891
+   ],
+   "bbox_old": [
+    1232,
+    357,
+    68,
+    893
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "placed,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1033,
+    1091,
+    85,
+    18
+   ],
+   "bbox_old": [
+    1054,
+    1038,
+    84,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "new office of origin.",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    595,
+    1153,
+    265,
+    19
+   ],
+   "bbox_old": [
+    618,
+    1101,
+    263,
+    20
+   ],
+   "conf": 95.2,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is satisfied",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    915,
+    1412,
+    152,
+    16
+   ],
+   "bbox_old": [
+    936,
+    1357,
+    150,
+    16
+   ],
+   "conf": 95.5,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "upon notification by the Identification of a",
+   "chars": 44,
+   "words": 7,
+   "bbox_new": [
+    364,
+    1431,
+    678,
+    20
+   ],
+   "bbox_old": [
+    387,
+    1376,
+    675,
+    24
+   ],
+   "conf": 95.4,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pingerprint on the subject and the placing of a stop",
+   "chars": 52,
+   "words": 10,
+   "bbox_new": [
+    364,
+    1452,
+    755,
+    22
+   ],
+   "bbox_old": [
+    387,
+    1397,
+    751,
+    27
+   ],
+   "conf": 93.4,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "against such record or upon the removal of a subject from",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    363,
+    1474,
+    731,
+    21
+   ],
+   "bbox_old": [
+    386,
+    1419,
+    727,
+    26
+   ],
+   "conf": 95.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 45,
+   "page_old": 1919,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Security Index.] C",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    364,
+    1493,
+    874,
+    44
+   ],
+   "bbox_old": [
+    387,
+    1437,
+    869,
+    50
+   ],
+   "conf": 85.2,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 62,
+   "page_old": 1902,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "88321",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    58,
+    1651,
+    51,
+    17
+   ],
+   "bbox_old": [
+    63,
+    1635,
+    52,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 66,
+   "page_old": 1905,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pro~",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1041,
+    1239,
+    48,
+    14
+   ],
+   "bbox_old": [
+    1063,
+    1201,
+    47,
+    13
+   ],
+   "conf": 69.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 66,
+   "page_old": 1905,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "contributing to establishment",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    592,
+    1320,
+    367,
+    19
+   ],
+   "bbox_old": [
+    614,
+    1282,
+    366,
+    19
+   ],
+   "conf": 95.7,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 66,
+   "page_old": 1905,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "itarian dictatorship, and detention of individuals in case of emergency.",
+   "chars": 72,
+   "words": 10,
+   "bbox_new": [
+    196,
+    1340,
+    914,
+    22
+   ],
+   "bbox_old": [
+    218,
+    1301,
+    912,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 66,
+   "page_old": 1905,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    14,
+    117,
+    97,
+    559
+   ],
+   "bbox_old": [
+    38,
+    80,
+    99,
+    558
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "any or under U. 8.3 to",
+   "chars": 22,
+   "words": 6,
+   "bbox_new": [
+    382,
+    175,
+    713,
+    17
+   ],
+   "bbox_old": [
+    392,
+    -18,
+    712,
+    19
+   ],
+   "conf": 89.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "conceal or fail to disclose that he is member of such organiza\u2014",
+   "chars": 63,
+   "words": 12,
+   "bbox_new": [
+    318,
+    195,
+    802,
+    19
+   ],
+   "bbox_old": [
+    329,
+    1,
+    801,
+    22
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in any",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    957,
+    217,
+    75,
+    18
+   ],
+   "bbox_old": [
+    967,
+    24,
+    75,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "or (a) hold office or with any labor",
+   "chars": 36,
+   "words": 8,
+   "bbox_new": [
+    447,
+    234,
+    635,
+    23
+   ],
+   "bbox_old": [
+    457,
+    40,
+    634,
+    25
+   ],
+   "conf": 93.4,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as defined in section 2 of",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    496,
+    259,
+    380,
+    15
+   ],
+   "bbox_old": [
+    506,
+    66,
+    379,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "all",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    253,
+    582,
+    36,
+    15
+   ],
+   "bbox_old": [
+    264,
+    390,
+    35,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in event of \u201cinternal emergency.\"",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    344,
+    690,
+    531,
+    18
+   ],
+   "bbox_old": [
+    355,
+    497,
+    529,
+    18
+   ],
+   "conf": 84.8,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "arrest,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1104,
+    710,
+    85,
+    17
+   ],
+   "bbox_old": [
+    1114,
+    516,
+    85,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "activities any",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    842,
+    797,
+    216,
+    18
+   ],
+   "bbox_old": [
+    851,
+    603,
+    216,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "agent of review board set up under detention provisions,",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    354,
+    818,
+    713,
+    19
+   ],
+   "bbox_old": [
+    365,
+    624,
+    711,
+    19
+   ],
+   "conf": 93.6,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "8-13-70",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    592,
+    1606,
+    89,
+    15
+   ],
+   "bbox_old": [
+    602,
+    1408,
+    88,
+    15
+   ],
+   "conf": 80.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    50,
+    195,
+    95,
+    1254
+   ],
+   "bbox_old": [
+    62,
+    5,
+    95,
+    1245
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "that he",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1005,
+    301,
+    85,
+    14
+   ],
+   "bbox_old": [
+    1016,
+    109,
+    86,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "or proceeding arising or pending under that act.",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    406,
+    491,
+    605,
+    20
+   ],
+   "bbox_old": [
+    417,
+    300,
+    606,
+    19
+   ],
+   "conf": 95.1,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "to perform or omit",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    877,
+    599,
+    227,
+    18
+   ],
+   "bbox_old": [
+    887,
+    407,
+    229,
+    18
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 68,
+   "page_old": 1907,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "would constitute",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    877,
+    621,
+    202,
+    14
+   ],
+   "bbox_old": [
+    887,
+    429,
+    203,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 69,
+   "page_old": 1908,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "88321",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    63,
+    1636,
+    52,
+    23
+   ],
+   "bbox_old": [
+    -28,
+    1646,
+    51,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 69,
+   "page_old": 1908,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1201,
+    504,
+    87,
+    1146
+   ],
+   "bbox_old": [
+    1105,
+    518,
+    90,
+    1143
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 71,
+   "page_old": 1892,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ORGANIZATIONS",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    356,
+    159,
+    165,
+    17
+   ],
+   "bbox_old": [
+    410,
+    126,
+    166,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 71,
+   "page_old": 1892,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "]movement.",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    829,
+    1228,
+    118,
+    23
+   ],
+   "bbox_old": [
+    880,
+    1191,
+    118,
+    23
+   ],
+   "conf": 78.0,
+   "salience": 17,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(8) Develop fully and include following in",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    271,
+    1162,
+    545,
+    23
+   ],
+   "bbox_old": [
+    258,
+    1142,
+    546,
+    24
+   ],
+   "conf": 95.4,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a Address of organization",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    344,
+    1187,
+    344,
+    18
+   ],
+   "bbox_old": [
+    331,
+    1167,
+    345,
+    18
+   ],
+   "conf": 95.2,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "bd Brief characterization of organization, including total",
+   "chars": 58,
+   "words": 7,
+   "bbox_new": [
+    340,
+    1204,
+    759,
+    27
+   ],
+   "bbox_old": [
+    327,
+    1184,
+    761,
+    29
+   ],
+   "conf": 90.4,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "membership",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    395,
+    1230,
+    127,
+    18
+   ],
+   "bbox_old": [
+    382,
+    1210,
+    127,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Principal officers of organizetion",
+   "chars": 34,
+   "words": 4,
+   "bbox_new": [
+    397,
+    1251,
+    433,
+    19
+   ],
+   "bbox_old": [
+    384,
+    1231,
+    434,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "da Pertinent information showing communist objective is to",
+   "chars": 58,
+   "words": 8,
+   "bbox_new": [
+    340,
+    1269,
+    758,
+    27
+   ],
+   "bbox_old": [
+    327,
+    1248,
+    760,
+    29
+   ],
+   "conf": 91.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "infiltrate organization and influence",
+   "chars": 37,
+   "words": 4,
+   "bbox_new": [
+    396,
+    1294,
+    470,
+    18
+   ],
+   "bbox_old": [
+    383,
+    1273,
+    471,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of infiltration efforts, including communist",
+   "chars": 44,
+   "words": 5,
+   "bbox_new": [
+    397,
+    1315,
+    559,
+    18
+   ],
+   "bbox_old": [
+    384,
+    1294,
+    560,
+    19
+   ],
+   "conf": 95.4,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of officers and",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    397,
+    1336,
+    188,
+    15
+   ],
+   "bbox_old": [
+    384,
+    1315,
+    188,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(9) of correspondence should contain \"Communist Infil-",
+   "chars": 54,
+   "words": 7,
+   "bbox_new": [
+    271,
+    1355,
+    852,
+    23
+   ],
+   "bbox_old": [
+    258,
+    1334,
+    854,
+    25
+   ],
+   "conf": 84.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "preceding of organization,",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    447,
+    1379,
+    393,
+    18
+   ],
+   "bbox_old": [
+    434,
+    1358,
+    394,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(10) If organization becomes complotely dominated and controlled by",
+   "chars": 67,
+   "words": 9,
+   "bbox_new": [
+    258,
+    1398,
+    867,
+    23
+   ],
+   "bbox_old": [
+    244,
+    1376,
+    869,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CPUSA or other communist group, submit recommendation to Bureau",
+   "chars": 63,
+   "words": 9,
+   "bbox_new": [
+    331,
+    1422,
+    807,
+    18
+   ],
+   "bbox_old": [
+    318,
+    1400,
+    809,
+    20
+   ],
+   "conf": 95.2,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to drop \"Communist Infiltration\" from title and investigate as",
+   "chars": 62,
+   "words": 9,
+   "bbox_new": [
+    331,
+    1443,
+    791,
+    19
+   ],
+   "bbox_old": [
+    318,
+    1421,
+    793,
+    21
+   ],
+   "conf": 95.2,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "communist front.",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    334,
+    1465,
+    199,
+    15
+   ],
+   "bbox_old": [
+    321,
+    1443,
+    199,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1224,
+    17,
+    51,
+    859
+   ],
+   "bbox_old": [
+    1215,
+    5,
+    53,
+    854
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    58,
+    86,
+    75,
+    1397
+   ],
+   "bbox_old": [
+    44,
+    72,
+    78,
+    1388
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 72,
+   "page_old": 1909,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1225,
+    880,
+    50,
+    781
+   ],
+   "bbox_old": [
+    1214,
+    864,
+    52,
+    776
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 73,
+   "page_old": 1911,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    32,
+    101,
+    71,
+    1399
+   ],
+   "bbox_old": [
+    61,
+    97,
+    71,
+    1393
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 73,
+   "page_old": 1911,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "status",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1074,
+    1288,
+    73,
+    14
+   ],
+   "bbox_old": [
+    1101,
+    1281,
+    73,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 73,
+   "page_old": 1911,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "indexing.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    503,
+    1329,
+    111,
+    17
+   ],
+   "bbox_old": [
+    532,
+    1322,
+    111,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "any",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1097,
+    832,
+    38,
+    15
+   ],
+   "bbox_old": [
+    1127,
+    860,
+    37,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of information to Secret Service regarding plots against",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    381,
+    1084,
+    715,
+    20
+   ],
+   "bbox_old": [
+    413,
+    1111,
+    714,
+    22
+   ],
+   "conf": 95.1,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the was",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    200,
+    1148,
+    738,
+    15
+   ],
+   "bbox_old": [
+    232,
+    1176,
+    738,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "became This",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    199,
+    1170,
+    291,
+    14
+   ],
+   "bbox_old": [
+    231,
+    1200,
+    291,
+    15
+   ],
+   "conf": 95.5,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    53,
+    97,
+    65,
+    725
+   ],
+   "bbox_old": [
+    82,
+    128,
+    66,
+    725
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "for indexing.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    880,
+    872,
+    162,
+    21
+   ],
+   "bbox_old": [
+    912,
+    901,
+    162,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "4. of information to Secret Service regarding plots against",
+   "chars": 59,
+   "words": 9,
+   "bbox_new": [
+    150,
+    1062,
+    946,
+    25
+   ],
+   "bbox_old": [
+    182,
+    1093,
+    947,
+    23
+   ],
+   "conf": 92.7,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "\"Agreement Between the Federal Bureau of Investigation and",
+   "chars": 58,
+   "words": 8,
+   "bbox_new": [
+    405,
+    1110,
+    744,
+    23
+   ],
+   "bbox_old": [
+    438,
+    1141,
+    743,
+    21
+   ],
+   "conf": 95.6,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 74,
+   "page_old": 1895,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "manual. FBI,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    648,
+    1182,
+    472,
+    23
+   ],
+   "bbox_old": [
+    681,
+    1212,
+    472,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "87D",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    106,
+    38,
+    35,
+    15
+   ],
+   "bbox_old": [
+    108,
+    59,
+    34,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "87. SECURITY INVESTIGATIC",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    485,
+    37,
+    330,
+    16
+   ],
+   "bbox_old": [
+    485,
+    59,
+    328,
+    16
+   ],
+   "conf": 91.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF INDIVIDUALS POLICY AND OBJECTIVES",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    344,
+    104,
+    482,
+    16
+   ],
+   "bbox_old": [
+    345,
+    125,
+    479,
+    17
+   ],
+   "conf": 95.2,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "are \"basic revolutionary organizations.\"",
+   "chars": 40,
+   "words": 4,
+   "bbox_new": [
+    510,
+    141,
+    511,
+    24
+   ],
+   "bbox_old": [
+    510,
+    163,
+    508,
+    25
+   ],
+   "conf": 94.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "8-13-70",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    594,
+    1611,
+    88,
+    16
+   ],
+   "bbox_old": [
+    591,
+    1628,
+    87,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PONG",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1252,
+    440,
+    23,
+    18
+   ],
+   "bbox_old": [
+    1248,
+    462,
+    22,
+    17
+   ],
+   "conf": 55.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "87D 87. SECURITY",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    107,
+    16,
+    546,
+    17
+   ],
+   "bbox_old": [
+    110,
+    38,
+    544,
+    18
+   ],
+   "conf": 91.7,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OF POLICY AND OBJECTIVES",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    347,
+    82,
+    482,
+    16
+   ],
+   "bbox_old": [
+    349,
+    106,
+    480,
+    15
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "organizations are examples of \"basic",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    333,
+    125,
+    457,
+    19
+   ],
+   "bbox_old": [
+    335,
+    149,
+    455,
+    18
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 77,
+   "page_old": 1915,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "needed.]}",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    1013,
+    724,
+    100,
+    17
+   ],
+   "bbox_old": [
+    1011,
+    746,
+    100,
+    17
+   ],
+   "conf": 64.0,
+   "salience": 13,
+   "band": 0,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "likely to upon national emergency to public",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    273,
+    222,
+    739,
+    19
+   ],
+   "bbox_old": [
+    275,
+    17,
+    738,
+    19
+   ],
+   "conf": 95.7,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and welfare. Membership or affiliation in revolutionary or",
+   "chars": 58,
+   "words": 8,
+   "bbox_new": [
+    272,
+    244,
+    830,
+    18
+   ],
+   "bbox_old": [
+    274,
+    39,
+    829,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "investigation of individuals reported to be",
+   "chars": 43,
+   "words": 6,
+   "bbox_new": [
+    490,
+    329,
+    598,
+    19
+   ],
+   "bbox_old": [
+    492,
+    124,
+    597,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "participants carrying out",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    809,
+    351,
+    318,
+    18
+   ],
+   "bbox_old": [
+    811,
+    146,
+    317,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Above standards are not Resolve doubts in interest of",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    219,
+    457,
+    882,
+    21
+   ],
+   "bbox_old": [
+    221,
+    252,
+    881,
+    21
+   ],
+   "conf": 95.2,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "inclusion in security index.",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    693,
+    501,
+    356,
+    18
+   ],
+   "bbox_old": [
+    695,
+    296,
+    355,
+    17
+   ],
+   "conf": 95.2,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "8-13-70",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    623,
+    1598,
+    88,
+    15
+   ],
+   "bbox_old": [
+    625,
+    1392,
+    87,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Individual e: oyed in or having access to is",
+   "chars": 44,
+   "words": 9,
+   "bbox_new": [
+    267,
+    286,
+    790,
+    21
+   ],
+   "bbox_old": [
+    270,
+    82,
+    790,
+    21
+   ],
+   "conf": 91.9,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "or affiliation in basic revolutionary or",
+   "chars": 40,
+   "words": 6,
+   "bbox_new": [
+    587,
+    414,
+    510,
+    18
+   ],
+   "bbox_old": [
+    590,
+    210,
+    510,
+    18
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 78,
+   "page_old": 1916,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "front groups not prerequisite.",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    266,
+    436,
+    380,
+    20
+   ],
+   "bbox_old": [
+    269,
+    232,
+    380,
+    20
+   ],
+   "conf": 93.2,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 79,
+   "page_old": 1917,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    7,
+    91,
+    104,
+    1393
+   ],
+   "bbox_old": [
+    30,
+    110,
+    107,
+    1390
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
   {
    "page_new": 114,
    "page_old": 415,
@@ -3286,7 +6061,8 @@
    ],
    "conf": 91.3,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 116,
@@ -3310,7 +6086,8 @@
    ],
    "conf": 95.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 117,
@@ -3479,7 +6256,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3503,7 +6281,8 @@
    ],
    "conf": 94.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3527,7 +6306,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3551,7 +6331,8 @@
    ],
    "conf": 91.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3575,7 +6356,8 @@
    ],
    "conf": 95.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3599,7 +6381,8 @@
    ],
    "conf": 89.3,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3623,7 +6406,8 @@
    ],
    "conf": 92.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3647,7 +6431,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3671,7 +6456,8 @@
    ],
    "conf": 95.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3695,7 +6481,8 @@
    ],
    "conf": 93.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3719,7 +6506,8 @@
    ],
    "conf": 95.8,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3743,7 +6531,8 @@
    ],
    "conf": 92.8,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3767,7 +6556,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 124,
@@ -3791,7 +6581,8 @@
    ],
    "conf": 96.0,
    "salience": 0,
-   "band": 0
+   "band": 0,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4103,7 +6894,8 @@
    ],
    "conf": 66.5,
    "salience": 14,
-   "band": 0
+   "band": 0,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4127,7 +6919,8 @@
    ],
    "conf": 83.3,
    "salience": 18,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4151,7 +6944,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4175,7 +6969,8 @@
    ],
    "conf": 93.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4199,7 +6994,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4223,7 +7019,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4247,7 +7044,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4271,7 +7069,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4295,7 +7094,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4319,7 +7119,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4343,7 +7144,8 @@
    ],
    "conf": 91.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4367,7 +7169,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4391,7 +7194,8 @@
    ],
    "conf": 71.2,
    "salience": 15,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4415,7 +7219,8 @@
    ],
    "conf": 94.8,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4439,7 +7244,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4463,7 +7269,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 132,
@@ -4487,7 +7294,8 @@
    ],
    "conf": 89.3,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 133,
@@ -4703,7 +7511,8 @@
    ],
    "conf": 0.0,
    "salience": 22,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -4943,7 +7752,8 @@
    ],
    "conf": 79.0,
    "salience": 17,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -4967,7 +7777,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -4991,7 +7802,8 @@
    ],
    "conf": 94.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -5015,7 +7827,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -5039,7 +7852,8 @@
    ],
    "conf": 94.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -5063,7 +7877,8 @@
    ],
    "conf": 94.4,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -5087,7 +7902,8 @@
    ],
    "conf": 94.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 137,
@@ -5111,7 +7927,8 @@
    ],
    "conf": 95.0,
    "salience": 0,
-   "band": 0
+   "band": 0,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5447,7 +8264,8 @@
    ],
    "conf": 93.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5471,7 +8289,8 @@
    ],
    "conf": 95.1,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5495,7 +8314,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5519,7 +8339,8 @@
    ],
    "conf": 89.5,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5543,7 +8364,8 @@
    ],
    "conf": 94.1,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 139,
@@ -5567,7 +8389,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -5999,7 +8822,8 @@
    ],
    "conf": 86.5,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6023,7 +8847,8 @@
    ],
    "conf": 89.2,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6047,7 +8872,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6071,7 +8897,8 @@
    ],
    "conf": 95.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6095,7 +8922,8 @@
    ],
    "conf": 80.0,
    "salience": 17,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6119,7 +8947,8 @@
    ],
    "conf": 91.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6143,7 +8972,8 @@
    ],
    "conf": 90.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6167,7 +8997,8 @@
    ],
    "conf": 70.3,
    "salience": 15,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 141,
@@ -6191,7 +9022,8 @@
    ],
    "conf": 94.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 144,
@@ -6527,7 +9359,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 144,
@@ -6551,7 +9384,8 @@
    ],
    "conf": 94.2,
    "salience": 0,
-   "band": 0
+   "band": 0,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 144,
@@ -6575,7 +9409,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 144,
@@ -6599,7 +9434,8 @@
    ],
    "conf": 91.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 144,
@@ -6623,7 +9459,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 145,
@@ -6719,7 +9556,8 @@
    ],
    "conf": 90.4,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 148,
@@ -6743,7 +9581,8 @@
    ],
    "conf": 86.4,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 148,
@@ -6767,7 +9606,8 @@
    ],
    "conf": 93.6,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 148,
@@ -6791,7 +9631,8 @@
    ],
    "conf": 95.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 150,
@@ -7031,7 +9872,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 150,
@@ -7055,7 +9897,8 @@
    ],
    "conf": 95.6,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 160,
@@ -7127,7 +9970,8 @@
    ],
    "conf": 95.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 160,
@@ -7273,6 +10117,299 @@
    "conf": 0.0,
    "salience": 12,
    "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "87C 87, INVESTIGATIONS",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    88,
+    3,
+    770,
+    21
+   ],
+   "bbox_old": [
+    82,
+    52,
+    770,
+    24
+   ],
+   "conf": 84.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "subdivisions",
+   "chars": 12,
+   "words": 1,
+   "bbox_new": [
+    836,
+    117,
+    151,
+    15
+   ],
+   "bbox_old": [
+    831,
+    168,
+    150,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ere dependent on the number of members in the various localities,",
+   "chars": 65,
+   "words": 11,
+   "bbox_new": [
+    236,
+    137,
+    827,
+    18
+   ],
+   "bbox_old": [
+    231,
+    186,
+    825,
+    21
+   ],
+   "conf": 90.1,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Union. The party line",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    746,
+    223,
+    279,
+    18
+   ],
+   "bbox_old": [
+    741,
+    273,
+    277,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "depending current program",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    567,
+    243,
+    435,
+    20
+   ],
+   "bbox_old": [
+    563,
+    293,
+    433,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Party\" which was adopted convention:",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    516,
+    371,
+    558,
+    19
+   ],
+   "bbox_old": [
+    512,
+    420,
+    556,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "7-14-69",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    565,
+    1567,
+    89,
+    16
+   ],
+   "bbox_old": [
+    565,
+    1603,
+    88,
+    15
+   ],
+   "conf": 91.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "The Communist USA, is divided into dis",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    234,
+    22,
+    573,
+    22
+   ],
+   "bbox_old": [
+    230,
+    74,
+    573,
+    22
+   ],
+   "conf": 90.6,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "organizations, into county, city, club",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    236,
+    47,
+    712,
+    21
+   ],
+   "bbox_old": [
+    232,
+    99,
+    712,
+    20
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "loyal support and defense of the Soviet Union, party line",
+   "chars": 57,
+   "words": 10,
+   "bbox_new": [
+    235,
+    175,
+    789,
+    21
+   ],
+   "bbox_old": [
+    231,
+    227,
+    789,
+    19
+   ],
+   "conf": 92.7,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "at a convention held",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    745,
+    262,
+    254,
+    21
+   ],
+   "bbox_old": [
+    742,
+    314,
+    253,
+    20
+   ],
+   "conf": 90.5,
+   "salience": 20,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 165,
+   "page_old": 410,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "12-31-37 to \u2018he present head-",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    542,
+    283,
+    496,
+    19
+   ],
+   "bbox_old": [
+    539,
+    334,
+    495,
+    20
+   ],
+   "conf": 83.4,
+   "salience": 18,
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 173,
@@ -7464,7 +10601,8 @@
    ],
    "conf": 89.0,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 173,
@@ -7488,7 +10626,8 @@
    ],
    "conf": 87.2,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 173,
@@ -7512,7 +10651,8 @@
    ],
    "conf": 88.8,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 173,
@@ -7536,7 +10676,32 @@
    ],
    "conf": 0.0,
    "salience": 21,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 183,
+   "page_old": 537,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1236,
+    4,
+    39,
+    1620
+   ],
+   "bbox_old": [
+    1223,
+    37,
+    41,
+    1620
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
   },
   {
    "page_new": 187,
@@ -7800,7 +10965,8 @@
    ],
    "conf": 94.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7824,7 +10990,8 @@
    ],
    "conf": 94.3,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7848,7 +11015,8 @@
    ],
    "conf": 88.6,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7872,7 +11040,8 @@
    ],
    "conf": 95.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7896,7 +11065,8 @@
    ],
    "conf": 93.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7920,7 +11090,8 @@
    ],
    "conf": 95.5,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 187,
@@ -7944,7 +11115,8 @@
    ],
    "conf": 96.0,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8256,7 +11428,8 @@
    ],
    "conf": 95.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8280,7 +11453,8 @@
    ],
    "conf": 93.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8304,7 +11478,8 @@
    ],
    "conf": 59.0,
    "salience": 12,
-   "band": 0
+   "band": 0,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8328,7 +11503,8 @@
    ],
    "conf": 86.8,
    "salience": 19,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8352,7 +11528,8 @@
    ],
    "conf": 91.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8376,7 +11553,8 @@
    ],
    "conf": 93.7,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8400,7 +11578,8 @@
    ],
    "conf": 93.2,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8424,7 +11603,8 @@
    ],
    "conf": 91.3,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 189,
@@ -8448,7 +11628,8 @@
    ],
    "conf": 92.3,
    "salience": 20,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 195,
@@ -8496,7 +11677,8 @@
    ],
    "conf": 0.0,
    "salience": 21,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   },
   {
    "page_new": 196,
@@ -8664,24 +11846,25 @@
    ],
    "conf": 0.0,
    "salience": 21,
-   "band": 1
+   "band": 1,
+   "flag": "hidden-in-2025"
   }
  ],
  "summary": {
   "pages_old": 1922,
   "pages_new": 197,
-  "pages_matched": 88,
-  "pages_ok": 29,
-  "ocr_pages": 58,
+  "pages_matched": 122,
+  "pages_ok": 56,
+  "ocr_pages": 112,
   "contents": "different",
-  "revealed_spans": 4,
-  "revealed_chars": 178,
-  "hidden_spans": 86,
-  "hidden_chars": 1738,
-  "image_spans": 4,
+  "revealed_spans": 11,
+  "revealed_chars": 622,
+  "hidden_spans": 111,
+  "hidden_chars": 2420,
+  "image_spans": 5,
   "bands": {
-   "0": 139,
-   "1": 90,
+   "0": 207,
+   "1": 122,
    "2": 0,
    "3": 0
   },

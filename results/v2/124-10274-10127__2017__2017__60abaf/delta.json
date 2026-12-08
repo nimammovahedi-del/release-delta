@@ -18,8 +18,25 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
+  {
+   "old": 138,
+   "new": 4,
+   "match": 0.559,
+   "inliers": 423,
+   "fit": 0.411,
+   "status": "poor-fit"
+  },
+  {
+   "old": 142,
+   "new": 76,
+   "match": 0.843,
+   "inliers": 61,
+   "fit": 0.196,
+   "status": "poor-fit"
+  },
   {
    "old": 177,
    "new": 177,
@@ -45,6 +62,55 @@
    "status": "poor-fit"
   },
   {
+   "old": 420,
+   "new": 260,
+   "match": 0.368,
+   "inliers": 10,
+   "fit": 0.173,
+   "status": "poor-fit"
+  },
+  {
+   "old": 136,
+   "new": 359,
+   "match": 0.597,
+   "inliers": 476,
+   "fit": 0.925,
+   "status": "ok",
+   "H": [
+    1.008503,
+    0.007389,
+    0.935084,
+    -0.000157,
+    0.993524,
+    7.429136,
+    6e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 34,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 467,
+   "new": 467,
+   "match": 0.461,
+   "inliers": 20,
+   "fit": 0.075,
+   "status": "poor-fit"
+  },
+  {
+   "old": 397,
+   "new": 514,
+   "match": 0.88,
+   "inliers": 437,
+   "fit": 0.419,
+   "status": "poor-fit"
+  },
+  {
    "old": 421,
    "new": 533,
    "match": 0.86,
@@ -66,6 +132,14 @@
    "match": 0.254,
    "inliers": 7,
    "fit": 0.109,
+   "status": "poor-fit"
+  },
+  {
+   "old": 460,
+   "new": 609,
+   "match": 0.839,
+   "inliers": 482,
+   "fit": 0.416,
    "status": "poor-fit"
   },
   {
@@ -214,13 +288,10 @@
   133,
   134,
   135,
-  136,
   137,
-  138,
   139,
   140,
   141,
-  142,
   143,
   144,
   145,
@@ -472,7 +543,6 @@
   394,
   395,
   396,
-  397,
   398,
   399,
   400,
@@ -495,7 +565,6 @@
   417,
   418,
   419,
-  420,
   422,
   423,
   424,
@@ -532,14 +601,12 @@
   457,
   458,
   459,
-  460,
   461,
   462,
   463,
   464,
   465,
   466,
-  467,
   468,
   469,
   470,
@@ -567,7 +634,6 @@
   1,
   2,
   3,
-  4,
   5,
   6,
   7,
@@ -639,7 +705,6 @@
   73,
   74,
   75,
-  76,
   77,
   78,
   79,
@@ -820,7 +885,6 @@
   257,
   258,
   259,
-  260,
   261,
   262,
   263,
@@ -919,7 +983,6 @@
   356,
   357,
   358,
-  359,
   360,
   361,
   362,
@@ -1027,7 +1090,6 @@
   464,
   465,
   466,
-  467,
   468,
   469,
   470,
@@ -1074,7 +1136,6 @@
   511,
   512,
   513,
-  514,
   515,
   516,
   517,
@@ -1166,7 +1227,6 @@
   606,
   607,
   608,
-  609,
   610,
   611,
   612,
@@ -1180,13 +1240,62 @@
   621,
   622
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 359,
+   "page_old": 136,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "C5 PY",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    971,
+    203,
+    135,
+    42
+   ],
+   "bbox_old": [
+    965,
+    198,
+    135,
+    42
+   ],
+   "conf": 69.5,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 359,
+   "page_old": 136,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MW 55151",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    22,
+    1571,
+    98,
+    13
+   ],
+   "bbox_old": [
+    9,
+    1574,
+    97,
+    14
+   ],
+   "conf": 83.0,
+   "salience": 2,
+   "band": 0
+  }
+ ],
  "summary": {
   "pages_old": 490,
   "pages_new": 623,
-  "pages_matched": 7,
-  "pages_ok": 0,
-  "ocr_pages": 0,
+  "pages_matched": 14,
+  "pages_ok": 1,
+  "ocr_pages": 2,
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
@@ -1194,12 +1303,12 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 0,
+   "0": 2,
    "1": 0,
    "2": 0,
    "3": 0
   },
-  "top_salience": 0,
+  "top_salience": 2,
   "reason_labels": []
  },
  "rescored": true

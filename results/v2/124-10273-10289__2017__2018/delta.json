@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -45,11 +46,331 @@
    "status": "poor-fit"
   },
   {
+   "old": 111,
+   "new": 129,
+   "match": 0.449,
+   "inliers": 8,
+   "fit": 0.2,
+   "status": "poor-fit"
+  },
+  {
+   "old": 112,
+   "new": 130,
+   "match": 0.535,
+   "inliers": 8,
+   "fit": 0.196,
+   "status": "poor-fit"
+  },
+  {
+   "old": 113,
+   "new": 131,
+   "match": 0.608,
+   "inliers": 19,
+   "fit": 0.429,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1222,
+   "new": 147,
+   "match": 0.43,
+   "inliers": 819,
+   "fit": 0.953,
+   "status": "ok",
+   "H": [
+    1.001383,
+    -0.003218,
+    -8.08447,
+    0.005052,
+    1.004669,
+    3.487776,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 25
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1410,
+   "new": 154,
+   "match": 0.458,
+   "inliers": 13,
+   "fit": 0.023,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1409,
+   "new": 156,
+   "match": 0.362,
+   "inliers": 386,
+   "fit": 0.9,
+   "status": "ok",
+   "H": [
+    0.987472,
+    -0.002575,
+    5.93139,
+    0.003695,
+    0.987834,
+    -9.004828,
+    3e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1302,
+   "new": 168,
+   "match": 0.802,
+   "inliers": 870,
+   "fit": 0.953,
+   "status": "ok",
+   "H": [
+    0.996625,
+    -0.002186,
+    5.200146,
+    0.001398,
+    1.002179,
+    4.053296,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1165,
+   "new": 172,
+   "match": 0.681,
+   "inliers": 29,
+   "fit": 0.293,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1182,
+   "new": 177,
+   "match": 0.368,
+   "inliers": 162,
+   "fit": 0.336,
+   "status": "poor-fit"
+  },
+  {
    "old": 190,
    "new": 190,
    "match": 0.28,
    "inliers": 5,
    "fit": 0.109,
+   "status": "poor-fit"
+  },
+  {
+   "old": 766,
+   "new": 213,
+   "match": 0.415,
+   "inliers": 29,
+   "fit": 0.345,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1058,
+   "new": 225,
+   "match": 0.378,
+   "inliers": 10,
+   "fit": 0.282,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1076,
+   "new": 229,
+   "match": 0.644,
+   "inliers": 8,
+   "fit": 0.106,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1085,
+   "new": 230,
+   "match": 0.612,
+   "inliers": 295,
+   "fit": 0.793,
+   "status": "ok",
+   "H": [
+    0.96263,
+    -0.005567,
+    -7.300204,
+    0.008049,
+    0.960075,
+    73.449302,
+    4e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 50
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1087,
+   "new": 232,
+   "match": 0.589,
+   "inliers": 305,
+   "fit": 0.803,
+   "status": "ok",
+   "H": [
+    0.970837,
+    0.001054,
+    -25.621752,
+    0.002134,
+    0.96214,
+    126.429429,
+    6e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 41
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 1088,
+   "new": 233,
+   "match": 0.639,
+   "inliers": 352,
+   "fit": 0.729,
+   "status": "ok",
+   "H": [
+    0.965309,
+    -0.005203,
+    46.680762,
+    0.009546,
+    0.960403,
+    137.055597,
+    8e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 37
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 484,
+   "new": 237,
+   "match": 0.36,
+   "inliers": 160,
+   "fit": 0.304,
+   "status": "poor-fit"
+  },
+  {
+   "old": 138,
+   "new": 245,
+   "match": 0.766,
+   "inliers": 176,
+   "fit": 0.852,
+   "status": "ok",
+   "H": [
+    1.004115,
+    -0.004427,
+    -10.557392,
+    0.007811,
+    0.998365,
+    8.022297,
+    6e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 64,
+    "hide": 63
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1458,
+   "new": 246,
+   "match": 0.532,
+   "inliers": 332,
+   "fit": 0.599,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1337,
+   "new": 250,
+   "match": 0.737,
+   "inliers": 64,
+   "fit": 0.284,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1527,
+   "new": 252,
+   "match": 0.557,
+   "inliers": 555,
+   "fit": 0.842,
+   "status": "ok",
+   "H": [
+    0.995733,
+    -0.00702,
+    11.689155,
+    0.005976,
+    0.989284,
+    -4.127954,
+    3e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1529,
+   "new": 263,
+   "match": 0.772,
+   "inliers": 7,
+   "fit": 0.285,
+   "status": "poor-fit"
+  },
+  {
+   "old": 465,
+   "new": 295,
+   "match": 0.523,
+   "inliers": 14,
+   "fit": 0.32,
+   "status": "poor-fit"
+  },
+  {
+   "old": 533,
+   "new": 296,
+   "match": 0.38,
+   "inliers": 6,
+   "fit": 0.457,
    "status": "poor-fit"
   },
   {
@@ -61,11 +382,259 @@
    "status": "unregistered"
   },
   {
+   "old": 1447,
+   "new": 338,
+   "match": 0.643,
+   "inliers": 15,
+   "fit": 0.103,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1364,
+   "new": 364,
+   "match": 0.709,
+   "inliers": 50,
+   "fit": 0.253,
+   "status": "poor-fit"
+  },
+  {
    "old": 367,
    "new": 365,
    "match": 0.518,
    "inliers": 7,
    "fit": 0.203,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1192,
+   "new": 371,
+   "match": 0.534,
+   "inliers": 807,
+   "fit": 0.834,
+   "status": "ok",
+   "H": [
+    1.003703,
+    -0.00372,
+    -0.218622,
+    0.000231,
+    0.994367,
+    6.779795,
+    -2e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 27
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1193,
+   "new": 372,
+   "match": 0.674,
+   "inliers": 845,
+   "fit": 0.877,
+   "status": "ok",
+   "H": [
+    1.002956,
+    -0.001733,
+    8.162267,
+    0.00119,
+    0.998783,
+    -49.594585,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 15
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1194,
+   "new": 373,
+   "match": 0.768,
+   "inliers": 773,
+   "fit": 0.826,
+   "status": "ok",
+   "H": [
+    0.983263,
+    -0.004374,
+    7.567783,
+    -0.001084,
+    0.986502,
+    -6.36163,
+    -4e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 23
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1233,
+   "new": 374,
+   "match": 0.742,
+   "inliers": 770,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    0.995007,
+    0.004883,
+    16.913328,
+    -0.008447,
+    0.997428,
+    -66.786589,
+    -4e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 13
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 335,
+   "new": 375,
+   "match": 0.739,
+   "inliers": 771,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    1.010192,
+    -0.000917,
+    -54.274028,
+    0.002397,
+    1.001825,
+    -17.429087,
+    1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1235,
+   "new": 376,
+   "match": 0.753,
+   "inliers": 848,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    1.001912,
+    -0.001709,
+    29.550971,
+    -0.000957,
+    0.997509,
+    -19.745518,
+    -2e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 13
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 337,
+   "new": 377,
+   "match": 0.599,
+   "inliers": 49,
+   "fit": 0.336,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1237,
+   "new": 378,
+   "match": 0.409,
+   "inliers": 16,
+   "fit": 0.324,
+   "status": "poor-fit"
+  },
+  {
+   "old": 341,
+   "new": 380,
+   "match": 0.469,
+   "inliers": 89,
+   "fit": 0.6,
+   "status": "ok",
+   "H": [
+    1.004521,
+    -0.002726,
+    21.442361,
+    -0.000734,
+    1.006508,
+    -142.911287,
+    -5e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 45,
+    "hide": 50
+   },
+   "revealed": 17,
+   "hidden": 8
+  },
+  {
+   "old": 1061,
+   "new": 383,
+   "match": 0.426,
+   "inliers": 28,
+   "fit": 0.378,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1086,
+   "new": 387,
+   "match": 0.6,
+   "inliers": 127,
+   "fit": 0.805,
+   "status": "ok",
+   "H": [
+    0.968916,
+    -0.002367,
+    93.636582,
+    0.001069,
+    0.963407,
+    -79.108366,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 42,
+    "hide": 44
+   },
+   "revealed": 2,
+   "hidden": 3
+  },
+  {
+   "old": 1014,
+   "new": 408,
+   "match": 0.43,
+   "inliers": 32,
+   "fit": 0.025,
    "status": "poor-fit"
   },
   {
@@ -75,6 +644,106 @@
    "inliers": 0,
    "fit": 0.398,
    "status": "poor-fit"
+  },
+  {
+   "old": 1255,
+   "new": 454,
+   "match": 0.568,
+   "inliers": 553,
+   "fit": 0.666,
+   "status": "ok",
+   "H": [
+    1.003363,
+    -0.001364,
+    -55.246584,
+    0.002484,
+    0.999036,
+    248.209177,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 12,
+   "hidden": 7
+  },
+  {
+   "old": 1436,
+   "new": 480,
+   "match": 0.747,
+   "inliers": 566,
+   "fit": 0.914,
+   "status": "ok",
+   "H": [
+    0.989501,
+    0.001223,
+    -18.796666,
+    0.004623,
+    0.989852,
+    -11.368084,
+    6e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 1,
+   "hidden": 2
+  },
+  {
+   "old": 1437,
+   "new": 481,
+   "match": 0.755,
+   "inliers": 750,
+   "fit": 0.839,
+   "status": "ok",
+   "H": [
+    0.987128,
+    -0.000888,
+    5.070116,
+    0.004403,
+    0.992866,
+    3.159584,
+    4e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 26
+   },
+   "revealed": 1,
+   "hidden": 3
+  },
+  {
+   "old": 1438,
+   "new": 482,
+   "match": 0.726,
+   "inliers": 648,
+   "fit": 0.882,
+   "status": "ok",
+   "H": [
+    0.982606,
+    0.001534,
+    -15.162714,
+    0.001301,
+    0.994003,
+    -27.114045,
+    3e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 16
+   },
+   "revealed": 0,
+   "hidden": 3
   },
   {
    "old": 485,
@@ -165,6 +834,22 @@
    "status": "poor-fit"
   },
   {
+   "old": 884,
+   "new": 684,
+   "match": 0.406,
+   "inliers": 11,
+   "fit": 0.02,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1274,
+   "new": 688,
+   "match": 0.429,
+   "inliers": 10,
+   "fit": 0.041,
+   "status": "poor-fit"
+  },
+  {
    "old": 694,
    "new": 694,
    "match": 0.403,
@@ -234,6 +919,14 @@
    "match": 0.267,
    "inliers": 4,
    "fit": 0.029,
+   "status": "poor-fit"
+  },
+  {
+   "old": 184,
+   "new": 917,
+   "match": 0.568,
+   "inliers": 11,
+   "fit": 0.033,
    "status": "poor-fit"
   },
   {
@@ -365,6 +1058,14 @@
    "status": "unregistered"
   },
   {
+   "old": 275,
+   "new": 1325,
+   "match": 0.814,
+   "inliers": 7,
+   "fit": 0.072,
+   "status": "poor-fit"
+  },
+  {
    "old": 1342,
    "new": 1342,
    "match": 0.279,
@@ -386,6 +1087,14 @@
    "match": 0.806,
    "inliers": 11,
    "fit": 0.056,
+   "status": "poor-fit"
+  },
+  {
+   "old": 189,
+   "new": 1402,
+   "match": 0.817,
+   "inliers": 7,
+   "fit": 0.178,
    "status": "poor-fit"
   }
  ],
@@ -498,9 +1207,6 @@
   108,
   109,
   110,
-  111,
-  112,
-  113,
   114,
   115,
   116,
@@ -525,7 +1231,6 @@
   135,
   136,
   137,
-  138,
   139,
   140,
   141,
@@ -571,12 +1276,10 @@
   181,
   182,
   183,
-  184,
   185,
   186,
   187,
   188,
-  189,
   191,
   192,
   193,
@@ -661,7 +1364,6 @@
   272,
   273,
   274,
-  275,
   276,
   277,
   278,
@@ -720,13 +1422,10 @@
   332,
   333,
   334,
-  335,
   336,
-  337,
   338,
   339,
   340,
-  341,
   342,
   343,
   344,
@@ -848,7 +1547,6 @@
   462,
   463,
   464,
-  465,
   466,
   467,
   468,
@@ -867,7 +1565,6 @@
   481,
   482,
   483,
-  484,
   486,
   487,
   488,
@@ -914,7 +1611,6 @@
   530,
   531,
   532,
-  533,
   534,
   535,
   536,
@@ -1137,7 +1833,6 @@
   763,
   764,
   765,
-  766,
   767,
   768,
   769,
@@ -1253,7 +1948,6 @@
   881,
   882,
   883,
-  884,
   885,
   886,
   887,
@@ -1373,7 +2067,6 @@
   1010,
   1012,
   1013,
-  1014,
   1015,
   1016,
   1017,
@@ -1412,10 +2105,8 @@
   1055,
   1056,
   1057,
-  1058,
   1059,
   1060,
-  1061,
   1062,
   1063,
   1064,
@@ -1430,7 +2121,6 @@
   1073,
   1074,
   1075,
-  1076,
   1077,
   1078,
   1079,
@@ -1439,10 +2129,6 @@
   1082,
   1083,
   1084,
-  1085,
-  1086,
-  1087,
-  1088,
   1089,
   1090,
   1091,
@@ -1518,7 +2204,6 @@
   1162,
   1163,
   1164,
-  1165,
   1166,
   1167,
   1168,
@@ -1535,7 +2220,6 @@
   1179,
   1180,
   1181,
-  1182,
   1183,
   1184,
   1186,
@@ -1544,9 +2228,6 @@
   1189,
   1190,
   1191,
-  1192,
-  1193,
-  1194,
   1195,
   1196,
   1197,
@@ -1574,7 +2255,6 @@
   1219,
   1220,
   1221,
-  1222,
   1223,
   1224,
   1225,
@@ -1584,11 +2264,8 @@
   1229,
   1231,
   1232,
-  1233,
   1234,
-  1235,
   1236,
-  1237,
   1238,
   1239,
   1240,
@@ -1606,7 +2283,6 @@
   1252,
   1253,
   1254,
-  1255,
   1256,
   1257,
   1258,
@@ -1624,7 +2300,6 @@
   1271,
   1272,
   1273,
-  1274,
   1275,
   1276,
   1277,
@@ -1650,7 +2325,6 @@
   1299,
   1300,
   1301,
-  1302,
   1303,
   1304,
   1305,
@@ -1684,7 +2358,6 @@
   1334,
   1335,
   1336,
-  1337,
   1338,
   1339,
   1340,
@@ -1709,7 +2382,6 @@
   1361,
   1362,
   1363,
-  1364,
   1365,
   1366,
   1367,
@@ -1753,8 +2425,6 @@
   1406,
   1407,
   1408,
-  1409,
-  1410,
   1411,
   1412,
   1413,
@@ -1780,9 +2450,6 @@
   1433,
   1434,
   1435,
-  1436,
-  1437,
-  1438,
   1439,
   1440,
   1441,
@@ -1791,7 +2458,6 @@
   1444,
   1445,
   1446,
-  1447,
   1448,
   1449,
   1450,
@@ -1802,7 +2468,6 @@
   1455,
   1456,
   1457,
-  1458,
   1459,
   1460,
   1461,
@@ -1871,9 +2536,7 @@
   1524,
   1525,
   1526,
-  1527,
   1528,
-  1529,
   1530,
   1531,
   1532,
@@ -2108,9 +2771,6 @@
   126,
   127,
   128,
-  129,
-  130,
-  131,
   132,
   133,
   134,
@@ -2126,16 +2786,13 @@
   144,
   145,
   146,
-  147,
   148,
   149,
   150,
   151,
   152,
   153,
-  154,
   155,
-  156,
   157,
   158,
   159,
@@ -2147,16 +2804,13 @@
   165,
   166,
   167,
-  168,
   169,
   170,
   171,
-  172,
   173,
   174,
   175,
   176,
-  177,
   178,
   179,
   180,
@@ -2191,7 +2845,6 @@
   210,
   211,
   212,
-  213,
   214,
   215,
   216,
@@ -2203,19 +2856,13 @@
   222,
   223,
   224,
-  225,
   226,
   227,
   228,
-  229,
-  230,
   231,
-  232,
-  233,
   234,
   235,
   236,
-  237,
   238,
   239,
   240,
@@ -2223,14 +2870,10 @@
   242,
   243,
   244,
-  245,
-  246,
   247,
   248,
   249,
-  250,
   251,
-  252,
   253,
   254,
   255,
@@ -2241,7 +2884,6 @@
   260,
   261,
   262,
-  263,
   264,
   265,
   266,
@@ -2273,8 +2915,6 @@
   292,
   293,
   294,
-  295,
-  296,
   297,
   298,
   299,
@@ -2315,7 +2955,6 @@
   335,
   336,
   337,
-  338,
   339,
   340,
   341,
@@ -2341,29 +2980,17 @@
   361,
   362,
   363,
-  364,
   366,
   367,
   368,
   369,
   370,
-  371,
-  372,
-  373,
-  374,
-  375,
-  376,
-  377,
-  378,
   379,
-  380,
   381,
   382,
-  383,
   384,
   385,
   386,
-  387,
   388,
   389,
   390,
@@ -2384,7 +3011,6 @@
   405,
   406,
   407,
-  408,
   409,
   410,
   411,
@@ -2429,7 +3055,6 @@
   451,
   452,
   453,
-  454,
   455,
   456,
   457,
@@ -2455,9 +3080,6 @@
   477,
   478,
   479,
-  480,
-  481,
-  482,
   483,
   484,
   486,
@@ -2648,11 +3270,9 @@
   681,
   682,
   683,
-  684,
   685,
   686,
   687,
-  688,
   689,
   690,
   691,
@@ -2872,7 +3492,6 @@
   912,
   913,
   914,
-  917,
   918,
   920,
   921,
@@ -3264,7 +3883,6 @@
   1322,
   1323,
   1324,
-  1325,
   1326,
   1327,
   1328,
@@ -3338,7 +3956,6 @@
   1399,
   1400,
   1401,
-  1402,
   1403,
   1404,
   1405,
@@ -3354,26 +3971,2022 @@
   1415,
   1416
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 168,
+   "page_old": 1302,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "BLACK PANTHER PARTY (BPP)",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    152,
+    168,
+    375,
+    22
+   ],
+   "bbox_old": [
+    148,
+    164,
+    377,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 230,
+   "page_old": 1085,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    26,
+    100,
+    459,
+    119
+   ],
+   "bbox_old": [
+    34,
+    23,
+    478,
+    127
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 230,
+   "page_old": 1085,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    668,
+    117,
+    189,
+    94
+   ],
+   "bbox_old": [
+    703,
+    38,
+    198,
+    99
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 232,
+   "page_old": 1087,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "BLACK PANTHER PARTY\u2019",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    99,
+    426,
+    294,
+    32
+   ],
+   "bbox_old": [
+    129,
+    312,
+    304,
+    34
+   ],
+   "conf": 82.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 232,
+   "page_old": 1087,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    329,
+    167,
+    259,
+    86
+   ],
+   "bbox_old": [
+    365,
+    41,
+    268,
+    89
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 233,
+   "page_old": 1088,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    339,
+    161,
+    691,
+    134
+   ],
+   "bbox_old": [
+    303,
+    16,
+    724,
+    145
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 233,
+   "page_old": 1088,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    40,
+    1456,
+    1148,
+    90
+   ],
+   "bbox_old": [
+    0,
+    1370,
+    1199,
+    97
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 245,
+   "page_old": 138,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    15,
+    699,
+    36
+   ],
+   "bbox_old": [
+    10,
+    1,
+    699,
+    41
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 245,
+   "page_old": 138,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "MICHAEL",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    983,
+    576,
+    106,
+    17
+   ],
+   "bbox_old": [
+    997,
+    564,
+    107,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 252,
+   "page_old": 1527,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GRAY CONFIDENTIAL",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    194,
+    160,
+    888,
+    27
+   ],
+   "bbox_old": [
+    184,
+    159,
+    895,
+    32
+   ],
+   "conf": 94.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 371,
+   "page_old": 1192,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1X, ARRESTS OF BPP MEMBERS",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    147,
+    1135,
+    410,
+    20
+   ],
+   "bbox_old": [
+    150,
+    1128,
+    406,
+    21
+   ],
+   "conf": 93.4,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 371,
+   "page_old": 1192,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "B. Officers of West Suburban Chapter BPP",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    224,
+    684,
+    627,
+    21
+   ],
+   "bbox_old": [
+    226,
+    679,
+    622,
+    21
+   ],
+   "conf": 92.7,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 371,
+   "page_old": 1192,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "D. Officers of Joliet Branch BPP",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    224,
+    733,
+    504,
+    20
+   ],
+   "bbox_old": [
+    226,
+    728,
+    500,
+    20
+   ],
+   "conf": 93.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 372,
+   "page_old": 1193,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    0,
+    1199,
+    22
+   ],
+   "bbox_old": [
+    1,
+    48,
+    1193,
+    23
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 372,
+   "page_old": 1193,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    360,
+    48,
+    80,
+    81
+   ],
+   "bbox_old": [
+    350,
+    97,
+    79,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 372,
+   "page_old": 1193,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    773,
+    50,
+    116,
+    79
+   ],
+   "bbox_old": [
+    762,
+    98,
+    115,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 374,
+   "page_old": 1233,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    13,
+    0,
+    1200,
+    21
+   ],
+   "bbox_old": [
+    -4,
+    66,
+    1199,
+    31
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 374,
+   "page_old": 1233,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    780,
+    55,
+    130,
+    73
+   ],
+   "bbox_old": [
+    762,
+    128,
+    130,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 375,
+   "page_old": 335,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    23,
+    0,
+    1149,
+    20
+   ],
+   "bbox_old": [
+    76,
+    14,
+    1138,
+    22
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 375,
+   "page_old": 335,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    363,
+    46,
+    75,
+    81
+   ],
+   "bbox_old": [
+    413,
+    62,
+    74,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 375,
+   "page_old": 335,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    775,
+    48,
+    135,
+    79
+   ],
+   "bbox_old": [
+    821,
+    63,
+    134,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 376,
+   "page_old": 1235,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    23,
+    2,
+    1096,
+    27
+   ],
+   "bbox_old": [
+    -6,
+    21,
+    1091,
+    28
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 376,
+   "page_old": 1235,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    771,
+    56,
+    143,
+    70
+   ],
+   "bbox_old": [
+    739,
+    76,
+    142,
+    70
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 376,
+   "page_old": 1235,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    357,
+    60,
+    81,
+    73
+   ],
+   "bbox_old": [
+    326,
+    80,
+    80,
+    73
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Rockford: Branch BPP",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    461,
+    287,
+    347,
+    18
+   ],
+   "bbox_old": [
+    438,
+    427,
+    344,
+    18
+   ],
+   "conf": 92.8,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "During January, 1970, the following",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    368,
+    338,
+    529,
+    22
+   ],
+   "bbox_old": [
+    346,
+    477,
+    524,
+    22
+   ],
+   "conf": 95.8,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "individuals",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    219,
+    363,
+    160,
+    17
+   ],
+   "bbox_old": [
+    198,
+    503,
+    159,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "III, INFORMATION REGARDING VIOLENT ACTS,",
+   "chars": 40,
+   "words": 5,
+   "bbox_new": [
+    353,
+    972,
+    600,
+    23
+   ],
+   "bbox_old": [
+    334,
+    1109,
+    596,
+    25
+   ],
+   "conf": 90.4,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u201cWEAPONS, PLANS AND OF BPP",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    412,
+    989,
+    469,
+    35
+   ],
+   "bbox_old": [
+    393,
+    1126,
+    466,
+    37
+   ],
+   "conf": 89.2,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "At a.m,,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    361,
+    1092,
+    409,
+    22
+   ],
+   "bbox_old": [
+    343,
+    1230,
+    407,
+    24
+   ],
+   "conf": 90.5,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1969, a",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    210,
+    1117,
+    103,
+    21
+   ],
+   "bbox_old": [
+    192,
+    1257,
+    103,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at 5802 Calumet, Chicago,",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    561,
+    1193,
+    375,
+    22
+   ],
+   "bbox_old": [
+    543,
+    1330,
+    373,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "located in a south side Negro ghetto, were met with",
+   "chars": 51,
+   "words": 10,
+   "bbox_new": [
+    211,
+    1217,
+    775,
+    23
+   ],
+   "bbox_old": [
+    193,
+    1354,
+    772,
+    27
+   ],
+   "conf": 95.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "from at least two male Negroes.",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    332,
+    1243,
+    467,
+    22
+   ],
+   "bbox_old": [
+    314,
+    1381,
+    465,
+    24
+   ],
+   "conf": 94.7,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The first to arrive at the scene",
+   "chars": 32,
+   "words": 7,
+   "bbox_new": [
+    361,
+    1284,
+    715,
+    30
+   ],
+   "bbox_old": [
+    343,
+    1420,
+    712,
+    34
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "were JOHN GILHOOLY, white male, age 21; MICHAEL BRADY,",
+   "chars": 54,
+   "words": 9,
+   "bbox_new": [
+    207,
+    1321,
+    825,
+    22
+   ],
+   "bbox_old": [
+    190,
+    1458,
+    822,
+    27
+   ],
+   "conf": 90.8,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "male, age 26; and DANIEL COFFMAN, white male,",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    300,
+    1330,
+    682,
+    44
+   ],
+   "bbox_old": [
+    283,
+    1467,
+    680,
+    48
+   ],
+   "conf": 92.6,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "age All three officers were shot, according to",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    208,
+    1370,
+    779,
+    23
+   ],
+   "bbox_old": [
+    191,
+    1507,
+    777,
+    28
+   ],
+   "conf": 95.1,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the PD before they got their guns",
+   "chars": 33,
+   "words": 7,
+   "bbox_new": [
+    210,
+    1397,
+    790,
+    22
+   ],
+   "bbox_old": [
+    193,
+    1534,
+    788,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    360,
+    49,
+    73,
+    71
+   ],
+   "bbox_old": [
+    337,
+    190,
+    72,
+    70
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    772,
+    50,
+    110,
+    69
+   ],
+   "bbox_old": [
+    745,
+    192,
+    109,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Rockford Branch BPP",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    274,
+    312,
+    291,
+    20
+   ],
+   "bbox_old": [
+    254,
+    453,
+    289,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "officers of the Rockford Branch, Illinois",
+   "chars": 41,
+   "words": 6,
+   "bbox_new": [
+    260,
+    414,
+    623,
+    22
+   ],
+   "bbox_old": [
+    240,
+    555,
+    619,
+    21
+   ],
+   "conf": 93.3,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Captain",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    945,
+    695,
+    106,
+    21
+   ],
+   "bbox_old": [
+    922,
+    833,
+    105,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "7/22/69)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    946,
+    946,
+    128,
+    21
+   ],
+   "bbox_old": [
+    925,
+    1084,
+    127,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "INFORMATION VIOLENT",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    535,
+    1021,
+    437,
+    19
+   ],
+   "bbox_old": [
+    517,
+    1161,
+    435,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ACTS, WEAPONS, PLANS AND",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    533,
+    1046,
+    363,
+    23
+   ],
+   "bbox_old": [
+    515,
+    1185,
+    361,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "AIMS OF BPP",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    533,
+    1071,
+    165,
+    27
+   ],
+   "bbox_old": [
+    515,
+    1211,
+    165,
+    26
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 380,
+   "page_old": 341,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "6/3 und 4/69)",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    944,
+    1249,
+    194,
+    29
+   ],
+   "bbox_old": [
+    925,
+    1387,
+    193,
+    28
+   ],
+   "conf": 89.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 387,
+   "page_old": 1086,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "have formulated this matter.",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    229,
+    1270,
+    654,
+    21
+   ],
+   "bbox_old": [
+    143,
+    1399,
+    675,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 387,
+   "page_old": 1086,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "12/4/69)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    982,
+    1310,
+    116,
+    32
+   ],
+   "bbox_old": [
+    920,
+    1440,
+    119,
+    33
+   ],
+   "conf": 85.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 387,
+   "page_old": 1086,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "through door of the apartment, Upon",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    369,
+    224,
+    681,
+    27
+   ],
+   "bbox_old": [
+    286,
+    315,
+    703,
+    28
+   ],
+   "conf": 94.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 387,
+   "page_old": 1086,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "\u2018entering the apartment, Groth spotted a woman with a",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    224,
+    250,
+    796,
+    30
+   ],
+   "bbox_old": [
+    136,
+    342,
+    822,
+    31
+   ],
+   "conf": 94.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 387,
+   "page_old": 1086,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "MW 55178",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    111,
+    1423,
+    95,
+    21
+   ],
+   "bbox_old": [
+    22,
+    1559,
+    98,
+    22
+   ],
+   "conf": 74.5,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vi. BPP CONNECTIONS WITH",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    388,
+    241,
+    382,
+    19
+   ],
+   "bbox_old": [
+    441,
+    -9,
+    381,
+    19
+   ],
+   "conf": 86.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OTHER MILITANT GROUPS",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    464,
+    265,
+    320,
+    19
+   ],
+   "bbox_old": [
+    517,
+    14,
+    319,
+    19
+   ],
+   "conf": 95.3,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "advised that BPP the",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    456,
+    339,
+    516,
+    20
+   ],
+   "bbox_old": [
+    509,
+    88,
+    514,
+    21
+   ],
+   "conf": 95.8,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "local the Students for a Democratic Society",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    182,
+    364,
+    826,
+    24
+   ],
+   "bbox_old": [
+    236,
+    113,
+    824,
+    25
+   ],
+   "conf": 94.1,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(SDS) requesting money because the BPP needed between",
+   "chars": 53,
+   "words": 8,
+   "bbox_new": [
+    183,
+    390,
+    807,
+    25
+   ],
+   "bbox_old": [
+    237,
+    139,
+    805,
+    26
+   ],
+   "conf": 91.1,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "two and three hundred dollars for funds.",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    182,
+    414,
+    758,
+    22
+   ],
+   "bbox_old": [
+    236,
+    163,
+    756,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "11/7/69)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    947,
+    462,
+    116,
+    22
+   ],
+   "bbox_old": [
+    999,
+    211,
+    115,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "11/7/69)",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    947,
+    488,
+    116,
+    22
+   ],
+   "bbox_old": [
+    999,
+    237,
+    115,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vil, FINANCES",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    426,
+    538,
+    214,
+    26
+   ],
+   "bbox_old": [
+    480,
+    288,
+    213,
+    26
+   ],
+   "conf": 77.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chicago BPP Chapter on funds received",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    336,
+    591,
+    701,
+    26
+   ],
+   "bbox_old": [
+    390,
+    340,
+    699,
+    27
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\u2018from the following sources:",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    177,
+    622,
+    416,
+    21
+   ],
+   "bbox_old": [
+    231,
+    372,
+    414,
+    21
+   ],
+   "conf": 93.8,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    8,
+    1550,
+    1228,
+    61
+   ],
+   "bbox_old": [
+    64,
+    1298,
+    1222,
+    61
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Source advised FRED HAMPTON stated on October 25,",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    283,
+    1314,
+    743,
+    27
+   ],
+   "bbox_old": [
+    339,
+    1065,
+    740,
+    26
+   ],
+   "conf": 95.6,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "1969, that while at a fund raising party given by LUCY",
+   "chars": 54,
+   "words": 11,
+   "bbox_new": [
+    132,
+    1344,
+    822,
+    23
+   ],
+   "bbox_old": [
+    188,
+    1094,
+    819,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "1754 North Wells Street, Chicago, he received",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    315,
+    1369,
+    685,
+    22
+   ],
+   "bbox_old": [
+    371,
+    1119,
+    682,
+    22
+   ],
+   "conf": 95.9,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "$1,500.96 the MONTGOMERY has been publicly",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    130,
+    1391,
+    930,
+    28
+   ],
+   "bbox_old": [
+    186,
+    1141,
+    927,
+    28
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "as a supporter of the so~called \"New Left\" both",
+   "chars": 47,
+   "words": 9,
+   "bbox_new": [
+    299,
+    1419,
+    716,
+    22
+   ],
+   "bbox_old": [
+    355,
+    1169,
+    713,
+    22
+   ],
+   "conf": 93.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "philosophically",
+   "chars": 15,
+   "words": 1,
+   "bbox_new": [
+    129,
+    1446,
+    227,
+    23
+   ],
+   "bbox_old": [
+    186,
+    1196,
+    226,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 454,
+   "page_old": 1255,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "GROUPS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    681,
+    1596,
+    89,
+    17
+   ],
+   "bbox_old": [
+    735,
+    1345,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 480,
+   "page_old": 1436,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1533,
+    782,
+    34
+   ],
+   "bbox_old": [
+    17,
+    1559,
+    793,
+    38
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 480,
+   "page_old": 1436,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    784,
+    109,
+    217,
+    55
+   ],
+   "bbox_old": [
+    814,
+    117,
+    221,
+    56
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 480,
+   "page_old": 1436,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    758,
+    1406,
+    217,
+    63
+   ],
+   "bbox_old": [
+    786,
+    1434,
+    221,
+    64
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 481,
+   "page_old": 1437,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    378,
+    1545,
+    842,
+    41
+   ],
+   "bbox_old": [
+    381,
+    1558,
+    861,
+    43
+   ],
+   "conf": 0.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 481,
+   "page_old": 1437,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    11,
+    11,
+    1190,
+    42
+   ],
+   "bbox_old": [
+    6,
+    2,
+    1212,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 481,
+   "page_old": 1437,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    807,
+    109,
+    214,
+    50
+   ],
+   "bbox_old": [
+    815,
+    102,
+    218,
+    51
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 481,
+   "page_old": 1437,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    804,
+    1357,
+    228,
+    58
+   ],
+   "bbox_old": [
+    815,
+    1368,
+    233,
+    59
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 482,
+   "page_old": 1438,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "32989647 1439",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    205,
+    1514,
+    228,
+    35
+   ],
+   "bbox_old": [
+    223,
+    1557,
+    234,
+    36
+   ],
+   "conf": 76.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 482,
+   "page_old": 1438,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    725,
+    14,
+    278,
+    123
+   ],
+   "bbox_old": [
+    754,
+    40,
+    284,
+    124
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 482,
+   "page_old": 1438,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    763,
+    1481,
+    224,
+    54
+   ],
+   "bbox_old": [
+    793,
+    1524,
+    229,
+    55
+   ],
+   "conf": 0.0,
+   "salience": 22,
+   "band": 1
+  }
+ ],
  "summary": {
   "pages_old": 1636,
   "pages_new": 1417,
-  "pages_matched": 46,
-  "pages_ok": 0,
-  "ocr_pages": 0,
+  "pages_matched": 92,
+  "pages_ok": 20,
+  "ocr_pages": 40,
   "contents": "different",
-  "revealed_spans": 0,
-  "revealed_chars": 0,
-  "hidden_spans": 0,
-  "hidden_chars": 0,
-  "image_spans": 0,
+  "revealed_spans": 6,
+  "revealed_chars": 280,
+  "hidden_spans": 33,
+  "hidden_chars": 604,
+  "image_spans": 12,
   "bands": {
-   "0": 0,
-   "1": 0,
+   "0": 44,
+   "1": 39,
    "2": 0,
    "3": 0
   },
-  "top_salience": 0,
+  "top_salience": 32,
   "reason_labels": []
  },
  "rescored": true

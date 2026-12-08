@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 892,
    "fit": 0.961,
    "status": "ok",
+   "H": [
+    0.99865,
+    0.030871,
+    -45.894409,
+    -0.033208,
+    1.009856,
+    -29.763477,
+    2e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 13,
     "hide": 12
@@ -46,6 +58,17 @@
    "inliers": 966,
    "fit": 0.966,
    "status": "ok",
+   "H": [
+    1.000646,
+    0.036844,
+    -54.621289,
+    -0.038512,
+    1.01608,
+    -28.799634,
+    2e-06,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 13,
     "hide": 9
@@ -60,20 +83,53 @@
    "inliers": 1239,
    "fit": 0.923,
    "status": "ok",
+   "H": [
+    0.994378,
+    0.030684,
+    -44.619024,
+    -0.03606,
+    1.013705,
+    -28.10163,
+    -3e-06,
+    -1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 13,
     "hide": 9
    },
    "revealed": 1,
    "hidden": 0
+  },
+  {
+   "old": 0,
+   "new": 4,
+   "match": 0.487,
+   "inliers": 874,
+   "fit": 0.922,
+   "status": "ok",
+   "H": [
+    0.988463,
+    0.028987,
+    -39.681393,
+    -0.040025,
+    1.006055,
+    -17.549461,
+    -3e-06,
+    -6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  0
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
-  0,
-  4
+  0
  ],
  "spans": [
   {
@@ -171,24 +227,48 @@
    "conf": 0.0,
    "salience": 46,
    "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    158,
+    1798,
+    1080,
+    54
+   ],
+   "bbox_old": [
+    144,
+    1791,
+    1077,
+    89
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
   }
  ],
  "summary": {
   "pages_old": 4,
   "pages_new": 5,
-  "pages_matched": 3,
-  "pages_ok": 3,
-  "ocr_pages": 6,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
   "contents": "same",
-  "revealed_spans": 2,
+  "revealed_spans": 3,
   "revealed_chars": 12,
   "hidden_spans": 0,
   "hidden_chars": 0,
-  "image_spans": 1,
+  "image_spans": 2,
   "bands": {
    "0": 2,
    "1": 1,
-   "2": 1,
+   "2": 2,
    "3": 0
   },
   "top_salience": 46,

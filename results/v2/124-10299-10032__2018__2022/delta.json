@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -27,11 +28,22 @@
    "inliers": 597,
    "fit": 0.831,
    "status": "ok",
+   "H": [
+    1.232645,
+    -0.000387,
+    86.320382,
+    -0.004164,
+    1.223188,
+    38.318062,
+    -2e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 10,
     "hide": 6
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -49,6 +61,17 @@
    "inliers": 353,
    "fit": 0.779,
    "status": "ok",
+   "H": [
+    1.300038,
+    -0.000906,
+    -116.394585,
+    -0.003152,
+    1.284347,
+    49.563087,
+    -5e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 29,
     "hide": 30
@@ -64,31 +87,6 @@
  ],
  "unmatched_new_pages": [],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "eleased under the John F. Kennedy",
-   "chars": 33,
-   "words": 6,
-   "bbox_new": [
-    451,
-    1330,
-    425,
-    26
-   ],
-   "bbox_old": [
-    294,
-    1052,
-    342,
-    21
-   ],
-   "conf": 94.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 2,
    "page_old": 3,
@@ -319,7 +317,7 @@
   "hidden_chars": 6,
   "image_spans": 7,
   "bands": {
-   "0": 2,
+   "0": 1,
    "1": 3,
    "2": 5,
    "3": 0

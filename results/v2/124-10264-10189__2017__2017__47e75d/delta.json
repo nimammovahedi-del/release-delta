@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -44,6 +45,339 @@
    },
    "revealed": 2,
    "hidden": 2
+  },
+  {
+   "old": 75,
+   "new": 21,
+   "match": 0.684,
+   "inliers": 1394,
+   "fit": 0.805,
+   "status": "ok",
+   "H": [
+    0.984996,
+    -0.001064,
+    29.25351,
+    0.000699,
+    0.999609,
+    15.296316,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 20
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 76,
+   "new": 24,
+   "match": 0.634,
+   "inliers": 800,
+   "fit": 0.893,
+   "status": "ok",
+   "H": [
+    0.985091,
+    0.00459,
+    -0.796321,
+    -0.004626,
+    0.981519,
+    23.931896,
+    2e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 24
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 77,
+   "new": 25,
+   "match": 0.701,
+   "inliers": 902,
+   "fit": 0.949,
+   "status": "ok",
+   "H": [
+    0.981668,
+    0.000962,
+    2.638158,
+    -0.005659,
+    0.984084,
+    15.497075,
+    -4e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 78,
+   "new": 26,
+   "match": 0.704,
+   "inliers": 1129,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    0.984591,
+    0.002421,
+    5.056531,
+    -0.002149,
+    0.989363,
+    6.925871,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 79,
+   "new": 27,
+   "match": 0.581,
+   "inliers": 1430,
+   "fit": 0.873,
+   "status": "ok",
+   "H": [
+    0.973626,
+    -0.00041,
+    7.518921,
+    -0.005154,
+    0.97813,
+    14.661112,
+    -9e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 18
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 80,
+   "new": 28,
+   "match": 0.682,
+   "inliers": 1209,
+   "fit": 0.811,
+   "status": "ok",
+   "H": [
+    1.004921,
+    -0.002712,
+    17.751627,
+    0.007628,
+    0.996307,
+    -24.233938,
+    8e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 26
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 84,
+   "new": 42,
+   "match": 0.678,
+   "inliers": 1394,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    0.998259,
+    -0.005122,
+    -14.671272,
+    0.001059,
+    0.996754,
+    -4.581502,
+    -4e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 18
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 159,
+   "new": 49,
+   "match": 0.403,
+   "inliers": 31,
+   "fit": 0.639,
+   "status": "ok",
+   "H": [
+    0.853368,
+    0.337206,
+    79.854646,
+    -0.182727,
+    1.327512,
+    -448.389744,
+    -0.000293,
+    0.000352,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 6
+   },
+   "revealed": 20,
+   "hidden": 1
+  },
+  {
+   "old": 86,
+   "new": 63,
+   "match": 0.694,
+   "inliers": 840,
+   "fit": 0.92,
+   "status": "ok",
+   "H": [
+    1.004041,
+    -0.000418,
+    -6.276168,
+    0.001265,
+    1.000845,
+    -5.69574,
+    2e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 19
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 116,
+   "new": 75,
+   "match": 0.383,
+   "inliers": 28,
+   "fit": 0.346,
+   "status": "poor-fit"
+  },
+  {
+   "old": 71,
+   "new": 110,
+   "match": 0.516,
+   "inliers": 648,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    0.960943,
+    -0.021825,
+    44.960459,
+    0.018729,
+    0.969438,
+    23.293373,
+    -5e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 24
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 72,
+   "new": 111,
+   "match": 0.499,
+   "inliers": 739,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    0.972964,
+    -0.003108,
+    9.879455,
+    -0.001358,
+    0.972621,
+    15.558398,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 33,
+    "hide": 23
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 73,
+   "new": 133,
+   "match": 0.416,
+   "inliers": 1210,
+   "fit": 0.794,
+   "status": "ok",
+   "H": [
+    0.982151,
+    0.003629,
+    -3.144932,
+    -0.005717,
+    0.986293,
+    14.200911,
+    -3e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 27
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 74,
+   "new": 185,
+   "match": 0.728,
+   "inliers": 725,
+   "fit": 0.808,
+   "status": "ok",
+   "H": [
+    0.967591,
+    -0.001165,
+    4.863488,
+    0.001435,
+    0.973025,
+    16.089795,
+    2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 25
+   },
+   "revealed": 1,
+   "hidden": 1
   },
   {
    "old": 190,
@@ -157,22 +491,10 @@
   68,
   69,
   70,
-  71,
-  72,
-  73,
-  74,
-  75,
-  76,
-  77,
-  78,
-  79,
-  80,
   81,
   82,
   83,
-  84,
   85,
-  86,
   87,
   88,
   89,
@@ -202,7 +524,6 @@
   113,
   114,
   115,
-  116,
   117,
   118,
   119,
@@ -245,7 +566,6 @@
   156,
   157,
   158,
-  159,
   160,
   161,
   162,
@@ -382,14 +702,8 @@
   18,
   19,
   20,
-  21,
   22,
   23,
-  24,
-  25,
-  26,
-  27,
-  28,
   29,
   30,
   31,
@@ -403,14 +717,12 @@
   39,
   40,
   41,
-  42,
   43,
   44,
   45,
   46,
   47,
   48,
-  49,
   50,
   51,
   52,
@@ -424,7 +736,6 @@
   60,
   61,
   62,
-  63,
   64,
   65,
   66,
@@ -436,7 +747,6 @@
   72,
   73,
   74,
-  75,
   76,
   77,
   78,
@@ -471,8 +781,6 @@
   107,
   108,
   109,
-  110,
-  111,
   112,
   113,
   114,
@@ -494,7 +802,6 @@
   130,
   131,
   132,
-  133,
   134,
   135,
   136,
@@ -546,7 +853,6 @@
   182,
   183,
   184,
-  185,
   186,
   187,
   188,
@@ -688,27 +994,1035 @@
    "conf": 0.0,
    "salience": 21,
    "band": 1
+  },
+  {
+   "page_new": 21,
+   "page_old": 75,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Subject to Criminal Sanctions",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    491,
+    1443,
+    351,
+    30
+   ],
+   "bbox_old": [
+    471,
+    1431,
+    357,
+    30
+   ],
+   "conf": 96.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 21,
+   "page_old": 75,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    603,
+    987,
+    453,
+    94
+   ],
+   "bbox_old": [
+    584,
+    973,
+    461,
+    94
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 21,
+   "page_old": 75,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "NATIONAL SECURITY INFORMATION",
+   "chars": 29,
+   "words": 3,
+   "bbox_new": [
+    372,
+    1346,
+    507,
+    37
+   ],
+   "bbox_old": [
+    351,
+    1334,
+    516,
+    38
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 21,
+   "page_old": 75,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    363,
+    1022,
+    407,
+    99
+   ],
+   "bbox_old": [
+    340,
+    1008,
+    414,
+    99
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 24,
+   "page_old": 76,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    708,
+    259,
+    412,
+    136
+   ],
+   "bbox_old": [
+    719,
+    243,
+    420,
+    141
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 28,
+   "page_old": 80,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MATION",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    749,
+    1281,
+    115,
+    66
+   ],
+   "bbox_old": [
+    736,
+    1312,
+    116,
+    67
+   ],
+   "conf": 74.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 28,
+   "page_old": 80,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    748,
+    350,
+    453,
+    108
+   ],
+   "bbox_old": [
+    732,
+    369,
+    458,
+    111
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 28,
+   "page_old": 80,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    460,
+    998,
+    482,
+    115
+   ],
+   "bbox_old": [
+    444,
+    1026,
+    485,
+    116
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 42,
+   "page_old": 84,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SECURITY INFORMATION",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    571,
+    1362,
+    346,
+    42
+   ],
+   "bbox_old": [
+    590,
+    1361,
+    343,
+    44
+   ],
+   "conf": 94.5,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 42,
+   "page_old": 84,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    713,
+    530,
+    439,
+    110
+   ],
+   "bbox_old": [
+    728,
+    531,
+    436,
+    111
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 42,
+   "page_old": 84,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "to Criminal Sanctions",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    563,
+    1459,
+    261,
+    22
+   ],
+   "bbox_old": [
+    584,
+    1459,
+    260,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 42,
+   "page_old": 84,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    470,
+    1099,
+    402,
+    109
+   ],
+   "bbox_old": [
+    489,
+    1099,
+    399,
+    110
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "EMERGENCY DETENTION ACT_",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    144,
+    428,
+    431,
+    28
+   ],
+   "bbox_old": [
+    -173,
+    736,
+    557,
+    54
+   ],
+   "conf": 88.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ND, 27",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    229,
+    109,
+    39,
+    10
+   ],
+   "bbox_old": [
+    37,
+    437,
+    48,
+    13
+   ],
+   "conf": 78.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STA\u2019",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    244,
+    130,
+    46,
+    16
+   ],
+   "bbox_old": [
+    49,
+    457,
+    58,
+    19
+   ],
+   "conf": 56.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Memorandum",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    141,
+    158,
+    325,
+    50
+   ],
+   "bbox_old": [
+    -96,
+    467,
+    397,
+    83
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "S, pate: 9/21/71",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    197,
+    251,
+    647,
+    28
+   ],
+   "bbox_old": [
+    -44,
+    561,
+    715,
+    85
+   ],
+   "conf": 76.7,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "R. Cotter to Miller-memorandum 9/17/71, caption\u00e9d as above,",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    278,
+    580,
+    840,
+    35
+   ],
+   "bbox_old": [
+    -33,
+    915,
+    957,
+    43
+   ],
+   "conf": 86.1,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of Emergency Detention Act (EDA) and",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    541,
+    613,
+    493,
+    26
+   ],
+   "bbox_old": [
+    312,
+    955,
+    535,
+    29
+   ],
+   "conf": 96.2,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "would be made as to how our Security Index (SI) Program",
+   "chars": 55,
+   "words": 11,
+   "bbox_new": [
+    368,
+    642,
+    733,
+    29
+   ],
+   "bbox_old": [
+    78,
+    985,
+    833,
+    39
+   ],
+   "conf": 95.6,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "be and used without EDA. Director noted \"Expedite.\"",
+   "chars": 51,
+   "words": 8,
+   "bbox_new": [
+    283,
+    671,
+    855,
+    33
+   ],
+   "bbox_old": [
+    -54,
+    1013,
+    1001,
+    54
+   ],
+   "conf": 92.1,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "our Security Index is a list of those individuals who",
+   "chars": 53,
+   "words": 10,
+   "bbox_new": [
+    446,
+    767,
+    655,
+    24
+   ],
+   "bbox_old": [
+    157,
+    1113,
+    760,
+    61
+   ],
+   "conf": 96.1,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as subversives who represent a potential danger to the",
+   "chars": 54,
+   "words": 9,
+   "bbox_new": [
+    408,
+    796,
+    699,
+    25
+   ],
+   "bbox_old": [
+    95,
+    1143,
+    829,
+    73
+   ],
+   "conf": 95.1,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "security time of emergency and who wuld have been apprehended",
+   "chars": 61,
+   "words": 10,
+   "bbox_new": [
+    256,
+    826,
+    876,
+    24
+   ],
+   "bbox_old": [
+    -148,
+    1175,
+    1099,
+    97
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "under the provisions of EDA. offact,",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    312,
+    855,
+    643,
+    24
+   ],
+   "bbox_old": [
+    -69,
+    1218,
+    840,
+    90
+   ],
+   "conf": 94.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "passage of Title of the Internal Security Act of 1950, the",
+   "chars": 58,
+   "words": 11,
+   "bbox_new": [
+    298,
+    884,
+    745,
+    25
+   ],
+   "bbox_old": [
+    -102,
+    1246,
+    967,
+    109
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "containing which hasjust been repealed. Prior to 1950, SI",
+   "chars": 57,
+   "words": 9,
+   "bbox_new": [
+    241,
+    913,
+    809,
+    25
+   ],
+   "bbox_old": [
+    -210,
+    1279,
+    1082,
+    130
+   ],
+   "conf": 94.9,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive supported by joint resolution of House and Senate.~",
+   "chars": 61,
+   "words": 9,
+   "bbox_new": [
+    217,
+    971,
+    879,
+    27
+   ],
+   "bbox_old": [
+    -280,
+    1345,
+    1203,
+    168
+   ],
+   "conf": 92.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "it amended Title 18, U.S. Code,",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    727,
+    1058,
+    407,
+    25
+   ],
+   "bbox_old": [
+    489,
+    1448,
+    477,
+    100
+   ],
+   "conf": 95.8,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "language be imprisoned or. \u201cotherwise detained",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    314,
+    1069,
+    814,
+    47
+   ],
+   "bbox_old": [
+    -159,
+    1463,
+    1122,
+    235
+   ],
+   "conf": 86.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "States except pursuant to an",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    323,
+    1110,
+    357,
+    32
+   ],
+   "bbox_old": [
+    -154,
+    1599,
+    576,
+    144
+   ],
+   "conf": 75.8,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Act EDA, however, would apparently preclude any",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    336,
+    1015,
+    776,
+    43
+   ],
+   "bbox_old": [
+    -96,
+    1397,
+    1038,
+    193
+   ],
+   "conf": 95.3,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 49,
+   "page_old": 159,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DOMINICAN INDEX",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    692,
+    366,
+    230,
+    41
+   ],
+   "bbox_old": [
+    516,
+    727,
+    226,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 63,
+   "page_old": 86,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    702,
+    315,
+    452,
+    94
+   ],
+   "bbox_old": [
+    706,
+    319,
+    452,
+    94
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 110,
+   "page_old": 71,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pp SECRET",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    480,
+    142,
+    164,
+    51
+   ],
+   "bbox_old": [
+    454,
+    109,
+    170,
+    55
+   ],
+   "conf": 68.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 133,
+   "page_old": 73,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ATION,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    783,
+    1331,
+    87,
+    34
+   ],
+   "bbox_old": [
+    794,
+    1337,
+    88,
+    34
+   ],
+   "conf": 93.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 133,
+   "page_old": 73,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INFORM",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    675,
+    1346,
+    107,
+    27
+   ],
+   "bbox_old": [
+    684,
+    1352,
+    108,
+    27
+   ],
+   "conf": 87.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 133,
+   "page_old": 73,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sanctions",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    689,
+    1406,
+    108,
+    25
+   ],
+   "bbox_old": [
+    698,
+    1413,
+    109,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 133,
+   "page_old": 73,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    101,
+    1052,
+    474,
+    184
+   ],
+   "bbox_old": [
+    101,
+    1053,
+    482,
+    187
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 133,
+   "page_old": 73,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    438,
+    985,
+    405,
+    117
+   ],
+   "bbox_old": [
+    444,
+    986,
+    411,
+    119
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 185,
+   "page_old": 74,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    464,
+    1188,
+    432,
+    115
+   ],
+   "bbox_old": [
+    475,
+    1203,
+    446,
+    118
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 185,
+   "page_old": 74,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    505,
+    1104,
+    395,
+    104
+   ],
+   "bbox_old": [
+    518,
+    1116,
+    408,
+    106
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
   }
  ],
  "summary": {
   "pages_old": 279,
   "pages_new": 235,
-  "pages_matched": 6,
-  "pages_ok": 1,
-  "ocr_pages": 2,
+  "pages_matched": 20,
+  "pages_ok": 14,
+  "ocr_pages": 28,
   "contents": "different",
-  "revealed_spans": 0,
-  "revealed_chars": 0,
-  "hidden_spans": 2,
-  "hidden_chars": 0,
-  "image_spans": 2,
+  "revealed_spans": 9,
+  "revealed_chars": 462,
+  "hidden_spans": 11,
+  "hidden_chars": 65,
+  "image_spans": 8,
   "bands": {
-   "0": 2,
-   "1": 2,
+   "0": 26,
+   "1": 20,
    "2": 0,
    "3": 0
   },
-  "top_salience": 21,
+  "top_salience": 31,
   "reason_labels": []
  },
  "rescored": true

@@ -21,6 +21,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -81,6 +82,39 @@
    "status": "poor-fit"
   },
   {
+   "old": 26,
+   "new": 204,
+   "match": 0.623,
+   "inliers": 51,
+   "fit": 0.632,
+   "status": "ok",
+   "H": [
+    1.04555,
+    -0.011633,
+    28.174611,
+    -0.005786,
+    1.045628,
+    -0.514593,
+    -6e-06,
+    -1.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 62,
+    "hide": 34
+   },
+   "revealed": 2,
+   "hidden": 11
+  },
+  {
+   "old": 28,
+   "new": 206,
+   "match": 0.414,
+   "inliers": 9,
+   "fit": 0.357,
+   "status": "poor-fit"
+  },
+  {
    "old": 10,
    "new": 207,
    "match": 0.489,
@@ -94,6 +128,14 @@
    "match": 0.547,
    "inliers": 54,
    "fit": 0.462,
+   "status": "poor-fit"
+  },
+  {
+   "old": 31,
+   "new": 214,
+   "match": 0.638,
+   "inliers": 11,
+   "fit": 0.256,
    "status": "poor-fit"
   },
   {
@@ -152,12 +194,9 @@
   22,
   23,
   25,
-  26,
   27,
-  28,
   29,
   30,
-  31,
   32,
   33,
   34
@@ -362,15 +401,12 @@
   199,
   201,
   202,
-  204,
   205,
-  206,
   208,
   209,
   210,
   211,
   213,
-  214,
   215,
   217,
   219,
@@ -1477,27 +1513,339 @@
    "conf": 0.0,
    "salience": 21,
    "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "not",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1112,
+    866,
+    44,
+    18
+   ],
+   "bbox_old": [
+    1025,
+    818,
+    41,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "COMMITTEE FOR REPEAL OF THE MC CARRAN ACT",
+   "chars": 41,
+   "words": 8,
+   "bbox_new": [
+    372,
+    1305,
+    632,
+    22
+   ],
+   "bbox_old": [
+    335,
+    1223,
+    588,
+    21
+   ],
+   "conf": 94.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "includ-",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1051,
+    625,
+    103,
+    21
+   ],
+   "bbox_old": [
+    970,
+    595,
+    97,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "On July 10, 1963, a source advised that the Fruit",
+   "chars": 49,
+   "words": 10,
+   "bbox_new": [
+    322,
+    1353,
+    763,
+    27
+   ],
+   "bbox_old": [
+    289,
+    1269,
+    711,
+    25
+   ],
+   "conf": 94.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "of Islam a (NOI)",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    166,
+    1380,
+    901,
+    25
+   ],
+   "bbox_old": [
+    144,
+    1293,
+    839,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "is to protect officials property of the NOI, assure",
+   "chars": 51,
+   "words": 9,
+   "bbox_new": [
+    169,
+    1431,
+    854,
+    29
+   ],
+   "bbox_old": [
+    147,
+    1342,
+    795,
+    26
+   ],
+   "conf": 94.3,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "compliance of members with NOI teachings and to prepare for",
+   "chars": 59,
+   "words": 10,
+   "bbox_new": [
+    166,
+    1458,
+    921,
+    30
+   ],
+   "bbox_old": [
+    144,
+    1366,
+    857,
+    27
+   ],
+   "conf": 95.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "of Armageddon,\" of the FOI are required",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    306,
+    1485,
+    749,
+    28
+   ],
+   "bbox_old": [
+    275,
+    1391,
+    696,
+    26
+   ],
+   "conf": 91.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "military drill and are afforded the oppor-",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    445,
+    1512,
+    655,
+    28
+   ],
+   "bbox_old": [
+    405,
+    1415,
+    608,
+    24
+   ],
+   "conf": 94.4,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    980,
+    126,
+    228,
+    84
+   ],
+   "bbox_old": [
+    904,
+    125,
+    215,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    595,
+    154,
+    157,
+    47
+   ],
+   "bbox_old": [
+    540,
+    149,
+    148,
+    45
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    294,
+    1165,
+    356,
+    90
+   ],
+   "bbox_old": [
+    261,
+    1095,
+    333,
+    83
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 204,
+   "page_old": 26,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    951,
+    1554,
+    218,
+    44
+   ],
+   "bbox_old": [
+    874,
+    1450,
+    201,
+    40
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
   }
  ],
  "summary": {
   "pages_old": 35,
   "pages_new": 845,
-  "pages_matched": 12,
-  "pages_ok": 1,
-  "ocr_pages": 2,
+  "pages_matched": 15,
+  "pages_ok": 2,
+  "ocr_pages": 4,
   "contents": "different",
-  "revealed_spans": 1,
-  "revealed_chars": 16,
-  "hidden_spans": 9,
-  "hidden_chars": 194,
-  "image_spans": 1,
+  "revealed_spans": 2,
+  "revealed_chars": 57,
+  "hidden_spans": 20,
+  "hidden_chars": 457,
+  "image_spans": 5,
   "bands": {
-   "0": 10,
-   "1": 10,
+   "0": 11,
+   "1": 22,
    "2": 0,
    "3": 0
   },
-  "top_salience": 24,
+  "top_salience": 30,
   "reason_labels": []
  },
  "rescored": true
