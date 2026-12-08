@@ -62,6 +62,6 @@ jobs:
         run: |
           git config user.name "release-delta bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for s in $SLUGS; do git add "results/$s" "images/$s-manifest.json" 2>/dev/null || true; done
+          for s in $SLUGS; do git add "results/$s" 2>/dev/null || true; git add "images/$s-manifest.json" 2>/dev/null || true; done
           git commit -qm "Collection results: $SLUGS" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
