@@ -35,6 +35,7 @@ BROWSER_UA = {
 }
 RETRIES = 3
 CREST_UA = "Overlaid research bot (+https://github.com/nimammovahedi-del/release-delta)"
+FINAL = []              # [final url, status] of the last crest_get
 DISCOVER_ERRORS = []     # problems met while discovering documents; written to versions.json
 
 
@@ -77,7 +78,7 @@ def throttle(url):
         _last[0] = time.time()
 
 
-def http_get(url, headers, timeout, sink=None):
+def http_get(url, headers, timeout, sink=None, final=None):
     """GET with retries. Wayback hosts get a pause between requests and a longer backoff on 429/503."""
     last = None
     tries = RETRIES + (2 if is_archive(url) else 0)
@@ -86,6 +87,8 @@ def http_get(url, headers, timeout, sink=None):
             throttle(url)
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=timeout) as r:
+                if final is not None:
+                    final[:] = [r.geturl(), r.status]
                 if sink:
                     shutil.copyfileobj(r, sink)
                     return None
@@ -243,7 +246,8 @@ class Blocked(Exception):
 def crest_get(url):
     """GET an HTML page from the CIA reading room (honest UA, throttled). Raises Blocked on 403/captcha."""
     try:
-        body = http_get(url, {"User-Agent": CREST_UA, "Accept": "text/html"}, 60).decode("utf-8", "replace")
+        body = http_get(url, {"User-Agent": CREST_UA, "Accept": "text/html,application/xhtml+xml",
+                              "Accept-Language": "en-US,en;q=0.9"}, 60, final=FINAL).decode("utf-8", "replace")
     except Exception as e:
         if getattr(e, "code", None) in (401, 403, 429):
             raise Blocked(f"HTTP {e.code} from {url}")
@@ -308,14 +312,14 @@ def plan_crest(cfg, root, report):
     try:
         for topic in disc["topics"]:
             for pg in range(pages):
-                url = disc["search_url"].format(query=urllib.request.quote(topic)) + (f"?page={pg}" if pg else "")
+                url = disc["search_url"].format(query=urllib.request.quote(topic.lower())) + (f"?page={pg}" if pg else "")
                 log("search", topic, "page", pg)
                 try:
                     body = crest_get(url)
                     res = parse_results(body)
                     if not res:
                         links = sorted(set(re.findall(r'href="([^"]*readingroom/[^"]{0,80})"', body)))[:8]
-                        DISCOVER_ERRORS.append(f"no results parsed for {topic!r} page {pg} ({url}): {len(body)} bytes, "
+                        DISCOVER_ERRORS.append(f"no results parsed for {topic!r} page {pg} ({url}): {len(body)} bytes, final={FINAL}, "
                                                f"title={re.findall(r'<title>(.*?)</title>', body, re.S)[:1]}, sample links={links}, "
                                                f"head={re.sub(chr(10) + '+', ' ', body[:200])!r}")
                 except Blocked:
