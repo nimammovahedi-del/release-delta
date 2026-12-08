@@ -99,7 +99,7 @@ def page(path, title, body, desc=None, active=None):
 <form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
-<div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} First collection: the JFK Assassination Records, from the National Archives' releases of 2017 to 2025. More collections are on the way.</p></div>
+<div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers. More are on the way.</p></div>
 <div><div class="lbl" style="margin-bottom:10px">Explore</div><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
 <div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a></div>
 </div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
@@ -221,10 +221,10 @@ def build():
         if len(hid_cards) == 3:
             break
     icons = [
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14" fill="#A1FFCB" stroke="none"/><rect x="8" y="44" width="56" height="14"/><rect x="8" y="68" width="68" height="14"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14"/><rect x="8" y="44" width="56" height="14" fill="#FFA08C" stroke="none"/><rect x="8" y="68" width="68" height="14"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="60" width="18" height="28"/><rect x="38" y="36" width="18" height="52"/><rect x="68" y="8" width="18" height="80" fill="#A1FFCB" stroke="none"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="8" width="52" height="68"/><rect x="36" y="20" width="52" height="68" fill="#232323" stroke="#fff"/><path d="M48 54h28M48 64h20" stroke="#A1FFCB"/></svg>']
+        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14" fill="#7CF5B0" stroke="none"/><rect x="8" y="44" width="56" height="14"/><rect x="8" y="68" width="68" height="14"/></svg>',
+        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14"/><rect x="8" y="44" width="56" height="14" fill="#FF6B4A" stroke="none"/><rect x="8" y="68" width="68" height="14"/></svg>',
+        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="60" width="18" height="28"/><rect x="38" y="36" width="18" height="52"/><rect x="68" y="8" width="18" height="80" fill="#7CF5B0" stroke="none"/></svg>',
+        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="8" width="52" height="68"/><rect x="36" y="20" width="52" height="68" fill="#111111" stroke="#fff"/><path d="M48 54h28M48 64h20" stroke="#7CF5B0"/></svg>']
     how_cards = [("01", "Revealed", "Text that was blacked out or whited out in the older release and can be read in the newer one. Shown in green."),
                  ("02", "Hidden again", "Text you could read in the older release that the newer release covers up. Rare, and worth a look. Shown in coral."),
                  ("03", "Importance", "Every change gets a score. Names, file numbers, agencies and long passages score higher. Major, Notable and Minor sort the rest from noise."),
@@ -239,8 +239,8 @@ def build():
                 f'<input class="slider" type="range" min="0" max="100" value="{pos}" aria-label="Wipe between the {a} and {b} release"></div>')
     n_fbi = next((c["n"]["r"] for r in recs if r["rif"] == "124-10287-10403" for c in r["comps"] if c["old"] == "2017" and c["new"] == "2018"), 7)
     feats = [
-        ("104-10123-10169", "2022-2023", "cia-new", "CIA · 2022 → 2023 · Major", "Four names restored to a CIA security clearance list",
-         "Pett, Robinson, Scotti and Young were blank in 2022. The 2023 release shows them.", ""),
+        ("157-10011-10121", "2017-2018", "wiley-old", "CIA · 2017 → 2018 · Hidden again", "A name readable in 2017, blank in 2018",
+         "The subject line of a 1974 security memo read Charles William Wiley. A year later it was covered again.", ""),
         ("124-10287-10403", "2017-2018", "fbi-new", "FBI · 2017 → 2018 · Major", "A weapons list behind an anti-Castro raid",
          "Recoilless rifle, 2½ pounds of C-4, time delay devices: the passage the FBI held back in 2017.", ""),
         ("104-10012-10024", "2018-2022", None, "CIA · 2018 → 2022 · Major", "“He is identified KGB and served in Mexico City from 1961–71”",
@@ -271,7 +271,7 @@ def build():
         return STATUS[c["status"]].replace(" up", "")
     colls_html = "".join(
         (f'<a href="{c["url"]}" class="on"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></a>' if c["status"] == "live" and c["url"]
-         else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in COLLS)
+         else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in sorted(COLLS, key=lambda c: c["status"] != "live"))
     n_all = len(meta) or len(recs)
     n_changed = len(recs)
     AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department"}
@@ -329,27 +329,30 @@ def build():
 <div style="padding:0"><div class="sect-h"><h2>Start here</h2></div>{start_cards}</div></section>""",
          desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {len(jfk['releases'])} releases.", active="/collections/")
 
+    n_live = sum(1 for c in COLLS if c["status"] == "live")
+    all_docs = totals["records_compared"] + sum(len(x["docs"]) for x in EXTRA.values())
+    all_rev = totals["revealed"] + sum(x["totals"]["revealed"] for x in EXTRA.values())
+    all_hid = n_hidden_text + sum(x["totals"]["hidden"] for x in EXTRA.values())
+    hstats = [("Collections live", n_live, ""), ("Documents compared", all_docs, ""),
+              ("Passages revealed", all_rev, "mint"), ("Hidden again", all_hid, "coral")]
+    home_stats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in hstats)
+    legend = ('<section class="sect legend"><span><i class="k r"></i><b>Revealed</b> <span class="muted">blacked out before, readable now</span></span>'
+              '<span><i class="k h"></i><b>Hidden again</b> <span class="muted">readable before, blacked out now</span></span>'
+              '<span class="muted">Every change links to the page, with a slider to wipe between versions.</span>'
+              '<a class="lbl" href="/how/">How it works →</a></section>')
     home = f"""
 <section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">Government records, release by release</div>
 <div class="display">See what<br>they covered.</div>
+<p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
 <form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
 <div class="qtags"><span class="lbl plain">Try</span><a href="/search/?q=Oswald">Oswald</a><a href="/search/?q=Mexico+City">Mexico City</a><a href="/search/?q=DOJ">Justice Dept</a><a href="/search/?q=Castro">Castro</a><a href="/search/?q=KGB">KGB</a></div>
-<p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
 <div class="colls">{colls_html}<a href="/collections/" class="all">All collections →</a></div></div>
 <div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
 <a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
-<section class="row c4 stats4" style="padding:0">{stat_html}</section>
-{rel_section}
+<section class="row c4 stats4" style="padding:0">{home_stats}</section>
 <section class="sect"><div class="sect-h"><h2>Finds worth a look</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
 <div class="row c3 finds" style="border-bottom:0">{fcards}</div></section>
-<section class="row"><div style="display:flex;flex-direction:column;gap:18px"><div class="lbl">Hidden again</div>
-<div class="bigq">In 2017 the subject line read <span class="hl-c">Charles William Wiley</span>. In 2018 it was blank again.</div>
-<p class="muted">{n_hidden_text:,} passages could be read in an earlier release and are covered in a later one. Some are real re-redactions; some are scan differences, so every one links to the page.</p>
-<div class="hero-actions" style="margin-top:6px"><a class="btn" href="/hidden/">See all hidden again</a><a class="btn ghost" href="/r/157-10011-10121/#2017-2018">Open the Wiley memo</a></div></div>
-<div style="padding:0;background:var(--soft)"><div class="stagewrap">{wipe("wiley-old", "wiley-new", "2017", "2018", 55, "Security memo on Charles William Wiley, 1974")}</div></div></section>
-<section class="sect dark"><div class="sect-h"><h2>How to read a difference</h2><span class="lbl hide-xs">Four things to know</span></div><div class="cards">{cards}</div></section>
-<section class="cta"><div class="lbl" style="margin-bottom:20px">Search {len(recs):,} records with changes</div><div class="display up">Search the files</div>
-<form class="searchbar" action="/search/"><input name="q" placeholder="A name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form></section>"""
+{legend}"""
     page("/", f"{NAME}: what each new release of government records revealed", home)
 
     # ---------- reveals ----------
@@ -400,27 +403,27 @@ def build():
 <div class="stat dark"><span class="lbl">Pages lined up so far</span><b data-count="{totals['pages']}">{totals['pages']:,}</b></div></section>
 """ + step("01", "Collect every release", "<p>We download each version of each record from the official release lists. In the JFK collection, a record can appear in up to six releases between 2017 and 2025, with fewer black boxes each time.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true">
 <g font-family="Geist Mono,monospace" font-size="12">
-<g transform="translate(20,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#232323"/><rect x="12" y="34" width="50" height="8" fill="#232323"/><rect x="12" y="50" width="66" height="8" fill="#232323"/><rect x="12" y="66" width="40" height="8" fill="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2017</text></g>
-<g transform="translate(120,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2018</text></g>
-<g transform="translate(220,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#FFA08C" stroke="#232323"/><rect x="12" y="82" width="60" height="8" fill="#232323"/><text x="0" y="145">2022</text></g>
-<g transform="translate(320,40)"><rect width="90" height="120" fill="#fff" stroke="#232323"/><rect x="12" y="18" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="34" width="50" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="50" width="66" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="66" width="40" height="8" fill="#A1FFCB" stroke="#232323"/><rect x="12" y="82" width="60" height="8" fill="#A1FFCB" stroke="#232323"/><text x="0" y="145">2025</text></g>
-<path d="M20 225H410" stroke="#232323"/><g fill="#232323"><rect x="16" y="221" width="8" height="8"/><rect x="116" y="221" width="8" height="8"/><rect x="216" y="221" width="8" height="8"/><rect x="316" y="221" width="8" height="8"/><rect x="402" y="221" width="8" height="8"/></g>
+<g transform="translate(20,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#111111"/><rect x="12" y="34" width="50" height="8" fill="#111111"/><rect x="12" y="50" width="66" height="8" fill="#111111"/><rect x="12" y="66" width="40" height="8" fill="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2017</text></g>
+<g transform="translate(120,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2018</text></g>
+<g transform="translate(220,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#FF6B4A" stroke="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2022</text></g>
+<g transform="translate(320,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="82" width="60" height="8" fill="#7CF5B0" stroke="#111111"/><text x="0" y="145">2025</text></g>
+<path d="M20 225H410" stroke="#111111"/><g fill="#111111"><rect x="16" y="221" width="8" height="8"/><rect x="116" y="221" width="8" height="8"/><rect x="216" y="221" width="8" height="8"/><rect x="316" y="221" width="8" height="8"/><rect x="402" y="221" width="8" height="8"/></g>
 <text x="20" y="250">ONE RECORD, FOUR RELEASES</text></g></svg>""") + step("02", "Line up the pages", "<p>Old scans are shifted, tilted or scaled differently. We match each old page to its new page and line it up using hundreds of landmarks on the page. Then we check how much of the ink lands in the same place.</p><p>Pages that line up badly are left out rather than guessed. So far 90% of page pairs line up at 98% or better.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
 <g transform="translate(40,30) rotate(-4)"><rect width="140" height="180" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><rect x="16" y="24" width="100" height="8" fill="#8A8A8A"/><rect x="16" y="44" width="80" height="8" fill="#8A8A8A"/><rect x="16" y="64" width="108" height="8" fill="#8A8A8A"/><rect x="16" y="84" width="60" height="8" fill="#8A8A8A"/></g>
 <text x="40" y="240">OLD SCAN: SHIFTED, TILTED</text>
-<path d="M200 120h40" stroke="#232323" stroke-width="1.5"/><path d="M234 114l8 6-8 6" fill="none" stroke="#232323" stroke-width="1.5"/>
-<g transform="translate(260,30)"><rect width="140" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="100" height="8" fill="#232323"/><rect x="16" y="44" width="80" height="8" fill="#232323"/><rect x="16" y="64" width="108" height="8" fill="#232323"/><rect x="16" y="84" width="60" height="8" fill="#232323"/>
-<g stroke="#1E9E5A" stroke-width="1.5"><circle cx="16" cy="24" r="4" fill="#A1FFCB"/><circle cx="116" cy="28" r="4" fill="#A1FFCB"/><circle cx="124" cy="68" r="4" fill="#A1FFCB"/><circle cx="76" cy="88" r="4" fill="#A1FFCB"/></g></g>
+<path d="M200 120h40" stroke="#111111" stroke-width="1.5"/><path d="M234 114l8 6-8 6" fill="none" stroke="#111111" stroke-width="1.5"/>
+<g transform="translate(260,30)"><rect width="140" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="100" height="8" fill="#111111"/><rect x="16" y="44" width="80" height="8" fill="#111111"/><rect x="16" y="64" width="108" height="8" fill="#111111"/><rect x="16" y="84" width="60" height="8" fill="#111111"/>
+<g stroke="#0B8A47" stroke-width="1.5"><circle cx="16" cy="24" r="4" fill="#7CF5B0"/><circle cx="116" cy="28" r="4" fill="#7CF5B0"/><circle cx="124" cy="68" r="4" fill="#7CF5B0"/><circle cx="76" cy="88" r="4" fill="#7CF5B0"/></g></g>
 <text x="260" y="240">LINED UP</text></g></svg>""", True) + step("03", "Find what changed", "<p>With the pages on top of each other, we look for places where a black or white box came off and text appeared (green), or where readable text was covered (coral). Then we read just those areas with text recognition.</p><p>On every record page you can click a box to read its text, or drag across the page to wipe between the two releases.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
-<g transform="translate(20,30)"><rect width="180" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="148" height="8" fill="#232323"/><rect x="16" y="44" width="148" height="22" fill="#232323"/><rect x="16" y="76" width="120" height="8" fill="#232323"/><rect x="16" y="96" width="148" height="8" fill="#232323"/><rect x="16" y="116" width="90" height="8" fill="#232323"/></g>
+<g transform="translate(20,30)"><rect width="180" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="148" height="8" fill="#111111"/><rect x="16" y="44" width="148" height="22" fill="#111111"/><rect x="16" y="76" width="120" height="8" fill="#111111"/><rect x="16" y="96" width="148" height="8" fill="#111111"/><rect x="16" y="116" width="90" height="8" fill="#111111"/></g>
 <text x="20" y="240">OLDER RELEASE</text>
-<g transform="translate(220,30)"><rect width="180" height="180" fill="#fff" stroke="#232323"/><rect x="16" y="24" width="148" height="8" fill="#232323"/>
-<rect x="12" y="40" width="156" height="30" fill="#A1FFCB" stroke="#1E9E5A"/><text x="20" y="53" font-size="10">KOSTIKOV, BORN 17 MARCH</text><text x="20" y="65" font-size="10">SERVED IN MEXICO CITY</text>
-<rect x="16" y="76" width="120" height="8" fill="#232323"/><rect x="12" y="92" width="156" height="16" fill="#FFA08C" stroke="#C23A22"/><rect x="16" y="116" width="90" height="8" fill="#232323"/></g>
+<g transform="translate(220,30)"><rect width="180" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="148" height="8" fill="#111111"/>
+<rect x="12" y="40" width="156" height="30" fill="#7CF5B0" stroke="#0B8A47"/><text x="20" y="53" font-size="10">KOSTIKOV, BORN 17 MARCH</text><text x="20" y="65" font-size="10">SERVED IN MEXICO CITY</text>
+<rect x="16" y="76" width="120" height="8" fill="#111111"/><rect x="12" y="92" width="156" height="16" fill="#FF6B4A" stroke="#B42B10"/><rect x="16" y="116" width="90" height="8" fill="#111111"/></g>
 <text x="220" y="240">NEWER RELEASE: WHAT CHANGED</text></g></svg>""") + step("04", "Rate what matters", "<p>Every change gets an importance score. Names, file numbers, agencies and long passages score higher. Release stamps, page numbers and other markings are filtered out.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
-<rect x="20" y="30" width="380" height="54" fill="#232323"/><text x="34" y="52" fill="#fff">MAJOR</text><text x="34" y="72" fill="#A1FFCB" font-family="Geist,sans-serif" font-size="14">Names, file numbers, agencies, long passages</text>
-<rect x="20" y="96" width="290" height="54" fill="#A1FFCB" stroke="#232323"/><text x="34" y="118">NOTABLE</text><text x="34" y="138" font-family="Geist,sans-serif" font-size="14">Real text, shorter or less certain</text>
-<rect x="20" y="162" width="180" height="54" fill="#fff" stroke="#232323"/><text x="34" y="184">MINOR</text><text x="34" y="204" font-family="Geist,sans-serif" font-size="14">Fragments, single words</text>
+<rect x="20" y="30" width="380" height="54" fill="#111111"/><text x="34" y="52" fill="#fff">MAJOR</text><text x="34" y="72" fill="#7CF5B0" font-family="Geist,sans-serif" font-size="14">Names, file numbers, agencies, long passages</text>
+<rect x="20" y="96" width="290" height="54" fill="#7CF5B0" stroke="#111111"/><text x="34" y="118">NOTABLE</text><text x="34" y="138" font-family="Geist,sans-serif" font-size="14">Real text, shorter or less certain</text>
+<rect x="20" y="162" width="180" height="54" fill="#fff" stroke="#111111"/><text x="34" y="184">MINOR</text><text x="34" y="204" font-family="Geist,sans-serif" font-size="14">Fragments, single words</text>
 <rect x="220" y="162" width="180" height="54" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><text x="234" y="184" fill="#8A8A8A">FILTERED OUT</text><text x="234" y="204" fill="#8A8A8A" font-family="Geist,sans-serif" font-size="14">Stamps, page numbers</text>
 <text x="20" y="246">EVERY CHANGE GETS A SCORE</text></g></svg>""", True) + f"""
 {rel_section}
