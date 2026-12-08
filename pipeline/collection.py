@@ -420,7 +420,7 @@ def cdx_vault_pages(disc):
     for page in range(int(disc.get("max_cdx_pages", 60))):
         url = disc["cdx_list"] + (("&resumeKey=" + urllib.request.quote(resume)) if resume else "")
         log("cdx list page", page)
-        raw = http_get(url, {"User-Agent": CREST_UA}, 180).decode("utf-8", "replace")
+        raw = http_get(url, {"User-Agent": CREST_UA}, 100).decode("utf-8", "replace")
         lines = raw.split("\n")
         resume = ""
         if "" in [l.strip() for l in lines]:
