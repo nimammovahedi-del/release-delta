@@ -34,6 +34,8 @@ BROWSER_UA = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 RETRIES = 3
+CREST_UA = "Overlaid research bot (+https://github.com/nimammovahedi-del/release-delta)"
+DISCOVER_ERRORS = []     # problems met while discovering documents; written to versions.json
 
 
 def log(*a):
@@ -68,7 +70,7 @@ def is_archive(url):
 
 
 def throttle(url):
-    if SLEEP and is_archive(url):
+    if SLEEP and (is_archive(url) or "cia.gov" in url):
         wait = _last[0] + SLEEP - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -106,6 +108,8 @@ def fetch(url, dest):
         shutil.copyfile(local, dest)
         return
     headers = dict(BROWSER_UA)
+    if "cia.gov" in url:
+        headers["User-Agent"] = CREST_UA
     if "justice.gov" in url:
         headers["Cookie"] = "justiceGovAgeVerified=true"     # age-gate cookie (UNVERIFIED name)
     with open(dest + ".part", "wb") as fh:
@@ -230,10 +234,159 @@ def discover_doc(disc, efta, hint, resolved):
     return {"reason": "no status-200 Wayback capture under any data set (tried %s)" % ",".join(map(str, order))}
 
 
+# ---------------------------------------------------------------- CIA CREST discovery
+
+class Blocked(Exception):
+    pass
+
+
+def crest_get(url):
+    """GET an HTML page from the CIA reading room (honest UA, throttled). Raises Blocked on 403/captcha."""
+    try:
+        body = http_get(url, {"User-Agent": CREST_UA, "Accept": "text/html"}, 60).decode("utf-8", "replace")
+    except Exception as e:
+        if getattr(e, "code", None) in (401, 403, 429):
+            raise Blocked(f"HTTP {e.code} from {url}")
+        raise
+    low = body[:6000].lower()
+    if "captcha" in low or "just a moment" in low or "access denied" in low:
+        raise Blocked(f"bot challenge page from {url}")
+    return body
+
+
+def norm_title(t):
+    import html
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t)).lower()
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9]+", " ", t)).strip()
+
+
+RESULT_RE = re.compile(r'href="(?:https://www\.cia\.gov)?/readingroom/document/([a-z0-9][a-z0-9-]*)"[^>]*>(.*?)</a>', re.S | re.I)
+
+
+def parse_results(page):
+    """[(doc_id, title_html)] from a search results page, in order, without repeats."""
+    out, seen = [], set()
+    for m in RESULT_RE.finditer(page):
+        if m.group(1) not in seen and m.group(2).strip():
+            seen.add(m.group(1))
+            out.append((m.group(1).lower(), m.group(2)))
+    return out
+
+
+def parse_doc_page(page, doc_id):
+    import html
+    text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", page)))
+    months = {m: i + 1 for i, m in enumerate("january february march april may june july august september october november december".split())}
+
+    def date_after(*labels):
+        for label in labels:
+            m = re.search(label + r"\s*:?\s*(\d{4})[/-](\d{2})[/-](\d{2})", text, re.I)
+            if m:
+                return f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            m = re.search(label + r"\s*:?\s*([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})", text, re.I)
+            if m and m.group(1).lower() in months:
+                return f"{m.group(3)}-{months[m.group(1).lower()]:02d}-{int(m.group(2)):02d}"
+        return ""
+    pdf = re.search(r'href="((?:https://www\.cia\.gov)?/readingroom/docs/[^"]+?\.pdf)"', page, re.I)
+    url = pdf.group(1) if pdf else f"/readingroom/docs/{doc_id.upper()}.pdf"
+    if url.startswith("/"):
+        url = "https://www.cia.gov" + url
+    return {"created": date_after("Document Creation Date", "Publication Date", "Creation Date"),
+            "released": date_after("Release Decision Date", "Document Release Date"), "pdf": url}
+
+
+def plan_crest(cfg, root, report):
+    """Search the reading room for each seed topic, group hits by normalized title, look up the document
+    page of every hit in a group with 2+ distinct CIA-RDP ids, regroup by title + document date, and keep
+    groups that still have 2+ ids. Returns (documents, versions) like plan_discover."""
+    disc = cfg["discover"]
+    cap_pairs = int(os.environ.get("MAX_DOCS") or disc.get("max_groups", 150))
+    pages = int(disc.get("pages_per_topic", 3))
+    groups = {}
+    hits = {}                      # doc_id -> {title, topics}
+    stats = {"searches": 0, "hits": 0, "title_groups": 0, "doc_pages": 0}
+    try:
+        for topic in disc["topics"]:
+            for pg in range(pages):
+                url = disc["search_url"].format(query=urllib.request.quote(topic)) + (f"?page={pg}" if pg else "")
+                log("search", topic, "page", pg)
+                try:
+                    res = parse_results(crest_get(url))
+                except Blocked:
+                    raise
+                except Exception as e:
+                    DISCOVER_ERRORS.append(f"search {topic!r} page {pg}: {type(e).__name__} {str(e)[:120]}")
+                    break
+                stats["searches"] += 1
+                if not res:
+                    break
+                for did, title in res:
+                    h = hits.setdefault(did, {"title": re.sub(r"<[^>]+>", "", title).strip(), "topics": []})
+                    if topic not in h["topics"]:
+                        h["topics"].append(topic)
+        stats["hits"] = len(hits)
+        by_title = {}
+        for did, h in hits.items():
+            nt = norm_title(h["title"])
+            if len(nt.replace(" ", "")) >= 15:
+                by_title.setdefault(nt, []).append(did)
+        cands = {t: ids for t, ids in by_title.items() if len(ids) >= 2}
+        stats["title_groups"] = len(cands)
+        log(f"{len(hits)} hits, {len(cands)} title groups with 2+ ids")
+        budget = int(disc.get("max_doc_pages", 700))
+        for nt, ids in sorted(cands.items(), key=lambda kv: -len(kv[1])):
+            for did in ids:
+                if stats["doc_pages"] >= budget:
+                    break
+                try:
+                    meta = parse_doc_page(crest_get(f"https://www.cia.gov/readingroom/document/{did}"), did)
+                except Blocked:
+                    raise
+                except Exception as e:
+                    DISCOVER_ERRORS.append(f"document page {did}: {type(e).__name__} {str(e)[:120]}")
+                    continue
+                stats["doc_pages"] += 1
+                hits[did].update(meta)
+                groups.setdefault((nt, meta["created"]), []).append(did)
+    except Blocked as e:
+        DISCOVER_ERRORS.append(f"BLOCKED, stopped without trying to evade: {e}")
+        log("BLOCKED", e)
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    documents, versions = {}, []
+    final = [(k, ids) for k, ids in groups.items() if len(ids) >= 2 and k[1]]
+    final.sort(key=lambda kv: (-len(kv[1]), kv[0]))
+    for (nt, created), ids in final[:cap_pairs]:
+        key = re.sub(r"[^a-z0-9]+", "-", nt)[:40].strip("-") + "-" + hashlib.sha1(f"{nt}|{created}".encode()).hexdigest()[:6]
+        ids = sorted(ids, key=lambda d: (hits[d].get("released") or created, d))
+        if len(ids) > 2:
+            ids = [ids[0], ids[-1]]
+        info = {"efta": key, "title": hits[ids[0]]["title"], "document_date": created, "topics": hits[ids[0]]["topics"],
+                "ids": ids, "versions": [], "skipped": None}
+        documents[key] = info
+        used = set()
+        for did in ids:
+            m = hits[did]
+            date = m.get("released") or created or today
+            vid = did if did not in used else did + "-b"
+            used.add(vid)
+            v = {"id": vid, "tok": f"{key}~{vid}", "doc": key, "date": date, "kind": "crest",
+                 "label": f"CIA reading room copy {did.upper()}", "timestamp": "", "digest": "",
+                 "sources": [{"name": "PDF", "urls": [m["pdf"]]}]}
+            info["versions"].append({k: v[k] for k in ("id", "kind", "date", "timestamp", "digest", "label")})
+            versions.append(v)
+    DISCOVER_STATS.update(stats, groups_found=len(final), groups_kept=len(documents))
+    return documents, versions
+
+
+DISCOVER_STATS = {}
+
+
 def plan_discover(cfg, root, report):
     """Returns (documents, versions): documents[efta] = info dict, versions = flat list of version
     dicts (id, tok, doc, date, sources) in document then date order."""
     disc = cfg["discover"]
+    if disc.get("mode") == "crest":
+        return plan_crest(cfg, root, report)
     seed = json.load(open(os.path.join(root, disc["seed"])))
     ids = seed["ids"]
     cap = os.environ.get("MAX_DOCS")
@@ -372,7 +525,12 @@ def main(slug, root=ROOT, config=None, work=None):
            "generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
     if documents is not None:
         out["documents"] = documents
-        out["discover"] = {"seed": disc["seed"], "rule": disc.get("rule", "")}
+        out["discover"] = {"seed": disc.get("seed", ""), "rule": disc.get("rule", "")}
+        if disc.get("mode") == "crest":
+            out["discover"]["stats"] = DISCOVER_STATS
+            out["discover"]["topics"] = disc["topics"]
+        if DISCOVER_ERRORS:
+            out["discover_errors"] = DISCOVER_ERRORS
     json.dump(out, open(os.path.join(results, "versions.json"), "w"), indent=1)
 
     # 2. compare
