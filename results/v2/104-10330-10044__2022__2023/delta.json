@@ -1,0 +1,563 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4970,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.958,
+   "inliers": 4355,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.863,
+   "inliers": 3324,
+   "fit": 0.863,
+   "status": "ok",
+   "H": [
+    1.000012,
+    -0.0,
+    -0.003962,
+    2e-06,
+    1.000005,
+    -0.000824,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 33
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.91,
+   "inliers": 4057,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    0.999994,
+    2e-06,
+    -0.001228,
+    1e-06,
+    0.999991,
+    0.00348,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.728,
+   "inliers": 3501,
+   "fit": 0.728,
+   "status": "ok",
+   "H": [
+    0.999994,
+    1e-06,
+    -0.000682,
+    1e-06,
+    0.999994,
+    0.001385,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.913,
+   "inliers": 4392,
+   "fit": 0.913,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.000215,
+    1e-06,
+    1.000001,
+    -0.000697,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eric L. Qualkenbush",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    347,
+    416,
+    282,
+    21
+   ],
+   "bbox_old": [
+    347,
+    416,
+    282,
+    21
+   ],
+   "conf": 91.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JEK",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    394,
+    1516,
+    27,
+    10
+   ],
+   "bbox_old": [
+    394,
+    1516,
+    27,
+    10
+   ],
+   "conf": 93.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Walter McCabe",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    360,
+    648,
+    193,
+    19
+   ],
+   "bbox_old": [
+    360,
+    647,
+    192,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Russia and several",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    767,
+    681,
+    305,
+    23
+   ],
+   "bbox_old": [
+    767,
+    681,
+    305,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eastern European countries a private firm which",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    301,
+    701,
+    757,
+    30
+   ],
+   "bbox_old": [
+    301,
+    700,
+    757,
+    30
+   ],
+   "conf": 95.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "converts \u201cwartime\u201d into use.",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    300,
+    730,
+    711,
+    27
+   ],
+   "bbox_old": [
+    300,
+    729,
+    711,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Morton M. Palmer",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    519,
+    1332,
+    240,
+    20
+   ],
+   "bbox_old": [
+    519,
+    1331,
+    240,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Palmer",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    295,
+    1383,
+    87,
+    18
+   ],
+   "bbox_old": [
+    295,
+    1382,
+    86,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Palmer\u2019s",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    759,
+    260,
+    113,
+    19
+   ],
+   "bbox_old": [
+    759,
+    259,
+    113,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Palmer Mexico.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    299,
+    301,
+    364,
+    26
+   ],
+   "bbox_old": [
+    299,
+    300,
+    364,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    1119,
+    312,
+    138,
+    16
+   ],
+   "bbox_old": [
+    1119,
+    311,
+    138,
+    16
+   ],
+   "conf": 86.8,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "all Agency employees who retire",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    604,
+    1009,
+    461,
+    27
+   ],
+   "bbox_old": [
+    603,
+    1008,
+    460,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "abroad must retire under cover.",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    96,
+    1024,
+    457,
+    27
+   ],
+   "bbox_old": [
+    95,
+    1024,
+    457,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eric L. Qualkenbush",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    712,
+    436,
+    282,
+    23
+   ],
+   "bbox_old": [
+    711,
+    435,
+    281,
+    23
+   ],
+   "conf": 91.7,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JEK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1062,
+    34,
+    60,
+    10
+   ],
+   "bbox_old": [
+    1062,
+    34,
+    60,
+    10
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 208,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 5,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 61,
+  "reason_labels": [
+   "JEK Act",
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

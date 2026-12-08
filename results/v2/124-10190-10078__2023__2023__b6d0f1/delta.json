@@ -1,0 +1,180 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162900-04'00'",
+  "modDate": "D:20230614162900-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614162900-04'00'",
+  "modDate": "D:20230614162900-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.882,
+   "inliers": 1212,
+   "fit": 0.882,
+   "status": "ok",
+   "H": [
+    1.000669,
+    -0.000278,
+    1.08677,
+    0.003445,
+    1.002693,
+    2.608043,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 28
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.844,
+   "inliers": 1117,
+   "fit": 0.844,
+   "status": "ok",
+   "H": [
+    1.00169,
+    -0.002188,
+    -1.239726,
+    0.004491,
+    0.997795,
+    -2.827288,
+    2e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 23
+   },
+   "revealed": 0,
+   "hidden": 3
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "z prepared in to your request and is not for",
+   "chars": 44,
+   "words": 10,
+   "bbox_new": [
+    92,
+    1383,
+    712,
+    49
+   ],
+   "bbox_old": [
+    96,
+    1384,
+    710,
+    49
+   ],
+   "conf": 87.8,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "your Com ihe content 8 to official by",
+   "chars": 37,
+   "words": 8,
+   "bbox_new": [
+    91,
+    1421,
+    788,
+    32
+   ],
+   "bbox_old": [
+    95,
+    1422,
+    786,
+    32
+   ],
+   "conf": 82.6,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "nel the expres to",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    90,
+    1442,
+    582,
+    33
+   ],
+   "bbox_old": [
+    94,
+    1443,
+    580,
+    33
+   ],
+   "conf": 85.2,
+   "salience": 61,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 3,
+  "hidden_chars": 98,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 63,
+  "reason_labels": []
+ },
+ "rescored": true
+}

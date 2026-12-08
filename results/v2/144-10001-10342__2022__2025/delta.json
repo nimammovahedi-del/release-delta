@@ -1,0 +1,447 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185239+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20250401084831-04'00'",
+  "modDate": "D:20250401084848-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.829,
+   "inliers": 710,
+   "fit": 0.829,
+   "status": "ok",
+   "H": [
+    0.972891,
+    -0.003007,
+    29.651952,
+    0.004022,
+    0.965138,
+    38.703032,
+    4e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.764,
+   "inliers": 400,
+   "fit": 0.764,
+   "status": "ok",
+   "H": [
+    0.954635,
+    0.002125,
+    20.324894,
+    -0.007072,
+    0.957965,
+    34.586518,
+    -6e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 17
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.878,
+   "inliers": 470,
+   "fit": 0.878,
+   "status": "ok",
+   "H": [
+    0.967639,
+    -0.001824,
+    30.914908,
+    0.001374,
+    0.959255,
+    42.289122,
+    3e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.863,
+   "inliers": 558,
+   "fit": 0.863,
+   "status": "ok",
+   "H": [
+    0.960548,
+    0.002085,
+    17.219707,
+    -0.002116,
+    0.96168,
+    29.271551,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 15
+   },
+   "revealed": 1,
+   "hidden": 2
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Order 14176, DECLASS. OF RECORDS CONC. THE SEN.",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    390,
+    1571,
+    822,
+    13
+   ],
+   "bbox_old": [
+    377,
+    1594,
+    853,
+    15
+   ],
+   "conf": 94.6,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PHAIROT",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    423,
+    513,
+    98,
+    31
+   ],
+   "bbox_old": [
+    419,
+    501,
+    102,
+    32
+   ],
+   "conf": 72.0,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LLC 10102",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    485,
+    1240,
+    357,
+    19
+   ],
+   "bbox_old": [
+    483,
+    1260,
+    371,
+    19
+   ],
+   "conf": 66.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Thei",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    220,
+    1299,
+    55,
+    18
+   ],
+   "bbox_old": [
+    206,
+    1322,
+    57,
+    18
+   ],
+   "conf": 66.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc Ref ID:",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    60,
+    76,
+    96,
+    20
+   ],
+   "bbox_old": [
+    42,
+    45,
+    101,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Signed) K.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    478,
+    668,
+    275,
+    25
+   ],
+   "bbox_old": [
+    463,
+    651,
+    284,
+    26
+   ],
+   "conf": 76.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant 14176, DECLASS.",
+   "chars": 33,
+   "words": 4,
+   "bbox_new": [
+    59,
+    1577,
+    560,
+    16
+   ],
+   "bbox_old": [
+    31,
+    1595,
+    578,
+    18
+   ],
+   "conf": 94.2,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    59,
+    1599,
+    179,
+    13
+   ],
+   "bbox_old": [
+    31,
+    1618,
+    184,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doe Ref ID: A4269364",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    72,
+    84,
+    187,
+    18
+   ],
+   "bbox_old": [
+    43,
+    44,
+    194,
+    19
+   ],
+   "conf": 89.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Signed] R.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    506,
+    489,
+    268,
+    25
+   ],
+   "bbox_old": [
+    508,
+    479,
+    279,
+    26
+   ],
+   "conf": 71.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269364",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    58,
+    73,
+    186,
+    16
+   ],
+   "bbox_old": [
+    43,
+    46,
+    194,
+    17
+   ],
+   "conf": 93.2,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    767,
+    751,
+    326,
+    34
+   ],
+   "bbox_old": [
+    779,
+    753,
+    339,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 113,
+  "hidden_spans": 4,
+  "hidden_chars": 51,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 4,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ },
+ "rescored": true
+}

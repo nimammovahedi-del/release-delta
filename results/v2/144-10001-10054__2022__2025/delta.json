@@ -1,0 +1,390 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200210+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.919,
+   "inliers": 4420,
+   "fit": 0.919,
+   "status": "ok",
+   "H": [
+    0.999994,
+    3e-06,
+    0.000124,
+    0.0,
+    0.999998,
+    -0.001827,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.881,
+   "inliers": 3530,
+   "fit": 0.881,
+   "status": "ok",
+   "H": [
+    1.000018,
+    -3e-06,
+    -0.001034,
+    5e-06,
+    1.000013,
+    -0.007792,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 11
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878882",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    43,
+    49,
+    143,
+    21
+   ],
+   "bbox_old": [
+    42,
+    49,
+    143,
+    21
+   ],
+   "conf": 83.3,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHILE,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    54,
+    772,
+    81,
+    24
+   ],
+   "bbox_old": [
+    53,
+    772,
+    81,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE MLK,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    33,
+    1605,
+    288,
+    13
+   ],
+   "bbox_old": [
+    32,
+    1605,
+    288,
+    13
+   ],
+   "conf": 95.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6878882",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    115,
+    41,
+    71,
+    22
+   ],
+   "bbox_old": [
+    114,
+    41,
+    70,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    32,
+    14
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chilean CLDY",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    212,
+    102,
+    288,
+    20
+   ],
+   "bbox_old": [
+    211,
+    102,
+    287,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York:",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    213,
+    351,
+    191,
+    19
+   ],
+   "bbox_old": [
+    212,
+    351,
+    190,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Santiago:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    213,
+    382,
+    191,
+    23
+   ],
+   "bbox_old": [
+    212,
+    382,
+    190,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    486,
+    1247,
+    40,
+    17
+   ],
+   "bbox_old": [
+    486,
+    1247,
+    39,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chilean",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    211,
+    1322,
+    107,
+    20
+   ],
+   "bbox_old": [
+    211,
+    1322,
+    106,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE JFK, SEN.",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    816,
+    1590,
+    411,
+    13
+   ],
+   "bbox_old": [
+    816,
+    1590,
+    410,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    27,
+    1611,
+    40,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1611,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 78,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 5,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": []
+ },
+ "rescored": true
+}

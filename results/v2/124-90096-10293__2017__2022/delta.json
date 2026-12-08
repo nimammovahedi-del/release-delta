@@ -1,0 +1,254 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107104301-05'00'",
+  "modDate": "D:20171107104301-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.986,
+   "inliers": 1554,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.003014,
+    7.8e-05,
+    -0.478707,
+    0.000595,
+    1.002086,
+    -2.818073,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1463,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002899,
+    -0.000271,
+    -0.298405,
+    0.000451,
+    1.001011,
+    -2.317569,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.973,
+   "inliers": 1654,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    1.002319,
+    -0.000237,
+    -0.118498,
+    0.000172,
+    1.000456,
+    -2.055144,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.94,
+   "inliers": 1904,
+   "fit": 0.94,
+   "status": "ok",
+   "H": [
+    1.00447,
+    0.000563,
+    -0.937763,
+    0.000669,
+    1.002926,
+    -2.852108,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    658,
+    1108,
+    318,
+    80
+   ],
+   "bbox_old": [
+    657,
+    1109,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELIZABETH GAY LOVELAND",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    150,
+    1172,
+    331,
+    18
+   ],
+   "bbox_old": [
+    149,
+    1172,
+    330,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANN MC NAMUS",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    151,
+    611,
+    181,
+    18
+   ],
+   "bbox_old": [
+    151,
+    612,
+    180,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    458,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    460,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 60,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

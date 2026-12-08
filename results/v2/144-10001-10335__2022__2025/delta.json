@@ -1,0 +1,248 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185242+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221313+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.976,
+   "inliers": 4831,
+   "fit": 0.976,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.886,
+   "inliers": 3483,
+   "fit": 0.886,
+   "status": "ok",
+   "H": [
+    0.99999,
+    -1e-05,
+    0.006952,
+    2e-06,
+    0.999983,
+    -0.000914,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ret",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    386,
+    48,
+    68,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    68,
+    14
+   ],
+   "conf": 74.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1133,
+    1585,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1133,
+    1585,
+    95,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. JR.",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    29,
+    1606,
+    333,
+    14
+   ],
+   "bbox_old": [
+    29,
+    1606,
+    333,
+    14
+   ],
+   "conf": 95.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269357",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    49,
+    195,
+    14
+   ],
+   "conf": 93.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    467,
+    1289,
+    42,
+    18
+   ],
+   "bbox_old": [
+    467,
+    1288,
+    41,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    25,
+    1611,
+    333,
+    14
+   ],
+   "bbox_old": [
+    25,
+    1610,
+    332,
+    14
+   ],
+   "conf": 95.9,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 74,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,414 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145600-04'00'",
+  "modDate": "D:20250925145600-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.931,
+   "inliers": 635,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    0.910814,
+    0.000155,
+    56.794837,
+    0.000418,
+    0.910251,
+    73.667761,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.806,
+   "inliers": 729,
+   "fit": 0.806,
+   "status": "ok",
+   "H": [
+    0.910355,
+    3e-06,
+    57.027326,
+    0.000139,
+    0.90983,
+    73.854404,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 35
+   },
+   "revealed": 13,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "cupp",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    327,
+    220,
+    54,
+    14
+   ],
+   "bbox_old": [
+    296,
+    160,
+    59,
+    15
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POSSIBLE CUBAN G-2",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    547,
+    349,
+    245,
+    15
+   ],
+   "bbox_old": [
+    538,
+    302,
+    269,
+    16
+   ],
+   "conf": 91.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Guatemala City:",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    122,
+    423,
+    269,
+    23
+   ],
+   "bbox_old": [
+    71,
+    383,
+    295,
+    25
+   ],
+   "conf": 95.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Havana: MARCELO",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    122,
+    454,
+    274,
+    15
+   ],
+   "bbox_old": [
+    71,
+    417,
+    301,
+    16
+   ],
+   "conf": 95.7,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 16-C",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    121,
+    478,
+    164,
+    20
+   ],
+   "bbox_old": [
+    70,
+    444,
+    180,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "agents here.) Embassy",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    219,
+    571,
+    770,
+    40
+   ],
+   "bbox_old": [
+    177,
+    546,
+    846,
+    44
+   ],
+   "conf": 89.7,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "they",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    605,
+    682,
+    53,
+    24
+   ],
+   "bbox_old": [
+    602,
+    668,
+    58,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "G-2: agent",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    646,
+    791,
+    122,
+    19
+   ],
+   "bbox_old": [
+    647,
+    788,
+    134,
+    20
+   ],
+   "conf": 81.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JESUS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    714,
+    844,
+    67,
+    14
+   ],
+   "bbox_old": [
+    721,
+    846,
+    73,
+    15
+   ],
+   "conf": 94.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "G-2 agent is PEDRO",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    467,
+    869,
+    481,
+    19
+   ],
+   "bbox_old": [
+    450,
+    874,
+    528,
+    20
+   ],
+   "conf": 89.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Embassy, Mexico",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    318,
+    968,
+    326,
+    24
+   ],
+   "bbox_old": [
+    286,
+    982,
+    358,
+    26
+   ],
+   "conf": 95.3,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of known G-2",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    523,
+    921,
+    162,
+    15
+   ],
+   "bbox_old": [
+    512,
+    931,
+    178,
+    16
+   ],
+   "conf": 90.7,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is JOSE PEREI PEREZ.",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    208,
+    933,
+    285,
+    45
+   ],
+   "bbox_old": [
+    165,
+    944,
+    313,
+    49
+   ],
+   "conf": 91.2,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 160,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ },
+ "rescored": true
+}

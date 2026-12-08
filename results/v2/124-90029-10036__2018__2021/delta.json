@@ -1,0 +1,244 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.811,
+   "inliers": 1615,
+   "fit": 0.811,
+   "status": "ok",
+   "H": [
+    1.002412,
+    -0.000225,
+    -0.201512,
+    0.000363,
+    1.001416,
+    -2.209406,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.921,
+   "inliers": 2283,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    1.001,
+    -3.2e-05,
+    0.076717,
+    -0.000646,
+    1.001229,
+    -1.89325,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 12
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    744,
+    251,
+    324,
+    80
+   ],
+   "bbox_old": [
+    742,
+    252,
+    323,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WINTHROP B. HIBBERD",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    220,
+    348,
+    283,
+    21
+   ],
+   "bbox_old": [
+    219,
+    349,
+    282,
+    21
+   ],
+   "conf": 80.3,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hibberd was",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    868,
+    541,
+    162,
+    19
+   ],
+   "bbox_old": [
+    866,
+    542,
+    161,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "assigned Army Serial Humber 19360997",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    222,
+    570,
+    542,
+    28
+   ],
+   "bbox_old": [
+    221,
+    571,
+    541,
+    28
+   ],
+   "conf": 92.2,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "c/o ifr. Bernard ener, 1228 South Lang",
+   "chars": 38,
+   "words": 7,
+   "bbox_new": [
+    463,
+    589,
+    585,
+    30
+   ],
+   "bbox_old": [
+    462,
+    590,
+    583,
+    30
+   ],
+   "conf": 87.0,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Street, Burbank, California.",
+   "chars": 28,
+   "words": 3,
+   "bbox_new": [
+    221,
+    622,
+    417,
+    24
+   ],
+   "bbox_old": [
+    220,
+    623,
+    416,
+    24
+   ],
+   "conf": 94.7,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 121,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 64,
+  "reason_labels": []
+ },
+ "rescored": true
+}

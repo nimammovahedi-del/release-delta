@@ -1,0 +1,178 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103123124-04'00'",
+  "modDate": "D:20171103123124-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.973,
+   "inliers": 1452,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    0.999827,
+    -0.000819,
+    0.686741,
+    -0.000533,
+    0.99923,
+    -1.858256,
+    -1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.958,
+   "inliers": 1701,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    1.001749,
+    5.6e-05,
+    -0.068471,
+    -4e-05,
+    1.000965,
+    -2.357526,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Rennedy Assassmation",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    895,
+    183,
+    166,
+    17
+   ],
+   "bbox_old": [
+    893,
+    185,
+    165,
+    17
+   ],
+   "conf": 75.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    441,
+    572,
+    89,
+    18
+   ],
+   "bbox_old": [
+    440,
+    573,
+    88,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LEWELLEN",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    378,
+    596,
+    122,
+    21
+   ],
+   "bbox_old": [
+    377,
+    597,
+    121,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 35,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 35,
+  "reason_labels": []
+ },
+ "rescored": true
+}

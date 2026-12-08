@@ -1,0 +1,211 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107132521-05'00'",
+  "modDate": "D:20171107132521-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10287-10414.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180322091533-04'00'",
+  "modDate": "D:20180322091533-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.999,
+   "inliers": 1050,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.953212,
+    0.002088,
+    17.337283,
+    0.002777,
+    0.967895,
+    41.139431,
+    -1e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1298,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.954645,
+    0.002804,
+    17.308999,
+    0.003025,
+    0.970424,
+    38.221486,
+    -1e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.924,
+   "inliers": 1917,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    0.956531,
+    0.000247,
+    18.54232,
+    0.003053,
+    0.961788,
+    42.43803,
+    8e-06,
+    -5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.984,
+   "inliers": 1299,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    0.950423,
+    0.002066,
+    20.253805,
+    0.002516,
+    0.974036,
+    43.624358,
+    -3e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PEREZ",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    427,
+    781,
+    72,
+    18
+   ],
+   "bbox_old": [
+    427,
+    757,
+    75,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1136,
+    784,
+    80,
+    12
+   ],
+   "bbox_old": [
+    1172,
+    757,
+    85,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 7,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 5,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 33,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

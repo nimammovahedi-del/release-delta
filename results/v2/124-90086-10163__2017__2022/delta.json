@@ -1,0 +1,471 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "jkbryantii",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106140515-05'00'",
+  "modDate": "D:20171106140515-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 1691,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    1.002272,
+    0.000648,
+    -0.546316,
+    -0.000267,
+    1.002935,
+    -2.783022,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.965,
+   "inliers": 1709,
+   "fit": 0.965,
+   "status": "ok",
+   "H": [
+    1.003766,
+    -1.7e-05,
+    -0.617119,
+    0.000826,
+    1.002132,
+    -2.987359,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.966,
+   "inliers": 1142,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.003244,
+    -0.00025,
+    -0.472655,
+    0.000509,
+    1.00081,
+    -2.25679,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 16
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.949,
+   "inliers": 1500,
+   "fit": 0.949,
+   "status": "ok",
+   "H": [
+    1.003326,
+    -0.000578,
+    -0.373545,
+    0.000628,
+    1.000347,
+    -2.169476,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    738,
+    1126,
+    318,
+    81
+   ],
+   "bbox_old": [
+    736,
+    1126,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BILLY DAUBER,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    340,
+    966,
+    191,
+    23
+   ],
+   "bbox_old": [
+    339,
+    967,
+    190,
+    22
+   ],
+   "conf": 92.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    136,
+    1131,
+    138,
+    30
+   ],
+   "bbox_old": [
+    136,
+    1131,
+    137,
+    29
+   ],
+   "conf": 92.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1181,
+    1151,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1179,
+    1152,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BILLY DAUBER",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    195,
+    414,
+    180,
+    17
+   ],
+   "bbox_old": [
+    194,
+    415,
+    179,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    830,
+    492,
+    90,
+    17
+   ],
+   "bbox_old": [
+    828,
+    493,
+    89,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    648,
+    591,
+    90,
+    17
+   ],
+   "bbox_old": [
+    646,
+    592,
+    89,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    376,
+    840,
+    90,
+    18
+   ],
+   "bbox_old": [
+    375,
+    841,
+    89,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    330,
+    1091,
+    99,
+    22
+   ],
+   "bbox_old": [
+    329,
+    1091,
+    98,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    844,
+    1118,
+    90,
+    17
+   ],
+   "bbox_old": [
+    842,
+    1119,
+    89,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    723,
+    1168,
+    90,
+    17
+   ],
+   "bbox_old": [
+    721,
+    1168,
+    89,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1184,
+    384,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1182,
+    386,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DAUBER, advised DAUBER",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    186,
+    336,
+    331,
+    22
+   ],
+   "bbox_old": [
+    185,
+    337,
+    330,
+    22
+   ],
+   "conf": 92.3,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 84,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)",
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

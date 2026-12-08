@@ -1,0 +1,232 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10326-10003.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310121854-05'00'",
+  "modDate": "D:20180310121854-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207123814-05'00'",
+  "modDate": "D:20221207123814-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 3773,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -9e-06,
+    0.008105,
+    5e-06,
+    1.000019,
+    -0.012335,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3636,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000056,
+    1.7e-05,
+    -0.023889,
+    2.1e-05,
+    1.000075,
+    -0.030241,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 3454,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.999971,
+    6e-06,
+    -0.008289,
+    -4.4e-05,
+    0.999953,
+    0.042101,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 1.0,
+   "inliers": 3579,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999964,
+    4e-06,
+    -0.004883,
+    -1e-05,
+    0.999985,
+    0.002011,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.925,
+   "inliers": 3343,
+   "fit": 0.925,
+   "status": "ok",
+   "H": [
+    1.000001,
+    4.4e-05,
+    -0.018714,
+    -1.5e-05,
+    1.000022,
+    -0.002129,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(48155) FOR: D/OPA;",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    101,
+    539,
+    227,
+    18
+   ],
+   "bbox_old": [
+    100,
+    538,
+    227,
+    18
+   ],
+   "conf": 93.3,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "F. MICKOLUS 4 EDWARD M.",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    310,
+    520,
+    605,
+    19
+   ],
+   "bbox_old": [
+    309,
+    519,
+    604,
+    19
+   ],
+   "conf": 86.8,
+   "salience": 60,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 42,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 60,
+  "reason_labels": []
+ },
+ "rescored": true
+}

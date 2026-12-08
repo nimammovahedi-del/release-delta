@@ -1,0 +1,448 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107140354-05'00'",
+  "modDate": "D:20171107140354-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.998,
+   "inliers": 1832,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003309,
+    -0.00017,
+    -0.453309,
+    0.000606,
+    1.001505,
+    -2.636909,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.983,
+   "inliers": 1875,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.003422,
+    -0.000138,
+    -0.412951,
+    0.000885,
+    1.001531,
+    -2.667311,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.957,
+   "inliers": 1884,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.002893,
+    -3.6e-05,
+    -0.455801,
+    -0.00044,
+    1.001285,
+    -1.959172,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.849,
+   "inliers": 1875,
+   "fit": 0.849,
+   "status": "ok",
+   "H": [
+    1.007429,
+    0.0025,
+    -2.276476,
+    0.001307,
+    1.007109,
+    -4.219491,
+    3e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 13
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1670,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.0021,
+    5e-06,
+    -0.329559,
+    3.2e-05,
+    1.000549,
+    -1.998488,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    837,
+    62,
+    318,
+    85
+   ],
+   "bbox_old": [
+    835,
+    63,
+    317,
+    85
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH: MICHAEL CLETHERO",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    179,
+    342,
+    290,
+    22
+   ],
+   "bbox_old": [
+    178,
+    343,
+    289,
+    22
+   ],
+   "conf": 93.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1154,
+    342,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1153,
+    344,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"SKINNY\"",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    455,
+    564,
+    101,
+    17
+   ],
+   "bbox_old": [
+    454,
+    565,
+    100,
+    17
+   ],
+   "conf": 75.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH MICHAEL CLETHERO,",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    467,
+    637,
+    301,
+    23
+   ],
+   "bbox_old": [
+    466,
+    638,
+    300,
+    23
+   ],
+   "conf": 93.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1156,
+    514,
+    63,
+    12
+   ],
+   "bbox_old": [
+    1153,
+    516,
+    63,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MORRIS KOVLER",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    215,
+    399,
+    165,
+    18
+   ],
+   "bbox_old": [
+    215,
+    400,
+    164,
+    17
+   ],
+   "conf": 91.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROSE ROSETTI",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    216,
+    473,
+    152,
+    17
+   ],
+   "bbox_old": [
+    215,
+    474,
+    151,
+    16
+   ],
+   "conf": 90.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELIZABETH ROSETTI",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    217,
+    595,
+    214,
+    18
+   ],
+   "bbox_old": [
+    216,
+    596,
+    213,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Girl friend",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    457,
+    595,
+    139,
+    18
+   ],
+   "bbox_old": [
+    455,
+    596,
+    138,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1155,
+    323,
+    63,
+    12
+   ],
+   "bbox_old": [
+    1153,
+    325,
+    63,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 109,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 57,
+  "reason_labels": [
+   "OTHER",
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

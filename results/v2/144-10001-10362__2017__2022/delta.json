@@ -1,0 +1,226 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094104-04'00'",
+  "modDate": "D:20171103094104-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185341+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.877,
+   "inliers": 4514,
+   "fit": 0.877,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -3e-06,
+    0.005817,
+    1e-06,
+    0.999997,
+    0.00064,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.829,
+   "inliers": 3382,
+   "fit": 0.829,
+   "status": "ok",
+   "H": [
+    0.999996,
+    -1e-06,
+    0.000739,
+    -1.8e-05,
+    0.999992,
+    0.011272,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 12
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.938,
+   "inliers": 3917,
+   "fit": 0.938,
+   "status": "ok",
+   "H": [
+    1.000011,
+    -1e-06,
+    -0.004182,
+    3e-06,
+    1.000005,
+    -0.002547,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Havana:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    173,
+    398,
+    161,
+    19
+   ],
+   "bbox_old": [
+    173,
+    397,
+    160,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 42",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    171,
+    457,
+    166,
+    25
+   ],
+   "bbox_old": [
+    171,
+    456,
+    165,
+    25
+   ],
+   "conf": 88.3,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "For: First Deputy Minister of Foreign Affairs,",
+   "chars": 46,
+   "words": 7,
+   "bbox_new": [
+    248,
+    510,
+    696,
+    36
+   ],
+   "bbox_old": [
+    248,
+    509,
+    695,
+    36
+   ],
+   "conf": 89.7,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ne, 29,",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    247,
+    700,
+    99,
+    22
+   ],
+   "bbox_old": [
+    247,
+    699,
+    98,
+    22
+   ],
+   "conf": 86.0,
+   "salience": 17,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 73,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 3,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 54,
+  "reason_labels": []
+ },
+ "rescored": true
+}

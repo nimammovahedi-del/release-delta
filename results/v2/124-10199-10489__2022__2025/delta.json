@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925144535-04'00'",
+  "modDate": "D:20250925144535-04'00'",
+  "page_count": 7,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.286,
+   "inliers": 507,
+   "fit": 0.822,
+   "status": "ok",
+   "H": [
+    0.908027,
+    -0.000715,
+    57.627154,
+    -0.00055,
+    0.907628,
+    74.425914,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 3,
+   "match": 0.661,
+   "inliers": 969,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.909224,
+    0.000175,
+    57.132175,
+    -0.00126,
+    0.909447,
+    74.393997,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 6,
+   "match": 0.792,
+   "inliers": 634,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    0.910518,
+    0.000187,
+    56.82543,
+    7.9e-05,
+    0.910019,
+    73.77603,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  4,
+  5
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    681,
+    268,
+    382,
+    36
+   ],
+   "bbox_old": [
+    685,
+    213,
+    419,
+    39
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "his. son WILLIAM,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    216,
+    550,
+    215,
+    22
+   ],
+   "bbox_old": [
+    174,
+    523,
+    236,
+    24
+   ],
+   "conf": 79.3,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    82,
+    500,
+    125,
+    13
+   ],
+   "bbox_old": [
+    28,
+    469,
+    138,
+    15
+   ],
+   "conf": 92.2,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 7,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 17,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": [
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

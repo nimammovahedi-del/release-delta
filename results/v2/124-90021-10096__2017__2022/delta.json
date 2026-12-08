@@ -1,0 +1,319 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.789,
+   "inliers": 1626,
+   "fit": 0.789,
+   "status": "ok",
+   "H": [
+    1.004413,
+    0.000307,
+    -0.851469,
+    0.001216,
+    1.003059,
+    -2.853419,
+    2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.987,
+   "inliers": 2057,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.001173,
+    -0.000299,
+    0.155013,
+    -0.000251,
+    1.000487,
+    -1.615411,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.972,
+   "inliers": 1624,
+   "fit": 0.972,
+   "status": "ok",
+   "H": [
+    1.001699,
+    -0.000252,
+    0.011777,
+    1.3e-05,
+    1.001086,
+    -2.031542,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 11
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.987,
+   "inliers": 2089,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.002168,
+    9.7e-05,
+    -0.336882,
+    2.3e-05,
+    1.001818,
+    -2.294692,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 2213,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001639,
+    -0.000584,
+    0.275921,
+    0.000364,
+    1.000115,
+    -1.477685,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ED BUTLER,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    556,
+    1138,
+    146,
+    21
+   ],
+   "bbox_old": [
+    555,
+    1138,
+    145,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BUTLER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    513,
+    346,
+    91,
+    18
+   ],
+   "bbox_old": [
+    512,
+    347,
+    90,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BUTLER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    288,
+    375,
+    90,
+    19
+   ],
+   "bbox_old": [
+    287,
+    376,
+    89,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN MICHAEL GRIZZAFFI",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    635,
+    981,
+    329,
+    33
+   ],
+   "bbox_old": [
+    634,
+    981,
+    328,
+    32
+   ],
+   "conf": 93.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WYNNE MILLER",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    529,
+    738,
+    181,
+    20
+   ],
+   "bbox_old": [
+    528,
+    739,
+    180,
+    19
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Law",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1065,
+    1082,
+    28,
+    30
+   ],
+   "bbox_old": [
+    1063,
+    1082,
+    27,
+    29
+   ],
+   "conf": 79.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 56,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ },
+ "rescored": true
+}

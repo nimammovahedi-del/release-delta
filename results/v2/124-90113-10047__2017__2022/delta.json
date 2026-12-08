@@ -1,0 +1,179 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "AMWELLS",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106102915-05'00'",
+  "modDate": "D:20171106102915-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 1684,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    1.003513,
+    0.000218,
+    -0.665283,
+    0.000798,
+    1.002212,
+    -2.850067,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.982,
+   "inliers": 2387,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.00274,
+    -9.5e-05,
+    -0.248226,
+    0.000319,
+    1.001678,
+    -2.654422,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.994,
+   "inliers": 1704,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    1.002542,
+    4.7e-05,
+    -0.304807,
+    0.000283,
+    1.001277,
+    -2.346476,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    617,
+    1095,
+    319,
+    81
+   ],
+   "bbox_old": [
+    616,
+    1096,
+    318,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CARCLYN MORRIS",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    318,
+    875,
+    209,
+    18
+   ],
+   "bbox_old": [
+    317,
+    876,
+    208,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 51,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 14,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

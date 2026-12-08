@@ -1,0 +1,326 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034759-04'00'",
+  "modDate": "D:20250318034759-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.817,
+   "inliers": 1731,
+   "fit": 0.817,
+   "status": "ok",
+   "H": [
+    0.999469,
+    0.000342,
+    0.081704,
+    0.000737,
+    1.000093,
+    1.77893,
+    2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.984,
+   "inliers": 2563,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    0.998162,
+    0.000184,
+    0.272767,
+    -0.000796,
+    1.000038,
+    1.59262,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.971,
+   "inliers": 1744,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    0.998406,
+    1.1e-05,
+    0.222088,
+    0.000723,
+    0.999157,
+    1.434842,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 16
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.965,
+   "inliers": 2189,
+   "fit": 0.965,
+   "status": "ok",
+   "H": [
+    0.997968,
+    0.000802,
+    0.089619,
+    -0.000326,
+    1.00035,
+    1.698257,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "124-10212-10337,",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    14,
+    16,
+    126,
+    12
+   ],
+   "bbox_old": [
+    13,
+    14,
+    126,
+    12
+   ],
+   "conf": 66.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    336,
+    1061,
+    317,
+    80
+   ],
+   "bbox_old": [
+    336,
+    1060,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Swies Federal.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    226,
+    920,
+    204,
+    20
+   ],
+   "bbox_old": [
+    226,
+    919,
+    204,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 5 (g)(2)(D)",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    167,
+    726,
+    102,
+    15
+   ],
+   "bbox_old": [
+    167,
+    725,
+    104,
+    15
+   ],
+   "conf": 92.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the Swiss Federal Police inasmuch as GIA had conducted active",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    159,
+    828,
+    960,
+    25
+   ],
+   "bbox_old": [
+    159,
+    826,
+    962,
+    25
+   ],
+   "conf": 87.5,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "investigation regarding subjects in",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    161,
+    854,
+    523,
+    26
+   ],
+   "bbox_old": [
+    161,
+    853,
+    524,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "K Act 5 (g)(2)(D)",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    39,
+    655,
+    117,
+    15
+   ],
+   "bbox_old": [
+    39,
+    655,
+    118,
+    15
+   ],
+   "conf": 83.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 129,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 4,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 90,
+  "reason_labels": [
+   "Act 5 (g)(2)(D)",
+   "K Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

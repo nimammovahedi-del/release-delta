@@ -1,0 +1,345 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821210833+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318233055+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.876,
+   "inliers": 4846,
+   "fit": 0.876,
+   "status": "ok",
+   "H": [
+    1.000002,
+    1e-06,
+    -0.000648,
+    0.0,
+    1.000001,
+    -0.000244,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.791,
+   "inliers": 4089,
+   "fit": 0.791,
+   "status": "ok",
+   "H": [
+    1.0,
+    -3e-06,
+    0.000998,
+    0.0,
+    0.999996,
+    0.000917,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 6
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 4606,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000003,
+    7e-06,
+    -0.005425,
+    -0.0,
+    1.000009,
+    -0.004479,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES. JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    92,
+    1461,
+    512,
+    14
+   ],
+   "bbox_old": [
+    91,
+    1461,
+    511,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUVY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    454,
+    234,
+    62,
+    33
+   ],
+   "bbox_old": [
+    453,
+    233,
+    62,
+    33
+   ],
+   "conf": 90.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO York: PORTELA, Prensa Latina",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    224,
+    513,
+    564,
+    25
+   ],
+   "bbox_old": [
+    224,
+    513,
+    563,
+    25
+   ],
+   "conf": 93.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Comeade PORTELA,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    302,
+    667,
+    242,
+    23
+   ],
+   "bbox_old": [
+    302,
+    667,
+    241,
+    23
+   ],
+   "conf": 91.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE",
+   "chars": 73,
+   "words": 11,
+   "bbox_new": [
+    20,
+    1380,
+    820,
+    16
+   ],
+   "bbox_old": [
+    20,
+    1379,
+    819,
+    16
+   ],
+   "conf": 95.1,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SSINATIONS OF PRES.",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    898,
+    1381,
+    208,
+    11
+   ],
+   "bbox_old": [
+    898,
+    1380,
+    207,
+    11
+   ],
+   "conf": 84.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "S. JEK, SEN. RFK, AND",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    1089,
+    1381,
+    234,
+    14
+   ],
+   "bbox_old": [
+    1089,
+    1380,
+    233,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released to Executive Order 14",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    18,
+    1485,
+    436,
+    12
+   ],
+   "bbox_old": [
+    17,
+    1484,
+    435,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "176, DE",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    458,
+    1485,
+    76,
+    14
+   ],
+   "bbox_old": [
+    457,
+    1484,
+    75,
+    14
+   ],
+   "conf": 91.0,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 240,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 5,
+   "3": 2
+  },
+  "top_salience": 86,
+  "reason_labels": []
+ },
+ "rescored": true
+}

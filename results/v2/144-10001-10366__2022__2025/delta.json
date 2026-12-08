@@ -1,0 +1,321 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185340+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221352+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.931,
+   "inliers": 4604,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    0.999998,
+    -0.0,
+    0.000817,
+    -2e-06,
+    1.0,
+    0.001857,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.878,
+   "inliers": 3467,
+   "fit": 0.878,
+   "status": "ok",
+   "H": [
+    0.999951,
+    -5.7e-05,
+    0.043093,
+    8e-06,
+    0.9999,
+    0.029844,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 13
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK,",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    81,
+    1617,
+    232,
+    14
+   ],
+   "bbox_old": [
+    81,
+    1617,
+    232,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    148,
+    481,
+    1000,
+    116
+   ],
+   "bbox_old": [
+    147,
+    480,
+    999,
+    116
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269399",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese JADY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    185,
+    181,
+    293,
+    23
+   ],
+   "bbox_old": [
+    184,
+    180,
+    293,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: TAKEUCHI",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    190,
+    424,
+    379,
+    24
+   ],
+   "bbox_old": [
+    189,
+    423,
+    379,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Tokyo: Foreign Minister",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    191,
+    455,
+    424,
+    24
+   ],
+   "bbox_old": [
+    190,
+    454,
+    424,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    189,
+    1384,
+    123,
+    22
+   ],
+   "bbox_old": [
+    189,
+    1383,
+    122,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to Executive OF PRES. JFK, SEN.",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    236,
+    1573,
+    996,
+    14
+   ],
+   "bbox_old": [
+    236,
+    1572,
+    995,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    33,
+    1595,
+    40,
+    13
+   ],
+   "bbox_old": [
+    33,
+    1594,
+    39,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 138,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

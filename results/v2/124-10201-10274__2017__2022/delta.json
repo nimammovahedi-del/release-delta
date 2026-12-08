@@ -1,0 +1,445 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.785,
+   "inliers": 1460,
+   "fit": 0.785,
+   "status": "ok",
+   "H": [
+    1.000602,
+    -0.000365,
+    0.202589,
+    -0.000733,
+    1.00005,
+    -1.458878,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2036,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001778,
+    -0.000162,
+    -0.01536,
+    0.000147,
+    1.001179,
+    -2.11866,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1891,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001858,
+    0.00012,
+    -0.254834,
+    -0.000124,
+    1.001846,
+    -2.323784,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.991,
+   "inliers": 1848,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    1.001564,
+    -0.000812,
+    0.198675,
+    0.000286,
+    1.000046,
+    -1.825056,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.96,
+   "inliers": 1943,
+   "fit": 0.96,
+   "status": "ok",
+   "H": [
+    1.002209,
+    -0.000128,
+    -0.234688,
+    0.000396,
+    1.001142,
+    -2.152225,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.949,
+   "inliers": 2788,
+   "fit": 0.949,
+   "status": "ok",
+   "H": [
+    1.0014,
+    -0.000337,
+    -0.03501,
+    -0.000131,
+    1.000563,
+    -1.856487,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.996,
+   "inliers": 2646,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002287,
+    0.000194,
+    -0.306213,
+    9.9e-05,
+    1.001836,
+    -2.208869,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.997,
+   "inliers": 1926,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002183,
+    7.4e-05,
+    -0.458853,
+    0.000704,
+    1.001255,
+    -2.360378,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JERRY GREITZER",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    708,
+    206,
+    212,
+    20
+   ],
+   "bbox_old": [
+    706,
+    207,
+    211,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    926,
+    110,
+    132,
+    26
+   ],
+   "bbox_old": [
+    925,
+    112,
+    132,
+    26
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT. J. JONES,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    439,
+    752,
+    237,
+    25
+   ],
+   "bbox_old": [
+    438,
+    753,
+    236,
+    24
+   ],
+   "conf": 73.3,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LA.ROCA,.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    575,
+    876,
+    116,
+    28
+   ],
+   "bbox_old": [
+    574,
+    876,
+    115,
+    27
+   ],
+   "conf": 75.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JERRY: Hymowitz,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    440,
+    926,
+    584,
+    25
+   ],
+   "bbox_old": [
+    439,
+    926,
+    583,
+    25
+   ],
+   "conf": 74.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    828,
+    109,
+    131,
+    16
+   ],
+   "bbox_old": [
+    827,
+    111,
+    131,
+    16
+   ],
+   "conf": 94.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIO",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    439,
+    191,
+    74,
+    42
+   ],
+   "bbox_old": [
+    438,
+    192,
+    73,
+    41
+   ],
+   "conf": 86.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    977,
+    148,
+    100,
+    15
+   ],
+   "bbox_old": [
+    976,
+    150,
+    100,
+    15
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 61,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

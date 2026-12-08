@@ -1,0 +1,299 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103095823-04'00'",
+  "modDate": "D:20171103095823-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821210833+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.839,
+   "inliers": 4712,
+   "fit": 0.839,
+   "status": "ok",
+   "H": [
+    1.000008,
+    3e-06,
+    -0.003228,
+    0.0,
+    1.000009,
+    -0.001136,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 6
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.868,
+   "inliers": 3864,
+   "fit": 0.868,
+   "status": "ok",
+   "H": [
+    1.000027,
+    8e-06,
+    -0.017498,
+    1.4e-05,
+    1.000022,
+    -0.018086,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 4961,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269464",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    194,
+    13
+   ],
+   "conf": 93.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ref ID: A4269464",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    424,
+    44,
+    157,
+    29
+   ],
+   "bbox_old": [
+    424,
+    44,
+    156,
+    29
+   ],
+   "conf": 93.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MADRAZO, Latin",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    514,
+    452,
+    214,
+    23
+   ],
+   "bbox_old": [
+    514,
+    452,
+    213,
+    23
+   ],
+   "conf": 93.5,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "American Editorial Staff",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    317,
+    482,
+    363,
+    22
+   ],
+   "bbox_old": [
+    317,
+    482,
+    362,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ne: 1",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    286,
+    546,
+    92,
+    20
+   ],
+   "bbox_old": [
+    286,
+    546,
+    91,
+    20
+   ],
+   "conf": 75.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "2017 Note",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1111,
+    1627,
+    93,
+    15
+   ],
+   "bbox_old": [
+    1111,
+    1628,
+    94,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: A4269464",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    461,
+    49,
+    120,
+    14
+   ],
+   "bbox_old": [
+    461,
+    49,
+    120,
+    14
+   ],
+   "conf": 89.5,
+   "salience": 19,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 91,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 5,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 59,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,278 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "EWMIDKIFF",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107082413-05'00'",
+  "modDate": "D:20171107082413-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1599,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.003205,
+    -4.4e-05,
+    -0.591732,
+    0.000919,
+    1.001552,
+    -2.911864,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.985,
+   "inliers": 2028,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.001884,
+    4.9e-05,
+    -0.064513,
+    0.000124,
+    1.001366,
+    -2.51775,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1608,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003258,
+    0.000257,
+    -0.540892,
+    0.000579,
+    1.002538,
+    -3.037239,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.986,
+   "inliers": 1575,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.00231,
+    -0.00017,
+    -0.196339,
+    -0.000187,
+    1.001274,
+    -2.238641,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    727,
+    1161,
+    318,
+    80
+   ],
+   "bbox_old": [
+    725,
+    1161,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERTO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    898,
+    936,
+    105,
+    19
+   ],
+   "bbox_old": [
+    896,
+    937,
+    104,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROCA ROSILLO",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    132,
+    966,
+    180,
+    19
+   ],
+   "bbox_old": [
+    131,
+    967,
+    179,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIO MUNOZ",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    560,
+    975,
+    164,
+    19
+   ],
+   "bbox_old": [
+    559,
+    976,
+    163,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1081,
+    965,
+    86,
+    13
+   ],
+   "bbox_old": [
+    1079,
+    967,
+    86,
+    13
+   ],
+   "conf": 87.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 30,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

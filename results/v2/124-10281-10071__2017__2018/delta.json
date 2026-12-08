@@ -1,0 +1,231 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10281-10071.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028234228-04'00'",
+  "modDate": "D:20171028234228-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "124-10281-10071.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310130739-05'00'",
+  "modDate": "D:20180310130739-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.989,
+   "inliers": 4265,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    0.999996,
+    1e-06,
+    0.000202,
+    -5e-06,
+    1.000001,
+    0.003676,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Copy to.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    861,
+    591,
+    82,
+    31
+   ],
+   "bbox_old": [
+    861,
+    590,
+    81,
+    31
+   ],
+   "conf": 92.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by routing slip for",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    860,
+    631,
+    192,
+    21
+   ],
+   "bbox_old": [
+    860,
+    630,
+    191,
+    21
+   ],
+   "conf": 89.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Binfo",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    880,
+    653,
+    71,
+    34
+   ],
+   "bbox_old": [
+    880,
+    652,
+    70,
+    34
+   ],
+   "conf": 74.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    220,
+    379,
+    355,
+    68
+   ],
+   "bbox_old": [
+    220,
+    378,
+    355,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ },
+ "rescored": true
+}

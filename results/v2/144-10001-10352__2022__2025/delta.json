@@ -1,0 +1,418 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185338+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221423+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.905,
+   "inliers": 4430,
+   "fit": 0.905,
+   "status": "ok",
+   "H": [
+    0.999993,
+    0.0,
+    0.001127,
+    1e-06,
+    0.999998,
+    -0.001641,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.829,
+   "inliers": 2982,
+   "fit": 0.829,
+   "status": "ok",
+   "H": [
+    0.999925,
+    -1e-06,
+    0.018103,
+    -3.6e-05,
+    0.999929,
+    0.048877,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 22
+   },
+   "revealed": 9,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dee",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    33,
+    14
+   ],
+   "conf": 62.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    16,
+    1612,
+    332,
+    13
+   ],
+   "bbox_old": [
+    15,
+    1611,
+    332,
+    13
+   ],
+   "conf": 91.9,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    818,
+    590,
+    250,
+    29
+   ],
+   "bbox_old": [
+    817,
+    589,
+    249,
+    29
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269380",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    386,
+    47,
+    195,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR UADD",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    216,
+    178,
+    290,
+    37
+   ],
+   "bbox_old": [
+    215,
+    177,
+    290,
+    37
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington;",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    219,
+    459,
+    222,
+    24
+   ],
+   "bbox_old": [
+    218,
+    458,
+    222,
+    24
+   ],
+   "conf": 86.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Cairo;. KHARGIA",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    218,
+    490,
+    290,
+    20
+   ],
+   "bbox_old": [
+    217,
+    489,
+    290,
+    20
+   ],
+   "conf": 87.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BADEAU",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    767,
+    917,
+    90,
+    18
+   ],
+   "bbox_old": [
+    767,
+    917,
+    89,
+    18
+   ],
+   "conf": 76.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    497,
+    1323,
+    42,
+    18
+   ],
+   "bbox_old": [
+    496,
+    1323,
+    42,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UAR",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    221,
+    1385,
+    47,
+    18
+   ],
+   "bbox_old": [
+    220,
+    1385,
+    47,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF SEN.",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1031,
+    1586,
+    197,
+    12
+   ],
+   "bbox_old": [
+    1030,
+    1585,
+    196,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    29,
+    1608,
+    40,
+    14
+   ],
+   "bbox_old": [
+    28,
+    1608,
+    40,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "ISC 2107(5)(g)(2)(D)(i)",
+   "chars": 23,
+   "words": 2,
+   "bbox_new": [
+    806,
+    553,
+    207,
+    33
+   ],
+   "bbox_old": [
+    807,
+    553,
+    207,
+    34
+   ],
+   "conf": 72.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 113,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 8,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": [
+   "ISC 2107(5)(g)(2)(D)(i)"
+  ]
+ },
+ "rescored": true
+}

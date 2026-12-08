@@ -1,0 +1,203 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "RSEIGLE",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171105114738-05'00'",
+  "modDate": "D:20171105114738-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.981,
+   "inliers": 1433,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.002842,
+    8.6e-05,
+    -0.593028,
+    0.000475,
+    1.001581,
+    -2.688076,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2004,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002682,
+    7.6e-05,
+    -0.352323,
+    0.000307,
+    1.0016,
+    -2.585764,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.774,
+   "inliers": 1470,
+   "fit": 0.774,
+   "status": "ok",
+   "H": [
+    1.003232,
+    -0.001254,
+    -0.244734,
+    0.000688,
+    0.998809,
+    -2.050173,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    43,
+    36,
+    317,
+    80
+   ],
+   "bbox_old": [
+    43,
+    38,
+    316,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARILYN JANE MILLER,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    447,
+    328,
+    296,
+    21
+   ],
+   "bbox_old": [
+    446,
+    330,
+    295,
+    21
+   ],
+   "conf": 94.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LELON BENTLEY,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    446,
+    503,
+    250,
+    21
+   ],
+   "bbox_old": [
+    445,
+    505,
+    249,
+    21
+   ],
+   "conf": 88.5,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 34,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

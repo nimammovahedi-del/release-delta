@@ -1,0 +1,342 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.803,
+   "inliers": 1754,
+   "fit": 0.803,
+   "status": "ok",
+   "H": [
+    1.00183,
+    2.4e-05,
+    -0.19875,
+    -3e-06,
+    1.001434,
+    -2.083427,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.987,
+   "inliers": 1756,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.002643,
+    -0.000146,
+    -0.343558,
+    0.000781,
+    1.001658,
+    -2.610869,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.97,
+   "inliers": 1923,
+   "fit": 0.97,
+   "status": "ok",
+   "H": [
+    1.002449,
+    -5e-05,
+    -0.283544,
+    0.000707,
+    1.001883,
+    -2.657901,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.936,
+   "inliers": 1849,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    1.002846,
+    0.000506,
+    -0.769877,
+    0.000515,
+    1.002162,
+    -2.521482,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETTY PARENT",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    649,
+    655,
+    181,
+    18
+   ],
+   "bbox_old": [
+    647,
+    656,
+    180,
+    18
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PARENT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    467,
+    729,
+    90,
+    18
+   ],
+   "bbox_old": [
+    466,
+    730,
+    89,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALOYSIUS",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    495,
+    1300,
+    120,
+    19
+   ],
+   "bbox_old": [
+    494,
+    1300,
+    119,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DANIEL R. VASQUEZ.",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    495,
+    1350,
+    268,
+    20
+   ],
+   "bbox_old": [
+    494,
+    1350,
+    267,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOSEPH P. BARRACO.",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    498,
+    1400,
+    265,
+    19
+   ],
+   "bbox_old": [
+    497,
+    1400,
+    264,
+    19
+   ],
+   "conf": 91.3,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND L. ROLLING.",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    494,
+    330,
+    283,
+    19
+   ],
+   "bbox_old": [
+    493,
+    331,
+    282,
+    19
+   ],
+   "conf": 87.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BETTY PARENT.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    493,
+    632,
+    191,
+    18
+   ],
+   "bbox_old": [
+    492,
+    633,
+    190,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MAX SCHNEIDER.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    658,
+    881,
+    207,
+    18
+   ],
+   "bbox_old": [
+    656,
+    881,
+    206,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 51,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 108,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 8,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ },
+ "rescored": true
+}

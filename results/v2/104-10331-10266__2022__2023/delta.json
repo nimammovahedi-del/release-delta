@@ -1,0 +1,246 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4976,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999993,
+    -2e-06,
+    0.002705,
+    -3e-06,
+    0.999997,
+    0.001842,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.953,
+   "inliers": 4029,
+   "fit": 0.953,
+   "status": "ok",
+   "H": [
+    1.000037,
+    1.3e-05,
+    -0.019921,
+    1.7e-05,
+    1.000035,
+    -0.02147,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    515,
+    686,
+    104,
+    20
+   ],
+   "bbox_old": [
+    515,
+    686,
+    103,
+    20
+   ],
+   "conf": 93.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico City.",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    839,
+    704,
+    193,
+    24
+   ],
+   "bbox_old": [
+    839,
+    703,
+    193,
+    24
+   ],
+   "conf": 94.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    164,
+    765,
+    107,
+    19
+   ],
+   "bbox_old": [
+    164,
+    765,
+    106,
+    19
+   ],
+   "conf": 94.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with Mexico",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    334,
+    910,
+    184,
+    23
+   ],
+   "bbox_old": [
+    334,
+    910,
+    183,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and Mexico",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    280,
+    1060,
+    155,
+    26
+   ],
+   "bbox_old": [
+    280,
+    1059,
+    154,
+    26
+   ],
+   "conf": 95.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    86,
+    1235,
+    57,
+    12
+   ],
+   "bbox_old": [
+    87,
+    1235,
+    57,
+    12
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 6,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 12,
+  "reason_labels": [
+   "JFK Act"
+  ]
+ },
+ "rescored": true
+}

@@ -1,0 +1,989 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Home 2.6.0 #SV600",
+  "producer": "PFU PDF Library 2.0.0",
+  "creationDate": "D:20221219112314-05'00'",
+  "modDate": "D:20221219112314-05'00'",
+  "page_count": 15,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 12,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.41,
+   "inliers": 9,
+   "fit": 0.065,
+   "status": "poor-fit"
+  },
+  {
+   "old": 4,
+   "new": 1,
+   "match": 0.653,
+   "inliers": 280,
+   "fit": 0.8,
+   "status": "ok",
+   "H": [
+    0.953185,
+    0.014169,
+    7.964069,
+    -0.009389,
+    0.971824,
+    -5.563107,
+    -3e-06,
+    1e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 21
+   },
+   "revealed": 4,
+   "hidden": 3
+  },
+  {
+   "old": 5,
+   "new": 2,
+   "match": 0.745,
+   "inliers": 216,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    0.947526,
+    0.006178,
+    1.445437,
+    0.000789,
+    0.965043,
+    -2.17464,
+    -4e-06,
+    1.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 30
+   },
+   "revealed": 2,
+   "hidden": 2
+  },
+  {
+   "old": 6,
+   "new": 3,
+   "match": 0.748,
+   "inliers": 302,
+   "fit": 0.903,
+   "status": "ok",
+   "H": [
+    0.950673,
+    0.007514,
+    0.762529,
+    -0.00643,
+    0.955017,
+    -8.426594,
+    -4e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 16
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 7,
+   "new": 4,
+   "match": 0.692,
+   "inliers": 278,
+   "fit": 0.911,
+   "status": "ok",
+   "H": [
+    0.952552,
+    0.006995,
+    9.677055,
+    -0.005904,
+    0.951137,
+    29.774116,
+    0.0,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 19
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 8,
+   "new": 5,
+   "match": 0.762,
+   "inliers": 245,
+   "fit": 0.913,
+   "status": "ok",
+   "H": [
+    0.94391,
+    -0.004088,
+    14.419018,
+    -0.00094,
+    0.950582,
+    8.179186,
+    -6e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 29
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 9,
+   "new": 6,
+   "match": 0.731,
+   "inliers": 277,
+   "fit": 0.893,
+   "status": "ok",
+   "H": [
+    0.954338,
+    0.012678,
+    13.763785,
+    -0.009851,
+    0.956875,
+    28.687884,
+    -2e-06,
+    5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 25
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 10,
+   "new": 7,
+   "match": 0.737,
+   "inliers": 294,
+   "fit": 0.915,
+   "status": "ok",
+   "H": [
+    0.956285,
+    -0.004876,
+    14.420234,
+    0.006887,
+    0.959334,
+    -13.651471,
+    -2e-06,
+    6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 24
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 11,
+   "new": 8,
+   "match": 0.747,
+   "inliers": 266,
+   "fit": 0.906,
+   "status": "ok",
+   "H": [
+    0.95088,
+    0.006858,
+    14.491535,
+    -0.004045,
+    0.954126,
+    6.695923,
+    -2e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 22
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 12,
+   "new": 9,
+   "match": 0.767,
+   "inliers": 243,
+   "fit": 0.886,
+   "status": "ok",
+   "H": [
+    0.948244,
+    0.005179,
+    9.150027,
+    -0.004424,
+    0.959509,
+    34.08865,
+    -7e-06,
+    6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 33
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 13,
+   "new": 10,
+   "match": 0.783,
+   "inliers": 223,
+   "fit": 0.905,
+   "status": "ok",
+   "H": [
+    0.961562,
+    0.00045,
+    4.274516,
+    0.000273,
+    0.95528,
+    13.071613,
+    3e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 34
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 14,
+   "new": 11,
+   "match": 0.75,
+   "inliers": 227,
+   "fit": 0.902,
+   "status": "ok",
+   "H": [
+    0.947592,
+    0.017592,
+    7.708689,
+    -0.017504,
+    0.957956,
+    34.400009,
+    -4e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 45
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  2,
+  3
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Transcript: 178-10002-10324",
+   "chars": 27,
+   "words": 2,
+   "bbox_new": [
+    129,
+    479,
+    26,
+    353
+   ],
+   "bbox_old": [
+    115,
+    502,
+    32,
+    368
+   ],
+   "conf": 92.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AdODOLOHa",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    1220,
+    433,
+    18,
+    132
+   ],
+   "bbox_old": [
+    1266,
+    464,
+    19,
+    136
+   ],
+   "conf": 57.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNMARKED",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    320,
+    1526,
+    113,
+    18
+   ],
+   "bbox_old": [
+    308,
+    1604,
+    120,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MAY CONTAIN NATL SECURITY INFORMATION",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    158,
+    1553,
+    438,
+    20
+   ],
+   "bbox_old": [
+    135,
+    1631,
+    466,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Ford Library Photocopy from Gerald R.",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    35,
+    753,
+    26,
+    358
+   ],
+   "bbox_old": [
+    17,
+    788,
+    23,
+    376
+   ],
+   "conf": 94.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    990,
+    375,
+    254,
+    48
+   ],
+   "bbox_old": [
+    1025,
+    402,
+    266,
+    51
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 4,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    778,
+    429,
+    334,
+    42
+   ],
+   "bbox_old": [
+    802,
+    456,
+    350,
+    46
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "please Do you mind my",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    713,
+    94,
+    367,
+    22
+   ],
+   "bbox_old": [
+    749,
+    98,
+    385,
+    23
+   ],
+   "conf": 94.8,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Station Chief",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    295,
+    679,
+    195,
+    19
+   ],
+   "bbox_old": [
+    308,
+    711,
+    207,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "\u2018Would you make that Do you my",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    399,
+    75,
+    680,
+    29
+   ],
+   "bbox_old": [
+    419,
+    80,
+    716,
+    30
+   ],
+   "conf": 94.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 5,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Library Gerald R. Ford Photocopy from",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    28,
+    755,
+    26,
+    353
+   ],
+   "bbox_old": [
+    24,
+    795,
+    26,
+    377
+   ],
+   "conf": 94.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AHL",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1218,
+    654,
+    15,
+    45
+   ],
+   "bbox_old": [
+    1272,
+    701,
+    15,
+    47
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 6,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Library Gerald R. Ford Photocopy from",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    28,
+    749,
+    25,
+    357
+   ],
+   "bbox_old": [
+    23,
+    796,
+    24,
+    378
+   ],
+   "conf": 94.7,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FHL",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1221,
+    657,
+    16,
+    45
+   ],
+   "bbox_old": [
+    1264,
+    666,
+    17,
+    47
+   ],
+   "conf": 84.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 7,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Ford Library Gerald R. Photocopy from",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    35,
+    786,
+    25,
+    359
+   ],
+   "bbox_old": [
+    21,
+    794,
+    24,
+    377
+   ],
+   "conf": 95.2,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 8,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Ford Library from Gerald R. Photocopy",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    31,
+    760,
+    22,
+    359
+   ],
+   "bbox_old": [
+    22,
+    792,
+    24,
+    378
+   ],
+   "conf": 95.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 5,
+   "page_old": 8,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "because",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    1085,
+    116,
+    106,
+    17
+   ],
+   "bbox_old": [
+    1127,
+    114,
+    111,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 6,
+   "page_old": 9,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "from Gerald Photocopy R. Ford Library",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    43,
+    782,
+    27,
+    359
+   ],
+   "bbox_old": [
+    20,
+    791,
+    24,
+    379
+   ],
+   "conf": 94.8,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 7,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WOUd AdODOLOHA",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    1227,
+    429,
+    19,
+    208
+   ],
+   "bbox_old": [
+    1270,
+    452,
+    22,
+    217
+   ],
+   "conf": 65.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 7,
+   "page_old": 10,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Gerald R. Ford Library Photocopy from",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    22,
+    741,
+    21,
+    358
+   ],
+   "bbox_old": [
+    14,
+    791,
+    23,
+    377
+   ],
+   "conf": 95.2,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 8,
+   "page_old": 11,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AHL",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1222,
+    657,
+    16,
+    45
+   ],
+   "bbox_old": [
+    1264,
+    686,
+    16,
+    47
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 8,
+   "page_old": 11,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Gerald Ford Library Photocopy from R.",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    38,
+    760,
+    24,
+    358
+   ],
+   "bbox_old": [
+    20,
+    792,
+    23,
+    377
+   ],
+   "conf": 95.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 9,
+   "page_old": 12,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Photocopy from Gerald R. Ford Library",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    30,
+    790,
+    23,
+    358
+   ],
+   "bbox_old": [
+    18,
+    792,
+    23,
+    377
+   ],
+   "conf": 95.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 10,
+   "page_old": 13,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ans",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1221,
+    651,
+    15,
+    44
+   ],
+   "bbox_old": [
+    1271,
+    671,
+    15,
+    46
+   ],
+   "conf": 56.0,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 10,
+   "page_old": 13,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Photocopy from Gerald R. Ford Library",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    25,
+    769,
+    22,
+    360
+   ],
+   "bbox_old": [
+    22,
+    793,
+    23,
+    378
+   ],
+   "conf": 95.0,
+   "salience": 73,
+   "band": 3
+  },
+  {
+   "page_new": 11,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "quod",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1216,
+    881,
+    16,
+    58
+   ],
+   "bbox_old": [
+    1252,
+    903,
+    17,
+    60
+   ],
+   "conf": 67.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 11,
+   "page_old": 14,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Photocopy from Gerald R. Ford Library",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    40,
+    786,
+    27,
+    360
+   ],
+   "bbox_old": [
+    19,
+    787,
+    23,
+    377
+   ],
+   "conf": 94.8,
+   "salience": 73,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 15,
+  "pages_new": 12,
+  "pages_matched": 12,
+  "pages_ok": 11,
+  "ocr_pages": 22,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 102,
+  "hidden_spans": 15,
+  "hidden_chars": 444,
+  "image_spans": 2,
+  "bands": {
+   "0": 5,
+   "1": 6,
+   "2": 3,
+   "3": 13
+  },
+  "top_salience": 73,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,616 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125126-05'00'",
+  "modDate": "D:20221207125126-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230406090828-04'00'",
+  "modDate": "D:20230406090828-04'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 4250,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999972,
+    -5e-06,
+    0.01155,
+    -9e-06,
+    0.999976,
+    0.011193,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 2430,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000027,
+    -6.4e-05,
+    0.013135,
+    7e-06,
+    0.99998,
+    -0.001852,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 0
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 1.0,
+   "inliers": 4376,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000003,
+    0.0,
+    -0.001305,
+    2e-06,
+    1.000001,
+    -0.001976,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PROGRAM,",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    732,
+    850,
+    129,
+    55
+   ],
+   "bbox_old": [
+    732,
+    849,
+    129,
+    55
+   ],
+   "conf": 92.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Satellite",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    867,
+    1055,
+    100,
+    34
+   ],
+   "bbox_old": [
+    866,
+    1054,
+    99,
+    34
+   ],
+   "conf": 93.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "17. from Cotter to-Mr.. W. C.. Sullivan,",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    290,
+    796,
+    773,
+    44
+   ],
+   "bbox_old": [
+    290,
+    795,
+    772,
+    44
+   ],
+   "conf": 81.4,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dated.2/3/69, captioned.\"' Counterintelligence and Special Operations",
+   "chars": 69,
+   "words": 6,
+   "bbox_new": [
+    336,
+    825,
+    813,
+    47
+   ],
+   "bbox_old": [
+    336,
+    824,
+    812,
+    47
+   ],
+   "conf": 88.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Yugoslav classified",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    669,
+    861,
+    370,
+    30
+   ],
+   "bbox_old": [
+    669,
+    860,
+    369,
+    30
+   ],
+   "conf": 90.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"Secret.\"",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    336,
+    882,
+    116,
+    28
+   ],
+   "bbox_old": [
+    336,
+    881,
+    115,
+    28
+   ],
+   "conf": 82.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "18. Letter to Chicago, dated 2/5/69,",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    287,
+    929,
+    515,
+    43
+   ],
+   "bbox_old": [
+    287,
+    928,
+    514,
+    43
+   ],
+   "conf": 94.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "intelligence and Sp\u00e9cial (Nat alities \u2018Intelligence",
+   "chars": 51,
+   "words": 6,
+   "bbox_new": [
+    334,
+    963,
+    729,
+    42
+   ],
+   "bbox_old": [
+    334,
+    962,
+    728,
+    42
+   ],
+   "conf": 92.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Yugoslav Matters),",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    332,
+    991,
+    227,
+    28
+   ],
+   "bbox_old": [
+    332,
+    990,
+    226,
+    28
+   ],
+   "conf": 93.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUBAN MATTERS PROGR AM.",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    280,
+    1034,
+    362,
+    54
+   ],
+   "bbox_old": [
+    280,
+    1033,
+    361,
+    54
+   ],
+   "conf": 79.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "19. Memorandum from B. to Mr. W. C. Sullivan,",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    284,
+    1091,
+    792,
+    50
+   ],
+   "bbox_old": [
+    284,
+    1090,
+    791,
+    50
+   ],
+   "conf": 85.3,
+   "salience": 71,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dated 8/3/61, Matters:",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    330,
+    1125,
+    480,
+    35
+   ],
+   "bbox_old": [
+    330,
+    1124,
+    479,
+    35
+   ],
+   "conf": 81.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Program, classified (t S)",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    330,
+    1154,
+    434,
+    43
+   ],
+   "bbox_old": [
+    330,
+    1153,
+    433,
+    43
+   ],
+   "conf": 71.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Letter to BAC, New York, dated 8/7/61, \u2018captioned \"Cuban",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    329,
+    1207,
+    701,
+    40
+   ],
+   "bbox_old": [
+    329,
+    1206,
+    700,
+    40
+   ],
+   "conf": 84.8,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Matters Counterintelligeace Program, classified \"Secret.",
+   "chars": 56,
+   "words": 5,
+   "bbox_new": [
+    328,
+    1236,
+    725,
+    39
+   ],
+   "bbox_old": [
+    328,
+    1235,
+    724,
+    39
+   ],
+   "conf": 88.4,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    210,
+    731,
+    432,
+    65
+   ],
+   "bbox_old": [
+    210,
+    730,
+    431,
+    65
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the Soviet-Satellite Intelligence Program",
+   "chars": 41,
+   "words": 4,
+   "bbox_new": [
+    409,
+    831,
+    493,
+    32
+   ],
+   "bbox_old": [
+    408,
+    831,
+    492,
+    32
+   ],
+   "conf": 91.2,
+   "salience": 18,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 450,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 5,
+   "1": 3,
+   "2": 7,
+   "3": 2
+  },
+  "top_salience": 87,
+  "reason_labels": []
+ },
+ "rescored": true
+}

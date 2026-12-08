@@ -1,0 +1,319 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200228+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.966,
+   "inliers": 4843,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    0.999992,
+    -6e-06,
+    0.004049,
+    -2e-06,
+    0.999989,
+    0.002904,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.934,
+   "inliers": 3728,
+   "fit": 0.934,
+   "status": "ok",
+   "H": [
+    1.000017,
+    2e-06,
+    -0.003197,
+    1.2e-05,
+    1.000019,
+    -0.01111,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 19
+   },
+   "revealed": 5,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    43,
+    49,
+    413,
+    14
+   ],
+   "bbox_old": [
+    42,
+    48,
+    413,
+    14
+   ],
+   "conf": 67.3,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    1126,
+    1595,
+    88,
+    14
+   ],
+   "bbox_old": [
+    1125,
+    1594,
+    87,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, JR.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    22,
+    1617,
+    332,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1616,
+    331,
+    13
+   ],
+   "conf": 92.5,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CUYS CUYS",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    484,
+    875,
+    284,
+    20
+   ],
+   "bbox_old": [
+    483,
+    874,
+    284,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "50196:",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    176,
+    1093,
+    87,
+    23
+   ],
+   "bbox_old": [
+    175,
+    1092,
+    86,
+    23
+   ],
+   "conf": 75.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1150,
+    1601,
+    39,
+    13
+   ],
+   "bbox_old": [
+    1150,
+    1601,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND MLK,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    102,
+    1622,
+    232,
+    14
+   ],
+   "bbox_old": [
+    101,
+    1622,
+    231,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    128,
+    256,
+    235,
+    41
+   ],
+   "bbox_old": [
+    128,
+    256,
+    234,
+    41
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "1992 eo",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1064,
+    1614,
+    156,
+    20
+   ],
+   "bbox_old": [
+    1065,
+    1615,
+    157,
+    20
+   ],
+   "conf": 76.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 37,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": []
+ },
+ "rescored": true
+}

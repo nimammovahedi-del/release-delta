@@ -1,0 +1,533 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.866,
+   "inliers": 1809,
+   "fit": 0.866,
+   "status": "ok",
+   "H": [
+    1.00135,
+    -6.5e-05,
+    -0.126656,
+    -0.000114,
+    1.000941,
+    -2.041172,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.843,
+   "inliers": 1729,
+   "fit": 0.843,
+   "status": "ok",
+   "H": [
+    1.00195,
+    2.8e-05,
+    -0.230906,
+    2.9e-05,
+    1.001581,
+    -2.186325,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 13
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.765,
+   "inliers": 1403,
+   "fit": 0.765,
+   "status": "ok",
+   "H": [
+    1.001666,
+    0.000205,
+    -0.218477,
+    -0.00023,
+    1.001837,
+    -2.166061,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 4
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    705,
+    1170,
+    318,
+    81
+   ],
+   "bbox_old": [
+    703,
+    1169,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY JOHN WISE, JR.,",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    341,
+    822,
+    342,
+    21
+   ],
+   "bbox_old": [
+    340,
+    822,
+    341,
+    20
+   ],
+   "conf": 92.8,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE \"MOON\" MESSER,",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    341,
+    919,
+    312,
+    24
+   ],
+   "bbox_old": [
+    340,
+    919,
+    311,
+    23
+   ],
+   "conf": 95.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GUS FRANCIS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    342,
+    965,
+    175,
+    28
+   ],
+   "bbox_old": [
+    341,
+    965,
+    174,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HERBERT LEE RAY,",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    341,
+    1021,
+    237,
+    21
+   ],
+   "bbox_old": [
+    340,
+    1021,
+    236,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    446,
+    1071,
+    91,
+    17
+   ],
+   "bbox_old": [
+    445,
+    1071,
+    90,
+    16
+   ],
+   "conf": 93.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    462,
+    1120,
+    177,
+    22
+   ],
+   "bbox_old": [
+    461,
+    1120,
+    176,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CAMILLE NAFFAH,",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    463,
+    1207,
+    221,
+    35
+   ],
+   "bbox_old": [
+    462,
+    1207,
+    220,
+    34
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GOFFREDO CELLINI,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    357,
+    1346,
+    252,
+    21
+   ],
+   "bbox_old": [
+    356,
+    1346,
+    251,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARTIE NEWMAN,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    394,
+    249,
+    191,
+    21
+   ],
+   "bbox_old": [
+    393,
+    250,
+    190,
+    20
+   ],
+   "conf": 93.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PCI FRANCES PRIAM,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    441,
+    422,
+    265,
+    22
+   ],
+   "bbox_old": [
+    440,
+    423,
+    264,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "T. MEADE MC LISTER,",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    392,
+    473,
+    284,
+    21
+   ],
+   "bbox_old": [
+    391,
+    474,
+    283,
+    21
+   ],
+   "conf": 94.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT C. ANKNEY",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    500,
+    514,
+    225,
+    34
+   ],
+   "bbox_old": [
+    499,
+    515,
+    224,
+    33
+   ],
+   "conf": 77.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JIM KELLY,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    500,
+    622,
+    146,
+    22
+   ],
+   "bbox_old": [
+    499,
+    623,
+    145,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHARLES \"RED\" LA CAMERA,",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    394,
+    670,
+    357,
+    24
+   ],
+   "bbox_old": [
+    393,
+    671,
+    356,
+    24
+   ],
+   "conf": 95.2,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES W. BURGART,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    394,
+    772,
+    251,
+    22
+   ],
+   "bbox_old": [
+    393,
+    772,
+    250,
+    21
+   ],
+   "conf": 92.3,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PETER BOMBIK,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    394,
+    872,
+    191,
+    22
+   ],
+   "bbox_old": [
+    393,
+    872,
+    190,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 17,
+  "revealed_chars": 252,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 17,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ },
+ "rescored": true
+}

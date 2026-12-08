@@ -1,0 +1,253 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103120811-04'00'",
+  "modDate": "D:20171103120811-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.981,
+   "inliers": 1558,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.001244,
+    0.000233,
+    -0.452509,
+    -0.001821,
+    1.001042,
+    -2.171929,
+    -4e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.985,
+   "inliers": 1428,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.003218,
+    5e-06,
+    -0.500958,
+    0.000801,
+    1.001813,
+    -2.908299,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.989,
+   "inliers": 1353,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.00343,
+    7.8e-05,
+    -0.713224,
+    0.000652,
+    1.00174,
+    -2.826485,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    630,
+    1153,
+    318,
+    80
+   ],
+   "bbox_old": [
+    628,
+    1152,
+    316,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SILAS JR.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    359,
+    1314,
+    236,
+    19
+   ],
+   "bbox_old": [
+    358,
+    1314,
+    235,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1188,
+    1314,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1186,
+    1315,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRICK. HENRY EARLEY",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    676,
+    991,
+    299,
+    18
+   ],
+   "bbox_old": [
+    674,
+    992,
+    298,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1188,
+    991,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1186,
+    993,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 30,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 61,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

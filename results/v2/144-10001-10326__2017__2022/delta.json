@@ -1,0 +1,204 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094817-04'00'",
+  "modDate": "D:20171103094817-04'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185240+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.838,
+   "inliers": 4394,
+   "fit": 0.838,
+   "status": "ok",
+   "H": [
+    1.000004,
+    2e-06,
+    -0.00255,
+    -0.0,
+    1.000001,
+    8.8e-05,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.838,
+   "inliers": 2198,
+   "fit": 0.838,
+   "status": "ok",
+   "H": [
+    0.999929,
+    1.7e-05,
+    0.005017,
+    -4.4e-05,
+    0.999969,
+    0.029409,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 32,
+    "hide": 27
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.926,
+   "inliers": 4212,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -0.0,
+    -0.000133,
+    2e-06,
+    0.999999,
+    -0.003627,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "44USC2107(5)(g)(2)(D)|",
+   "chars": 22,
+   "words": 1,
+   "bbox_new": [
+    1085,
+    340,
+    172,
+    16
+   ],
+   "bbox_old": [
+    1086,
+    341,
+    172,
+    16
+   ],
+   "conf": 85.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A4 USC",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    210,
+    233,
+    69,
+    16
+   ],
+   "bbox_old": [
+    210,
+    233,
+    69,
+    16
+   ],
+   "conf": 74.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    207,
+    455,
+    75,
+    24
+   ],
+   "bbox_old": [
+    207,
+    455,
+    75,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 6,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 32,
+  "reason_labels": [
+   "44USC2107(5)(g)(2)(D)|"
+  ]
+ },
+ "rescored": true
+}

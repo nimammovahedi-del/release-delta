@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185041+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221439+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.931,
+   "inliers": 4876,
+   "fit": 0.931,
+   "status": "ok",
+   "H": [
+    1.000003,
+    2e-06,
+    -0.001512,
+    0.0,
+    1.000001,
+    -0.000183,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.781,
+   "inliers": 2591,
+   "fit": 0.781,
+   "status": "ok",
+   "H": [
+    0.999969,
+    -4e-06,
+    0.011281,
+    -1.5e-05,
+    0.999949,
+    0.032973,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 11
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    386,
+    49,
+    70,
+    14
+   ],
+   "bbox_old": [
+    386,
+    48,
+    69,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    23,
+    1614,
+    134,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1614,
+    133,
+    13
+   ],
+   "conf": 95.3,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268821",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    192,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    192,
+    14
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "in Algiers, Belgrade, Berlin, Bern,",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    293,
+    752,
+    764,
+    25
+   ],
+   "bbox_old": [
+    292,
+    751,
+    763,
+    25
+   ],
+   "conf": 88.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brussels, Cairo, Colombo, Copenhagen,",
+   "chars": 37,
+   "words": 4,
+   "bbox_new": [
+    292,
+    783,
+    871,
+    24
+   ],
+   "bbox_old": [
+    291,
+    782,
+    870,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Djakarta, Geneva, The Hanoi, Helsinki, Karachi,",
+   "chars": 47,
+   "words": 6,
+   "bbox_new": [
+    293,
+    812,
+    809,
+    25
+   ],
+   "bbox_old": [
+    292,
+    812,
+    808,
+    25
+   ],
+   "conf": 92.8,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "London, Moscow, Delhi, Oslo, Paris, Paris (UNESCO),",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    292,
+    843,
+    827,
+    26
+   ],
+   "bbox_old": [
+    291,
+    843,
+    826,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Peking, Rabat, Rome, Rome (FAO), Sofia, Tel Aviv,",
+   "chars": 49,
+   "words": 8,
+   "bbox_new": [
+    291,
+    873,
+    902,
+    26
+   ],
+   "bbox_old": [
+    290,
+    873,
+    901,
+    26
+   ],
+   "conf": 95.2,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tokyo, Ulan Vatican City, and Vienna.",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    292,
+    904,
+    659,
+    25
+   ],
+   "bbox_old": [
+    291,
+    904,
+    658,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 79,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    477,
+    1236,
+    42,
+    18
+   ],
+   "bbox_old": [
+    476,
+    1236,
+    42,
+    18
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    23,
+    1614,
+    333,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1614,
+    333,
+    13
+   ],
+   "conf": 95.0,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 321,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 5
+  },
+  "top_salience": 96,
+  "reason_labels": []
+ },
+ "rescored": true
+}

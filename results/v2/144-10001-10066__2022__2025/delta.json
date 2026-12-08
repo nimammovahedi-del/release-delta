@@ -1,0 +1,462 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200252+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.894,
+   "inliers": 3685,
+   "fit": 0.894,
+   "status": "ok",
+   "H": [
+    0.999998,
+    0.0,
+    -0.000908,
+    -1e-06,
+    0.999997,
+    0.000968,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 27
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.776,
+   "inliers": 2552,
+   "fit": 0.776,
+   "status": "ok",
+   "H": [
+    0.999956,
+    -8.4e-05,
+    0.060906,
+    -7e-06,
+    0.999866,
+    0.056894,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 29
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878891 Doc Ref",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    82,
+    48,
+    366,
+    14
+   ],
+   "bbox_old": [
+    82,
+    47,
+    366,
+    14
+   ],
+   "conf": 94.8,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    336,
+    591,
+    104,
+    22
+   ],
+   "bbox_old": [
+    336,
+    591,
+    103,
+    22
+   ],
+   "conf": 85.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    53,
+    728,
+    96,
+    24
+   ],
+   "bbox_old": [
+    53,
+    728,
+    96,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID:",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    42,
+    49,
+    65,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    65,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID:",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    386,
+    49,
+    100,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    100,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Mexico city: Foreign Ministry",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    113,
+    477,
+    516,
+    52
+   ],
+   "bbox_old": [
+    112,
+    476,
+    516,
+    52
+   ],
+   "conf": 93.6,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rio de Janeiro Mexican Embassy",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    115,
+    500,
+    620,
+    59
+   ],
+   "bbox_old": [
+    114,
+    499,
+    620,
+    59
+   ],
+   "conf": 88.7,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    427,
+    605,
+    107,
+    22
+   ],
+   "bbox_old": [
+    426,
+    604,
+    107,
+    22
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 01352",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    444,
+    1185,
+    368,
+    44
+   ],
+   "bbox_old": [
+    444,
+    1184,
+    367,
+    44
+   ],
+   "conf": 71.5,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican MXDY",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    170,
+    1266,
+    292,
+    50
+   ],
+   "bbox_old": [
+    170,
+    1265,
+    291,
+    50
+   ],
+   "conf": 79.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to E:",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    143,
+    1586,
+    145,
+    15
+   ],
+   "bbox_old": [
+    143,
+    1585,
+    144,
+    15
+   ],
+   "conf": 88.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. Order 14176, DECLASS",
+   "chars": 37,
+   "words": 7,
+   "bbox_new": [
+    98,
+    1585,
+    516,
+    33
+   ],
+   "bbox_old": [
+    98,
+    1584,
+    515,
+    33
+   ],
+   "conf": 94.6,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ONC. THE ASS.",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    774,
+    1586,
+    133,
+    11
+   ],
+   "bbox_old": [
+    774,
+    1585,
+    132,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES. JFK",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1078,
+    1586,
+    100,
+    11
+   ],
+   "bbox_old": [
+    1077,
+    1585,
+    99,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1202,
+    1586,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1201,
+    1585,
+    38,
+    11
+   ],
+   "conf": 93.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 207,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 8,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,226 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107122048-05'00'",
+  "modDate": "D:20171107122048-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.99,
+   "inliers": 1711,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.002561,
+    9.6e-05,
+    -0.438948,
+    0.000167,
+    1.001627,
+    -2.534993,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.961,
+   "inliers": 1953,
+   "fit": 0.961,
+   "status": "ok",
+   "H": [
+    1.000863,
+    -0.000275,
+    0.259591,
+    -0.001029,
+    1.00021,
+    -1.658626,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    661,
+    1072,
+    319,
+    80
+   ],
+   "bbox_old": [
+    659,
+    1073,
+    318,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK PALERMO, JR.,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    756,
+    1046,
+    280,
+    22
+   ],
+   "bbox_old": [
+    754,
+    1047,
+    279,
+    22
+   ],
+   "conf": 88.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PALERMO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    514,
+    1137,
+    103,
+    18
+   ],
+   "bbox_old": [
+    513,
+    1137,
+    102,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PALERMO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    514,
+    1168,
+    102,
+    17
+   ],
+   "bbox_old": [
+    513,
+    1168,
+    101,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PALERMO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    423,
+    1198,
+    103,
+    17
+   ],
+   "bbox_old": [
+    422,
+    1198,
+    102,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 40,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 5,
+   "3": 0
+  },
+  "top_salience": 62,
+  "reason_labels": []
+ },
+ "rescored": true
+}

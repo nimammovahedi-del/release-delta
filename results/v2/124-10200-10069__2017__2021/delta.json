@@ -1,0 +1,156 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "CRODRIGUEZ2",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171103134452-04'00'",
+  "modDate": "D:20171103134452-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.983,
+   "inliers": 1723,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.002632,
+    0.000486,
+    -0.600719,
+    0.000151,
+    1.002156,
+    -2.656386,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.985,
+   "inliers": 1535,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.003101,
+    -0.000186,
+    -0.193277,
+    0.000696,
+    1.001804,
+    -2.80399,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANK LA CROIX",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    95,
+    719,
+    207,
+    21
+   ],
+   "bbox_old": [
+    95,
+    720,
+    206,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1160,
+    715,
+    85,
+    13
+   ],
+   "bbox_old": [
+    1158,
+    717,
+    85,
+    13
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 14,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

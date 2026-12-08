@@ -1,0 +1,535 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205058+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.895,
+   "inliers": 3752,
+   "fit": 0.895,
+   "status": "ok",
+   "H": [
+    1.000006,
+    -0.0,
+    -0.001031,
+    6e-06,
+    1.000008,
+    -0.004508,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 15
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.856,
+   "inliers": 3574,
+   "fit": 0.856,
+   "status": "ok",
+   "H": [
+    0.999951,
+    -7.8e-05,
+    0.055893,
+    1.8e-05,
+    0.999891,
+    0.017095,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 14
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.932,
+   "inliers": 4045,
+   "fit": 0.932,
+   "status": "ok",
+   "H": [
+    1.000036,
+    3.5e-05,
+    -0.023308,
+    1e-06,
+    1.000039,
+    -0.004009,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 7
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    338,
+    590,
+    132,
+    21
+   ],
+   "bbox_old": [
+    337,
+    589,
+    132,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZIL,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    53,
+    726,
+    97,
+    24
+   ],
+   "bbox_old": [
+    53,
+    725,
+    96,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZIL,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    53,
+    741,
+    97,
+    32
+   ],
+   "bbox_old": [
+    53,
+    740,
+    96,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1139,
+    1574,
+    95,
+    14
+   ],
+   "bbox_old": [
+    1139,
+    1574,
+    95,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, DR. JR",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    35,
+    1595,
+    326,
+    14
+   ],
+   "bbox_old": [
+    35,
+    1594,
+    325,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6878950",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    145,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian BLDO",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    212,
+    80,
+    286,
+    38
+   ],
+   "bbox_old": [
+    211,
+    79,
+    286,
+    38
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    212,
+    243,
+    137,
+    19
+   ],
+   "bbox_old": [
+    211,
+    242,
+    137,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington: Brazilian",
+   "chars": 24,
+   "words": 3,
+   "bbox_new": [
+    213,
+    302,
+    389,
+    25
+   ],
+   "bbox_old": [
+    212,
+    302,
+    389,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Rio de Janeiro:",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    212,
+    334,
+    283,
+    20
+   ],
+   "bbox_old": [
+    211,
+    334,
+    283,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    211,
+    1330,
+    135,
+    20
+   ],
+   "bbox_old": [
+    211,
+    1329,
+    134,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1595,
+    333,
+    13
+   ],
+   "bbox_old": [
+    35,
+    1594,
+    332,
+    13
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    43,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    43,
+    49,
+    32,
+    13
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    386,
+    49,
+    33,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    32,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brazilian",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    207,
+    59,
+    135,
+    39
+   ],
+   "bbox_old": [
+    207,
+    59,
+    134,
+    38
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERCAMPOS",
+   "chars": 11,
+   "words": 1,
+   "bbox_new": [
+    589,
+    933,
+    158,
+    19
+   ],
+   "bbox_old": [
+    588,
+    933,
+    158,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    35,
+    1596,
+    333,
+    13
+   ],
+   "bbox_old": [
+    34,
+    1596,
+    333,
+    13
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 190,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 7,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

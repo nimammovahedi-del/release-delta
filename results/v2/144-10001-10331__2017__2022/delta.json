@@ -1,0 +1,152 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094513-04'00'",
+  "modDate": "D:20171103094513-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.857,
+   "inliers": 4310,
+   "fit": 0.857,
+   "status": "ok",
+   "H": [
+    1.000005,
+    -2e-06,
+    -0.001126,
+    2e-06,
+    0.999997,
+    -0.000219,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.802,
+   "inliers": 2749,
+   "fit": 0.802,
+   "status": "ok",
+   "H": [
+    1.000002,
+    1e-06,
+    -0.002617,
+    3e-06,
+    0.999995,
+    -0.002512,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 22
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4 USC",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    571,
+    280,
+    60,
+    16
+   ],
+   "bbox_old": [
+    571,
+    280,
+    60,
+    16
+   ],
+   "conf": 89.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Doc ID: 6598394",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    41,
+    48,
+    145,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "conf": 90.3,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 5,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 40,
+  "reason_labels": []
+ },
+ "rescored": true
+}

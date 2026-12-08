@@ -1,0 +1,350 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103100120-04'00'",
+  "modDate": "D:20171103100120-04'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184809+00'00'",
+  "page_count": 6,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.917,
+   "inliers": 4982,
+   "fit": 0.917,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.899,
+   "inliers": 4594,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    0.999982,
+    -8e-06,
+    0.003242,
+    -5e-06,
+    0.999977,
+    0.005307,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.961,
+   "inliers": 3831,
+   "fit": 0.961,
+   "status": "ok",
+   "H": [
+    1.000007,
+    1.4e-05,
+    -0.002044,
+    1.2e-05,
+    0.999997,
+    -0.00229,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.863,
+   "inliers": 2492,
+   "fit": 0.863,
+   "status": "ok",
+   "H": [
+    1.00004,
+    -5.6e-05,
+    -0.00114,
+    1.1e-05,
+    0.99997,
+    0.002325,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 4987,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 4903,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "5010-110",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    80,
+    1527,
+    50,
+    8
+   ],
+   "bbox_old": [
+    80,
+    1526,
+    49,
+    8
+   ],
+   "conf": 75.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    565,
+    259,
+    338,
+    35
+   ],
+   "bbox_old": [
+    565,
+    259,
+    337,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "2017 Note",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1049,
+    1534,
+    94,
+    15
+   ],
+   "bbox_old": [
+    1049,
+    1534,
+    94,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D107",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    569,
+    91,
+    54,
+    18
+   ],
+   "bbox_old": [
+    569,
+    90,
+    54,
+    18
+   ],
+   "conf": 68.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A primary target for penetration was ALPHA 66, a Florida-based",
+   "chars": 62,
+   "words": 10,
+   "bbox_new": [
+    174,
+    177,
+    930,
+    22
+   ],
+   "bbox_old": [
+    174,
+    176,
+    929,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exile organization reputed to have near-legendary and resources.",
+   "chars": 64,
+   "words": 8,
+   "bbox_new": [
+    99,
+    202,
+    1078,
+    21
+   ],
+   "bbox_old": [
+    99,
+    201,
+    1077,
+    21
+   ],
+   "conf": 94.2,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 134,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 1,
+   "3": 2
+  },
+  "top_salience": 82,
+  "reason_labels": []
+ },
+ "rescored": true
+}

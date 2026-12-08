@@ -1,0 +1,2841 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200217+00'00'",
+  "page_count": 5,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.965,
+   "inliers": 4973,
+   "fit": 0.965,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.897,
+   "inliers": 1226,
+   "fit": 0.897,
+   "status": "ok",
+   "H": [
+    1.000004,
+    2.6e-05,
+    -0.023054,
+    3e-05,
+    0.999997,
+    -0.009656,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 37
+   },
+   "revealed": 30,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.927,
+   "inliers": 1403,
+   "fit": 0.927,
+   "status": "ok",
+   "H": [
+    1.000011,
+    -9e-06,
+    0.010184,
+    7e-06,
+    1.000016,
+    -0.009763,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 36
+   },
+   "revealed": 28,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.958,
+   "inliers": 1491,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    0.999954,
+    2e-06,
+    0.000336,
+    -4.6e-05,
+    0.999949,
+    0.045051,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 28,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.977,
+   "inliers": 2606,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    1.00004,
+    1.6e-05,
+    -0.019986,
+    5e-06,
+    1.000042,
+    -0.013089,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 2
+   },
+   "revealed": 22,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    43,
+    36,
+    29,
+    36
+   ],
+   "bbox_old": [
+    43,
+    36,
+    29,
+    36
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1131,
+    1591,
+    96,
+    14
+   ],
+   "bbox_old": [
+    1131,
+    1591,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    27,
+    1613,
+    41,
+    13
+   ],
+   "bbox_old": [
+    27,
+    1613,
+    41,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of communications procecure indicates that en element of",
+   "chars": 56,
+   "words": 8,
+   "bbox_new": [
+    547,
+    266,
+    655,
+    39
+   ],
+   "bbox_old": [
+    547,
+    265,
+    655,
+    39
+   ],
+   "conf": 76.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SOF, controis the unidentified radio communi-",
+   "chars": 45,
+   "words": 6,
+   "bbox_new": [
+    332,
+    292,
+    859,
+    50
+   ],
+   "bbox_old": [
+    332,
+    291,
+    859,
+    50
+   ],
+   "conf": 88.0,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "observed since 21 Nev",
+   "chars": 21,
+   "words": 4,
+   "bbox_new": [
+    452,
+    324,
+    482,
+    33
+   ],
+   "bbox_old": [
+    452,
+    323,
+    482,
+    33
+   ],
+   "conf": 78.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exercise",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    1088,
+    363,
+    94,
+    18
+   ],
+   "bbox_old": [
+    1088,
+    362,
+    94,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ars",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    572,
+    411,
+    34,
+    11
+   ],
+   "bbox_old": [
+    572,
+    410,
+    34,
+    11
+   ],
+   "conf": 74.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "22 Nov a Tih involving elexents of at least",
+   "chars": 43,
+   "words": 9,
+   "bbox_new": [
+    648,
+    484,
+    503,
+    30
+   ],
+   "bbox_old": [
+    648,
+    483,
+    503,
+    30
+   ],
+   "conf": 84.6,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "was noted voice radio communications facilities.",
+   "chars": 48,
+   "words": 6,
+   "bbox_new": [
+    506,
+    505,
+    642,
+    38
+   ],
+   "bbox_old": [
+    506,
+    504,
+    642,
+    38
+   ],
+   "conf": 84.8,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hention was made of repelling eneny aod",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    349,
+    538,
+    558,
+    37
+   ],
+   "bbox_old": [
+    349,
+    537,
+    558,
+    37
+   ],
+   "conf": 78.3,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Also noted was of a yas attack and tha of antire tank",
+   "chars": 53,
+   "words": 12,
+   "bbox_new": [
+    293,
+    554,
+    883,
+    47
+   ],
+   "bbox_old": [
+    293,
+    553,
+    883,
+    47
+   ],
+   "conf": 92.6,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "chock area, one iz ferlin and enother jn Southarn Carmany.",
+   "chars": 58,
+   "words": 10,
+   "bbox_new": [
+    364,
+    606,
+    740,
+    39
+   ],
+   "bbox_old": [
+    364,
+    605,
+    740,
+    39
+   ],
+   "conf": 77.9,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3a, Gomentary on Soviet Lett",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    310,
+    994,
+    574,
+    36
+   ],
+   "bbox_old": [
+    309,
+    993,
+    574,
+    36
+   ],
+   "conf": 76.2,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "upon the July opon",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    686,
+    1019,
+    306,
+    24
+   ],
+   "bbox_old": [
+    685,
+    1018,
+    306,
+    24
+   ],
+   "conf": 87.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "arguss in 18,000 sn charecters that leedsre cre",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    310,
+    1036,
+    833,
+    46
+   ],
+   "bbox_old": [
+    309,
+    1035,
+    833,
+    46
+   ],
+   "conf": 80.1,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ane act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    572,
+    1074,
+    89,
+    12
+   ],
+   "bbox_old": [
+    571,
+    1073,
+    89,
+    12
+   ],
+   "conf": 65.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on tus of war and pe",
+   "chars": 20,
+   "words": 6,
+   "bbox_new": [
+    890,
+    1056,
+    301,
+    24
+   ],
+   "bbox_old": [
+    890,
+    1055,
+    301,
+    24
+   ],
+   "conf": 86.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "deretions, current",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    784,
+    1158,
+    269,
+    22
+   ],
+   "bbox_old": [
+    783,
+    1157,
+    269,
+    22
+   ],
+   "conf": 81.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nd tha 3 convey:",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    952,
+    1203,
+    220,
+    18
+   ],
+   "bbox_old": [
+    951,
+    1202,
+    220,
+    18
+   ],
+   "conf": 69.5,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "over",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    965,
+    1231,
+    43,
+    12
+   ],
+   "bbox_old": [
+    964,
+    1230,
+    43,
+    12
+   ],
+   "conf": 93.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "alt other",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    540,
+    1170,
+    104,
+    19
+   ],
+   "bbox_old": [
+    539,
+    1169,
+    104,
+    19
+   ],
+   "conf": 83.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Paiping's po.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    315,
+    1204,
+    140,
+    21
+   ],
+   "bbox_old": [
+    314,
+    1203,
+    140,
+    21
+   ],
+   "conf": 66.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "caps 2 Leng",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    315,
+    1220,
+    189,
+    28
+   ],
+   "bbox_old": [
+    314,
+    1219,
+    189,
+    28
+   ],
+   "conf": 86.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "which caly",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    318,
+    1273,
+    117,
+    19
+   ],
+   "bbox_old": [
+    317,
+    1272,
+    117,
+    19
+   ],
+   "conf": 84.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the article 2",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    463,
+    1316,
+    150,
+    21
+   ],
+   "bbox_old": [
+    462,
+    1315,
+    150,
+    21
+   ],
+   "conf": 83.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "of pron",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    321,
+    1344,
+    270,
+    22
+   ],
+   "bbox_old": [
+    320,
+    1343,
+    270,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "suterpreting and distorting their sense cr",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    321,
+    1358,
+    599,
+    34
+   ],
+   "bbox_old": [
+    320,
+    1357,
+    599,
+    34
+   ],
+   "conf": 87.0,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "writ, 35 if their very would",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    379,
+    1381,
+    459,
+    33
+   ],
+   "bbox_old": [
+    378,
+    1380,
+    459,
+    33
+   ],
+   "conf": 84.2,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a whole is defensive in tence sng rovoals the",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    638,
+    1296,
+    513,
+    33
+   ],
+   "bbox_old": [
+    637,
+    1295,
+    513,
+    33
+   ],
+   "conf": 83.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "against tae Soviet atteck other than by",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    720,
+    1321,
+    456,
+    33
+   ],
+   "bbox_old": [
+    719,
+    1320,
+    456,
+    33
+   ],
+   "conf": 87.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    325,
+    1469,
+    224,
+    15
+   ],
+   "bbox_old": [
+    324,
+    1468,
+    224,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLA\u2018",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    820,
+    1470,
+    56,
+    11
+   ],
+   "bbox_old": [
+    819,
+    1469,
+    56,
+    11
+   ],
+   "conf": 87.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "21. to Pole 12 were those",
+   "chars": 25,
+   "words": 6,
+   "bbox_new": [
+    276,
+    180,
+    886,
+    55
+   ],
+   "bbox_old": [
+    275,
+    179,
+    885,
+    55
+   ],
+   "conf": 91.2,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to North Pole 10 the airstrip was ready On",
+   "chars": 42,
+   "words": 9,
+   "bbox_new": [
+    277,
+    207,
+    792,
+    52
+   ],
+   "bbox_old": [
+    276,
+    206,
+    791,
+    52
+   ],
+   "conf": 94.1,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "personnel for directing flights, arrived at Worth Pole",
+   "chars": 54,
+   "words": 8,
+   "bbox_new": [
+    379,
+    227,
+    773,
+    57
+   ],
+   "bbox_old": [
+    378,
+    226,
+    772,
+    57
+   ],
+   "conf": 93.6,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "12 aboard On 19 October it vas roported that the airstrip",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    277,
+    248,
+    818,
+    59
+   ],
+   "bbox_old": [
+    276,
+    247,
+    817,
+    59
+   ],
+   "conf": 88.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2952 X 16 and was ready to receive a trial flight by an IL-lb",
+   "chars": 61,
+   "words": 14,
+   "bbox_new": [
+    385,
+    269,
+    781,
+    56
+   ],
+   "bbox_old": [
+    384,
+    268,
+    780,
+    56
+   ],
+   "conf": 90.9,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "jn the On two began resupply operations",
+   "chars": 39,
+   "words": 7,
+   "bbox_new": [
+    279,
+    304,
+    794,
+    51
+   ],
+   "bbox_old": [
+    278,
+    303,
+    793,
+    51
+   ],
+   "conf": 90.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Shridta and Supply flights to North Pole 10 by Li-2 04205",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    326,
+    322,
+    842,
+    53
+   ],
+   "bbox_old": [
+    325,
+    321,
+    841,
+    53
+   ],
+   "conf": 88.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Kys and judging from the usage of cover",
+   "chars": 39,
+   "words": 8,
+   "bbox_new": [
+    280,
+    376,
+    832,
+    53
+   ],
+   "bbox_old": [
+    279,
+    375,
+    831,
+    53
+   ],
+   "conf": 91.1,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that the each bave two airstrips, anc that to",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    390,
+    399,
+    699,
+    44
+   ],
+   "bbox_old": [
+    389,
+    398,
+    698,
+    44
+   ],
+   "conf": 87.2,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "all are capable of aircraft.",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    282,
+    437,
+    478,
+    36
+   ],
+   "bbox_old": [
+    281,
+    436,
+    477,
+    36
+   ],
+   "conf": 95.0,
+   "salience": 16,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "In September reported that preparation of an airstrip at",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    341,
+    447,
+    797,
+    47
+   ],
+   "bbox_old": [
+    340,
+    446,
+    796,
+    47
+   ],
+   "conf": 93.9,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pole 10 of neavy aircraft wasto be undertaken. The",
+   "chars": 50,
+   "words": 9,
+   "bbox_new": [
+    359,
+    473,
+    771,
+    48
+   ],
+   "bbox_old": [
+    358,
+    472,
+    770,
+    48
+   ],
+   "conf": 92.4,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "description aircraft is teken to mean an",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    290,
+    504,
+    751,
+    45
+   ],
+   "bbox_old": [
+    289,
+    503,
+    750,
+    45
+   ],
+   "conf": 86.1,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "type, but it is to \u201cate at least, that no such aircraft has",
+   "chars": 59,
+   "words": 13,
+   "bbox_new": [
+    292,
+    522,
+    794,
+    54
+   ],
+   "bbox_old": [
+    291,
+    521,
+    793,
+    54
+   ],
+   "conf": 89.1,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wisited the drift station. the past",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    291,
+    557,
+    504,
+    38
+   ],
+   "bbox_old": [
+    290,
+    556,
+    503,
+    38
+   ],
+   "conf": 90.7,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nave been supplies to the islands at very",
+   "chars": 41,
+   "words": 8,
+   "bbox_new": [
+    291,
+    578,
+    660,
+    41
+   ],
+   "bbox_old": [
+    290,
+    577,
+    659,
+    41
+   ],
+   "conf": 93.9,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The transports fuel, food, instruments anc 1 to",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    293,
+    596,
+    744,
+    47
+   ],
+   "bbox_old": [
+    292,
+    595,
+    743,
+    47
+   ],
+   "conf": 81.1,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pole 10 from to Pole 12 JPA",
+   "chars": 27,
+   "words": 7,
+   "bbox_new": [
+    294,
+    615,
+    830,
+    52
+   ],
+   "bbox_old": [
+    293,
+    614,
+    829,
+    52
+   ],
+   "conf": 91.0,
+   "salience": 80,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "support of the high expedi*iion exceeds that of any",
+   "chars": 51,
+   "words": 9,
+   "bbox_new": [
+    297,
+    643,
+    747,
+    50
+   ],
+   "bbox_old": [
+    296,
+    642,
+    746,
+    50
+   ],
+   "conf": 91.2,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "expedition. 3B locatic the drift staticns weret",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    296,
+    667,
+    793,
+    50
+   ],
+   "bbox_old": [
+    295,
+    666,
+    792,
+    50
+   ],
+   "conf": 84.7,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "North Pole 10, ard Pois 12,",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    296,
+    698,
+    528,
+    40
+   ],
+   "bbox_old": [
+    295,
+    697,
+    527,
+    40
+   ],
+   "conf": 88.8,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "10 m",
+   "chars": 4,
+   "words": 2,
+   "bbox_new": [
+    383,
+    797,
+    483,
+    32
+   ],
+   "bbox_old": [
+    382,
+    796,
+    482,
+    32
+   ],
+   "conf": 80.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de las and the",
+   "chars": 14,
+   "words": 4,
+   "bbox_new": [
+    598,
+    818,
+    232,
+    24
+   ],
+   "bbox_old": [
+    597,
+    817,
+    231,
+    24
+   ],
+   "conf": 93.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Past 0. SAM",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    482,
+    869,
+    258,
+    25
+   ],
+   "bbox_old": [
+    481,
+    868,
+    257,
+    25
+   ],
+   "conf": 76.3,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "pursuant to Executive Order 14176",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    424,
+    1481,
+    370,
+    15
+   ],
+   "bbox_old": [
+    424,
+    1480,
+    370,
+    15
+   ],
+   "conf": 95.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "commenced on 20 On 25 October, were scheduled to fly there from",
+   "chars": 63,
+   "words": 12,
+   "bbox_new": [
+    280,
+    346,
+    937,
+    55
+   ],
+   "bbox_old": [
+    279,
+    345,
+    936,
+    55
+   ],
+   "conf": 90.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REV. DR. MLK, JR",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    852,
+    1503,
+    179,
+    11
+   ],
+   "bbox_old": [
+    852,
+    1502,
+    178,
+    11
+   ],
+   "conf": 95.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN. RFK, AND",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    594,
+    1503,
+    200,
+    13
+   ],
+   "bbox_old": [
+    594,
+    1503,
+    200,
+    13
+   ],
+   "conf": 93.2,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "41. Probable oft",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    68,
+    261,
+    901,
+    51
+   ],
+   "bbox_old": [
+    68,
+    260,
+    901,
+    51
+   ],
+   "conf": 81.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and move at 1002. Regimental was tbsn informed by a speaker",
+   "chars": 59,
+   "words": 11,
+   "bbox_new": [
+    68,
+    283,
+    930,
+    53
+   ],
+   "bbox_old": [
+    68,
+    282,
+    929,
+    53
+   ],
+   "conf": 84.9,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at the site that be speaker at the sits) was yoing to proceed to the",
+   "chars": 68,
+   "words": 15,
+   "bbox_new": [
+    68,
+    310,
+    857,
+    50
+   ],
+   "bbox_old": [
+    68,
+    309,
+    857,
+    50
+   ],
+   "conf": 93.6,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAK Site to check out the equipment. This person is believed to be",
+   "chars": 66,
+   "words": 13,
+   "bbox_new": [
+    176,
+    333,
+    774,
+    46
+   ],
+   "bbox_old": [
+    176,
+    332,
+    773,
+    46
+   ],
+   "conf": 94.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "associated with the Support Pacility at de Las Tunas and was",
+   "chars": 60,
+   "words": 11,
+   "bbox_new": [
+    70,
+    359,
+    857,
+    48
+   ],
+   "bbox_old": [
+    70,
+    358,
+    857,
+    48
+   ],
+   "conf": 93.4,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "probably checks of at the Camagusy snd Ruevitas",
+   "chars": 47,
+   "words": 8,
+   "bbox_new": [
+    67,
+    378,
+    873,
+    60
+   ],
+   "bbox_old": [
+    67,
+    377,
+    873,
+    60
+   ],
+   "conf": 83.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sites to pavement of aitcs.",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    119,
+    417,
+    517,
+    36
+   ],
+   "bbox_old": [
+    119,
+    416,
+    517,
+    36
+   ],
+   "conf": 83.8,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Since the Cemagucy site wes ordered to only three hours prior",
+   "chars": 61,
+   "words": 11,
+   "bbox_new": [
+    133,
+    429,
+    823,
+    49
+   ],
+   "bbox_old": [
+    133,
+    428,
+    822,
+    49
+   ],
+   "conf": 92.1,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the scheduled of movement of the site the move may be a mobility",
+   "chars": 67,
+   "words": 14,
+   "bbox_new": [
+    75,
+    453,
+    847,
+    48
+   ],
+   "bbox_old": [
+    75,
+    452,
+    847,
+    48
+   ],
+   "conf": 92.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exercise rather of the sita.,",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    75,
+    489,
+    541,
+    36
+   ],
+   "bbox_old": [
+    75,
+    488,
+    541,
+    36
+   ],
+   "conf": 87.2,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(DIRWSA TSD)",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    77,
+    511,
+    514,
+    46
+   ],
+   "bbox_old": [
+    77,
+    510,
+    514,
+    46
+   ],
+   "conf": 69.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Further to 2 of the murder of one acd possible",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    141,
+    666,
+    871,
+    49
+   ],
+   "bbox_old": [
+    141,
+    665,
+    870,
+    49
+   ],
+   "conf": 92.3,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "two East German by Soviet in Dresden, a Berlin Party",
+   "chars": 52,
+   "words": 10,
+   "bbox_new": [
+    82,
+    692,
+    871,
+    49
+   ],
+   "bbox_old": [
+    82,
+    691,
+    870,
+    49
+   ],
+   "conf": 93.2,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "official stated on 22 Hovenber that Zerther cn the patter",
+   "chars": 57,
+   "words": 10,
+   "bbox_new": [
+    82,
+    711,
+    884,
+    54
+   ],
+   "bbox_old": [
+    82,
+    710,
+    883,
+    54
+   ],
+   "conf": 84.9,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wore undesirable Percent the Soviets could easily get wind of it))\".",
+   "chars": 68,
+   "words": 11,
+   "bbox_new": [
+    83,
+    735,
+    916,
+    53
+   ],
+   "bbox_old": [
+    83,
+    734,
+    915,
+    53
+   ],
+   "conf": 89.1,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "A new Cherch Law ((Amtszuchtsgesetz)) approval at a recent nesting of the",
+   "chars": 73,
+   "words": 12,
+   "bbox_new": [
+    132,
+    761,
+    859,
+    50
+   ],
+   "bbox_old": [
+    132,
+    760,
+    858,
+    50
+   ],
+   "conf": 87.9,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Synoe the Synod of the Hecklenburger State",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    331,
+    787,
+    624,
+    43
+   ],
+   "bbox_old": [
+    331,
+    786,
+    623,
+    43
+   ],
+   "conf": 93.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Church)) waich on 9th has caused considerable alarm",
+   "chars": 51,
+   "words": 8,
+   "bbox_new": [
+    84,
+    815,
+    791,
+    45
+   ],
+   "bbox_old": [
+    84,
+    814,
+    790,
+    45
+   ],
+   "conf": 85.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "party members, law, wie main sis of which apparently to",
+   "chars": 55,
+   "words": 10,
+   "bbox_new": [
+    86,
+    840,
+    731,
+    49
+   ],
+   "bbox_old": [
+    86,
+    839,
+    731,
+    49
+   ],
+   "conf": 80.9,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "clergymen branded as Rprogressives\u201d ((a reference to those who voted",
+   "chars": 68,
+   "words": 10,
+   "bbox_new": [
+    87,
+    852,
+    908,
+    58
+   ],
+   "bbox_old": [
+    87,
+    851,
+    907,
+    58
+   ],
+   "conf": 83.8,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ia the recent wes approved despite the 4ntervention of the Bishop,",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    88,
+    877,
+    917,
+    57
+   ],
+   "bbox_old": [
+    88,
+    876,
+    916,
+    57
+   ],
+   "conf": 90.5,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "who forbade it, of the perty which at least 15 Clergymen to",
+   "chars": 59,
+   "words": 12,
+   "bbox_new": [
+    88,
+    908,
+    847,
+    48
+   ],
+   "bbox_old": [
+    88,
+    907,
+    846,
+    48
+   ],
+   "conf": 88.4,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "strong objections, while the perty bas the lew as invalid, because it",
+   "chars": 69,
+   "words": 12,
+   "bbox_new": [
+    90,
+    929,
+    907,
+    53
+   ],
+   "bbox_old": [
+    90,
+    928,
+    906,
+    53
+   ],
+   "conf": 88.4,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is with the of wosrecs there era two",
+   "chars": 36,
+   "words": 8,
+   "bbox_new": [
+    89,
+    962,
+    708,
+    43
+   ],
+   "bbox_old": [
+    89,
+    961,
+    708,
+    43
+   ],
+   "conf": 85.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "states. Full reasons for refutation are to be worked out in",
+   "chars": 59,
+   "words": 11,
+   "bbox_new": [
+    92,
+    986,
+    707,
+    43
+   ],
+   "bbox_old": [
+    92,
+    985,
+    707,
+    43
+   ],
+   "conf": 91.0,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released purs'",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    31,
+    1500,
+    144,
+    12
+   ],
+   "bbox_old": [
+    30,
+    1500,
+    144,
+    12
+   ],
+   "conf": 77.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "alg to Executive Order 14176,",
+   "chars": 29,
+   "words": 5,
+   "bbox_new": [
+    100,
+    1500,
+    410,
+    35
+   ],
+   "bbox_old": [
+    100,
+    1500,
+    410,
+    35
+   ],
+   "conf": 87.6,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DECLASS. OF RECORDS CONC.",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    527,
+    1501,
+    276,
+    11
+   ],
+   "bbox_old": [
+    527,
+    1500,
+    275,
+    11
+   ],
+   "conf": 95.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "30. Unidentified tion of:",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    32,
+    282,
+    927,
+    49
+   ],
+   "bbox_old": [
+    32,
+    281,
+    926,
+    49
+   ],
+   "conf": 83.0,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "has notcd The number \"903\" which receeds the \"(117th is",
+   "chars": 55,
+   "words": 10,
+   "bbox_new": [
+    32,
+    310,
+    944,
+    42
+   ],
+   "bbox_old": [
+    32,
+    309,
+    943,
+    42
+   ],
+   "conf": 89.1,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "perhaps this Regiment's Amy Unit Humber. The referenced placenames suggest that",
+   "chars": 79,
+   "words": 11,
+   "bbox_new": [
+    32,
+    334,
+    944,
+    47
+   ],
+   "bbox_old": [
+    32,
+    333,
+    943,
+    47
+   ],
+   "conf": 90.3,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "these units may be located in the Sinanju and Cho'ogju.",
+   "chars": 55,
+   "words": 10,
+   "bbox_new": [
+    33,
+    358,
+    929,
+    42
+   ],
+   "bbox_old": [
+    33,
+    357,
+    928,
+    42
+   ],
+   "conf": 91.4,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "The S3rd rear hospital, according to a collateral document dated 1 July 1963,",
+   "chars": 77,
+   "words": 13,
+   "bbox_new": [
+    33,
+    380,
+    906,
+    45
+   ],
+   "bbox_old": [
+    33,
+    379,
+    905,
+    45
+   ],
+   "conf": 94.6,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "is located at BV 6958.",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    33,
+    423,
+    259,
+    25
+   ],
+   "bbox_old": [
+    33,
+    422,
+    258,
+    25
+   ],
+   "conf": 89.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "31. Regarding Soviet Activities on Bordert",
+   "chars": 42,
+   "words": 6,
+   "bbox_new": [
+    35,
+    481,
+    787,
+    40
+   ],
+   "bbox_old": [
+    35,
+    480,
+    786,
+    40
+   ],
+   "conf": 91.3,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "At 1000 on 38 several Russian Soldiers were in",
+   "chars": 46,
+   "words": 9,
+   "bbox_new": [
+    94,
+    500,
+    815,
+    41
+   ],
+   "bbox_old": [
+    94,
+    499,
+    814,
+    41
+   ],
+   "conf": 88.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "construction in the vicinity of near the Soviet Observation Post, and",
+   "chars": 69,
+   "words": 11,
+   "bbox_new": [
+    35,
+    524,
+    947,
+    43
+   ],
+   "bbox_old": [
+    35,
+    523,
+    946,
+    43
+   ],
+   "conf": 94.8,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a truck was trensporting building materials fron the Qazkan (repeated as",
+   "chars": 72,
+   "words": 11,
+   "bbox_new": [
+    35,
+    550,
+    850,
+    40
+   ],
+   "bbox_old": [
+    35,
+    549,
+    849,
+    40
+   ],
+   "conf": 89.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "post to",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    36,
+    598,
+    83,
+    21
+   ],
+   "bbox_old": [
+    36,
+    597,
+    82,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "At 1000 hours that same day Russians were marking out furrows and constructing",
+   "chars": 78,
+   "words": 13,
+   "bbox_new": [
+    97,
+    596,
+    922,
+    41
+   ],
+   "bbox_old": [
+    97,
+    595,
+    921,
+    41
+   ],
+   "conf": 95.4,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "new furrows at the Qushvar post.",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    38,
+    637,
+    377,
+    25
+   ],
+   "bbox_old": [
+    38,
+    636,
+    376,
+    25
+   ],
+   "conf": 87.2,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "At 1800 hours on 23 a Russian Jeep came dow alongside the border",
+   "chars": 64,
+   "words": 13,
+   "bbox_new": [
+    97,
+    639,
+    876,
+    47
+   ],
+   "bbox_old": [
+    97,
+    638,
+    875,
+    47
+   ],
+   "conf": 88.7,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fron the Qushvar Post and stopped for a few at Qalich Kallu (repeated as",
+   "chars": 72,
+   "words": 14,
+   "bbox_new": [
+    41,
+    668,
+    943,
+    42
+   ],
+   "bbox_old": [
+    41,
+    667,
+    942,
+    42
+   ],
+   "conf": 91.3,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "where the Russians have underground rooms; and then it returned.",
+   "chars": 64,
+   "words": 10,
+   "bbox_new": [
+    207,
+    689,
+    752,
+    40
+   ],
+   "bbox_old": [
+    207,
+    688,
+    751,
+    40
+   ],
+   "conf": 94.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Eskandar Chupan said in the presence of Chamzad Chupan in (43) that",
+   "chars": 67,
+   "words": 12,
+   "bbox_new": [
+    101,
+    715,
+    873,
+    43
+   ],
+   "bbox_old": [
+    101,
+    714,
+    872,
+    43
+   ],
+   "conf": 92.3,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on October 1i fron the Qukai Post, accompanied by a guide,",
+   "chars": 58,
+   "words": 11,
+   "bbox_new": [
+    41,
+    742,
+    932,
+    42
+   ],
+   "bbox_old": [
+    41,
+    741,
+    931,
+    42
+   ],
+   "conf": 89.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "inspected the border.",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    41,
+    787,
+    248,
+    24
+   ],
+   "bbox_old": [
+    41,
+    786,
+    247,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(DIRNSA",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    42,
+    809,
+    84,
+    31
+   ],
+   "bbox_old": [
+    42,
+    808,
+    83,
+    31
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS",
+   "chars": 51,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1518,
+    572,
+    15
+   ],
+   "bbox_old": [
+    19,
+    1518,
+    572,
+    15
+   ],
+   "conf": 94.9,
+   "salience": 77,
+   "band": 3
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PRES. JFK, SEN. RFK, AND THE REV. DR. MLK, JR",
+   "chars": 45,
+   "words": 10,
+   "bbox_new": [
+    21,
+    1540,
+    505,
+    13
+   ],
+   "bbox_old": [
+    20,
+    1540,
+    505,
+    13
+   ],
+   "conf": 95.9,
+   "salience": 86,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 97,
+  "revealed_chars": 4246,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 14,
+   "1": 18,
+   "2": 56,
+   "3": 23
+  },
+  "top_salience": 88,
+  "reason_labels": []
+ },
+ "rescored": true
+}

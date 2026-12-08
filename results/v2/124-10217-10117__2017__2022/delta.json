@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.916,
+   "inliers": 2006,
+   "fit": 0.916,
+   "status": "ok",
+   "H": [
+    1.002835,
+    0.000326,
+    -0.619956,
+    0.000351,
+    1.001864,
+    -2.33718,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.912,
+   "inliers": 1682,
+   "fit": 0.912,
+   "status": "ok",
+   "H": [
+    1.002098,
+    -4.6e-05,
+    -0.217218,
+    0.000365,
+    1.001252,
+    -2.150566,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 10
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.941,
+   "inliers": 2010,
+   "fit": 0.941,
+   "status": "ok",
+   "H": [
+    1.002492,
+    0.000299,
+    -0.375987,
+    0.000285,
+    1.002281,
+    -2.473739,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1986,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001417,
+    -0.000193,
+    0.011102,
+    6.7e-05,
+    1.000958,
+    -2.047599,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CI ALBERT",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    501,
+    754,
+    135,
+    24
+   ],
+   "bbox_old": [
+    500,
+    755,
+    134,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "L. PILSBURY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    394,
+    786,
+    167,
+    19
+   ],
+   "bbox_old": [
+    393,
+    787,
+    166,
+    18
+   ],
+   "conf": 75.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    547,
+    835,
+    90,
+    18
+   ],
+   "bbox_old": [
+    546,
+    835,
+    89,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PILSBURY",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    440,
+    861,
+    122,
+    18
+   ],
+   "bbox_old": [
+    439,
+    861,
+    121,
+    17
+   ],
+   "conf": 87.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ERNEST BALMISANO",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    459,
+    1257,
+    243,
+    19
+   ],
+   "bbox_old": [
+    458,
+    1257,
+    242,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    851,
+    1367,
+    130,
+    16
+   ],
+   "bbox_old": [
+    850,
+    1368,
+    130,
+    16
+   ],
+   "conf": 91.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MURPH",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    568,
+    442,
+    76,
+    17
+   ],
+   "bbox_old": [
+    567,
+    443,
+    75,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HARROLD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    401,
+    468,
+    106,
+    17
+   ],
+   "bbox_old": [
+    400,
+    469,
+    105,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    871,
+    576,
+    130,
+    16
+   ],
+   "bbox_old": [
+    870,
+    578,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 62,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

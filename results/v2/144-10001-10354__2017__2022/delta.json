@@ -1,0 +1,177 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103093913-04'00'",
+  "modDate": "D:20171103093913-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185339+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.858,
+   "inliers": 4673,
+   "fit": 0.858,
+   "status": "ok",
+   "H": [
+    1.0,
+    -1e-06,
+    0.000208,
+    1e-06,
+    0.999999,
+    -0.000307,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.849,
+   "inliers": 4111,
+   "fit": 0.849,
+   "status": "ok",
+   "H": [
+    1.000012,
+    5e-06,
+    -0.006021,
+    2e-06,
+    1.000016,
+    -0.008133,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 19
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 717/MAE/CAB",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    195,
+    543,
+    303,
+    27
+   ],
+   "bbox_old": [
+    195,
+    543,
+    302,
+    27
+   ],
+   "conf": 88.7,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Vietnamese",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    198,
+    1314,
+    151,
+    19
+   ],
+   "bbox_old": [
+    197,
+    1313,
+    150,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(South)",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    231,
+    1344,
+    99,
+    24
+   ],
+   "bbox_old": [
+    230,
+    1343,
+    99,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 29,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ },
+ "rescored": true
+}

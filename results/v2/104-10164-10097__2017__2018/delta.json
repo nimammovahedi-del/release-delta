@@ -5641,8 +5641,8 @@
     28
    ],
    "conf": 77.0,
-   "salience": 24,
-   "band": 1
+   "salience": 14,
+   "band": 0
   },
   {
    "page_new": 40,
@@ -7819,8 +7819,8 @@
     18
    ],
    "conf": 89.0,
-   "salience": 39,
-   "band": 2
+   "salience": 29,
+   "band": 1
   },
   {
    "page_new": 67,
@@ -9225,8 +9225,8 @@
     48
    ],
    "conf": 68.0,
-   "salience": 20,
-   "band": 1
+   "salience": 10,
+   "band": 0
   },
   {
    "page_new": 80,
@@ -9273,8 +9273,8 @@
     32
    ],
    "conf": 68.3,
-   "salience": 38,
-   "band": 2
+   "salience": 28,
+   "band": 1
   },
   {
    "page_new": 80,
@@ -9346,7 +9346,7 @@
     25
    ],
    "conf": 93.2,
-   "salience": 46,
+   "salience": 36,
    "band": 2
   },
   {
@@ -9709,7 +9709,7 @@
     38
    ],
    "conf": 90.8,
-   "salience": 76,
+   "salience": 66,
    "band": 3
   },
   {
@@ -10218,8 +10218,8 @@
     37
    ],
    "conf": 81.2,
-   "salience": 65,
-   "band": 3
+   "salience": 55,
+   "band": 2
   },
   {
    "page_new": 89,
@@ -10388,8 +10388,9 @@
     17
    ],
    "conf": 63.0,
-   "salience": 4,
-   "band": 0
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 91,
@@ -11020,7 +11021,7 @@
     24
    ],
    "conf": 89.3,
-   "salience": 75,
+   "salience": 65,
    "band": 3
   },
   {
@@ -13494,8 +13495,8 @@
     17
    ],
    "conf": 94.5,
-   "salience": 43,
-   "band": 2
+   "salience": 33,
+   "band": 1
   },
   {
    "page_new": 121,
@@ -13639,7 +13640,7 @@
     21
    ],
    "conf": 80.0,
-   "salience": 25,
+   "salience": 15,
    "band": 1
   },
   {
@@ -16354,7 +16355,7 @@
     28
    ],
    "conf": 75.7,
-   "salience": 34,
+   "salience": 24,
    "band": 1
   },
   {
@@ -17593,8 +17594,8 @@
     28
    ],
    "conf": 69.0,
-   "salience": 37,
-   "band": 2
+   "salience": 27,
+   "band": 1
   },
   {
    "page_new": 156,
@@ -18115,16 +18116,16 @@
   "pages_ok": 154,
   "ocr_pages": 290,
   "contents": "same",
-  "revealed_spans": 347,
-  "revealed_chars": 4158,
+  "revealed_spans": 345,
+  "revealed_chars": 4140,
   "hidden_spans": 103,
   "hidden_chars": 1575,
   "image_spans": 176,
   "bands": {
-   "0": 205,
-   "1": 135,
-   "2": 259,
-   "3": 56
+   "0": 207,
+   "1": 137,
+   "2": 256,
+   "3": 55
   },
   "top_salience": 100,
   "reason_labels": []

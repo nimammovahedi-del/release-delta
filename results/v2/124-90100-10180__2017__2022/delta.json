@@ -1,0 +1,448 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ALKIBLER",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106121021-05'00'",
+  "modDate": "D:20171106121021-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.989,
+   "inliers": 1607,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.002786,
+    -0.000116,
+    -0.486086,
+    0.000336,
+    1.000926,
+    -2.463601,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 2197,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.004084,
+    0.000325,
+    -0.895089,
+    0.000634,
+    1.002343,
+    -2.835536,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.98,
+   "inliers": 1979,
+   "fit": 0.98,
+   "status": "ok",
+   "H": [
+    1.003317,
+    -1.1e-05,
+    -0.516474,
+    0.000766,
+    1.00157,
+    -2.769574,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.996,
+   "inliers": 1829,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.003512,
+    -4.9e-05,
+    -0.436865,
+    0.001134,
+    1.002273,
+    -3.307372,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.981,
+   "inliers": 1435,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.002772,
+    0.000417,
+    -0.630823,
+    0.000148,
+    1.001863,
+    -2.662603,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 7
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.981,
+   "inliers": 1738,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.003113,
+    -0.000177,
+    -0.435844,
+    0.000349,
+    1.001815,
+    -2.718462,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    890,
+    161,
+    318,
+    80
+   ],
+   "bbox_old": [
+    888,
+    162,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PETS SHRUM",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    229,
+    1243,
+    151,
+    18
+   ],
+   "bbox_old": [
+    228,
+    1243,
+    150,
+    18
+   ],
+   "conf": 87.5,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    55,
+    1275,
+    85,
+    13
+   ],
+   "bbox_old": [
+    56,
+    1276,
+    85,
+    13
+   ],
+   "conf": 95.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHRUM",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    519,
+    1276,
+    76,
+    18
+   ],
+   "bbox_old": [
+    517,
+    1276,
+    75,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHRUM,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    610,
+    1301,
+    85,
+    21
+   ],
+   "bbox_old": [
+    608,
+    1301,
+    84,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    52,
+    1182,
+    121,
+    18
+   ],
+   "bbox_old": [
+    53,
+    1184,
+    120,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHRUM",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    643,
+    394,
+    83,
+    26
+   ],
+   "bbox_old": [
+    641,
+    395,
+    82,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHRUM",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    193,
+    479,
+    76,
+    17
+   ],
+   "bbox_old": [
+    192,
+    480,
+    75,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SHRUM",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    345,
+    652,
+    80,
+    20
+   ],
+   "bbox_old": [
+    344,
+    653,
+    79,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    23,
+    382,
+    119,
+    19
+   ],
+   "bbox_old": [
+    24,
+    385,
+    119,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 36,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

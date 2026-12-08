@@ -1,0 +1,392 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185038+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221157+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.895,
+   "inliers": 4375,
+   "fit": 0.895,
+   "status": "ok",
+   "H": [
+    0.999989,
+    -7e-06,
+    0.008266,
+    -4e-06,
+    0.999989,
+    0.004924,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 17
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.766,
+   "inliers": 3107,
+   "fit": 0.766,
+   "status": "ok",
+   "H": [
+    0.999992,
+    -4.4e-05,
+    0.012339,
+    3.2e-05,
+    0.999861,
+    0.027347,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 12
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO NKRUMAH",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    803,
+    594,
+    147,
+    21
+   ],
+   "bbox_old": [
+    802,
+    594,
+    147,
+    21
+   ],
+   "conf": 91.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    1131,
+    1598,
+    95,
+    13
+   ],
+   "bbox_old": [
+    1130,
+    1597,
+    94,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, JR",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    27,
+    1619,
+    326,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1618,
+    325,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268836",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    195,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian GHDY",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    132,
+    345,
+    288,
+    33
+   ],
+   "bbox_old": [
+    132,
+    344,
+    287,
+    33
+   ],
+   "conf": 94.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO NKRUMAH",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    603,
+    498,
+    153,
+    16
+   ],
+   "bbox_old": [
+    602,
+    498,
+    152,
+    16
+   ],
+   "conf": 91.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR London: GHANACOM",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    134,
+    584,
+    317,
+    17
+   ],
+   "bbox_old": [
+    134,
+    584,
+    316,
+    17
+   ],
+   "conf": 90.7,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Accra: FOREIGN",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    134,
+    614,
+    287,
+    16
+   ],
+   "bbox_old": [
+    134,
+    614,
+    286,
+    16
+   ],
+   "conf": 92.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHA/3677",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    285,
+    640,
+    119,
+    22
+   ],
+   "bbox_old": [
+    285,
+    640,
+    118,
+    22
+   ],
+   "conf": 88.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "For Osagyefo from KWESI ARMAH.",
+   "chars": 30,
+   "words": 5,
+   "bbox_new": [
+    211,
+    730,
+    448,
+    21
+   ],
+   "bbox_old": [
+    211,
+    730,
+    447,
+    21
+   ],
+   "conf": 89.6,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Ghanaian",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    138,
+    1395,
+    120,
+    17
+   ],
+   "bbox_old": [
+    138,
+    1394,
+    119,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, OR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    33,
+    1609,
+    332,
+    14
+   ],
+   "bbox_old": [
+    33,
+    1608,
+    331,
+    13
+   ],
+   "conf": 91.4,
+   "salience": 70,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 173,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 2,
+   "2": 8,
+   "3": 1
+  },
+  "top_salience": 70,
+  "reason_labels": []
+ },
+ "rescored": true
+}

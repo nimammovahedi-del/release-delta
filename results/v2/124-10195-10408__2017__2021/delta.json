@@ -1,0 +1,228 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106115300-05'00'",
+  "modDate": "D:20171106115300-05'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.985,
+   "inliers": 1519,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.001261,
+    0.000145,
+    -0.280903,
+    -0.001662,
+    1.001391,
+    -2.237246,
+    -2e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.929,
+   "inliers": 1690,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    1.003633,
+    -4.2e-05,
+    -0.564067,
+    0.000601,
+    1.002098,
+    -2.866576,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Dr, ANTHONY PETER M. D., Citizens",
+   "chars": 33,
+   "words": 6,
+   "bbox_new": [
+    170,
+    782,
+    617,
+    26
+   ],
+   "bbox_old": [
+    170,
+    783,
+    615,
+    25
+   ],
+   "conf": 92.3,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PERZIA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    427,
+    887,
+    88,
+    18
+   ],
+   "bbox_old": [
+    426,
+    888,
+    87,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PERZIA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    729,
+    940,
+    88,
+    17
+   ],
+   "bbox_old": [
+    727,
+    941,
+    87,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTHONY PETER PERZIA)",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    425,
+    1213,
+    313,
+    20
+   ],
+   "bbox_old": [
+    424,
+    1213,
+    312,
+    20
+   ],
+   "conf": 93.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1160,
+    765,
+    90,
+    32
+   ],
+   "bbox_old": [
+    1158,
+    767,
+    90,
+    32
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 66,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 86,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

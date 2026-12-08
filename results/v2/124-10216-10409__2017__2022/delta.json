@@ -1,0 +1,293 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.795,
+   "inliers": 1698,
+   "fit": 0.795,
+   "status": "ok",
+   "H": [
+    1.001627,
+    -0.000199,
+    -0.105518,
+    1e-05,
+    1.000704,
+    -1.930131,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.957,
+   "inliers": 1806,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.001928,
+    -4.4e-05,
+    -0.231529,
+    -8.6e-05,
+    1.001243,
+    -1.98176,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.954,
+   "inliers": 1729,
+   "fit": 0.954,
+   "status": "ok",
+   "H": [
+    1.002638,
+    9.1e-05,
+    -0.419975,
+    0.000357,
+    1.001868,
+    -2.358566,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    647,
+    1123,
+    319,
+    81
+   ],
+   "bbox_old": [
+    645,
+    1123,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES T. MC",
+   "chars": 11,
+   "words": 3,
+   "bbox_new": [
+    373,
+    570,
+    166,
+    19
+   ],
+   "bbox_old": [
+    372,
+    571,
+    165,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    480,
+    946,
+    176,
+    21
+   ],
+   "bbox_old": [
+    479,
+    946,
+    175,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MADELINE MARCOUN,",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    374,
+    1021,
+    251,
+    21
+   ],
+   "bbox_old": [
+    373,
+    1021,
+    250,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JIM KELLY,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    388,
+    394,
+    147,
+    22
+   ],
+   "bbox_old": [
+    387,
+    395,
+    146,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT C. ANKNEY,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    496,
+    832,
+    249,
+    39
+   ],
+   "bbox_old": [
+    495,
+    832,
+    248,
+    38
+   ],
+   "conf": 86.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRED E. ANDERSON,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    373,
+    1193,
+    251,
+    21
+   ],
+   "bbox_old": [
+    372,
+    1193,
+    250,
+    21
+   ],
+   "conf": 89.7,
+   "salience": 45,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 84,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

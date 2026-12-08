@@ -1,0 +1,296 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.849,
+   "inliers": 4024,
+   "fit": 0.849,
+   "status": "ok",
+   "H": [
+    1.000009,
+    1e-06,
+    -0.002897,
+    4e-06,
+    0.999998,
+    -0.000233,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.919,
+   "inliers": 4669,
+   "fit": 0.919,
+   "status": "ok",
+   "H": [
+    1.000027,
+    -3e-06,
+    -0.002997,
+    5e-06,
+    1.000031,
+    -0.018055,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.958,
+   "inliers": 4823,
+   "fit": 0.958,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "S6792",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    884,
+    268,
+    58,
+    13
+   ],
+   "bbox_old": [
+    883,
+    267,
+    58,
+    13
+   ],
+   "conf": 86.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Law",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    85,
+    310,
+    43,
+    15
+   ],
+   "bbox_old": [
+    85,
+    310,
+    42,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK Law",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    881,
+    533,
+    102,
+    16
+   ],
+   "bbox_old": [
+    881,
+    534,
+    102,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 67,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAM CURATOLA",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    240,
+    649,
+    180,
+    18
+   ],
+   "bbox_old": [
+    240,
+    649,
+    180,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 33,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 12,
+  "hidden_spans": 1,
+  "hidden_chars": 7,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 0,
+   "3": 1
+  },
+  "top_salience": 67,
+  "reason_labels": []
+ },
+ "rescored": true
+}

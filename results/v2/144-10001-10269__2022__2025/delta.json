@@ -1,0 +1,898 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318200403+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.82,
+   "inliers": 4448,
+   "fit": 0.919,
+   "status": "ok",
+   "H": [
+    1.0,
+    1e-06,
+    -0.000411,
+    1e-06,
+    1.000003,
+    -0.001611,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.79,
+   "inliers": 1930,
+   "fit": 0.751,
+   "status": "ok",
+   "H": [
+    0.999959,
+    -1.5e-05,
+    0.015406,
+    -3.3e-05,
+    0.999988,
+    0.020643,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 18
+   },
+   "revealed": 29,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  2
+ ],
+ "unmatched_new_pages": [
+  2
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878959 Doc",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    42,
+    49,
+    377,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    376,
+    14
+   ],
+   "conf": 75.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released pursuant to Executive Order 14176, DECLASS. OF RECORDS CONC. THE",
+   "chars": 73,
+   "words": 11,
+   "bbox_new": [
+    44,
+    83,
+    820,
+    16
+   ],
+   "bbox_old": [
+    44,
+    82,
+    819,
+    16
+   ],
+   "conf": 95.4,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    44,
+    105,
+    333,
+    14
+   ],
+   "bbox_old": [
+    44,
+    105,
+    332,
+    14
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV.",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    29,
+    1612,
+    187,
+    13
+   ],
+   "bbox_old": [
+    28,
+    1612,
+    187,
+    13
+   ],
+   "conf": 95.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc 6878959 Doc Ref",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    42,
+    49,
+    414,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    414,
+    14
+   ],
+   "conf": 94.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "YCRNAH YEKAOA YEKAXA",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    109,
+    183,
+    248,
+    16
+   ],
+   "bbox_old": [
+    108,
+    182,
+    248,
+    16
+   ],
+   "conf": 78.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "251Q",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    524,
+    273,
+    47,
+    16
+   ],
+   "bbox_old": [
+    524,
+    272,
+    47,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HALLE E REPORTS (GIST, 18 JUN",
+   "chars": 29,
+   "words": 6,
+   "bbox_new": [
+    350,
+    622,
+    615,
+    16
+   ],
+   "bbox_old": [
+    350,
+    622,
+    615,
+    16
+   ],
+   "conf": 90.2,
+   "salience": 84,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "217A7274) THAT",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    75,
+    639,
+    171,
+    16
+   ],
+   "bbox_old": [
+    74,
+    639,
+    171,
+    16
+   ],
+   "conf": 82.5,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALTHOUGH",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    905,
+    658,
+    98,
+    14
+   ],
+   "bbox_old": [
+    905,
+    658,
+    97,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONCERN HAS BEEN EXPRESSED OVER DEVELOPMENTS THERE, SUCH AS \"THE OPENING",
+   "chars": 72,
+   "words": 11,
+   "bbox_new": [
+    149,
+    675,
+    906,
+    16
+   ],
+   "bbox_old": [
+    149,
+    675,
+    906,
+    16
+   ],
+   "conf": 87.7,
+   "salience": 84,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE BORDER TO WEST GERMANY AND AUSTRIA IS A SERIOUS DANGER FOR THE SOCIALIST",
+   "chars": 76,
+   "words": 14,
+   "bbox_new": [
+    113,
+    693,
+    954,
+    15
+   ],
+   "bbox_old": [
+    113,
+    693,
+    954,
+    15
+   ],
+   "conf": 93.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ESPECIALLY FEARS WERE EXPRESSED THAT THIS WOULD ENABLE CERTAIN",
+   "chars": 62,
+   "words": 9,
+   "bbox_new": [
+    151,
+    710,
+    903,
+    15
+   ],
+   "bbox_old": [
+    151,
+    710,
+    903,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ELEMENTS TO FLEE THE DDR THROUGH THE CSSR AND WOULD ALLOW AGENTS AND",
+   "chars": 68,
+   "words": 13,
+   "bbox_new": [
+    77,
+    727,
+    851,
+    15
+   ],
+   "bbox_old": [
+    77,
+    727,
+    851,
+    15
+   ],
+   "conf": 93.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REVANCHISTS FROM WEST GERMANY TO BE BROUGHT IN TO SUPPORT THE COUNTER-",
+   "chars": 70,
+   "words": 12,
+   "bbox_new": [
+    77,
+    744,
+    876,
+    16
+   ],
+   "bbox_old": [
+    77,
+    744,
+    876,
+    16
+   ],
+   "conf": 91.0,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REVOLUTIONARY FORCES. IT WAS ASKED: \"HOW ABOUT THE COMMAND POSITIONS OF THE",
+   "chars": 75,
+   "words": 12,
+   "bbox_new": [
+    77,
+    763,
+    940,
+    15
+   ],
+   "bbox_old": [
+    77,
+    763,
+    940,
+    15
+   ],
+   "conf": 90.2,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CZECHOSLOVAK COMMUNIST PARTY (CPC) \"WILL THE ARMED FORCES OF THE CSSR FULFILL",
+   "chars": 77,
+   "words": 12,
+   "bbox_new": [
+    76,
+    799,
+    990,
+    15
+   ],
+   "bbox_old": [
+    76,
+    799,
+    990,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THEIR DUTIES WITHIN THE WARSAW PAC CITIZENS WHO HAVE VISITTED THE CSSR HAVE",
+   "chars": 75,
+   "words": 13,
+   "bbox_new": [
+    76,
+    817,
+    980,
+    15
+   ],
+   "bbox_old": [
+    76,
+    817,
+    980,
+    15
+   ],
+   "conf": 91.5,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "STATED: \"IN THE CITIES AND VILLAGES OF THE CSSR THE SITUATION IS_NO DIFFERENT",
+   "chars": 77,
+   "words": 13,
+   "bbox_new": [
+    77,
+    835,
+    965,
+    16
+   ],
+   "bbox_old": [
+    77,
+    835,
+    965,
+    16
+   ],
+   "conf": 93.5,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THAN EVER. NOW THE PEOPLE LIVE MORE FREELY.\" \"THE CITIZENS OF THE CSSR HAVE",
+   "chars": 75,
+   "words": 14,
+   "bbox_new": [
+    76,
+    853,
+    941,
+    16
+   ],
+   "bbox_old": [
+    76,
+    853,
+    941,
+    16
+   ],
+   "conf": 93.9,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GREAT CONFIDENCE IN THE NEW PARTY AND STATE LEADERS AND FIRMLY BELIEVE IN THE",
+   "chars": 77,
+   "words": 14,
+   "bbox_new": [
+    77,
+    872,
+    966,
+    15
+   ],
+   "bbox_old": [
+    77,
+    872,
+    966,
+    15
+   ],
+   "conf": 95.4,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ESTABLISHMENT OF ORDERLY \"WHY SHOULDN'T THE CSSR BUILD SOCIALISM",
+   "chars": 64,
+   "words": 9,
+   "bbox_new": [
+    78,
+    890,
+    965,
+    15
+   ],
+   "bbox_old": [
+    78,
+    890,
+    965,
+    15
+   ],
+   "conf": 92.8,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IN ACCORDANCE WITH HER OWN IDEAS: IT WOULD BE SUFFICIENT IF THE SOCIALIST",
+   "chars": 73,
+   "words": 13,
+   "bbox_new": [
+    79,
+    908,
+    912,
+    16
+   ],
+   "bbox_old": [
+    79,
+    908,
+    912,
+    16
+   ],
+   "conf": 95.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OERELY OBSERVED, TO MAKE CERTAIN THAT NO NONSENSE HAS GOING ON. LET'S",
+   "chars": 69,
+   "words": 12,
+   "bbox_new": [
+    201,
+    926,
+    867,
+    16
+   ],
+   "bbox_old": [
+    201,
+    926,
+    867,
+    16
+   ],
+   "conf": 92.1,
+   "salience": 96,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NOT OVERSTIMATE THE DANGER IN THE CSSR: THE LEADING COMRADES OF THE CPC WILL",
+   "chars": 76,
+   "words": 14,
+   "bbox_new": [
+    78,
+    944,
+    950,
+    16
+   ],
+   "bbox_old": [
+    78,
+    944,
+    950,
+    16
+   ],
+   "conf": 94.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HANDLE THE SITUATION REPORTS BY THE DELEGATIONS THAT WERE IN THE",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    77,
+    963,
+    941,
+    16
+   ],
+   "bbox_old": [
+    77,
+    963,
+    941,
+    16
+   ],
+   "conf": 91.3,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CSSR DURING THE PAST FEW DAYS THERE IS NO UNIFORM CONCEPT AS TO THE",
+   "chars": 67,
+   "words": 14,
+   "bbox_new": [
+    77,
+    982,
+    992,
+    15
+   ],
+   "bbox_old": [
+    77,
+    982,
+    992,
+    15
+   ],
+   "conf": 92.4,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BASIC PROBLEMS OF THE LEADING ROLE OF THE PARTY, THE POWER, THE DEVELOPMENT OF",
+   "chars": 78,
+   "words": 14,
+   "bbox_new": [
+    78,
+    1000,
+    977,
+    17
+   ],
+   "bbox_old": [
+    78,
+    1000,
+    977,
+    17
+   ],
+   "conf": 95.8,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DEMOCRACY, OR OF ECONOMIC AND GOVERNMENTAL RELATIONSHIPS. THE REPORTS ALSO",
+   "chars": 74,
+   "words": 10,
+   "bbox_new": [
+    77,
+    1018,
+    927,
+    17
+   ],
+   "bbox_old": [
+    77,
+    1018,
+    927,
+    17
+   ],
+   "conf": 95.3,
+   "salience": 83,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "REVEAL THAT THE DELEGATIONS OCCASIONALLY ENCOUNTERED PEOPLE WHO WERE PREPARED",
+   "chars": 77,
+   "words": 10,
+   "bbox_new": [
+    78,
+    1036,
+    965,
+    16
+   ],
+   "bbox_old": [
+    78,
+    1036,
+    965,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FOR THEM AND WHO ATTEMPTED TO DIRECT THE DISCUSSION IN A PARTICULAR DIRECTION:",
+   "chars": 78,
+   "words": 13,
+   "bbox_new": [
+    78,
+    1055,
+    974,
+    16
+   ],
+   "bbox_old": [
+    78,
+    1055,
+    974,
+    16
+   ],
+   "conf": 91.4,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE JUSTIFICATION OF THEIR PATH AND THAT\"HE\u2122 NEED HAVE NO WORRIES OVER THE",
+   "chars": 74,
+   "words": 13,
+   "bbox_new": [
+    139,
+    1073,
+    930,
+    16
+   ],
+   "bbox_old": [
+    139,
+    1073,
+    930,
+    16
+   ],
+   "conf": 94.5,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK, SEN. RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 40,
+   "words": 9,
+   "bbox_new": [
+    1161,
+    1190,
+    445,
+    14
+   ],
+   "bbox_old": [
+    1161,
+    1190,
+    444,
+    14
+   ],
+   "conf": 93.2,
+   "salience": 83,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 32,
+  "revealed_chars": 1867,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 2,
+   "3": 26
+  },
+  "top_salience": 96,
+  "reason_labels": []
+ },
+ "rescored": true
+}

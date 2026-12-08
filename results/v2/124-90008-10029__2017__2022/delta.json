@@ -1,0 +1,222 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.843,
+   "inliers": 1813,
+   "fit": 0.843,
+   "status": "ok",
+   "H": [
+    1.002913,
+    0.000171,
+    -0.528768,
+    0.000318,
+    1.001933,
+    -2.31752,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.983,
+   "inliers": 1825,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.001728,
+    0.000256,
+    -0.329707,
+    -0.000158,
+    1.001368,
+    -1.976498,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.985,
+   "inliers": 1826,
+   "fit": 0.985,
+   "status": "ok",
+   "H": [
+    1.002262,
+    2.3e-05,
+    -0.336266,
+    0.000359,
+    1.001791,
+    -2.55953,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.981,
+   "inliers": 1796,
+   "fit": 0.981,
+   "status": "ok",
+   "H": [
+    1.001086,
+    0.000368,
+    -0.224065,
+    -0.000837,
+    1.001305,
+    -1.565616,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARY FRICK,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    415,
+    599,
+    161,
+    22
+   ],
+   "bbox_old": [
+    414,
+    600,
+    160,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PETE RAND,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    556,
+    481,
+    145,
+    20
+   ],
+   "bbox_old": [
+    555,
+    482,
+    144,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DIANA RUNNING,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    603,
+    859,
+    205,
+    30
+   ],
+   "bbox_old": [
+    602,
+    859,
+    204,
+    29
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 35,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 41,
+  "reason_labels": []
+ },
+ "rescored": true
+}

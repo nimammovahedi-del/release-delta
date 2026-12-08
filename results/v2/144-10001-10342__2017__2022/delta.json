@@ -1,0 +1,251 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "creationDate": "D:20171103094459-04'00'",
+  "modDate": "D:20171103094459-04'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185239+00'00'",
+  "page_count": 4,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.852,
+   "inliers": 4452,
+   "fit": 0.852,
+   "status": "ok",
+   "H": [
+    1.000004,
+    3e-06,
+    -0.002952,
+    -2e-06,
+    0.999995,
+    0.002855,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.846,
+   "inliers": 3501,
+   "fit": 0.846,
+   "status": "ok",
+   "H": [
+    1.000024,
+    -8e-06,
+    -0.003735,
+    1e-05,
+    1.000004,
+    -0.003884,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.968,
+   "inliers": 4654,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -2e-06,
+    0.001291,
+    -3e-06,
+    0.999996,
+    0.002571,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.96,
+   "inliers": 4417,
+   "fit": 0.96,
+   "status": "ok",
+   "H": [
+    0.999992,
+    2e-06,
+    0.000632,
+    -2e-06,
+    0.999997,
+    0.001876,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF THAILAND",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    532,
+    591,
+    162,
+    21
+   ],
+   "bbox_old": [
+    531,
+    591,
+    161,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OF THAILAND",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    434,
+    446,
+    165,
+    18
+   ],
+   "bbox_old": [
+    433,
+    446,
+    164,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Msg Nr: 63",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    201,
+    565,
+    168,
+    25
+   ],
+   "bbox_old": [
+    201,
+    564,
+    167,
+    25
+   ],
+   "conf": 93.3,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    780,
+    753,
+    338,
+    35
+   ],
+   "bbox_old": [
+    780,
+    752,
+    338,
+    35
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 32,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

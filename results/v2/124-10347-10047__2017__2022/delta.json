@@ -1,0 +1,528 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 69,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.368,
+   "inliers": 1139,
+   "fit": 0.719,
+   "status": "ok",
+   "H": [
+    1.001977,
+    -0.000194,
+    -0.134895,
+    0.000112,
+    1.001092,
+    -2.120072,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.55,
+   "inliers": 498,
+   "fit": 0.833,
+   "status": "ok",
+   "H": [
+    1.345872,
+    0.008205,
+    -120.614064,
+    -0.01653,
+    1.335906,
+    -3.043824,
+    -4e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 48,
+    "hide": 36
+   },
+   "revealed": 3,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 56,
+   "match": 0.787,
+   "inliers": 2274,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.001698,
+    -0.000337,
+    0.073914,
+    0.000169,
+    1.000701,
+    -1.840111,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 57,
+   "match": 0.622,
+   "inliers": 1956,
+   "fit": 0.911,
+   "status": "ok",
+   "H": [
+    1.002394,
+    -0.000291,
+    -0.115984,
+    0.000256,
+    1.001599,
+    -2.21155,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 58,
+   "match": 0.788,
+   "inliers": 1835,
+   "fit": 0.909,
+   "status": "ok",
+   "H": [
+    1.002,
+    -0.000118,
+    -0.073304,
+    0.000435,
+    1.001263,
+    -2.128859,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 6
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 62,
+   "match": 0.748,
+   "inliers": 2175,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002284,
+    -0.000198,
+    -0.113874,
+    0.000497,
+    1.001534,
+    -2.385664,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 64,
+   "match": 0.88,
+   "inliers": 2014,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.001607,
+    -6.7e-05,
+    -0.132581,
+    5.3e-05,
+    1.001023,
+    -2.047409,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  60,
+  61,
+  63,
+  65,
+  66,
+  67,
+  68
+ ],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Law",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1566,
+    903,
+    32,
+    48
+   ],
+   "bbox_old": [
+    1243,
+    690,
+    23,
+    35
+   ],
+   "conf": 93.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "68262",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    77,
+    2116,
+    72,
+    48
+   ],
+   "bbox_old": [
+    136,
+    1586,
+    53,
+    36
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    479,
+    2093,
+    1091,
+    13
+   ],
+   "bbox_old": [
+    435,
+    1571,
+    805,
+    15
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1536,
+    531,
+    104
+   ],
+   "bbox_old": [
+    82,
+    1152,
+    394,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 57,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JESSE C. HILL",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    504,
+    1121,
+    194,
+    18
+   ],
+   "bbox_old": [
+    503,
+    1121,
+    193,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 57,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARMANDO VERDUGO,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    548,
+    1323,
+    234,
+    22
+   ],
+   "bbox_old": [
+    547,
+    1323,
+    233,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 58,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALEXANDER PERINO",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    310,
+    687,
+    239,
+    20
+   ],
+   "bbox_old": [
+    309,
+    688,
+    238,
+    19
+   ],
+   "conf": 91.5,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 58,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JESSE C,",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    309,
+    813,
+    113,
+    19
+   ],
+   "bbox_old": [
+    308,
+    813,
+    112,
+    18
+   ],
+   "conf": 86.5,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 58,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ARMANDO VERDUGO,",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    306,
+    889,
+    236,
+    22
+   ],
+   "bbox_old": [
+    305,
+    889,
+    235,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 64,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JESSE C, HILL",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    832,
+    846,
+    194,
+    20
+   ],
+   "bbox_old": [
+    830,
+    846,
+    193,
+    19
+   ],
+   "conf": 91.3,
+   "salience": 45,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 69,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 82,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 2,
+   "1": 1,
+   "2": 7,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}

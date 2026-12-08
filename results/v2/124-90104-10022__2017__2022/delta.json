@@ -1,0 +1,273 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.896,
+   "inliers": 1876,
+   "fit": 0.896,
+   "status": "ok",
+   "H": [
+    1.002711,
+    0.000323,
+    -0.540424,
+    0.00033,
+    1.001703,
+    -2.175303,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.967,
+   "inliers": 1997,
+   "fit": 0.967,
+   "status": "ok",
+   "H": [
+    1.002746,
+    0.000888,
+    -0.592965,
+    -0.000401,
+    1.003624,
+    -2.492817,
+    -0.0,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 2089,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002971,
+    0.000211,
+    -0.53888,
+    0.001039,
+    1.002108,
+    -2.714761,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1795,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002655,
+    -1.5e-05,
+    -0.375542,
+    0.000733,
+    1.001655,
+    -2.483055,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1804,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.000844,
+    -0.000394,
+    0.253494,
+    -0.000301,
+    1.000046,
+    -1.491651,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.997,
+   "inliers": 1952,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002028,
+    -0.00031,
+    -0.209499,
+    0.000444,
+    1.000854,
+    -2.202099,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.998,
+   "inliers": 1951,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002046,
+    -2.1e-05,
+    -0.284031,
+    0.000286,
+    1.001427,
+    -2.276327,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    502,
+    1134,
+    318,
+    81
+   ],
+   "bbox_old": [
+    501,
+    1134,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER L. KRIEGER,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    378,
+    789,
+    269,
+    25
+   ],
+   "bbox_old": [
+    377,
+    790,
+    268,
+    25
+   ],
+   "conf": 89.7,
+   "salience": 55,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ },
+ "rescored": true
+}

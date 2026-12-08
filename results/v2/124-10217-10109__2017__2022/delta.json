@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171107085007-05'00'",
+  "modDate": "D:20171107085007-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 1646,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    1.001262,
+    -5.2e-05,
+    -0.260367,
+    -0.000115,
+    1.00056,
+    -2.315529,
+    -2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 1792,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.003775,
+    -0.000222,
+    -0.574844,
+    0.001822,
+    1.001223,
+    -2.994227,
+    2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.979,
+   "inliers": 1646,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    1.002854,
+    -0.000905,
+    -0.062696,
+    0.000713,
+    0.999884,
+    -2.070543,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "107 Note).",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    800,
+    1094,
+    72,
+    17
+   ],
+   "bbox_old": [
+    797,
+    1093,
+    71,
+    17
+   ],
+   "conf": 78.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HENRY",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1003,
+    457,
+    75,
+    19
+   ],
+   "bbox_old": [
+    1001,
+    458,
+    74,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D. MULLER,",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    214,
+    485,
+    155,
+    23
+   ],
+   "bbox_old": [
+    213,
+    486,
+    154,
+    23
+   ],
+   "conf": 80.5,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "OTHER 4",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1155,
+    442,
+    94,
+    41
+   ],
+   "bbox_old": [
+    1153,
+    444,
+    94,
+    42
+   ],
+   "conf": 93.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 25,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": [
+   "OTHER 4"
+  ]
+ },
+ "rescored": true
+}

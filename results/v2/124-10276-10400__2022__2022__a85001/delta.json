@@ -1,0 +1,618 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125555-05'00'",
+  "modDate": "D:20221207125555-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 144,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 33,
+   "match": 0.572,
+   "inliers": 839,
+   "fit": 0.94,
+   "status": "ok",
+   "H": [
+    1.001481,
+    0.000553,
+    -32.585023,
+    -0.001868,
+    0.99499,
+    -34.91081,
+    -3e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 17
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 34,
+   "match": 0.81,
+   "inliers": 1711,
+   "fit": 0.916,
+   "status": "ok",
+   "H": [
+    1.000734,
+    -0.000245,
+    -33.83592,
+    -0.001153,
+    0.995863,
+    -30.080831,
+    -3e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 35,
+   "match": 0.743,
+   "inliers": 727,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    1.001854,
+    -0.001426,
+    -33.890277,
+    -0.000186,
+    0.995284,
+    -32.05894,
+    -3e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 20
+   },
+   "revealed": 2,
+   "hidden": 5
+  },
+  {
+   "old": 3,
+   "new": 36,
+   "match": 0.754,
+   "inliers": 785,
+   "fit": 0.945,
+   "status": "ok",
+   "H": [
+    1.010428,
+    -0.003201,
+    -29.660766,
+    0.000497,
+    1.002709,
+    -34.882589,
+    -2e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 4,
+   "new": 37,
+   "match": 0.541,
+   "inliers": 353,
+   "fit": 0.588,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135,
+  136,
+  137,
+  138,
+  139,
+  140,
+  141,
+  142,
+  143
+ ],
+ "spans": [
+  {
+   "page_new": 33,
+   "page_old": 0,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "Act 5 (g)(2)(D)",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    55,
+    561,
+    104,
+    24
+   ],
+   "bbox_old": [
+    87,
+    598,
+    103,
+    24
+   ],
+   "conf": 92.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 33,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Embassy of Israel, Washington, D. C.,",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    520,
+    1112,
+    550,
+    23
+   ],
+   "bbox_old": [
+    550,
+    1151,
+    547,
+    23
+   ],
+   "conf": 93.5,
+   "salience": 86,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 5 (g)(2)(D)",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    1048,
+    663,
+    138,
+    15
+   ],
+   "bbox_old": [
+    1077,
+    696,
+    136,
+    15
+   ],
+   "conf": 87.8,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Act 5",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    38,
+    1070,
+    39,
+    29
+   ],
+   "bbox_old": [
+    73,
+    1105,
+    38,
+    29
+   ],
+   "conf": 89.0,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FK Act",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    879,
+    1140,
+    108,
+    11
+   ],
+   "bbox_old": [
+    909,
+    1173,
+    107,
+    11
+   ],
+   "conf": 94.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Embassy of D. an",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    131,
+    713,
+    1009,
+    28
+   ],
+   "bbox_old": [
+    166,
+    747,
+    1003,
+    29
+   ],
+   "conf": 82.2,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Embassy of",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    878,
+    799,
+    150,
+    22
+   ],
+   "bbox_old": [
+    909,
+    833,
+    149,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Israel, D, C,,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    133,
+    820,
+    381,
+    25
+   ],
+   "bbox_old": [
+    168,
+    856,
+    380,
+    24
+   ],
+   "conf": 89.0,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Embassy",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    909,
+    1154,
+    89,
+    18
+   ],
+   "bbox_old": [
+    940,
+    1188,
+    89,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 35,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "srael, D, C.,",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    144,
+    1173,
+    369,
+    23
+   ],
+   "bbox_old": [
+    180,
+    1209,
+    367,
+    23
+   ],
+   "conf": 76.3,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 36,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "FK Act 5 (g)(2)(D)",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    1070,
+    560,
+    128,
+    16
+   ],
+   "bbox_old": [
+    1086,
+    590,
+    125,
+    16
+   ],
+   "conf": 83.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 36,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "the Israeli Embassy in 1972 was",
+   "chars": 31,
+   "words": 6,
+   "bbox_new": [
+    575,
+    620,
+    463,
+    22
+   ],
+   "bbox_old": [
+    600,
+    651,
+    456,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 36,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "aU. S, State Department directive.",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    142,
+    645,
+    518,
+    23
+   ],
+   "bbox_old": [
+    172,
+    677,
+    511,
+    23
+   ],
+   "conf": 86.0,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 144,
+  "pages_matched": 5,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 8,
+  "hidden_chars": 162,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 0,
+   "2": 2,
+   "3": 6
+  },
+  "top_salience": 86,
+  "reason_labels": [
+   "Act 5 (g)(2)(D)",
+   "FK Act 5 (g)(2)(D)",
+   "JFK Act 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

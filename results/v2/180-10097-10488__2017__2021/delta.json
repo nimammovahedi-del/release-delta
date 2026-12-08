@@ -1,0 +1,270 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.7",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 1,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.976,
+   "inliers": 1346,
+   "fit": 0.976,
+   "status": "ok",
+   "H": [
+    1.050149,
+    -0.011367,
+    -18.337406,
+    0.009203,
+    1.040234,
+    -42.216914,
+    2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.977,
+   "inliers": 1425,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    1.004701,
+    -0.007324,
+    -32.107026,
+    0.005981,
+    1.00052,
+    -42.033617,
+    0.0,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 1367,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999406,
+    -0.008293,
+    -31.754452,
+    0.005295,
+    0.994646,
+    -37.752389,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.95,
+   "inliers": 1218,
+   "fit": 0.95,
+   "status": "ok",
+   "H": [
+    1.001307,
+    -0.010166,
+    -28.79634,
+    0.008152,
+    0.997595,
+    -44.727785,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Juan Adames",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    304,
+    667,
+    162,
+    18
+   ],
+   "bbox_old": [
+    340,
+    707,
+    161,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Adames",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    214,
+    239,
+    88,
+    17
+   ],
+   "bbox_old": [
+    245,
+    281,
+    88,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "7/15/41",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    112,
+    563,
+    110,
+    26
+   ],
+   "bbox_old": [
+    146,
+    607,
+    110,
+    27
+   ],
+   "conf": 66.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "A-11542 335",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    409,
+    618,
+    164,
+    18
+   ],
+   "bbox_old": [
+    444,
+    659,
+    163,
+    19
+   ],
+   "conf": 92.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Adames",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    154,
+    771,
+    89,
+    20
+   ],
+   "bbox_old": [
+    191,
+    816,
+    89,
+    20
+   ],
+   "conf": 91.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 22,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 27,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,847 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.83,
+   "inliers": 1650,
+   "fit": 0.83,
+   "status": "ok",
+   "H": [
+    1.002855,
+    8.2e-05,
+    -0.474604,
+    0.000871,
+    1.001836,
+    -2.528311,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.928,
+   "inliers": 1654,
+   "fit": 0.928,
+   "status": "ok",
+   "H": [
+    1.001486,
+    -8.1e-05,
+    -0.05498,
+    -0.000416,
+    1.000914,
+    -1.52873,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 37
+   },
+   "revealed": 9,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.876,
+   "inliers": 1242,
+   "fit": 0.876,
+   "status": "ok",
+   "H": [
+    1.001125,
+    0.000441,
+    -0.073431,
+    -0.000517,
+    1.001781,
+    -2.044217,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 26
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.858,
+   "inliers": 2420,
+   "fit": 0.858,
+   "status": "ok",
+   "H": [
+    1.00165,
+    8e-06,
+    -0.01651,
+    -5e-06,
+    1.001301,
+    -1.949057,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 27
+   },
+   "revealed": 13,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "992 (44",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    788,
+    245,
+    55,
+    17
+   ],
+   "bbox_old": [
+    786,
+    246,
+    54,
+    17
+   ],
+   "conf": 93.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "46011",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    981,
+    263,
+    60,
+    13
+   ],
+   "bbox_old": [
+    980,
+    265,
+    60,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Intelligence Service",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    439,
+    721,
+    299,
+    18
+   ],
+   "bbox_old": [
+    438,
+    721,
+    298,
+    18
+   ],
+   "conf": 94.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ik into Mission",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    393,
+    741,
+    426,
+    24
+   ],
+   "bbox_old": [
+    392,
+    741,
+    425,
+    24
+   ],
+   "conf": 89.7,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a offer a document for sa.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    196,
+    771,
+    377,
+    19
+   ],
+   "bbox_old": [
+    195,
+    771,
+    376,
+    19
+   ],
+   "conf": 89.2,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Marfa",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    739,
+    947,
+    77,
+    18
+   ],
+   "bbox_old": [
+    737,
+    947,
+    76,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the Cubans,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    439,
+    1021,
+    206,
+    25
+   ],
+   "bbox_old": [
+    438,
+    1021,
+    205,
+    25
+   ],
+   "conf": 95.3,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(png) action",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    261,
+    1195,
+    177,
+    24
+   ],
+   "bbox_old": [
+    260,
+    1195,
+    176,
+    24
+   ],
+   "conf": 94.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "two CMUN officials,|",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    167,
+    1222,
+    281,
+    22
+   ],
+   "bbox_old": [
+    166,
+    1222,
+    280,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "docume:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    922,
+    1021,
+    89,
+    18
+   ],
+   "bbox_old": [
+    920,
+    1021,
+    88,
+    18
+   ],
+   "conf": 75.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(persona",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    907,
+    1175,
+    106,
+    18
+   ],
+   "bbox_old": [
+    905,
+    1175,
+    105,
+    18
+   ],
+   "conf": 88.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "at the",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    321,
+    367,
+    90,
+    18
+   ],
+   "bbox_old": [
+    320,
+    368,
+    89,
+    17
+   ],
+   "conf": 94.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "case_involving Orson Marfa",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    459,
+    560,
+    392,
+    23
+   ],
+   "bbox_old": [
+    458,
+    561,
+    391,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "officials, Lopez and Orlando Prendes utierrez,",
+   "chars": 46,
+   "words": 6,
+   "bbox_new": [
+    159,
+    733,
+    976,
+    27
+   ],
+   "bbox_old": [
+    158,
+    734,
+    974,
+    27
+   ],
+   "conf": 90.8,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "officers.",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    885,
+    758,
+    130,
+    17
+   ],
+   "bbox_old": [
+    883,
+    759,
+    129,
+    16
+   ],
+   "conf": 76.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "\"walk-in\"",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    162,
+    814,
+    131,
+    18
+   ],
+   "bbox_old": [
+    161,
+    815,
+    130,
+    18
+   ],
+   "conf": 77.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "fGrson Marfa (File: 22D127-",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    268,
+    476,
+    311,
+    25
+   ],
+   "bbox_old": [
+    267,
+    477,
+    310,
+    24
+   ],
+   "conf": 78.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban Intelligence",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    822,
+    504,
+    224,
+    19
+   ],
+   "bbox_old": [
+    820,
+    505,
+    223,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "representative assigned to the Cuban Mission to",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    456,
+    554,
+    589,
+    19
+   ],
+   "bbox_old": [
+    455,
+    555,
+    588,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the United Nations (CubMUN)",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    155,
+    571,
+    335,
+    31
+   ],
+   "bbox_old": [
+    154,
+    572,
+    334,
+    30
+   ],
+   "conf": 94.2,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "interest.)",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    609,
+    604,
+    106,
+    15
+   ],
+   "bbox_old": [
+    608,
+    605,
+    105,
+    14
+   ],
+   "conf": 55.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "has",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    922,
+    629,
+    35,
+    15
+   ],
+   "bbox_old": [
+    920,
+    630,
+    34,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "interest",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    597,
+    729,
+    97,
+    15
+   ],
+   "bbox_old": [
+    596,
+    730,
+    96,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "dangle",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    520,
+    754,
+    73,
+    19
+   ],
+   "bbox_old": [
+    519,
+    755,
+    72,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "born or of Cuban descent,",
+   "chars": 25,
+   "words": 5,
+   "bbox_new": [
+    796,
+    829,
+    310,
+    20
+   ],
+   "bbox_old": [
+    794,
+    829,
+    309,
+    19
+   ],
+   "conf": 95.8,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "motivated by either monetary and/or",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    607,
+    875,
+    439,
+    25
+   ],
+   "bbox_old": [
+    606,
+    875,
+    438,
+    24
+   ],
+   "conf": 95.8,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ideological walk into the CubMUN and offer a document",
+   "chars": 53,
+   "words": 9,
+   "bbox_new": [
+    156,
+    903,
+    940,
+    19
+   ],
+   "bbox_old": [
+    155,
+    903,
+    938,
+    18
+   ],
+   "conf": 95.1,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and the Soviet",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    281,
+    1053,
+    174,
+    15
+   ],
+   "bbox_old": [
+    280,
+    1053,
+    173,
+    14
+   ],
+   "conf": 94.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "would use in handling USAF espionage",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    230,
+    1078,
+    451,
+    20
+   ],
+   "bbox_old": [
+    229,
+    1078,
+    450,
+    19
+   ],
+   "conf": 95.8,
+   "salience": 71,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 395,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 16,
+   "1": 7,
+   "2": 4,
+   "3": 2
+  },
+  "top_salience": 71,
+  "reason_labels": []
+ },
+ "rescored": true
+}

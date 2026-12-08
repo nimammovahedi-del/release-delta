@@ -1,0 +1,964 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.79,
+   "inliers": 1521,
+   "fit": 0.79,
+   "status": "ok",
+   "H": [
+    1.002232,
+    -2.6e-05,
+    -0.298062,
+    0.000145,
+    1.001151,
+    -2.074246,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.819,
+   "inliers": 384,
+   "fit": 0.819,
+   "status": "ok",
+   "H": [
+    1.001454,
+    -0.000213,
+    0.223523,
+    3e-06,
+    1.001409,
+    -2.049176,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 17
+   },
+   "revealed": 35,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    766,
+    415,
+    318,
+    81
+   ],
+   "bbox_old": [
+    764,
+    416,
+    317,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "L Latta Street",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    122,
+    217,
+    152,
+    45
+   ],
+   "bbox_old": [
+    121,
+    218,
+    151,
+    44
+   ],
+   "conf": 81.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "1. lived at Dallas, Texas and \u2018a \u2018prior to en)",
+   "chars": 46,
+   "words": 10,
+   "bbox_new": [
+    149,
+    384,
+    889,
+    43
+   ],
+   "bbox_old": [
+    148,
+    385,
+    887,
+    43
+   ],
+   "conf": 85.3,
+   "salience": 81,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the military service, HE was in the military service from 19 August 1949 to 18 Nov-",
+   "chars": 83,
+   "words": 16,
+   "bbox_new": [
+    64,
+    425,
+    1062,
+    36
+   ],
+   "bbox_old": [
+    63,
+    426,
+    1060,
+    36
+   ],
+   "conf": 93.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ember 1953, having attained the grade of Private First Class. HE was a prisoner of",
+   "chars": 82,
+   "words": 15,
+   "bbox_new": [
+    64,
+    444,
+    1036,
+    37
+   ],
+   "bbox_old": [
+    63,
+    445,
+    1034,
+    37
+   ],
+   "conf": 95.3,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "war of the Communists in Korea from 23 1951 to 16 August 1953. (Incl 1)",
+   "chars": 71,
+   "words": 15,
+   "bbox_new": [
+    63,
+    475,
+    974,
+    25
+   ],
+   "bbox_old": [
+    62,
+    476,
+    972,
+    25
+   ],
+   "conf": 94.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2. SUBJECT, by HIS own admissions, stated that HE voluntarily made one record-",
+   "chars": 78,
+   "words": 13,
+   "bbox_new": [
+    152,
+    528,
+    986,
+    23
+   ],
+   "bbox_old": [
+    151,
+    529,
+    984,
+    23
+   ],
+   "conf": 94.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ing of a Christmas message for broadcast to HIS relatives; that HE was a member of a",
+   "chars": 84,
+   "words": 17,
+   "bbox_new": [
+    64,
+    553,
+    1049,
+    25
+   ],
+   "bbox_old": [
+    63,
+    554,
+    1047,
+    25
+   ],
+   "conf": 95.9,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "voluntary study. group; and that HE signed a statement under duress about camp",
+   "chars": 78,
+   "words": 13,
+   "bbox_new": [
+    63,
+    574,
+    987,
+    38
+   ],
+   "bbox_old": [
+    62,
+    575,
+    985,
+    38
+   ],
+   "conf": 95.1,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "3. Approximately 190 former prisoners tatements",
+   "chars": 47,
+   "words": 6,
+   "bbox_new": [
+    152,
+    654,
+    959,
+    22
+   ],
+   "bbox_old": [
+    151,
+    655,
+    957,
+    22
+   ],
+   "conf": 90.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "concerning SUBJECT. From these statements it appears that SUBJECT allegedly coopera",
+   "chars": 83,
+   "words": 11,
+   "bbox_new": [
+    66,
+    677,
+    1044,
+    23
+   ],
+   "bbox_old": [
+    65,
+    678,
+    1042,
+    23
+   ],
+   "conf": 92.1,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "with the Chinese by making voice recordings, preparing articles and letters, signing",
+   "chars": 84,
+   "words": 12,
+   "bbox_new": [
+    64,
+    703,
+    1050,
+    22
+   ],
+   "bbox_old": [
+    63,
+    703,
+    1048,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and circulating petitions, being a member of committee, attending voluntary",
+   "chars": 75,
+   "words": 10,
+   "bbox_new": [
+    65,
+    728,
+    1037,
+    22
+   ],
+   "bbox_old": [
+    64,
+    728,
+    1035,
+    22
+   ],
+   "conf": 95.6,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "study classes and participating in other similiar activities: HE was reported to have",
+   "chars": 85,
+   "words": 13,
+   "bbox_new": [
+    66,
+    753,
+    1072,
+    22
+   ],
+   "bbox_old": [
+    65,
+    753,
+    1070,
+    22
+   ],
+   "conf": 93.9,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "been very friendly with camp leaders, to have been given special consideration by HIS",
+   "chars": 85,
+   "words": 14,
+   "bbox_new": [
+    64,
+    778,
+    1063,
+    23
+   ],
+   "bbox_old": [
+    63,
+    778,
+    1061,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "captors, to have been sincere in HIS acceptance of Communism, and to have attempted",
+   "chars": 83,
+   "words": 14,
+   "bbox_new": [
+    66,
+    804,
+    1035,
+    22
+   ],
+   "bbox_old": [
+    65,
+    804,
+    1033,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to influence fellow prisoners of war. (Incl 3)",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    65,
+    826,
+    585,
+    25
+   ],
+   "bbox_old": [
+    64,
+    826,
+    584,
+    25
+   ],
+   "conf": 95.5,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4. The available documentary evidence indicates that SUBJECT made one record-",
+   "chars": 77,
+   "words": 11,
+   "bbox_new": [
+    152,
+    880,
+    974,
+    21
+   ],
+   "bbox_old": [
+    151,
+    880,
+    972,
+    21
+   ],
+   "conf": 93.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ing of a message to a soldier friend in Korea, urging him to write his congressman to",
+   "chars": 85,
+   "words": 17,
+   "bbox_new": [
+    65,
+    905,
+    1061,
+    22
+   ],
+   "bbox_old": [
+    64,
+    905,
+    1059,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "seek an end to the Korean War, and another of a Christmas message to HIS wife and son,",
+   "chars": 86,
+   "words": 18,
+   "bbox_new": [
+    66,
+    930,
+    1070,
+    21
+   ],
+   "bbox_old": [
+    65,
+    930,
+    1068,
+    21
+   ],
+   "conf": 95.7,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "asking them to \"do something about\" working for 4",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    65,
+    954,
+    789,
+    23
+   ],
+   "bbox_old": [
+    64,
+    954,
+    787,
+    23
+   ],
+   "conf": 94.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Joint Intelligence Precessing Board recommended that SUBJECT be tenta-",
+   "chars": 70,
+   "words": 9,
+   "bbox_new": [
+    252,
+    1005,
+    875,
+    23
+   ],
+   "bbox_old": [
+    251,
+    1005,
+    873,
+    23
+   ],
+   "conf": 94.1,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "tively classified as a security risk.",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    65,
+    1026,
+    460,
+    26
+   ],
+   "bbox_old": [
+    64,
+    1026,
+    459,
+    26
+   ],
+   "conf": 94.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "6. The Phase II interviewer stated that SUBJECT is a security risk as",
+   "chars": 69,
+   "words": 13,
+   "bbox_new": [
+    152,
+    1079,
+    875,
+    22
+   ],
+   "bbox_old": [
+    151,
+    1079,
+    873,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by HIS reluctance to anything pertaining to or Communist ideology,",
+   "chars": 66,
+   "words": 10,
+   "bbox_new": [
+    64,
+    1104,
+    1048,
+    22
+   ],
+   "bbox_old": [
+    63,
+    1104,
+    1046,
+    22
+   ],
+   "conf": 95.4,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "and HIS attempts to excuse the actions of other progressives in the camp, HE indicated",
+   "chars": 86,
+   "words": 15,
+   "bbox_new": [
+    65,
+    1129,
+    1075,
+    22
+   ],
+   "bbox_old": [
+    64,
+    1129,
+    1073,
+    22
+   ],
+   "conf": 94.2,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "on several occasions that HE expects to be contacted by some vague party upon HIS",
+   "chars": 81,
+   "words": 15,
+   "bbox_new": [
+    64,
+    1153,
+    1014,
+    23
+   ],
+   "bbox_old": [
+    63,
+    1153,
+    1012,
+    23
+   ],
+   "conf": 95.9,
+   "salience": 78,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "return to the United States and that HE fears the statements made by while a pris-",
+   "chars": 82,
+   "words": 16,
+   "bbox_new": [
+    65,
+    1179,
+    1075,
+    22
+   ],
+   "bbox_old": [
+    64,
+    1179,
+    1073,
+    22
+   ],
+   "conf": 95.2,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "oner, may be used to intimidate either HIM or HIS family LY",
+   "chars": 59,
+   "words": 12,
+   "bbox_new": [
+    64,
+    1197,
+    958,
+    43
+   ],
+   "bbox_old": [
+    63,
+    1197,
+    956,
+    43
+   ],
+   "conf": 92.5,
+   "salience": 88,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "7. The available evidence indicates that aid and",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    152,
+    1255,
+    910,
+    30
+   ],
+   "bbox_old": [
+    151,
+    1255,
+    908,
+    30
+   ],
+   "conf": 93.1,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to the enemy in that, AE p purpor edly participated in program of",
+   "chars": 65,
+   "words": 13,
+   "bbox_new": [
+    65,
+    1269,
+    1038,
+    41
+   ],
+   "bbox_old": [
+    64,
+    1269,
+    1036,
+    41
+   ],
+   "conf": 83.7,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "psychological ng: ieiUnited States by writing articles, making recordings",
+   "chars": 73,
+   "words": 9,
+   "bbox_new": [
+    64,
+    1301,
+    1076,
+    29
+   ],
+   "bbox_old": [
+    63,
+    1301,
+    1074,
+    29
+   ],
+   "conf": 87.6,
+   "salience": 64,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for broadcast, and and, peace petitiens;=which to impair our",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    65,
+    1326,
+    1075,
+    36
+   ],
+   "bbox_old": [
+    64,
+    1326,
+    1073,
+    36
+   ],
+   "conf": 92.2,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "prosecution of the war, for a favorable peace settlement and the",
+   "chars": 64,
+   "words": 11,
+   "bbox_new": [
+    64,
+    1342,
+    1014,
+    38
+   ],
+   "bbox_old": [
+    63,
+    1342,
+    1012,
+    38
+   ],
+   "conf": 95.6,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "marshalling of rable the United States.",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    63,
+    1379,
+    750,
+    21
+   ],
+   "bbox_old": [
+    62,
+    1379,
+    748,
+    21
+   ],
+   "conf": 94.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    542,
+    349,
+    475,
+    31
+   ],
+   "bbox_old": [
+    541,
+    350,
+    474,
+    30
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 36,
+  "revealed_chars": 2320,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 0,
+   "1": 1,
+   "2": 14,
+   "3": 21
+  },
+  "top_salience": 88,
+  "reason_labels": []
+ },
+ "rescored": true
+}

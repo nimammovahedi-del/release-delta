@@ -1,0 +1,965 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 27,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 27,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.796,
+   "inliers": 1535,
+   "fit": 0.796,
+   "status": "ok",
+   "H": [
+    1.002864,
+    8.4e-05,
+    -0.426644,
+    0.000706,
+    1.001868,
+    -2.465665,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 1739,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001503,
+    -0.000324,
+    0.072706,
+    0.000146,
+    1.000598,
+    -1.934312,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 1547,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001594,
+    -0.000232,
+    -0.013031,
+    -3.6e-05,
+    1.000875,
+    -1.910327,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.997,
+   "inliers": 1719,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001792,
+    0.000134,
+    -0.278191,
+    -2e-06,
+    1.001536,
+    -2.187309,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 1782,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001565,
+    -6.3e-05,
+    -0.130242,
+    -1.7e-05,
+    1.00106,
+    -2.064213,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1876,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001985,
+    -0.00013,
+    -0.084214,
+    7.1e-05,
+    1.001674,
+    -2.302266,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.995,
+   "inliers": 1960,
+   "fit": 0.995,
+   "status": "ok",
+   "H": [
+    1.001518,
+    0.000115,
+    -0.224916,
+    -0.000333,
+    1.00139,
+    -2.127724,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.997,
+   "inliers": 1970,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002075,
+    -0.000217,
+    -0.033407,
+    0.000117,
+    1.001451,
+    -2.182024,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.982,
+   "inliers": 2155,
+   "fit": 0.982,
+   "status": "ok",
+   "H": [
+    1.001741,
+    -6.8e-05,
+    -0.051338,
+    -1.7e-05,
+    1.0014,
+    -2.117648,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.983,
+   "inliers": 1817,
+   "fit": 0.983,
+   "status": "ok",
+   "H": [
+    1.001214,
+    -0.000223,
+    0.132525,
+    -0.000247,
+    1.000798,
+    -1.826844,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.997,
+   "inliers": 2096,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001756,
+    -3.9e-05,
+    -0.11384,
+    -8.9e-05,
+    1.00132,
+    -2.030813,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.997,
+   "inliers": 2074,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.0013,
+    -9.6e-05,
+    0.087803,
+    -0.000139,
+    1.00126,
+    -2.076209,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.995,
+   "inliers": 2233,
+   "fit": 0.995,
+   "status": "ok",
+   "H": [
+    1.00172,
+    -2.5e-05,
+    -0.142379,
+    -0.000101,
+    1.001126,
+    -1.923049,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 0.997,
+   "inliers": 2094,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002088,
+    -0.000102,
+    -0.094833,
+    0.000385,
+    1.001479,
+    -2.276907,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 14,
+   "new": 14,
+   "match": 0.973,
+   "inliers": 2128,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    1.001469,
+    -6.2e-05,
+    0.00755,
+    -0.000151,
+    1.001259,
+    -2.049609,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 15,
+   "new": 15,
+   "match": 0.976,
+   "inliers": 1761,
+   "fit": 0.976,
+   "status": "ok",
+   "H": [
+    1.001747,
+    4e-05,
+    -0.167064,
+    -2.6e-05,
+    1.001203,
+    -1.974706,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 16,
+   "new": 16,
+   "match": 0.997,
+   "inliers": 1814,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002228,
+    -0.000373,
+    -0.049187,
+    0.000553,
+    1.001122,
+    -2.28669,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 17,
+   "new": 17,
+   "match": 0.996,
+   "inliers": 1993,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.001534,
+    -0.000409,
+    0.091805,
+    -0.000119,
+    1.000796,
+    -1.880823,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 18,
+   "new": 18,
+   "match": 0.996,
+   "inliers": 1860,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002086,
+    0.000462,
+    -0.455353,
+    -5.9e-05,
+    1.002281,
+    -2.473655,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 19,
+   "new": 19,
+   "match": 0.997,
+   "inliers": 1891,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001934,
+    -0.000305,
+    -0.007122,
+    0.000315,
+    1.000955,
+    -2.000885,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 20,
+   "new": 20,
+   "match": 0.996,
+   "inliers": 1873,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002156,
+    2.2e-05,
+    -0.227367,
+    0.000342,
+    1.001634,
+    -2.358059,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 21,
+   "new": 21,
+   "match": 0.955,
+   "inliers": 1856,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.001857,
+    -5.4e-05,
+    -0.156071,
+    8.8e-05,
+    1.001181,
+    -2.052447,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 22,
+   "new": 22,
+   "match": 0.99,
+   "inliers": 1856,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.00242,
+    0.000202,
+    -0.396567,
+    0.000242,
+    1.002264,
+    -2.51691,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 23,
+   "new": 23,
+   "match": 0.963,
+   "inliers": 1747,
+   "fit": 0.963,
+   "status": "ok",
+   "H": [
+    1.001808,
+    -4.9e-05,
+    -0.12306,
+    -0.000301,
+    1.001631,
+    -2.154222,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 9
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 24,
+   "new": 24,
+   "match": 0.997,
+   "inliers": 1910,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.000732,
+    -0.000483,
+    0.598714,
+    -0.000236,
+    1.000473,
+    -1.628941,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 25,
+   "new": 25,
+   "match": 0.993,
+   "inliers": 3030,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.001249,
+    -0.000232,
+    0.042161,
+    0.000173,
+    0.999778,
+    -1.545518,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 26,
+   "new": 26,
+   "match": 0.994,
+   "inliers": 2999,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    1.001757,
+    -6.1e-05,
+    -0.072034,
+    0.000221,
+    1.00122,
+    -2.117524,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 8,
+   "page_old": 8,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Margot Pena",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    287,
+    1152,
+    165,
+    21
+   ],
+   "bbox_old": [
+    286,
+    1152,
+    164,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 17,
+   "band": 1
+  },
+  {
+   "page_new": 14,
+   "page_old": 14,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Rock)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    519,
+    1194,
+    81,
+    25
+   ],
+   "bbox_old": [
+    518,
+    1194,
+    80,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 15,
+   "page_old": 15,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "James A.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    950,
+    327,
+    114,
+    17
+   ],
+   "bbox_old": [
+    948,
+    328,
+    113,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 21,
+   "page_old": 21,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angel Yerga",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    467,
+    426,
+    166,
+    22
+   ],
+   "bbox_old": [
+    466,
+    427,
+    165,
+    21
+   ],
+   "conf": 92.5,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 21,
+   "page_old": 21,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Yerga",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    316,
+    501,
+    75,
+    21
+   ],
+   "bbox_old": [
+    315,
+    502,
+    74,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 21,
+   "page_old": 21,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Yerga",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    919,
+    528,
+    75,
+    22
+   ],
+   "bbox_old": [
+    917,
+    529,
+    74,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 21,
+   "page_old": 21,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Angel Yerga",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    469,
+    1126,
+    166,
+    23
+   ],
+   "bbox_old": [
+    468,
+    1126,
+    165,
+    22
+   ],
+   "conf": 92.5,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 23,
+   "page_old": 23,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cira Olga Montano",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    289,
+    827,
+    253,
+    22
+   ],
+   "bbox_old": [
+    288,
+    827,
+    252,
+    22
+   ],
+   "conf": 93.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 23,
+   "page_old": 23,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Montano",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    76,
+    875,
+    104,
+    17
+   ],
+   "bbox_old": [
+    76,
+    875,
+    103,
+    17
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 23,
+   "page_old": 23,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Montano",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    497,
+    1202,
+    104,
+    17
+   ],
+   "bbox_old": [
+    496,
+    1202,
+    103,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 27,
+  "pages_new": 27,
+  "pages_matched": 27,
+  "pages_ok": 27,
+  "ocr_pages": 54,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 58,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 5,
+   "1": 4,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ },
+ "rescored": true
+}

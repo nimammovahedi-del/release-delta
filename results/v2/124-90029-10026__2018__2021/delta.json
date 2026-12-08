@@ -1,0 +1,110 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "different",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.471,
+   "inliers": 1530,
+   "fit": 0.77,
+   "status": "ok",
+   "H": [
+    1.00142,
+    -0.000142,
+    -0.201726,
+    -0.000348,
+    1.0003,
+    -1.828085,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "ba-11-2018",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    854,
+    302,
+    120,
+    12
+   ],
+   "bbox_old": [
+    853,
+    304,
+    120,
+    12
+   ],
+   "conf": 70.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "different",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1561,7 +1561,7 @@
     22
    ],
    "conf": 88.5,
-   "salience": 40,
+   "salience": 45,
    "band": 2
   },
   {
@@ -1585,8 +1585,8 @@
     28
    ],
    "conf": 91.5,
-   "salience": 11,
-   "band": 0
+   "salience": 16,
+   "band": 1
   },
   {
    "page_new": 17,
@@ -1609,7 +1609,7 @@
     42
    ],
    "conf": 83.1,
-   "salience": 58,
+   "salience": 62,
    "band": 2
   },
   {
@@ -1633,14 +1633,14 @@
     36
    ],
    "conf": 79.3,
-   "salience": 67,
-   "band": 3
+   "salience": 62,
+   "band": 2
   },
   {
    "page_new": 17,
    "page_old": 17,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "to ends and Hom Diecs 90 M/SOT in release of",
    "chars": 44,
    "words": 10,
@@ -1657,8 +1657,8 @@
     34
    ],
    "conf": 72.1,
-   "salience": 66,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 17,
@@ -1681,7 +1681,7 @@
     81
    ],
    "conf": 0.0,
-   "salience": 42,
+   "salience": 47,
    "band": 2
   },
   {
@@ -1933,18 +1933,20 @@
   "ocr_pages": 19,
   "contents": "same",
   "revealed_spans": 34,
-  "revealed_chars": 754,
+  "revealed_chars": 726,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 7,
   "bands": {
    "0": 32,
-   "1": 11,
-   "2": 19,
-   "3": 4
+   "1": 12,
+   "2": 20,
+   "3": 2
   },
   "top_salience": 79,
-  "reason_labels": []
+  "reason_labels": [
+   "to ends and Hom Diecs 90 M/SOT in release of"
+  ]
  },
  "rescored": true
 }

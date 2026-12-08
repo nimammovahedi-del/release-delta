@@ -1,0 +1,294 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.815,
+   "inliers": 1550,
+   "fit": 0.815,
+   "status": "ok",
+   "H": [
+    1.001892,
+    -1.9e-05,
+    -0.220979,
+    0.000183,
+    1.001096,
+    -2.064675,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 11
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 1905,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.002488,
+    -0.000446,
+    -0.078649,
+    0.001328,
+    1.001302,
+    -2.82088,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.955,
+   "inliers": 1479,
+   "fit": 0.955,
+   "status": "ok",
+   "H": [
+    1.002106,
+    -0.000144,
+    -0.232568,
+    0.000272,
+    1.001347,
+    -2.270057,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 12
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.918,
+   "inliers": 2105,
+   "fit": 0.918,
+   "status": "ok",
+   "H": [
+    1.001007,
+    -0.002481,
+    0.290226,
+    0.000514,
+    0.99743,
+    -1.585321,
+    2e-06,
+    -8e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MILTON DEE \"DUCK\" MALLARD,",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    526,
+    500,
+    388,
+    23
+   ],
+   "bbox_old": [
+    525,
+    501,
+    387,
+    23
+   ],
+   "conf": 86.5,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MALLARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    332,
+    730,
+    105,
+    18
+   ],
+   "bbox_old": [
+    331,
+    731,
+    104,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MALLARD's",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    530,
+    775,
+    133,
+    19
+   ],
+   "bbox_old": [
+    529,
+    776,
+    132,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MALLARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    334,
+    905,
+    106,
+    18
+   ],
+   "bbox_old": [
+    333,
+    905,
+    105,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MALLARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    185,
+    1057,
+    105,
+    18
+   ],
+   "bbox_old": [
+    184,
+    1057,
+    104,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MALLARD",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    338,
+    1229,
+    107,
+    18
+   ],
+   "bbox_old": [
+    337,
+    1229,
+    106,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 6,
+  "revealed_chars": 63,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 6,
+   "3": 0
+  },
+  "top_salience": 58,
+  "reason_labels": []
+ },
+ "rescored": true
+}

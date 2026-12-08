@@ -1,0 +1,342 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205219+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.854,
+   "inliers": 4081,
+   "fit": 0.854,
+   "status": "ok",
+   "H": [
+    0.999989,
+    2e-06,
+    0.000997,
+    -1.9e-05,
+    0.999983,
+    0.016794,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 22
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.692,
+   "inliers": 2689,
+   "fit": 0.692,
+   "status": "ok",
+   "H": [
+    0.999835,
+    -0.0,
+    0.040196,
+    -6.5e-05,
+    0.999842,
+    0.085099,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 12
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878870",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    42,
+    49,
+    145,
+    14
+   ],
+   "bbox_old": [
+    41,
+    48,
+    145,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    68,
+    729,
+    87,
+    21
+   ],
+   "bbox_old": [
+    67,
+    728,
+    87,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, UR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    37,
+    1602,
+    332,
+    14
+   ],
+   "bbox_old": [
+    36,
+    1601,
+    331,
+    14
+   ],
+   "conf": 92.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878870 Doc Ref ID: A4268751",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    48,
+    537,
+    14
+   ],
+   "bbox_old": [
+    41,
+    47,
+    537,
+    14
+   ],
+   "conf": 94.4,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican MXDN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    133,
+    191,
+    293,
+    32
+   ],
+   "bbox_old": [
+    132,
+    190,
+    293,
+    32
+   ],
+   "conf": 92.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Caracas: 0.",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    140,
+    441,
+    379,
+    25
+   ],
+   "bbox_old": [
+    139,
+    440,
+    379,
+    25
+   ],
+   "conf": 89.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Mexico:",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    142,
+    475,
+    163,
+    22
+   ],
+   "bbox_old": [
+    141,
+    474,
+    163,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 17522",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    430,
+    1266,
+    444,
+    27
+   ],
+   "bbox_old": [
+    429,
+    1266,
+    443,
+    27
+   ],
+   "conf": 93.5,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    157,
+    1416,
+    108,
+    21
+   ],
+   "bbox_old": [
+    156,
+    1416,
+    108,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Released OF PRES. JFK, SEN",
+   "chars": 26,
+   "words": 5,
+   "bbox_new": [
+    36,
+    1582,
+    1192,
+    12
+   ],
+   "bbox_old": [
+    35,
+    1581,
+    1191,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 54,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 8,
+  "revealed_chars": 148,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

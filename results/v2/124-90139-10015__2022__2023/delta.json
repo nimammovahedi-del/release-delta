@@ -1,0 +1,590 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207124933-05'00'",
+  "modDate": "D:20221207124933-05'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230614161858-04'00'",
+  "modDate": "D:20230614161858-04'00'",
+  "page_count": 4,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3502,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999901,
+    2.8e-05,
+    0.022441,
+    3.1e-05,
+    1.00007,
+    -0.019414,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 3145,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999789,
+    -2.4e-05,
+    0.112316,
+    -2.1e-05,
+    1.000122,
+    -0.030624,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.992,
+   "inliers": 2181,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    1.000053,
+    3.7e-05,
+    -0.023148,
+    -0.000146,
+    1.000182,
+    2.060465,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 1
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 2544,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000258,
+    -2e-05,
+    -0.030747,
+    7.4e-05,
+    1.000152,
+    2.025547,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIA CELIA GIRONA SANCHEZ",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    281,
+    379,
+    389,
+    24
+   ],
+   "bbox_old": [
+    280,
+    376,
+    388,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ONIO DE SOUZA CARVOFAL",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    324,
+    405,
+    333,
+    22
+   ],
+   "bbox_old": [
+    323,
+    402,
+    332,
+    22
+   ],
+   "conf": 84.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cuban",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    959,
+    514,
+    73,
+    19
+   ],
+   "bbox_old": [
+    958,
+    511,
+    72,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Delegation, United Nations (0)",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    112,
+    528,
+    1072,
+    31
+   ],
+   "bbox_old": [
+    111,
+    525,
+    1071,
+    31
+   ],
+   "conf": 86.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Baralt",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    350,
+    581,
+    91,
+    20
+   ],
+   "bbox_old": [
+    349,
+    578,
+    90,
+    20
+   ],
+   "conf": 90.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AN Barait Mederos,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    29,
+    678,
+    920,
+    58
+   ],
+   "bbox_old": [
+    28,
+    675,
+    919,
+    58
+   ],
+   "conf": 82.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to (0),",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    836,
+    737,
+    313,
+    29
+   ],
+   "bbox_old": [
+    835,
+    734,
+    312,
+    29
+   ],
+   "conf": 79.5,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Baral Celia Girona Sarichez",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    331,
+    754,
+    712,
+    28
+   ],
+   "bbox_old": [
+    330,
+    751,
+    711,
+    28
+   ],
+   "conf": 85.5,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Souza Carvojal Cuban. Delegation",
+   "chars": 32,
+   "words": 4,
+   "bbox_new": [
+    291,
+    779,
+    722,
+    31
+   ],
+   "bbox_old": [
+    290,
+    776,
+    721,
+    31
+   ],
+   "conf": 81.5,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Girona",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    651,
+    936,
+    88,
+    19
+   ],
+   "bbox_old": [
+    650,
+    933,
+    87,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Celia Girona",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    757,
+    962,
+    178,
+    20
+   ],
+   "bbox_old": [
+    756,
+    959,
+    177,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de Souza Baralt (0) (0)",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    348,
+    983,
+    903,
+    42
+   ],
+   "bbox_old": [
+    347,
+    980,
+    902,
+    42
+   ],
+   "conf": 85.8,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Ce1fa",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    528,
+    1208,
+    87,
+    32
+   ],
+   "bbox_old": [
+    527,
+    1205,
+    86,
+    32
+   ],
+   "conf": 76.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Antonio de Souz",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    95,
+    1253,
+    231,
+    31
+   ],
+   "bbox_old": [
+    94,
+    1250,
+    230,
+    31
+   ],
+   "conf": 80.7,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANTONIO DE SO",
+   "chars": 13,
+   "words": 3,
+   "bbox_new": [
+    184,
+    224,
+    193,
+    21
+   ],
+   "bbox_old": [
+    183,
+    221,
+    192,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "|MARIA CELIA GIRONA SANCHEZ",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    186,
+    198,
+    390,
+    24
+   ],
+   "bbox_old": [
+    185,
+    195,
+    389,
+    24
+   ],
+   "conf": 93.8,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UZA CARVOJAL",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    381,
+    227,
+    181,
+    20
+   ],
+   "bbox_old": [
+    380,
+    224,
+    180,
+    20
+   ],
+   "conf": 89.5,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "aralt.",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    411,
+    378,
+    84,
+    20
+   ],
+   "bbox_old": [
+    410,
+    375,
+    83,
+    19
+   ],
+   "conf": 82.0,
+   "salience": 5,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 4,
+  "pages_new": 4,
+  "pages_matched": 4,
+  "pages_ok": 4,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 212,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 9,
+   "1": 3,
+   "2": 6,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

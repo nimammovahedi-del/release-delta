@@ -1,0 +1,663 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125125-05'00'",
+  "modDate": "D:20221207125125-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318133043-04'00'",
+  "modDate": "D:20250318133043-04'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4993,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.93,
+   "inliers": 1221,
+   "fit": 0.93,
+   "status": "ok",
+   "H": [
+    0.999922,
+    -1.5e-05,
+    0.032066,
+    3e-06,
+    0.999917,
+    0.011148,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 0
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.944,
+   "inliers": 2681,
+   "fit": 0.944,
+   "status": "ok",
+   "H": [
+    1.000012,
+    -7e-06,
+    -0.001324,
+    5e-06,
+    0.999993,
+    0.000337,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 4
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.925,
+   "inliers": 1591,
+   "fit": 0.925,
+   "status": "ok",
+   "H": [
+    1.000046,
+    -1.3e-05,
+    -0.011662,
+    4.6e-05,
+    0.999944,
+    0.002885,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "a. He",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    362,
+    752,
+    411,
+    17
+   ],
+   "bbox_old": [
+    361,
+    752,
+    411,
+    17
+   ],
+   "conf": 80.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "by Station officers. These licenses,",
+   "chars": 36,
+   "words": 5,
+   "bbox_new": [
+    525,
+    774,
+    546,
+    53
+   ],
+   "bbox_old": [
+    524,
+    774,
+    545,
+    53
+   ],
+   "conf": 95.8,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "which were never used as licenses to drive a vehicle, wer",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    210,
+    821,
+    849,
+    27
+   ],
+   "bbox_old": [
+    209,
+    821,
+    849,
+    27
+   ],
+   "conf": 96.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "filled in with aliases and utilized primarily by Station",
+   "chars": 56,
+   "words": 9,
+   "bbox_new": [
+    208,
+    840,
+    836,
+    35
+   ],
+   "bbox_old": [
+    207,
+    840,
+    836,
+    35
+   ],
+   "conf": 92.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "as a means of establishing identification under",
+   "chars": 47,
+   "words": 7,
+   "bbox_new": [
+    346,
+    873,
+    698,
+    24
+   ],
+   "bbox_old": [
+    345,
+    873,
+    698,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "assumed name with informants such as Cuban exiles living i",
+   "chars": 58,
+   "words": 10,
+   "bbox_new": [
+    211,
+    896,
+    861,
+    28
+   ],
+   "bbox_old": [
+    210,
+    896,
+    861,
+    28
+   ],
+   "conf": 94.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miami The S point of contact (19",
+   "chars": 32,
+   "words": 7,
+   "bbox_new": [
+    269,
+    922,
+    699,
+    37
+   ],
+   "bbox_old": [
+    268,
+    922,
+    699,
+    37
+   ],
+   "conf": 93.6,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Soi a facilitate their Agency work which reques\u00ae",
+   "chars": 48,
+   "words": 8,
+   "bbox_new": [
+    210,
+    1035,
+    893,
+    40
+   ],
+   "bbox_old": [
+    209,
+    1034,
+    893,
+    40
+   ],
+   "conf": 82.6,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "highway patrolmen to render assistance to the",
+   "chars": 45,
+   "words": 7,
+   "bbox_new": [
+    329,
+    1072,
+    667,
+    23
+   ],
+   "bbox_old": [
+    328,
+    1072,
+    666,
+    23
+   ],
+   "conf": 94.9,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the cards. The Station also had access to the Highway",
+   "chars": 53,
+   "words": 10,
+   "bbox_new": [
+    255,
+    1096,
+    802,
+    28
+   ],
+   "bbox_old": [
+    254,
+    1095,
+    801,
+    28
+   ],
+   "conf": 95.3,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "communication system that could be used in an",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    344,
+    1122,
+    668,
+    31
+   ],
+   "bbox_old": [
+    343,
+    1122,
+    667,
+    31
+   ],
+   "conf": 94.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "protected Station personnel and installations,",
+   "chars": 46,
+   "words": 5,
+   "bbox_new": [
+    312,
+    1346,
+    679,
+    38
+   ],
+   "bbox_old": [
+    311,
+    1345,
+    678,
+    38
+   ],
+   "conf": 95.6,
+   "salience": 35,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "#he records for the plates were withdraw",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    212,
+    1371,
+    590,
+    32
+   ],
+   "bbox_old": [
+    211,
+    1371,
+    590,
+    32
+   ],
+   "conf": 88.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "samade i",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    537,
+    1324,
+    322,
+    111
+   ],
+   "bbox_old": [
+    536,
+    1324,
+    321,
+    111
+   ],
+   "conf": 56.5,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "o might be in a clandestine meeting",
+   "chars": 35,
+   "words": 7,
+   "bbox_new": [
+    487,
+    266,
+    639,
+    35
+   ],
+   "bbox_old": [
+    486,
+    265,
+    639,
+    35
+   ],
+   "conf": 90.9,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "other operational activity) would be referred to the",
+   "chars": 52,
+   "words": 8,
+   "bbox_new": [
+    263,
+    301,
+    773,
+    35
+   ],
+   "bbox_old": [
+    263,
+    300,
+    772,
+    35
+   ],
+   "conf": 91.2,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "mmissioner's office, who would then \"block\" the information",
+   "chars": 59,
+   "words": 8,
+   "bbox_new": [
+    248,
+    322,
+    878,
+    34
+   ],
+   "bbox_old": [
+    248,
+    321,
+    877,
+    34
+   ],
+   "conf": 94.4,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "released 1962- lis",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    382,
+    352,
+    727,
+    31
+   ],
+   "bbox_old": [
+    381,
+    351,
+    727,
+    31
+   ],
+   "conf": 91.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OL. 24",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    1043,
+    1147,
+    73,
+    27
+   ],
+   "bbox_old": [
+    1042,
+    1147,
+    73,
+    27
+   ],
+   "conf": 63.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Was as tho",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    441,
+    1168,
+    257,
+    37
+   ],
+   "bbox_old": [
+    441,
+    1167,
+    256,
+    37
+   ],
+   "conf": 69.7,
+   "salience": 8,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 5,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 727,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 1,
+   "2": 13,
+   "3": 2
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ },
+ "rescored": true
+}

@@ -1,0 +1,515 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20171101164754-04'00'",
+  "modDate": "D:20171101164810-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creator": "Hewlett-Packard MFP",
+  "creationDate": "D:20180322094548-04'00'",
+  "modDate": "D:20180322094758-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.984,
+   "inliers": 898,
+   "fit": 0.984,
+   "status": "ok",
+   "H": [
+    0.997459,
+    -0.010442,
+    13.549775,
+    0.010352,
+    0.999732,
+    -7.733207,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.779,
+   "inliers": 517,
+   "fit": 0.779,
+   "status": "ok",
+   "H": [
+    0.998861,
+    -0.016831,
+    21.857695,
+    0.015841,
+    1.003284,
+    -10.508387,
+    -0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 14
+   },
+   "revealed": 9,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.842,
+   "inliers": 585,
+   "fit": 0.842,
+   "status": "ok",
+   "H": [
+    0.998821,
+    -0.011619,
+    13.94131,
+    0.011062,
+    1.003698,
+    -9.475255,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 8
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Anmy",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    422,
+    979,
+    108,
+    52
+   ],
+   "bbox_old": [
+    419,
+    980,
+    108,
+    53
+   ],
+   "conf": 78.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "JFK biiii)",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    743,
+    810,
+    93,
+    24
+   ],
+   "bbox_old": [
+    740,
+    810,
+    93,
+    24
+   ],
+   "conf": 73.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "tha group desired of tha US im action phase,",
+   "chars": 44,
+   "words": 9,
+   "bbox_new": [
+    367,
+    1117,
+    758,
+    24
+   ],
+   "bbox_old": [
+    364,
+    1106,
+    759,
+    36
+   ],
+   "conf": 86.9,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "funda, equipment, In the group would prodide",
+   "chars": 44,
+   "words": 7,
+   "bbox_new": [
+    154,
+    1139,
+    757,
+    25
+   ],
+   "bbox_old": [
+    151,
+    1132,
+    758,
+    37
+   ],
+   "conf": 82.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "would furnish captured equipment, and could land agentis in The group asti~",
+   "chars": 75,
+   "words": 12,
+   "bbox_new": [
+    223,
+    1164,
+    975,
+    25
+   ],
+   "bbox_old": [
+    221,
+    1152,
+    976,
+    40
+   ],
+   "conf": 80.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "mated it would $100,060 te the of its of",
+   "chars": 40,
+   "words": 9,
+   "bbox_new": [
+    152,
+    1188,
+    1023,
+    21
+   ],
+   "bbox_old": [
+    150,
+    1176,
+    1024,
+    37
+   ],
+   "conf": 91.7,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "four mote on Guba.",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    153,
+    1210,
+    281,
+    19
+   ],
+   "bbox_old": [
+    151,
+    1210,
+    281,
+    23
+   ],
+   "conf": 90.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "To agsesa Pfuntmer and kia and in the of",
+   "chars": 40,
+   "words": 9,
+   "bbox_new": [
+    315,
+    1332,
+    642,
+    20
+   ],
+   "bbox_old": [
+    316,
+    1324,
+    643,
+    30
+   ],
+   "conf": 78.9,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "genea UBACSD te furnish",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    152,
+    1356,
+    662,
+    18
+   ],
+   "bbox_old": [
+    153,
+    1350,
+    663,
+    28
+   ],
+   "conf": 80.8,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "intelligence Information on Cubs. on 12 Oce",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    305,
+    1378,
+    868,
+    22
+   ],
+   "bbox_old": [
+    307,
+    1366,
+    869,
+    35
+   ],
+   "conf": 79.1,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "indicated that Sovlat and would be made available to in the",
+   "chars": 59,
+   "words": 11,
+   "bbox_new": [
+    152,
+    1401,
+    1056,
+    23
+   ],
+   "bbox_old": [
+    154,
+    1388,
+    1058,
+    39
+   ],
+   "conf": 83.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    136,
+    1109,
+    1080,
+    126
+   ],
+   "bbox_old": [
+    133,
+    1097,
+    1083,
+    143
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ae a of the La de Te wae",
+   "chars": 24,
+   "words": 8,
+   "bbox_new": [
+    290,
+    319,
+    833,
+    19
+   ],
+   "bbox_old": [
+    280,
+    314,
+    833,
+    28
+   ],
+   "conf": 76.8,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "tha infomation",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    363,
+    344,
+    313,
+    18
+   ],
+   "bbox_old": [
+    353,
+    344,
+    313,
+    21
+   ],
+   "conf": 67.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "tean wan alee on and the whe",
+   "chars": 28,
+   "words": 7,
+   "bbox_new": [
+    153,
+    366,
+    996,
+    20
+   ],
+   "bbox_old": [
+    143,
+    361,
+    996,
+    31
+   ],
+   "conf": 76.3,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "4 dewived te with a",
+   "chars": 19,
+   "words": 5,
+   "bbox_new": [
+    361,
+    390,
+    691,
+    20
+   ],
+   "bbox_old": [
+    352,
+    386,
+    691,
+    27
+   ],
+   "conf": 69.2,
+   "salience": 11,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 438,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 4,
+   "1": 2,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": []
+ },
+ "rescored": true
+}

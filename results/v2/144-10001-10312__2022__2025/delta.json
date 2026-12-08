@@ -1,0 +1,392 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185039+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221300+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 4271,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    0.999992,
+    -7e-06,
+    0.004476,
+    -3e-06,
+    0.999992,
+    0.003173,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.709,
+   "inliers": 2629,
+   "fit": 0.709,
+   "status": "ok",
+   "H": [
+    1.000054,
+    8.2e-05,
+    -0.053183,
+    7e-06,
+    1.000133,
+    -0.040253,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 17
+   },
+   "revealed": 10,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONESIAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    308,
+    592,
+    146,
+    22
+   ],
+   "bbox_old": [
+    308,
+    591,
+    146,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE REV. DR. MLK, JR.",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    18,
+    1619,
+    332,
+    14
+   ],
+   "bbox_old": [
+    18,
+    1618,
+    331,
+    14
+   ],
+   "conf": 91.8,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268843",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    386,
+    49,
+    193,
+    13
+   ],
+   "conf": 94.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indonesian TADH-4AA",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    187,
+    156,
+    352,
+    33
+   ],
+   "bbox_old": [
+    187,
+    156,
+    351,
+    32
+   ],
+   "conf": 92.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "INDONESIAN",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    189,
+    316,
+    151,
+    19
+   ],
+   "bbox_old": [
+    189,
+    316,
+    150,
+    19
+   ],
+   "conf": 85.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR New York:",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    187,
+    375,
+    197,
+    21
+   ],
+   "bbox_old": [
+    187,
+    375,
+    196,
+    21
+   ],
+   "conf": 95.3,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Djakarta:",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    189,
+    406,
+    195,
+    25
+   ],
+   "bbox_old": [
+    189,
+    405,
+    194,
+    25
+   ],
+   "conf": 89.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Chief of Staff of",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    358,
+    558,
+    255,
+    20
+   ],
+   "bbox_old": [
+    358,
+    557,
+    254,
+    20
+   ],
+   "conf": 94.8,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Colonel SABUR.",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    374,
+    619,
+    206,
+    21
+   ],
+   "bbox_old": [
+    374,
+    618,
+    206,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AUA-375 ILC",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    235,
+    1272,
+    274,
+    21
+   ],
+   "bbox_old": [
+    234,
+    1272,
+    274,
+    21
+   ],
+   "conf": 77.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Indonesian",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    193,
+    1380,
+    151,
+    20
+   ],
+   "bbox_old": [
+    192,
+    1380,
+    151,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, THE DR. MLK,",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    23,
+    1596,
+    288,
+    13
+   ],
+   "bbox_old": [
+    22,
+    1596,
+    288,
+    13
+   ],
+   "conf": 95.8,
+   "salience": 45,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 9,
+  "revealed_chars": 139,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 4,
+   "2": 4,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

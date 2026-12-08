@@ -1,0 +1,391 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318204952+00'00'",
+  "page_count": 3,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.889,
+   "inliers": 3823,
+   "fit": 0.889,
+   "status": "ok",
+   "H": [
+    1.00001,
+    1e-06,
+    -0.003186,
+    2e-06,
+    1.000007,
+    -0.00253,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 17
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.825,
+   "inliers": 3396,
+   "fit": 0.825,
+   "status": "ok",
+   "H": [
+    1.000012,
+    -5.3e-05,
+    0.02451,
+    2.1e-05,
+    0.999983,
+    -0.025639,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 23,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.856,
+   "inliers": 3001,
+   "fit": 0.856,
+   "status": "ok",
+   "H": [
+    0.99972,
+    -0.000144,
+    0.15767,
+    -0.000124,
+    0.999617,
+    0.214538,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 17,
+    "hide": 14
+   },
+   "revealed": 4,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Doc Ref ID:",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    42,
+    49,
+    444,
+    14
+   ],
+   "bbox_old": [
+    42,
+    49,
+    443,
+    14
+   ],
+   "conf": 95.5,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZAIRE,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    53,
+    727,
+    82,
+    24
+   ],
+   "bbox_old": [
+    53,
+    726,
+    81,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1601,
+    326,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1600,
+    325,
+    14
+   ],
+   "conf": 95.7,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Stanleyville: PROSUR\u2019,",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    186,
+    386,
+    397,
+    56
+   ],
+   "bbox_old": [
+    185,
+    386,
+    397,
+    55
+   ],
+   "conf": 85.0,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UKM-262 00101",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    232,
+    1192,
+    380,
+    21
+   ],
+   "bbox_old": [
+    232,
+    1191,
+    379,
+    21
+   ],
+   "conf": 89.0,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Congolese CGPY [French]",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    186,
+    1249,
+    423,
+    28
+   ],
+   "bbox_old": [
+    186,
+    1248,
+    422,
+    28
+   ],
+   "conf": 84.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND THE REV. DR. MLK,",
+   "chars": 21,
+   "words": 5,
+   "bbox_new": [
+    76,
+    1601,
+    231,
+    13
+   ],
+   "bbox_old": [
+    76,
+    1600,
+    230,
+    13
+   ],
+   "conf": 95.6,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc ID: 6878896 Doc Ref ID: A4268704",
+   "chars": 36,
+   "words": 7,
+   "bbox_new": [
+    42,
+    43,
+    539,
+    20
+   ],
+   "bbox_old": [
+    41,
+    42,
+    539,
+    20
+   ],
+   "conf": 92.4,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Stanleyville PROSUR,",
+   "chars": 20,
+   "words": 2,
+   "bbox_new": [
+    327,
+    413,
+    297,
+    23
+   ],
+   "bbox_old": [
+    326,
+    412,
+    297,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "National Surete",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    386,
+    443,
+    229,
+    19
+   ],
+   "bbox_old": [
+    385,
+    442,
+    229,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    20,
+    1601,
+    333,
+    14
+   ],
+   "bbox_old": [
+    20,
+    1600,
+    332,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 233,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 7,
+   "3": 2
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

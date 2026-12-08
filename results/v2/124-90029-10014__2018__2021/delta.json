@@ -1,0 +1,148 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.788,
+   "inliers": 1563,
+   "fit": 0.788,
+   "status": "ok",
+   "H": [
+    1.001747,
+    -0.000129,
+    -0.232568,
+    6.1e-05,
+    1.000536,
+    -1.980124,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.94,
+   "inliers": 2714,
+   "fit": 0.94,
+   "status": "ok",
+   "H": [
+    1.001929,
+    -9e-05,
+    -0.217692,
+    0.00017,
+    1.001307,
+    -2.130044,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Hiroshi H. Miyamura,",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    301,
+    328,
+    247,
+    22
+   ],
+   "bbox_old": [
+    300,
+    329,
+    246,
+    22
+   ],
+   "conf": 78.3,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PIESNER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    478,
+    379,
+    86,
+    17
+   ],
+   "bbox_old": [
+    477,
+    380,
+    85,
+    16
+   ],
+   "conf": 85.0,
+   "salience": 40,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 27,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 53,
+  "reason_labels": []
+ },
+ "rescored": true
+}

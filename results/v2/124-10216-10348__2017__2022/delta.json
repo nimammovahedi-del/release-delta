@@ -1,0 +1,860 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 16,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 16,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.861,
+   "inliers": 1882,
+   "fit": 0.861,
+   "status": "ok",
+   "H": [
+    1.002516,
+    4e-06,
+    -0.362953,
+    0.000254,
+    1.001665,
+    -2.185437,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 10
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.947,
+   "inliers": 1517,
+   "fit": 0.947,
+   "status": "ok",
+   "H": [
+    1.001827,
+    -0.000214,
+    0.041715,
+    0.000417,
+    1.001188,
+    -2.270842,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 16
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.957,
+   "inliers": 2119,
+   "fit": 0.957,
+   "status": "ok",
+   "H": [
+    1.001093,
+    -0.000472,
+    0.202043,
+    -0.000121,
+    1.001258,
+    -2.120849,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 1930,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001203,
+    -0.000482,
+    0.243308,
+    0.000192,
+    1.000385,
+    -1.924523,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 1884,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001513,
+    -0.000265,
+    0.049437,
+    -0.000105,
+    1.000977,
+    -1.958898,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 1725,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00126,
+    -0.00053,
+    0.248722,
+    -4e-05,
+    1.000419,
+    -1.754626,
+    -0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.997,
+   "inliers": 1842,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001663,
+    0.000284,
+    -0.212195,
+    -0.000155,
+    1.001635,
+    -2.101841,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.998,
+   "inliers": 1707,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001912,
+    0.000151,
+    -0.321204,
+    -0.000201,
+    1.001998,
+    -2.386756,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.998,
+   "inliers": 1915,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001572,
+    -9.8e-05,
+    -0.114868,
+    -0.000134,
+    1.000848,
+    -1.846902,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.998,
+   "inliers": 1592,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001931,
+    -8.2e-05,
+    -0.164433,
+    -8.7e-05,
+    1.001456,
+    -2.196006,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 0.926,
+   "inliers": 1630,
+   "fit": 0.926,
+   "status": "ok",
+   "H": [
+    1.001282,
+    -0.000615,
+    0.397912,
+    6.8e-05,
+    1.000194,
+    -1.606631,
+    0.0,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 15
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 0.997,
+   "inliers": 1856,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002125,
+    -0.000193,
+    -0.120489,
+    0.000192,
+    1.001649,
+    -2.346677,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 0.951,
+   "inliers": 2207,
+   "fit": 0.951,
+   "status": "ok",
+   "H": [
+    1.003363,
+    0.000113,
+    -0.493192,
+    0.000547,
+    1.002896,
+    -2.636228,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 0.997,
+   "inliers": 1501,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001509,
+    0.000304,
+    -0.355567,
+    -0.001159,
+    1.002791,
+    -2.680535,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 14,
+   "new": 14,
+   "match": 0.998,
+   "inliers": 1685,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001954,
+    7.1e-05,
+    -0.306338,
+    0.000158,
+    1.001374,
+    -2.080589,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 15,
+   "new": 15,
+   "match": 0.998,
+   "inliers": 1832,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.001567,
+    0.0001,
+    -0.281956,
+    -0.000201,
+    1.000705,
+    -1.786241,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    744,
+    1140,
+    318,
+    81
+   ],
+   "bbox_old": [
+    742,
+    1140,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    477,
+    373,
+    177,
+    21
+   ],
+   "bbox_old": [
+    476,
+    374,
+    176,
+    21
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    887,
+    493,
+    90,
+    18
+   ],
+   "bbox_old": [
+    885,
+    494,
+    89,
+    17
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ZERVOS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    556,
+    623,
+    90,
+    19
+   ],
+   "bbox_old": [
+    555,
+    624,
+    89,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS, WALTER J. SHARKEY,",
+   "chars": 31,
+   "words": 5,
+   "bbox_new": [
+    242,
+    949,
+    464,
+    26
+   ],
+   "bbox_old": [
+    241,
+    949,
+    463,
+    25
+   ],
+   "conf": 93.4,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES C.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    986,
+    1068,
+    114,
+    19
+   ],
+   "bbox_old": [
+    984,
+    1068,
+    113,
+    18
+   ],
+   "conf": 90.5,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "POST,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    247,
+    1106,
+    69,
+    21
+   ],
+   "bbox_old": [
+    246,
+    1106,
+    68,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WALTER J. SHARKEY,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    234,
+    746,
+    268,
+    22
+   ],
+   "bbox_old": [
+    233,
+    746,
+    267,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    235,
+    772,
+    176,
+    22
+   ],
+   "bbox_old": [
+    234,
+    772,
+    175,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM A, DOBKIN,",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    294,
+    506,
+    268,
+    21
+   ],
+   "bbox_old": [
+    293,
+    507,
+    267,
+    20
+   ],
+   "conf": 92.7,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALFRED ZAPPA,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    295,
+    606,
+    313,
+    21
+   ],
+   "bbox_old": [
+    294,
+    607,
+    312,
+    20
+   ],
+   "conf": 94.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE ZERVOS,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    302,
+    1157,
+    176,
+    21
+   ],
+   "bbox_old": [
+    301,
+    1157,
+    175,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NEWMAN,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    410,
+    1257,
+    100,
+    21
+   ],
+   "bbox_old": [
+    409,
+    1257,
+    99,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARIAN FOGEL,",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    304,
+    1307,
+    192,
+    21
+   ],
+   "bbox_old": [
+    303,
+    1307,
+    191,
+    20
+   ],
+   "conf": 92.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 10,
+   "page_old": 10,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MIKE GABLE,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    304,
+    1358,
+    162,
+    21
+   ],
+   "bbox_old": [
+    303,
+    1358,
+    161,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM CARNEY",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    344,
+    365,
+    212,
+    22
+   ],
+   "bbox_old": [
+    343,
+    366,
+    211,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 12,
+   "page_old": 12,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    916,
+    176,
+    130,
+    16
+   ],
+   "bbox_old": [
+    915,
+    178,
+    130,
+    16
+   ],
+   "conf": 85.3,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 16,
+  "pages_new": 16,
+  "pages_matched": 16,
+  "pages_ok": 16,
+  "ocr_pages": 32,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 186,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 16,
+   "3": 0
+  },
+  "top_salience": 63,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

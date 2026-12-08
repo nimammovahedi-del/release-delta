@@ -1,0 +1,680 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.785,
+   "inliers": 1500,
+   "fit": 0.785,
+   "status": "ok",
+   "H": [
+    1.001297,
+    -0.000101,
+    -0.236335,
+    -0.000424,
+    1.000015,
+    -1.743129,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.929,
+   "inliers": 1774,
+   "fit": 0.929,
+   "status": "ok",
+   "H": [
+    1.00125,
+    0.000122,
+    -0.150806,
+    -0.000697,
+    1.000815,
+    -1.331551,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 19
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.942,
+   "inliers": 1905,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    1.001322,
+    -6.1e-05,
+    0.043188,
+    -0.000126,
+    1.001029,
+    -1.978834,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 20
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.986,
+   "inliers": 2168,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.002182,
+    2.5e-05,
+    -0.293289,
+    0.000245,
+    1.001549,
+    -2.291846,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.974,
+   "inliers": 2032,
+   "fit": 0.974,
+   "status": "ok",
+   "H": [
+    1.001038,
+    -2.5e-05,
+    0.114159,
+    -0.00016,
+    1.000986,
+    -1.990824,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.862,
+   "inliers": 1945,
+   "fit": 0.862,
+   "status": "ok",
+   "H": [
+    1.002559,
+    3.3e-05,
+    -0.395213,
+    9.7e-05,
+    1.00182,
+    -2.154143,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 8
+   },
+   "revealed": 3,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    819,
+    1036,
+    318,
+    80
+   ],
+   "bbox_old": [
+    816,
+    1036,
+    316,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wesley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    278,
+    296,
+    81,
+    20
+   ],
+   "bbox_old": [
+    277,
+    297,
+    80,
+    20
+   ],
+   "conf": 72.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wesley P,, Cpl. RA 13166068,",
+   "chars": 28,
+   "words": 5,
+   "bbox_new": [
+    339,
+    431,
+    346,
+    44
+   ],
+   "bbox_old": [
+    338,
+    432,
+    345,
+    44
+   ],
+   "conf": 85.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Pfc.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    965,
+    751,
+    46,
+    18
+   ],
+   "bbox_old": [
+    963,
+    752,
+    45,
+    17
+   ],
+   "conf": 66.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "14319329, end Pfc. Wilburn 14299345",
+   "chars": 35,
+   "words": 5,
+   "bbox_new": [
+    277,
+    771,
+    586,
+    22
+   ],
+   "bbox_old": [
+    276,
+    771,
+    584,
+    22
+   ],
+   "conf": 76.2,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIZRS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    674,
+    851,
+    64,
+    16
+   ],
+   "bbox_old": [
+    673,
+    851,
+    63,
+    16
+   ],
+   "conf": 75.0,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIERS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    421,
+    1014,
+    64,
+    24
+   ],
+   "bbox_old": [
+    420,
+    1014,
+    63,
+    23
+   ],
+   "conf": 82.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIERS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    243,
+    1294,
+    64,
+    16
+   ],
+   "bbox_old": [
+    242,
+    1294,
+    63,
+    15
+   ],
+   "conf": 86.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bobby De Graw,",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    382,
+    1342,
+    173,
+    41
+   ],
+   "bbox_old": [
+    381,
+    1342,
+    172,
+    40
+   ],
+   "conf": 87.7,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wesley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    269,
+    209,
+    75,
+    21
+   ],
+   "bbox_old": [
+    268,
+    210,
+    74,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "13166063",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    295,
+    232,
+    97,
+    20
+   ],
+   "bbox_old": [
+    294,
+    233,
+    96,
+    19
+   ],
+   "conf": 77.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIERS,",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    442,
+    309,
+    71,
+    23
+   ],
+   "bbox_old": [
+    441,
+    310,
+    70,
+    22
+   ],
+   "conf": 63.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIERS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    529,
+    631,
+    62,
+    22
+   ],
+   "bbox_old": [
+    528,
+    632,
+    61,
+    21
+   ],
+   "conf": 88.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Bobby: DeGraw",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    827,
+    1078,
+    151,
+    30
+   ],
+   "bbox_old": [
+    825,
+    1078,
+    150,
+    29
+   ],
+   "conf": 74.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BIZRS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1038,
+    1335,
+    63,
+    21
+   ],
+   "bbox_old": [
+    1036,
+    1335,
+    62,
+    20
+   ],
+   "conf": 81.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wesley",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    268,
+    171,
+    73,
+    22
+   ],
+   "bbox_old": [
+    267,
+    172,
+    72,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "end",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    367,
+    696,
+    34,
+    19
+   ],
+   "bbox_old": [
+    366,
+    697,
+    33,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Wesley P.",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    281,
+    225,
+    109,
+    20
+   ],
+   "bbox_old": [
+    280,
+    226,
+    108,
+    19
+   ],
+   "conf": 82.5,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Cpl,. RA 13166068",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    194,
+    252,
+    198,
+    21
+   ],
+   "bbox_old": [
+    193,
+    253,
+    197,
+    20
+   ],
+   "conf": 71.0,
+   "salience": 26,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D, Drennan, RA 16343346,",
+   "chars": 24,
+   "words": 4,
+   "bbox_new": [
+    418,
+    304,
+    297,
+    23
+   ],
+   "bbox_old": [
+    417,
+    305,
+    296,
+    22
+   ],
+   "conf": 94.0,
+   "salience": 66,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 13,
+  "revealed_chars": 158,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 7,
+   "1": 3,
+   "2": 9,
+   "3": 1
+  },
+  "top_salience": 66,
+  "reason_labels": []
+ },
+ "rescored": true
+}

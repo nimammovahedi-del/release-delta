@@ -1,0 +1,381 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "ScandAll PRO V2.1.8",
+  "producer": "PFU PDF Library 1.4.2",
+  "creationDate": "D:20230606144502-05'00'",
+  "modDate": "D:20230606144502-05'00'",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250318034610-04'00'",
+  "modDate": "D:20250318034610-04'00'",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.499,
+   "inliers": 482,
+   "fit": 0.667,
+   "status": "ok",
+   "H": [
+    0.976942,
+    -0.007916,
+    -10.0863,
+    0.016803,
+    0.995798,
+    10.901021,
+    1e-05,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 14
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 2,
+   "match": 0.786,
+   "inliers": 787,
+   "fit": 0.834,
+   "status": "ok",
+   "H": [
+    0.942492,
+    -0.028492,
+    21.690959,
+    0.010946,
+    0.937988,
+    55.560564,
+    -4e-06,
+    -1.9e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 29,
+    "hide": 21
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 3,
+   "match": 0.75,
+   "inliers": 418,
+   "fit": 0.852,
+   "status": "ok",
+   "H": [
+    0.969663,
+    -0.009901,
+    10.817404,
+    0.010345,
+    0.988723,
+    32.310392,
+    1e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 16
+   },
+   "revealed": 6,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 4,
+   "match": 0.742,
+   "inliers": 453,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    0.968595,
+    -0.007837,
+    4.720048,
+    0.008999,
+    0.989996,
+    28.638421,
+    2e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 5,
+   "match": 0.781,
+   "inliers": 625,
+   "fit": 0.884,
+   "status": "ok",
+   "H": [
+    0.964763,
+    -0.000635,
+    5.671851,
+    -0.000964,
+    0.991604,
+    34.728833,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 16
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  5
+ ],
+ "unmatched_new_pages": [
+  1,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Material",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    602,
+    797,
+    63,
+    15
+   ],
+   "bbox_old": [
+    637,
+    784,
+    65,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    467,
+    137,
+    273,
+    42
+   ],
+   "bbox_old": [
+    473,
+    77,
+    288,
+    47
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BRAZILIAN AMBASSADOR ASSESSES JOHNSON ADMINISTRATION",
+   "chars": 52,
+   "words": 5,
+   "bbox_new": [
+    251,
+    252,
+    737,
+    24
+   ],
+   "bbox_old": [
+    250,
+    212,
+    762,
+    32
+   ],
+   "conf": 95.8,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR WASHINGTON: BRAZILIAN EMBASSY 26 NOV 63",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    251,
+    326,
+    635,
+    23
+   ],
+   "bbox_old": [
+    251,
+    288,
+    656,
+    29
+   ],
+   "conf": 95.7,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO RIO JANEIRO: FOREIGN MINISTRY 825",
+   "chars": 36,
+   "words": 6,
+   "bbox_new": [
+    251,
+    374,
+    708,
+    24
+   ],
+   "bbox_old": [
+    251,
+    336,
+    732,
+    31
+   ],
+   "conf": 91.8,
+   "salience": 69,
+   "band": 3
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(TWO-PART MESSAGE COMPLETE)",
+   "chars": 27,
+   "words": 3,
+   "bbox_new": [
+    253,
+    421,
+    376,
+    24
+   ],
+   "bbox_old": [
+    254,
+    387,
+    389,
+    28
+   ],
+   "conf": 96.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NR. 825.",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    249,
+    471,
+    123,
+    18
+   ],
+   "bbox_old": [
+    250,
+    440,
+    127,
+    19
+   ],
+   "conf": 83.5,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONFIDENTIAL.",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    250,
+    518,
+    180,
+    20
+   ],
+   "bbox_old": [
+    252,
+    487,
+    186,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 31,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 7,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 5,
+  "revealed_chars": 170,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 2,
+   "1": 2,
+   "2": 2,
+   "3": 2
+  },
+  "top_salience": 76,
+  "reason_labels": []
+ },
+ "rescored": true
+}

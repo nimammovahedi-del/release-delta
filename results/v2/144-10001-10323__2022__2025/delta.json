@@ -1,0 +1,296 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821185117+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221358+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.923,
+   "inliers": 4654,
+   "fit": 0.923,
+   "status": "ok",
+   "H": [
+    1.000001,
+    -0.0,
+    0.002116,
+    1e-06,
+    1.000002,
+    3e-06,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.845,
+   "inliers": 3497,
+   "fit": 0.845,
+   "status": "ok",
+   "H": [
+    0.999901,
+    -1.8e-05,
+    0.039199,
+    -2.8e-05,
+    0.999921,
+    0.040667,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 11
+   },
+   "revealed": 7,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, MLK,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    18,
+    1612,
+    288,
+    13
+   ],
+   "bbox_old": [
+    17,
+    1611,
+    288,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4269344",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    48,
+    195,
+    14
+   ],
+   "bbox_old": [
+    385,
+    47,
+    195,
+    14
+   ],
+   "conf": 92.2,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese JADA-3 CIR",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    204,
+    169,
+    532,
+    39
+   ],
+   "bbox_old": [
+    203,
+    168,
+    532,
+    39
+   ],
+   "conf": 93.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Tokyo: OHIRA",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    206,
+    423,
+    243,
+    24
+   ],
+   "bbox_old": [
+    205,
+    422,
+    243,
+    24
+   ],
+   "conf": 91.3,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Mexico City: Japanese Embassy",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    206,
+    453,
+    514,
+    25
+   ],
+   "bbox_old": [
+    205,
+    452,
+    514,
+    25
+   ],
+   "conf": 95.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Japanese",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    205,
+    1368,
+    121,
+    23
+   ],
+   "bbox_old": [
+    204,
+    1368,
+    121,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    40,
+    1603,
+    333,
+    14
+   ],
+   "bbox_old": [
+    39,
+    1603,
+    333,
+    14
+   ],
+   "conf": 95.3,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SEN.",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1201,
+    1582,
+    39,
+    11
+   ],
+   "bbox_old": [
+    1200,
+    1581,
+    38,
+    11
+   ],
+   "conf": 91.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 129,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 3,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

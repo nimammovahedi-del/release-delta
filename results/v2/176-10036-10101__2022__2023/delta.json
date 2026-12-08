@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221207125325-05'00'",
+  "modDate": "D:20221207125325-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20230315143400-04'00'",
+  "modDate": "D:20230315143400-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 4998,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 4421,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.000003,
+    1e-06,
+    -0.000713,
+    -1e-06,
+    1.000004,
+    -0.001135,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 1.0,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AN AMERICAN OBSERVER (B);",
+   "chars": 25,
+   "words": 4,
+   "bbox_new": [
+    174,
+    611,
+    311,
+    27
+   ],
+   "bbox_old": [
+    173,
+    610,
+    310,
+    27
+   ],
+   "conf": 90.2,
+   "salience": 38,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IT IS PROBABLY TRUE THAT MADE THE STATEMENTS AS AND THAT\u2019 HE",
+   "chars": 60,
+   "words": 12,
+   "bbox_new": [
+    175,
+    657,
+    1015,
+    39
+   ],
+   "bbox_old": [
+    174,
+    656,
+    1015,
+    39
+   ],
+   "conf": 92.2,
+   "salience": 70,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WAS AWARE THAT THEY WOULD REACH AMERICAN OFFICIALS; THE INFORMATION CONTAINED IN",
+   "chars": 80,
+   "words": 12,
+   "bbox_new": [
+    173,
+    694,
+    1013,
+    21
+   ],
+   "bbox_old": [
+    172,
+    693,
+    1013,
+    21
+   ],
+   "conf": 88.2,
+   "salience": 72,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THE STATEMENTS, HOWEVER, IS APPRAISED AS POSSIBLY TRUE.",
+   "chars": 55,
+   "words": 8,
+   "bbox_new": [
+    174,
+    720,
+    689,
+    21
+   ],
+   "bbox_old": [
+    173,
+    719,
+    689,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 87,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 220,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 1,
+   "3": 3
+  },
+  "top_salience": 87,
+  "reason_labels": []
+ },
+ "rescored": true
+}

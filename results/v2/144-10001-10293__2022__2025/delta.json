@@ -1,0 +1,368 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20220821184920+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318221231+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.899,
+   "inliers": 4391,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    0.999982,
+    -8e-06,
+    0.006258,
+    -4e-06,
+    0.999981,
+    0.004473,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 19,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.838,
+   "inliers": 3247,
+   "fit": 0.838,
+   "status": "ok",
+   "H": [
+    0.999876,
+    -0.000108,
+    0.08217,
+    -9e-06,
+    0.999767,
+    0.078811,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 22,
+    "hide": 17
+   },
+   "revealed": 9,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAUDI",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    667,
+    590,
+    72,
+    21
+   ],
+   "bbox_old": [
+    667,
+    590,
+    71,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR",
+   "chars": 29,
+   "words": 7,
+   "bbox_new": [
+    23,
+    1606,
+    326,
+    14
+   ],
+   "bbox_old": [
+    23,
+    1605,
+    325,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Doc Ref ID: A4268803",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    386,
+    49,
+    194,
+    14
+   ],
+   "bbox_old": [
+    385,
+    48,
+    194,
+    14
+   ],
+   "conf": 93.8,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Saudi Arabian ABDB",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    157,
+    165,
+    289,
+    20
+   ],
+   "bbox_old": [
+    156,
+    164,
+    289,
+    20
+   ],
+   "conf": 92.3,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SAUDI",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    553,
+    317,
+    72,
+    19
+   ],
+   "bbox_old": [
+    552,
+    316,
+    72,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Washington:",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    159,
+    377,
+    223,
+    24
+   ],
+   "bbox_old": [
+    158,
+    376,
+    223,
+    24
+   ],
+   "conf": 94.5,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Jidda: Foreign",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    159,
+    407,
+    289,
+    24
+   ],
+   "bbox_old": [
+    158,
+    406,
+    289,
+    24
+   ],
+   "conf": 92.3,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 08442",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    437,
+    1243,
+    449,
+    21
+   ],
+   "bbox_old": [
+    437,
+    1242,
+    448,
+    20
+   ],
+   "conf": 83.5,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Saudi Arabian",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    165,
+    1350,
+    196,
+    21
+   ],
+   "bbox_old": [
+    165,
+    1349,
+    195,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "to OF JFK, SEN.",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    221,
+    1576,
+    996,
+    13
+   ],
+   "bbox_old": [
+    221,
+    1575,
+    995,
+    12
+   ],
+   "conf": 95.8,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    18,
+    1597,
+    40,
+    14
+   ],
+   "bbox_old": [
+    18,
+    1596,
+    39,
+    13
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 149,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 8,
+   "2": 2,
+   "3": 1
+  },
+  "top_salience": 74,
+  "reason_labels": []
+ },
+ "rescored": true
+}

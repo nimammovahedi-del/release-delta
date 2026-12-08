@@ -1,0 +1,522 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.7",
+  "title": "HighView Image",
+  "author": "Flotree, Cheyenne",
+  "producer": "Microsoft: Print To PDF",
+  "creationDate": "D:20250806083706-04'00'",
+  "modDate": "D:20250925144555-04'00'",
+  "page_count": 7,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.388,
+   "inliers": 423,
+   "fit": 0.741,
+   "status": "ok",
+   "H": [
+    0.917305,
+    -0.002918,
+    63.729547,
+    0.01091,
+    0.91685,
+    66.064182,
+    1e-05,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 11
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.603,
+   "inliers": 685,
+   "fit": 0.868,
+   "status": "ok",
+   "H": [
+    0.906689,
+    0.007888,
+    64.901317,
+    -0.006885,
+    0.91658,
+    70.584009,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.65,
+   "inliers": 647,
+   "fit": 0.921,
+   "status": "ok",
+   "H": [
+    0.909729,
+    0.006773,
+    71.143472,
+    -0.004505,
+    0.916729,
+    68.766142,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 21,
+    "hide": 29
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.816,
+   "inliers": 555,
+   "fit": 0.949,
+   "status": "ok",
+   "H": [
+    0.908532,
+    0.010189,
+    37.497528,
+    -0.008742,
+    0.915255,
+    70.028294,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 13
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.792,
+   "inliers": 488,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    0.909905,
+    0.0057,
+    55.494486,
+    -0.004063,
+    0.915359,
+    69.221109,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  5,
+  6
+ ],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32291441",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    436,
+    1547,
+    142,
+    19
+   ],
+   "bbox_old": [
+    410,
+    1609,
+    155,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    325,
+    1064,
+    293,
+    55
+   ],
+   "bbox_old": [
+    288,
+    1084,
+    321,
+    59
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    72,
+    656,
+    124,
+    525
+   ],
+   "bbox_old": [
+    -2,
+    638,
+    141,
+    573
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE FREDERICK \"FRITZ\" RECHENBERG",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    580,
+    966,
+    480,
+    17
+   ],
+   "bbox_old": [
+    552,
+    982,
+    528,
+    21
+   ],
+   "conf": 94.2,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHNNY ROSS PATRONO RECHENBERG",
+   "chars": 30,
+   "words": 4,
+   "bbox_new": [
+    224,
+    1010,
+    672,
+    26
+   ],
+   "bbox_old": [
+    160,
+    1028,
+    739,
+    32
+   ],
+   "conf": 91.0,
+   "salience": 66,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECHENBERG, PATRONO",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    609,
+    1057,
+    259,
+    21
+   ],
+   "bbox_old": [
+    583,
+    1082,
+    285,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRONO RECHENBERG,",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    278,
+    1105,
+    381,
+    19
+   ],
+   "bbox_old": [
+    219,
+    1132,
+    419,
+    22
+   ],
+   "conf": 91.0,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRONO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    869,
+    1125,
+    95,
+    17
+   ],
+   "bbox_old": [
+    869,
+    1157,
+    104,
+    19
+   ],
+   "conf": 91.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RECHENBERG",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    229,
+    1149,
+    132,
+    19
+   ],
+   "bbox_old": [
+    164,
+    1180,
+    145,
+    21
+   ],
+   "conf": 91.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PATRONO",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    389,
+    1174,
+    96,
+    15
+   ],
+   "bbox_old": [
+    340,
+    1208,
+    105,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRS [JFK Law 11(a)]",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    546,
+    1532,
+    132,
+    14
+   ],
+   "bbox_old": [
+    510,
+    1601,
+    145,
+    16
+   ],
+   "conf": 89.0,
+   "salience": 53,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    149,
+    717,
+    119,
+    14
+   ],
+   "bbox_old": [
+    81,
+    709,
+    131,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32291441",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    436,
+    1547,
+    142,
+    19
+   ],
+   "bbox_old": [
+    419,
+    1616,
+    156,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "32291441",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    436,
+    1547,
+    142,
+    19
+   ],
+   "bbox_old": [
+    407,
+    1615,
+    156,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 7,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 12,
+  "revealed_chars": 170,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 4,
+   "2": 6,
+   "3": 3
+  },
+  "top_salience": 66,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

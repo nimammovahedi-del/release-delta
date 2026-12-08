@@ -1,0 +1,321 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.3",
+  "creator": "PFU ScanSnap Manager 5.0.21 #S1500",
+  "producer": "Adobe PDF Scan Library 3.1",
+  "creationDate": "D:20171102083121-04'00'",
+  "modDate": "D:20171102083121-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.942,
+   "inliers": 583,
+   "fit": 0.942,
+   "status": "ok",
+   "H": [
+    1.061469,
+    -0.000406,
+    -27.165985,
+    0.006489,
+    1.027382,
+    -49.672163,
+    1.2e-05,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 15,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.717,
+   "inliers": 123,
+   "fit": 0.717,
+   "status": "ok",
+   "H": [
+    1.439133,
+    -0.008823,
+    -20.040436,
+    0.010806,
+    1.398844,
+    -59.26109,
+    2e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 36,
+    "hide": 30
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.631,
+   "inliers": 202,
+   "fit": 0.631,
+   "status": "ok",
+   "H": [
+    1.436431,
+    -0.000721,
+    -32.778215,
+    -0.00178,
+    1.391351,
+    -47.665993,
+    -0.0,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 38,
+    "hide": 29
+   },
+   "revealed": 3,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    816,
+    997,
+    318,
+    80
+   ],
+   "bbox_old": [
+    800,
+    1020,
+    305,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    10,
+    1610,
+    363,
+    28
+   ],
+   "bbox_old": [
+    35,
+    1610,
+    342,
+    31
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Murphs",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    571,
+    840,
+    74,
+    24
+   ],
+   "bbox_old": [
+    414,
+    639,
+    51,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    81,
+    77,
+    865,
+    158
+   ],
+   "bbox_old": [
+    70,
+    92,
+    602,
+    117
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Schattel",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    620,
+    753,
+    100,
+    18
+   ],
+   "bbox_old": [
+    454,
+    575,
+    69,
+    12
+   ],
+   "conf": 92.0,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Lehmann",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    532,
+    803,
+    88,
+    17
+   ],
+   "bbox_old": [
+    393,
+    611,
+    61,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "by Sgt BARKLAM,",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    392,
+    1465,
+    248,
+    21
+   ],
+   "bbox_old": [
+    295,
+    1085,
+    172,
+    15
+   ],
+   "conf": 86.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    380,
+    94,
+    622,
+    72
+   ],
+   "bbox_old": [
+    287,
+    102,
+    432,
+    52
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 23,
+  "hidden_spans": 2,
+  "hidden_chars": 0,
+  "image_spans": 4,
+  "bands": {
+   "0": 2,
+   "1": 3,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 50,
+  "reason_labels": []
+ },
+ "rescored": true
+}

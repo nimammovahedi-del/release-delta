@@ -1,0 +1,995 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.886,
+   "inliers": 1838,
+   "fit": 0.886,
+   "status": "ok",
+   "H": [
+    1.002644,
+    -0.000168,
+    -0.245001,
+    -0.000135,
+    1.001524,
+    -1.999105,
+    2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.966,
+   "inliers": 2161,
+   "fit": 0.966,
+   "status": "ok",
+   "H": [
+    1.001878,
+    -0.000202,
+    -0.092807,
+    0.000122,
+    1.000974,
+    -1.946941,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.945,
+   "inliers": 1902,
+   "fit": 0.945,
+   "status": "ok",
+   "H": [
+    1.002365,
+    -0.000129,
+    -0.238811,
+    0.000264,
+    1.001394,
+    -2.071798,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.818,
+   "inliers": 1393,
+   "fit": 0.818,
+   "status": "ok",
+   "H": [
+    1.002106,
+    -7.9e-05,
+    -0.107753,
+    9.6e-05,
+    1.001783,
+    -2.226224,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 12
+   },
+   "revealed": 11,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.935,
+   "inliers": 1735,
+   "fit": 0.935,
+   "status": "ok",
+   "H": [
+    1.002191,
+    -0.000106,
+    -0.161332,
+    0.000139,
+    1.001639,
+    -2.150183,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.924,
+   "inliers": 1767,
+   "fit": 0.924,
+   "status": "ok",
+   "H": [
+    1.002248,
+    -6.4e-05,
+    -0.231621,
+    0.000134,
+    1.00173,
+    -2.302525,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 8
+   },
+   "revealed": 5,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.887,
+   "inliers": 1956,
+   "fit": 0.887,
+   "status": "ok",
+   "H": [
+    1.002077,
+    -5.5e-05,
+    -0.181761,
+    0.00011,
+    1.00143,
+    -2.072856,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 2
+   },
+   "revealed": 5,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    641,
+    1126,
+    318,
+    81
+   ],
+   "bbox_old": [
+    640,
+    1127,
+    317,
+    81
+   ],
+   "conf": 0.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DUKE CAMP",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    401,
+    1004,
+    138,
+    19
+   ],
+   "bbox_old": [
+    400,
+    1004,
+    137,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PARKS",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    408,
+    1281,
+    74,
+    18
+   ],
+   "bbox_old": [
+    407,
+    1281,
+    73,
+    17
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BELDEN KATLEMAN",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    441,
+    382,
+    228,
+    19
+   ],
+   "bbox_old": [
+    440,
+    383,
+    227,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ANDREW FAVA",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    444,
+    1008,
+    168,
+    19
+   ],
+   "bbox_old": [
+    443,
+    1008,
+    167,
+    19
+   ],
+   "conf": 95.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    830,
+    117,
+    130,
+    16
+   ],
+   "bbox_old": [
+    829,
+    119,
+    130,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DIANE RUNNING",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    472,
+    313,
+    198,
+    21
+   ],
+   "bbox_old": [
+    471,
+    314,
+    197,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MARSHA",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    367,
+    367,
+    92,
+    19
+   ],
+   "bbox_old": [
+    366,
+    368,
+    91,
+    18
+   ],
+   "conf": 89.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GEORGE UNGER",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    415,
+    514,
+    183,
+    21
+   ],
+   "bbox_old": [
+    414,
+    515,
+    182,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "DOMINIC SEALZETTI",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    373,
+    662,
+    256,
+    23
+   ],
+   "bbox_old": [
+    372,
+    663,
+    255,
+    22
+   ],
+   "conf": 92.0,
+   "salience": 52,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GLADYS EDLE",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    481,
+    737,
+    167,
+    21
+   ],
+   "bbox_old": [
+    480,
+    738,
+    166,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. H. HODL",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    376,
+    790,
+    152,
+    21
+   ],
+   "bbox_old": [
+    375,
+    790,
+    151,
+    20
+   ],
+   "conf": 82.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H, L. WILLIAMS",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    487,
+    1011,
+    211,
+    23
+   ],
+   "bbox_old": [
+    486,
+    1011,
+    210,
+    23
+   ],
+   "conf": 82.0,
+   "salience": 40,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCIS \"Jack\"",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    475,
+    1138,
+    211,
+    22
+   ],
+   "bbox_old": [
+    474,
+    1138,
+    210,
+    22
+   ],
+   "conf": 95.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JACKSON",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    325,
+    1169,
+    106,
+    19
+   ],
+   "bbox_old": [
+    324,
+    1169,
+    105,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MICHAEL",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    492,
+    1216,
+    106,
+    19
+   ],
+   "bbox_old": [
+    491,
+    1216,
+    105,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GALLAGHER",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    325,
+    1244,
+    138,
+    20
+   ],
+   "bbox_old": [
+    324,
+    1244,
+    137,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WILLIAM OTTO FREEMAN",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    365,
+    825,
+    303,
+    20
+   ],
+   "bbox_old": [
+    364,
+    825,
+    302,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "OLLIE CHRISTENSON",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    367,
+    1102,
+    258,
+    20
+   ],
+   "bbox_old": [
+    366,
+    1102,
+    257,
+    20
+   ],
+   "conf": 95.5,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    930,
+    939,
+    131,
+    16
+   ],
+   "bbox_old": [
+    929,
+    940,
+    131,
+    16
+   ],
+   "conf": 90.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TONY HORTON",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    482,
+    282,
+    167,
+    17
+   ],
+   "bbox_old": [
+    481,
+    283,
+    166,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOYCE LANE,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    316,
+    705,
+    160,
+    22
+   ],
+   "bbox_old": [
+    315,
+    706,
+    159,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PAUL TIMRECK",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    481,
+    804,
+    181,
+    19
+   ],
+   "bbox_old": [
+    480,
+    805,
+    180,
+    18
+   ],
+   "conf": 92.5,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ISADORE",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    484,
+    1157,
+    103,
+    26
+   ],
+   "bbox_old": [
+    483,
+    1157,
+    102,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRGANG",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    317,
+    1182,
+    89,
+    18
+   ],
+   "bbox_old": [
+    316,
+    1182,
+    88,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    879,
+    640,
+    131,
+    16
+   ],
+   "bbox_old": [
+    878,
+    642,
+    131,
+    16
+   ],
+   "conf": 91.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JOHN NOTTOLINI",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    381,
+    500,
+    209,
+    19
+   ],
+   "bbox_old": [
+    380,
+    501,
+    208,
+    18
+   ],
+   "conf": 91.5,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "GERARD C, MURRAY",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    381,
+    852,
+    243,
+    20
+   ],
+   "bbox_old": [
+    380,
+    852,
+    242,
+    20
+   ],
+   "conf": 86.3,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BENJAMEN JULIUS HIRSCH",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    382,
+    976,
+    334,
+    20
+   ],
+   "bbox_old": [
+    381,
+    976,
+    333,
+    20
+   ],
+   "conf": 82.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RALPH KELLY",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    488,
+    1052,
+    167,
+    18
+   ],
+   "bbox_old": [
+    487,
+    1052,
+    166,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT TEMANER",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    382,
+    1128,
+    213,
+    18
+   ],
+   "bbox_old": [
+    381,
+    1128,
+    212,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    930,
+    783,
+    131,
+    16
+   ],
+   "bbox_old": [
+    929,
+    785,
+    131,
+    16
+   ],
+   "conf": 94.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 28,
+  "revealed_chars": 321,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 28,
+   "3": 0
+  },
+  "top_salience": 56,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

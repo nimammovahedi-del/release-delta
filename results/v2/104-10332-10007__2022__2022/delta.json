@@ -1468,8 +1468,8 @@
   {
    "page_new": 56,
    "page_old": 60,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "harm",
    "chars": 4,
    "words": 1,
@@ -1486,7 +1486,7 @@
     16
    ],
    "conf": 96.0,
-   "salience": 4,
+   "salience": 0,
    "band": 0
   },
   {
@@ -1534,7 +1534,7 @@
     17
    ],
    "conf": 96.0,
-   "salience": 4,
+   "salience": 9,
    "band": 0
   },
   {
@@ -1558,8 +1558,8 @@
     17
    ],
    "conf": 85.0,
-   "salience": 61,
-   "band": 2
+   "salience": 66,
+   "band": 3
   },
   {
    "page_new": 56,
@@ -1582,7 +1582,7 @@
     18
    ],
    "conf": 95.0,
-   "salience": 65,
+   "salience": 70,
    "band": 3
   },
   {
@@ -1843,12 +1843,13 @@
   "bands": {
    "0": 12,
    "1": 5,
-   "2": 7,
-   "3": 12
+   "2": 6,
+   "3": 13
   },
-  "top_salience": 65,
+  "top_salience": 70,
   "reason_labels": [
-   "JFK Act 5 (g)(2)(D)"
+   "JFK Act 5 (g)(2)(D)",
+   "harm"
   ]
  },
  "rescored": true

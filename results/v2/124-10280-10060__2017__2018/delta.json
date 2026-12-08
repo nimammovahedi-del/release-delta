@@ -1,0 +1,439 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "creator": "Hewlett Packard MFP",
+  "creationDate": "D:20171101171431-04'00'",
+  "modDate": "D:20171101171431-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.996,
+   "inliers": 271,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    1.375878,
+    -0.003708,
+    -212.812786,
+    -0.009371,
+    1.379246,
+    -69.979636,
+    -4e-06,
+    -9e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 56,
+    "hide": 0
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.842,
+   "inliers": 694,
+   "fit": 0.842,
+   "status": "ok",
+   "H": [
+    1.395196,
+    0.006794,
+    -215.476582,
+    -0.00452,
+    1.398384,
+    -76.707485,
+    7e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 63,
+    "hide": 7
+   },
+   "revealed": 12,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TITLE:",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    230,
+    643,
+    73,
+    17
+   ],
+   "bbox_old": [
+    322,
+    516,
+    52,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TYPE:",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    197,
+    905,
+    67,
+    17
+   ],
+   "bbox_old": [
+    298,
+    703,
+    48,
+    12
+   ],
+   "conf": 71.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HINGTON De",
+   "chars": 10,
+   "words": 2,
+   "bbox_new": [
+    382,
+    611,
+    151,
+    20
+   ],
+   "bbox_old": [
+    426,
+    493,
+    108,
+    15
+   ],
+   "conf": 73.5,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IASHINGTON",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    390,
+    637,
+    143,
+    19
+   ],
+   "bbox_old": [
+    431,
+    512,
+    103,
+    14
+   ],
+   "conf": 75.0,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UPDATE",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    452,
+    1150,
+    88,
+    24
+   ],
+   "bbox_old": [
+    474,
+    879,
+    63,
+    17
+   ],
+   "conf": 61.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "USAF",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    823,
+    1407,
+    55,
+    20
+   ],
+   "bbox_old": [
+    740,
+    1065,
+    39,
+    14
+   ],
+   "conf": 80.0,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    6,
+    672,
+    214
+   ],
+   "bbox_old": [
+    153,
+    59,
+    484,
+    155
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    663,
+    6,
+    409,
+    195
+   ],
+   "bbox_old": [
+    630,
+    61,
+    297,
+    141
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    943,
+    486,
+    301,
+    471
+   ],
+   "bbox_old": [
+    829,
+    406,
+    220,
+    339
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    818,
+    494,
+    285,
+    79
+   ],
+   "bbox_old": [
+    740,
+    412,
+    206,
+    57
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    71,
+    862,
+    374,
+    78
+   ],
+   "bbox_old": [
+    201,
+    671,
+    268,
+    57
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    985,
+    1054,
+    253,
+    285
+   ],
+   "bbox_old": [
+    857,
+    814,
+    184,
+    205
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    658,
+    1453,
+    505,
+    163
+   ],
+   "bbox_old": [
+    620,
+    1097,
+    365,
+    120
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1561,
+    903,
+    83
+   ],
+   "bbox_old": [
+    148,
+    1168,
+    648,
+    66
+   ],
+   "conf": 0.0,
+   "salience": 42,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 3,
+  "contents": "same",
+  "revealed_spans": 14,
+  "revealed_chars": 41,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 8,
+  "bands": {
+   "0": 0,
+   "1": 5,
+   "2": 9,
+   "3": 0
+  },
+  "top_salience": 42,
+  "reason_labels": []
+ },
+ "rescored": true
+}

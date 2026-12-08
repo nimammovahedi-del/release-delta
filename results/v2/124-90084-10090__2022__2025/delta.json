@@ -1,0 +1,1309 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145644-04'00'",
+  "modDate": "D:20250925145644-04'00'",
+  "page_count": 8,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.936,
+   "inliers": 503,
+   "fit": 0.936,
+   "status": "ok",
+   "H": [
+    0.910378,
+    0.000598,
+    56.782604,
+    -0.000374,
+    0.910399,
+    74.116143,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.989,
+   "inliers": 796,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    0.928805,
+    0.000143,
+    44.842281,
+    -0.000163,
+    0.928761,
+    74.914115,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.861,
+   "inliers": 720,
+   "fit": 0.861,
+   "status": "ok",
+   "H": [
+    0.928502,
+    0.000157,
+    45.068987,
+    -4.1e-05,
+    0.928966,
+    74.700439,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 36
+   },
+   "revealed": 8,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.836,
+   "inliers": 668,
+   "fit": 0.836,
+   "status": "ok",
+   "H": [
+    0.929146,
+    -2.1e-05,
+    44.867968,
+    0.000242,
+    0.92829,
+    74.839372,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 20,
+    "hide": 44
+   },
+   "revealed": 14,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.837,
+   "inliers": 715,
+   "fit": 0.837,
+   "status": "ok",
+   "H": [
+    0.929286,
+    -0.000116,
+    44.996827,
+    0.000337,
+    0.928269,
+    74.913355,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 32
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.839,
+   "inliers": 619,
+   "fit": 0.839,
+   "status": "ok",
+   "H": [
+    0.92939,
+    0.000186,
+    44.855916,
+    0.000124,
+    0.92905,
+    74.650847,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 43
+   },
+   "revealed": 10,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.891,
+   "inliers": 759,
+   "fit": 0.891,
+   "status": "ok",
+   "H": [
+    0.929049,
+    0.000106,
+    44.999697,
+    5e-06,
+    0.928754,
+    74.933992,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 22
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.781,
+   "inliers": 464,
+   "fit": 0.781,
+   "status": "ok",
+   "H": [
+    0.912407,
+    -0.008785,
+    60.040765,
+    -0.00231,
+    0.896402,
+    104.560755,
+    -2e-06,
+    -9e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ECDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    149,
+    888,
+    56,
+    16
+   ],
+   "bbox_old": [
+    111,
+    875,
+    60,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "18 May",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    897,
+    992,
+    82,
+    22
+   ],
+   "bbox_old": [
+    917,
+    987,
+    88,
+    23
+   ],
+   "conf": 95.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "San",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    799,
+    1107,
+    42,
+    17
+   ],
+   "bbox_old": [
+    811,
+    1111,
+    45,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Panama City, 14 May,",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    147,
+    1135,
+    280,
+    24
+   ],
+   "bbox_old": [
+    109,
+    1141,
+    301,
+    26
+   ],
+   "conf": 94.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, May",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    813,
+    1272,
+    169,
+    21
+   ],
+   "bbox_old": [
+    826,
+    1288,
+    181,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "York, 15",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    784,
+    1410,
+    113,
+    23
+   ],
+   "bbox_old": [
+    795,
+    1437,
+    121,
+    24
+   ],
+   "conf": 95.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((caracas/Mexico",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    772,
+    1547,
+    195,
+    23
+   ],
+   "bbox_old": [
+    782,
+    1585,
+    209,
+    24
+   ],
+   "conf": 63.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 13 May 70,",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    150,
+    1581,
+    223,
+    25
+   ],
+   "bbox_old": [
+    112,
+    1622,
+    240,
+    27
+   ],
+   "conf": 92.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, May",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    788,
+    331,
+    167,
+    21
+   ],
+   "bbox_old": [
+    799,
+    275,
+    179,
+    22
+   ],
+   "conf": 93.5,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VEDY|",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    152,
+    361,
+    29,
+    18
+   ],
+   "bbox_old": [
+    115,
+    308,
+    31,
+    19
+   ],
+   "conf": 67.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 12 May 70,",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    380,
+    499,
+    221,
+    24
+   ],
+   "bbox_old": [
+    360,
+    456,
+    237,
+    25
+   ],
+   "conf": 89.5,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((Bogsta/New York, 18 May,",
+   "chars": 26,
+   "words": 4,
+   "bbox_new": [
+    606,
+    580,
+    333,
+    26
+   ],
+   "bbox_old": [
+    603,
+    543,
+    358,
+    28
+   ],
+   "conf": 85.5,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 11 May",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    775,
+    750,
+    168,
+    24
+   ],
+   "bbox_old": [
+    785,
+    727,
+    180,
+    25
+   ],
+   "conf": 90.3,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "VEDY",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    153,
+    783,
+    57,
+    17
+   ],
+   "bbox_old": [
+    116,
+    762,
+    61,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 42,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 14 May 70,",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    381,
+    947,
+    222,
+    24
+   ],
+   "bbox_old": [
+    361,
+    939,
+    238,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "13 May",
+   "chars": 6,
+   "words": 2,
+   "bbox_new": [
+    734,
+    1113,
+    84,
+    23
+   ],
+   "bbox_old": [
+    741,
+    1118,
+    90,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexico City, 14 May 70,",
+   "chars": 23,
+   "words": 5,
+   "bbox_new": [
+    150,
+    1283,
+    327,
+    29
+   ],
+   "bbox_old": [
+    113,
+    1301,
+    351,
+    31
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "York, 18",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    763,
+    1362,
+    111,
+    23
+   ],
+   "bbox_old": [
+    772,
+    1386,
+    119,
+    24
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "copy",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    155,
+    1398,
+    55,
+    18
+   ],
+   "bbox_old": [
+    118,
+    1425,
+    59,
+    19
+   ],
+   "conf": 82.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ACaracas/Buenos Aires,",
+   "chars": 22,
+   "words": 2,
+   "bbox_new": [
+    610,
+    1502,
+    291,
+    22
+   ],
+   "bbox_old": [
+    608,
+    1537,
+    313,
+    23
+   ],
+   "conf": 84.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "19 May 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    156,
+    1535,
+    137,
+    23
+   ],
+   "bbox_old": [
+    119,
+    1572,
+    147,
+    24
+   ],
+   "conf": 95.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[icaracas/Mexico City, 14 May",
+   "chars": 29,
+   "words": 4,
+   "bbox_new": [
+    517,
+    1634,
+    403,
+    44
+   ],
+   "bbox_old": [
+    508,
+    1679,
+    433,
+    47
+   ],
+   "conf": 85.0,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "York, 21",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    709,
+    314,
+    112,
+    27
+   ],
+   "bbox_old": [
+    714,
+    257,
+    120,
+    29
+   ],
+   "conf": 96.0,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 18 May",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    725,
+    402,
+    167,
+    24
+   ],
+   "bbox_old": [
+    732,
+    352,
+    179,
+    25
+   ],
+   "conf": 95.3,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "18 May,",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    754,
+    511,
+    92,
+    27
+   ],
+   "bbox_old": [
+    763,
+    469,
+    99,
+    29
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "May,",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    766,
+    881,
+    53,
+    21
+   ],
+   "bbox_old": [
+    776,
+    868,
+    57,
+    22
+   ],
+   "conf": 77.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "[Quito/Prague, 25 May, ECDY",
+   "chars": 27,
+   "words": 4,
+   "bbox_new": [
+    131,
+    909,
+    383,
+    31
+   ],
+   "bbox_old": [
+    92,
+    898,
+    412,
+    33
+   ],
+   "conf": 92.8,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "15 May 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    147,
+    1134,
+    136,
+    23
+   ],
+   "bbox_old": [
+    109,
+    1140,
+    146,
+    24
+   ],
+   "conf": 94.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "de-Janeiro, 21 May,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    319,
+    1468,
+    263,
+    22
+   ],
+   "bbox_old": [
+    294,
+    1500,
+    283,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "city,",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    931,
+    379,
+    66,
+    22
+   ],
+   "bbox_old": [
+    953,
+    327,
+    71,
+    23
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "18 Apr 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    159,
+    411,
+    137,
+    24
+   ],
+   "bbox_old": [
+    122,
+    362,
+    147,
+    25
+   ],
+   "conf": 89.7,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "11 May 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    443,
+    774,
+    137,
+    23
+   ],
+   "bbox_old": [
+    428,
+    752,
+    147,
+    24
+   ],
+   "conf": 93.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "13 70",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    740,
+    910,
+    124,
+    20
+   ],
+   "bbox_old": [
+    748,
+    899,
+    133,
+    21
+   ],
+   "conf": 94.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Moscow/Mexico",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    627,
+    1161,
+    182,
+    23
+   ],
+   "bbox_old": [
+    626,
+    1169,
+    195,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "19 May 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    161,
+    1196,
+    137,
+    23
+   ],
+   "bbox_old": [
+    124,
+    1207,
+    147,
+    24
+   ],
+   "conf": 95.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "City, 14 May 70,",
+   "chars": 16,
+   "words": 4,
+   "bbox_new": [
+    585,
+    1330,
+    221,
+    25
+   ],
+   "bbox_old": [
+    581,
+    1351,
+    237,
+    26
+   ],
+   "conf": 96.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Moscow/Mexico",
+   "chars": 13,
+   "words": 1,
+   "bbox_new": [
+    712,
+    1491,
+    183,
+    32
+   ],
+   "bbox_old": [
+    717,
+    1525,
+    197,
+    34
+   ],
+   "conf": 91.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "15 May 70,",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    163,
+    1529,
+    137,
+    24
+   ],
+   "bbox_old": [
+    126,
+    1566,
+    147,
+    25
+   ],
+   "conf": 94.3,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "((Rio de",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    632,
+    1605,
+    95,
+    26
+   ],
+   "bbox_old": [
+    631,
+    1648,
+    102,
+    28
+   ],
+   "conf": 92.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Aires, 19 May 70,",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    546,
+    444,
+    237,
+    29
+   ],
+   "bbox_old": [
+    539,
+    397,
+    255,
+    31
+   ],
+   "conf": 95.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Brasilia, 20 May 70;",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    148,
+    698,
+    279,
+    25
+   ],
+   "bbox_old": [
+    110,
+    670,
+    300,
+    26
+   ],
+   "conf": 94.2,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Aires, 21 May 70,",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    145,
+    839,
+    240,
+    23
+   ],
+   "bbox_old": [
+    107,
+    822,
+    258,
+    24
+   ],
+   "conf": 94.5,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    70,
+    119,
+    367,
+    90
+   ],
+   "bbox_old": [
+    11,
+    16,
+    402,
+    101
+   ],
+   "conf": 0.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    86,
+    186,
+    339,
+    60
+   ],
+   "bbox_old": [
+    29,
+    90,
+    371,
+    67
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1,
+   "flag": "hidden-in-2025"
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 8,
+  "ocr_pages": 16,
+  "contents": "same",
+  "revealed_spans": 16,
+  "revealed_chars": 238,
+  "hidden_spans": 1,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 27,
+   "1": 13,
+   "2": 4,
+   "3": 0
+  },
+  "top_salience": 60,
+  "reason_labels": []
+ },
+ "rescored": true
+}

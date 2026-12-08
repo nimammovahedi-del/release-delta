@@ -1,0 +1,229 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "ADAGOSTINI",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106141427-05'00'",
+  "modDate": "D:20171106141427-05'00'",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.991,
+   "inliers": 1799,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    1.002595,
+    -7.4e-05,
+    -0.422989,
+    0.000256,
+    1.00127,
+    -2.574098,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 1738,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.00395,
+    0.000227,
+    -0.771098,
+    0.000991,
+    1.002863,
+    -3.414083,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.997,
+   "inliers": 2107,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002972,
+    5.7e-05,
+    -0.381625,
+    0.000467,
+    1.00166,
+    -2.625629,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.987,
+   "inliers": 1635,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.003403,
+    8.7e-05,
+    -0.571454,
+    0.000526,
+    1.002033,
+    -2.856273,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 2138,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.0025,
+    -0.000118,
+    -0.148112,
+    0.000244,
+    1.001783,
+    -2.767866,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Note). 64578",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    666,
+    1109,
+    187,
+    17
+   ],
+   "bbox_old": [
+    664,
+    1110,
+    186,
+    16
+   ],
+   "conf": 88.0,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    155,
+    1142,
+    74,
+    18
+   ],
+   "bbox_old": [
+    154,
+    1142,
+    73,
+    17
+   ],
+   "conf": 94.0,
+   "salience": 26,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 2,
+  "revealed_chars": 18,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 2,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 26,
+  "reason_labels": []
+ },
+ "rescored": true
+}

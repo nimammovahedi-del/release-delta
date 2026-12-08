@@ -2747,7 +2747,7 @@
     26
    ],
    "conf": 95.5,
-   "salience": 81,
+   "salience": 86,
    "band": 3
   },
   {
@@ -2771,14 +2771,14 @@
     25
    ],
    "conf": 95.9,
-   "salience": 44,
+   "salience": 49,
    "band": 2
   },
   {
    "page_new": 20,
    "page_old": 20,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Executive Order exemption 5 (B) (2). However, David Phillip's",
    "chars": 61,
    "words": 9,
@@ -2795,8 +2795,8 @@
     24
    ],
    "conf": 93.7,
-   "salience": 82,
-   "band": 3
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 20,
@@ -2819,7 +2819,7 @@
     24
    ],
    "conf": 93.5,
-   "salience": 92,
+   "salience": 97,
    "band": 3
   },
   {
@@ -3203,7 +3203,7 @@
     18
    ],
    "conf": 92.7,
-   "salience": 55,
+   "salience": 45,
    "band": 2
   },
   {
@@ -3227,7 +3227,7 @@
     18
    ],
    "conf": 92.0,
-   "salience": 55,
+   "salience": 45,
    "band": 2
   },
   {
@@ -4126,19 +4126,21 @@
   "pages_ok": 189,
   "ocr_pages": 33,
   "contents": "same",
-  "revealed_spans": 47,
-  "revealed_chars": 1343,
+  "revealed_spans": 46,
+  "revealed_chars": 1282,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 4,
   "bands": {
-   "0": 13,
+   "0": 14,
    "1": 2,
    "2": 34,
-   "3": 11
+   "3": 10
   },
-  "top_salience": 92,
-  "reason_labels": []
+  "top_salience": 97,
+  "reason_labels": [
+   "Executive Order exemption 5 (B) (2). However, David Phillip's"
+  ]
  },
  "rescored": true
 }

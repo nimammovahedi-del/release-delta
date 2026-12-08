@@ -1,0 +1,298 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 6,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.783,
+   "inliers": 1749,
+   "fit": 0.783,
+   "status": "ok",
+   "H": [
+    1.002365,
+    2.3e-05,
+    -0.393905,
+    0.000513,
+    1.001385,
+    -2.337595,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.974,
+   "inliers": 2420,
+   "fit": 0.974,
+   "status": "ok",
+   "H": [
+    1.002325,
+    -0.000224,
+    -0.211605,
+    0.000136,
+    1.001473,
+    -2.091132,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.993,
+   "inliers": 2025,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.002393,
+    8.4e-05,
+    -0.336352,
+    0.000158,
+    1.001956,
+    -2.318017,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.994,
+   "inliers": 2062,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    1.002563,
+    3.2e-05,
+    -0.371105,
+    0.000331,
+    1.001744,
+    -2.2433,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.994,
+   "inliers": 2268,
+   "fit": 0.994,
+   "status": "ok",
+   "H": [
+    1.002698,
+    4.8e-05,
+    -0.387203,
+    0.000311,
+    1.001787,
+    -2.243595,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.938,
+   "inliers": 1862,
+   "fit": 0.938,
+   "status": "ok",
+   "H": [
+    1.002906,
+    -7.7e-05,
+    -0.403978,
+    0.000253,
+    1.001795,
+    -2.169265,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    569,
+    1139,
+    318,
+    80
+   ],
+   "bbox_old": [
+    568,
+    1139,
+    317,
+    79
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRVING MICKEL",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    392,
+    827,
+    196,
+    19
+   ],
+   "bbox_old": [
+    391,
+    827,
+    195,
+    19
+   ],
+   "conf": 78.5,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    52,
+    664,
+    132,
+    16
+   ],
+   "bbox_old": [
+    53,
+    666,
+    131,
+    16
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FRANCIS PRIAM,",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    387,
+    608,
+    208,
+    24
+   ],
+   "bbox_old": [
+    386,
+    609,
+    207,
+    24
+   ],
+   "conf": 92.0,
+   "salience": 39,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 6,
+  "pages_new": 6,
+  "pages_matched": 6,
+  "pages_ok": 6,
+  "ocr_pages": 12,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 27,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 1,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 48,
+  "reason_labels": [
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

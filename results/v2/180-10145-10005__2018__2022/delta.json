@@ -1,0 +1,254 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "180-10145-10005.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180310140517-05'00'",
+  "modDate": "D:20180310140517-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Ltd.",
+  "producer": "Aspose.PDF for .NET 21.3.0",
+  "creationDate": "D:20221014123850-04'00'",
+  "modDate": "D:20221014123850-04'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.978,
+   "inliers": 3903,
+   "fit": 0.978,
+   "status": "ok",
+   "H": [
+    1.000016,
+    -3e-06,
+    -0.00722,
+    -5e-06,
+    1.00001,
+    -0.00305,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 4
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.968,
+   "inliers": 3573,
+   "fit": 0.968,
+   "status": "ok",
+   "H": [
+    0.999995,
+    -4e-06,
+    -0.003729,
+    -2.3e-05,
+    1.000005,
+    -0.000116,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.971,
+   "inliers": 3668,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    1.000023,
+    1.7e-05,
+    -0.006865,
+    2.3e-05,
+    1.000027,
+    -0.015467,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CHESTER ITO",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    335,
+    1332,
+    167,
+    16
+   ],
+   "bbox_old": [
+    335,
+    1331,
+    166,
+    16
+   ],
+   "conf": 95.5,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TAKAL",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    449,
+    377,
+    74,
+    40
+   ],
+   "bbox_old": [
+    449,
+    377,
+    73,
+    40
+   ],
+   "conf": 91.0,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "{LOUISE WOODS",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    388,
+    592,
+    182,
+    18
+   ],
+   "bbox_old": [
+    388,
+    592,
+    181,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "arbara",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    347,
+    1176,
+    91,
+    17
+   ],
+   "bbox_old": [
+    347,
+    1175,
+    90,
+    17
+   ],
+   "conf": 82.0,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "J. Deering Davidson",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    326,
+    514,
+    289,
+    21
+   ],
+   "bbox_old": [
+    325,
+    513,
+    289,
+    21
+   ],
+   "conf": 92.3,
+   "salience": 22,
+   "band": 1
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 48,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 44,
+  "reason_labels": []
+ },
+ "rescored": true
+}

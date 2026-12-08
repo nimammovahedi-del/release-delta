@@ -1,0 +1,206 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10215-10000.tif",
+  "creator": "Adobe Acrobat 11.0.21",
+  "producer": "Adobe Acrobat 11.0.21 Image Conversion Plug-in",
+  "creationDate": "D:20171028205033-04'00'",
+  "modDate": "D:20171028205033-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "title": "104-10215-10000.tif",
+  "creator": "Adobe Acrobat 11.0.23",
+  "producer": "Adobe Acrobat 11.0.23 Image Conversion Plug-in",
+  "creationDate": "D:20180315140124-04'00'",
+  "modDate": "D:20180315140124-04'00'",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.993,
+   "inliers": 4670,
+   "fit": 0.993,
+   "status": "ok",
+   "H": [
+    1.000007,
+    3e-06,
+    -0.003134,
+    -4e-06,
+    1.000018,
+    -0.008254,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 4888,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    0.999974,
+    -4e-06,
+    0.008309,
+    -9e-06,
+    0.999982,
+    0.00748,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "San Jose",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    796,
+    512,
+    80,
+    16
+   ],
+   "bbox_old": [
+    795,
+    512,
+    79,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SANJ",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    376,
+    642,
+    41,
+    15
+   ],
+   "bbox_old": [
+    376,
+    642,
+    40,
+    14
+   ],
+   "conf": 88.0,
+   "salience": 27,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "San Jose",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    603,
+    954,
+    82,
+    15
+   ],
+   "bbox_old": [
+    602,
+    953,
+    81,
+    15
+   ],
+   "conf": 95.5,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Sen Jose",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    320,
+    1075,
+    80,
+    14
+   ],
+   "bbox_old": [
+    319,
+    1075,
+    80,
+    14
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 4,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 1,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 27,
+  "reason_labels": []
+ },
+ "rescored": true
+}

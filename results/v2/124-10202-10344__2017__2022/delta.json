@@ -1,0 +1,415 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.817,
+   "inliers": 1778,
+   "fit": 0.817,
+   "status": "ok",
+   "H": [
+    1.002285,
+    2.6e-05,
+    -0.276153,
+    0.00013,
+    1.001378,
+    -2.001577,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.959,
+   "inliers": 2366,
+   "fit": 0.959,
+   "status": "ok",
+   "H": [
+    1.002213,
+    9e-06,
+    -0.279176,
+    0.000116,
+    1.001495,
+    -2.170567,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 7
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.899,
+   "inliers": 1858,
+   "fit": 0.899,
+   "status": "ok",
+   "H": [
+    1.001496,
+    -0.000119,
+    0.049851,
+    -0.000198,
+    1.001234,
+    -1.956621,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 16
+   },
+   "revealed": 7,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.998,
+   "inliers": 2153,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002595,
+    6.7e-05,
+    -0.440829,
+    0.000279,
+    1.00169,
+    -2.190564,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.997,
+   "inliers": 2054,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.001304,
+    0.000526,
+    -0.351962,
+    -0.000733,
+    1.002099,
+    -2.325633,
+    -1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALBERT L. PILSBURY",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    292,
+    768,
+    275,
+    20
+   ],
+   "bbox_old": [
+    291,
+    769,
+    274,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RAYMOND ROLLING",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    354,
+    817,
+    275,
+    20
+   ],
+   "bbox_old": [
+    353,
+    817,
+    274,
+    20
+   ],
+   "conf": 94.5,
+   "salience": 41,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HOWARD DANIEL BAUTSCH",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    356,
+    861,
+    319,
+    28
+   ],
+   "bbox_old": [
+    355,
+    861,
+    318,
+    28
+   ],
+   "conf": 92.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ALOYSIUS A.",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    356,
+    377,
+    164,
+    18
+   ],
+   "bbox_old": [
+    355,
+    378,
+    163,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "HARRY JORDAN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    419,
+    477,
+    181,
+    20
+   ],
+   "bbox_old": [
+    418,
+    478,
+    180,
+    20
+   ],
+   "conf": 86.0,
+   "salience": 39,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "LAWRENCE FRANCIS PARKER",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    419,
+    574,
+    347,
+    19
+   ],
+   "bbox_old": [
+    418,
+    575,
+    346,
+    19
+   ],
+   "conf": 95.7,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES J. MELTON",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    419,
+    775,
+    226,
+    24
+   ],
+   "bbox_old": [
+    418,
+    776,
+    225,
+    23
+   ],
+   "conf": 92.7,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "THOMAS",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    418,
+    899,
+    91,
+    17
+   ],
+   "bbox_old": [
+    417,
+    899,
+    90,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRBY HEBERT,",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    360,
+    997,
+    174,
+    21
+   ],
+   "bbox_old": [
+    359,
+    997,
+    173,
+    20
+   ],
+   "conf": 92.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SMITH",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    649,
+    1043,
+    75,
+    22
+   ],
+   "bbox_old": [
+    648,
+    1043,
+    74,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 36,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 10,
+  "revealed_chars": 138,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 10,
+   "3": 0
+  },
+  "top_salience": 55,
+  "reason_labels": []
+ },
+ "rescored": true
+}

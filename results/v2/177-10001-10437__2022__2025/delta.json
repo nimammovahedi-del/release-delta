@@ -1,0 +1,636 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 23,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20260122121213-05'00'",
+  "modDate": "D:20260122121213-05'00'",
+  "page_count": 23,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.489,
+   "inliers": 379,
+   "fit": 0.489,
+   "status": "poor-fit"
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.996,
+   "inliers": 4860,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    0.999988,
+    3e-06,
+    0.001442,
+    -4e-06,
+    0.999995,
+    0.001879,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 4836,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999987,
+    -9e-06,
+    0.008518,
+    0.0,
+    0.999972,
+    0.013273,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 4829,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999998,
+    -3e-06,
+    0.002626,
+    -2e-06,
+    1.000001,
+    0.002959,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 1.0,
+   "inliers": 4864,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.00001,
+    8e-06,
+    -0.006653,
+    -2e-06,
+    1.00001,
+    0.002966,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.998,
+   "inliers": 4833,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.000022,
+    2.2e-05,
+    -0.015841,
+    -2e-06,
+    1.000045,
+    -0.012496,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 4
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.999,
+   "inliers": 4657,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000024,
+    2.3e-05,
+    -0.012089,
+    2e-06,
+    1.000073,
+    -0.022544,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.972,
+   "inliers": 4200,
+   "fit": 0.972,
+   "status": "ok",
+   "H": [
+    0.999995,
+    -2e-06,
+    0.002935,
+    -3e-06,
+    0.999998,
+    0.001446,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 1.0,
+   "inliers": 4794,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999997,
+    4e-06,
+    -0.000631,
+    -6e-06,
+    1.000006,
+    -0.000387,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 9,
+   "new": 9,
+   "match": 0.999,
+   "inliers": 4583,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000006,
+    4e-06,
+    -0.003821,
+    -0.0,
+    1.000007,
+    -0.001208,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 10,
+   "new": 10,
+   "match": 1.0,
+   "inliers": 4849,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -1e-06,
+    0.000389,
+    0.0,
+    0.999998,
+    0.000452,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 11,
+   "match": 1.0,
+   "inliers": 4450,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999989,
+    -8e-06,
+    0.010699,
+    -1e-05,
+    1.000001,
+    0.004351,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 12,
+   "new": 12,
+   "match": 1.0,
+   "inliers": 4432,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.000037,
+    1.3e-05,
+    -0.016207,
+    5e-06,
+    1.000038,
+    -0.008863,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 13,
+   "new": 13,
+   "match": 1.0,
+   "inliers": 4515,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999975,
+    -1.4e-05,
+    0.015211,
+    -1.4e-05,
+    0.99999,
+    0.007206,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 14,
+   "new": 14,
+   "match": 0.999,
+   "inliers": 4299,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999986,
+    6e-06,
+    -0.000368,
+    -5e-06,
+    0.999992,
+    0.003655,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 15,
+   "new": 15,
+   "match": 1.0,
+   "inliers": 4623,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -1e-06,
+    0.001737,
+    -1e-06,
+    0.999998,
+    0.001103,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 16,
+   "new": 16,
+   "match": 1.0,
+   "inliers": 4751,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999997,
+    -0.0,
+    0.000936,
+    -1e-06,
+    0.999996,
+    0.002255,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 17,
+   "new": 17,
+   "match": 0.999,
+   "inliers": 4531,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999999,
+    2e-06,
+    -0.000361,
+    -3e-06,
+    1.000005,
+    -2.2e-05,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 18,
+   "new": 18,
+   "match": 0.999,
+   "inliers": 4523,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.000007,
+    -3e-06,
+    0.001901,
+    4e-06,
+    1.000003,
+    -0.002325,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 19,
+   "new": 19,
+   "match": 1.0,
+   "inliers": 4809,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 20,
+   "new": 20,
+   "match": 0.999,
+   "inliers": 4639,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    0.999998,
+    1e-06,
+    -0.00133,
+    -1e-06,
+    0.999998,
+    0.001614,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 21,
+   "new": 21,
+   "match": 1.0,
+   "inliers": 4508,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999987,
+    -0.0,
+    0.002015,
+    -7e-06,
+    0.999989,
+    0.006365,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 22,
+   "new": 22,
+   "match": 0.987,
+   "inliers": 4737,
+   "fit": 0.987,
+   "status": "ok",
+   "H": [
+    1.000009,
+    -1e-06,
+    0.001306,
+    4e-06,
+    1.000018,
+    -0.008064,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 7,
+   "page_old": 7,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK 5 (g)(2)(D)",
+   "chars": 15,
+   "words": 3,
+   "bbox_new": [
+    1118,
+    1348,
+    138,
+    16
+   ],
+   "bbox_old": [
+    1119,
+    1348,
+    138,
+    16
+   ],
+   "conf": 77.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 23,
+  "pages_new": 23,
+  "pages_matched": 23,
+  "pages_ok": 22,
+  "ocr_pages": 32,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": [
+   "JFK 5 (g)(2)(D)"
+  ]
+ },
+ "rescored": true
+}

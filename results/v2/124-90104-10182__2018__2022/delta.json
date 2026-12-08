@@ -1,0 +1,322 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 7,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.791,
+   "inliers": 1734,
+   "fit": 0.791,
+   "status": "ok",
+   "H": [
+    1.002637,
+    0.000419,
+    -0.484143,
+    0.000494,
+    1.002606,
+    -2.548073,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 1
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.998,
+   "inliers": 2518,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.002117,
+    -0.000231,
+    -0.085939,
+    0.000322,
+    1.001507,
+    -2.227828,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.999,
+   "inliers": 2066,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.001029,
+    -1.8e-05,
+    -0.033187,
+    -0.000332,
+    1.000852,
+    -1.91372,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.999,
+   "inliers": 2173,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.001221,
+    -1e-06,
+    -0.122187,
+    -0.000375,
+    1.000714,
+    -1.730187,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2309,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00148,
+    6e-06,
+    -0.050303,
+    -0.000875,
+    1.001632,
+    -2.055806,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.997,
+   "inliers": 2379,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.003052,
+    8.6e-05,
+    -0.435252,
+    0.000782,
+    1.00194,
+    -2.443868,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.974,
+   "inliers": 2364,
+   "fit": 0.974,
+   "status": "ok",
+   "H": [
+    1.001667,
+    2.2e-05,
+    -0.14139,
+    -0.000125,
+    1.001279,
+    -1.997928,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    667,
+    1106,
+    319,
+    80
+   ],
+   "bbox_old": [
+    666,
+    1106,
+    318,
+    80
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "10-2018",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    848,
+    283,
+    82,
+    12
+   ],
+   "bbox_old": [
+    847,
+    285,
+    82,
+    12
+   ],
+   "conf": 94.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    263,
+    70,
+    774,
+    218
+   ],
+   "bbox_old": [
+    262,
+    71,
+    772,
+    218
+   ],
+   "conf": 0.0,
+   "salience": 48,
+   "band": 2
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Miss FRANCES PRIAM,",
+   "chars": 19,
+   "words": 3,
+   "bbox_new": [
+    189,
+    497,
+    282,
+    23
+   ],
+   "bbox_old": [
+    188,
+    498,
+    281,
+    22
+   ],
+   "conf": 92.7,
+   "salience": 52,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 7,
+  "pages_new": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 14,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 19,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 2,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 52,
+  "reason_labels": []
+ },
+ "rescored": true
+}

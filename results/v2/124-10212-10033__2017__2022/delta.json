@@ -1,0 +1,225 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 5,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.859,
+   "inliers": 1667,
+   "fit": 0.859,
+   "status": "ok",
+   "H": [
+    1.003374,
+    0.000385,
+    -0.643834,
+    0.000851,
+    1.002823,
+    -2.661884,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.997,
+   "inliers": 2308,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    1.002018,
+    -0.000151,
+    -0.079572,
+    7.6e-05,
+    1.001309,
+    -2.027752,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.998,
+   "inliers": 1999,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00223,
+    -4.7e-05,
+    -0.299839,
+    0.000315,
+    1.001608,
+    -2.361172,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.989,
+   "inliers": 1980,
+   "fit": 0.989,
+   "status": "ok",
+   "H": [
+    1.002263,
+    -5.5e-05,
+    -0.32614,
+    0.00045,
+    1.001481,
+    -2.383007,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 5
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.998,
+   "inliers": 2018,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.00163,
+    -0.000193,
+    -0.036997,
+    -7.7e-05,
+    1.001235,
+    -2.127131,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JAMES SALE,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    408,
+    633,
+    163,
+    23
+   ],
+   "bbox_old": [
+    407,
+    634,
+    162,
+    22
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JEK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    133,
+    525,
+    132,
+    16
+   ],
+   "bbox_old": [
+    134,
+    527,
+    131,
+    16
+   ],
+   "conf": 92.7,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 5,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 11,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 0,
+   "2": 1,
+   "3": 0
+  },
+  "top_salience": 46,
+  "reason_labels": [
+   "JEK Act 6"
+  ]
+ },
+ "rescored": true
+}

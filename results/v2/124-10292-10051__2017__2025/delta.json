@@ -225,8 +225,8 @@
   {
    "page_new": 12,
    "page_old": 2,
-   "kind": "revealed",
-   "method": "white-out",
+   "kind": "reason-label",
+   "method": "label",
    "text": "Grand Jury Act",
    "chars": 14,
    "words": 3,
@@ -243,8 +243,8 @@
     34
    ],
    "conf": 94.7,
-   "salience": 23,
-   "band": 1
+   "salience": 0,
+   "band": 0
   },
   {
    "page_new": 17,
@@ -446,19 +446,20 @@
   "pages_ok": 7,
   "ocr_pages": 14,
   "contents": "same",
-  "revealed_spans": 10,
-  "revealed_chars": 149,
+  "revealed_spans": 9,
+  "revealed_chars": 135,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
-   "1": 1,
+   "0": 3,
+   "1": 0,
    "2": 9,
    "3": 0
   },
   "top_salience": 50,
   "reason_labels": [
+   "Grand Jury Act",
    "JEK Act 6"
   ]
  },

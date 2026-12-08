@@ -1,0 +1,262 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20250925145413-04'00'",
+  "modDate": "D:20250925145413-04'00'",
+  "page_count": 39,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.526,
+   "inliers": 595,
+   "fit": 0.822,
+   "status": "ok",
+   "H": [
+    0.912545,
+    0.000404,
+    56.572788,
+    0.000198,
+    0.911063,
+    72.058413,
+    1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 8
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 19,
+   "match": 0.694,
+   "inliers": 673,
+   "fit": 0.922,
+   "status": "ok",
+   "H": [
+    0.912319,
+    0.002353,
+    47.682544,
+    0.001332,
+    0.912225,
+    68.051735,
+    2e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 14,
+    "hide": 9
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 37,
+   "match": 0.571,
+   "inliers": 590,
+   "fit": 0.858,
+   "status": "ok",
+   "H": [
+    0.909378,
+    0.003587,
+    52.219642,
+    0.000965,
+    0.915982,
+    69.128684,
+    1e-06,
+    4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 1,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  38
+ ],
+ "spans": [
+  {
+   "page_new": 19,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "IRS [JFK Law 11(a)]",
+   "chars": 19,
+   "words": 4,
+   "bbox_new": [
+    1026,
+    858,
+    131,
+    14
+   ],
+   "bbox_old": [
+    1073,
+    866,
+    144,
+    15
+   ],
+   "conf": 92.8,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 19,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "2025 RELEASE",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    57,
+    1570,
+    146,
+    15
+   ],
+   "bbox_old": [
+    6,
+    1649,
+    160,
+    16
+   ],
+   "conf": 96.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 37,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "H. P. WHITE,",
+   "chars": 12,
+   "words": 3,
+   "bbox_new": [
+    282,
+    717,
+    159,
+    18
+   ],
+   "bbox_old": [
+    250,
+    709,
+    175,
+    19
+   ],
+   "conf": 91.3,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 37,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    631,
+    938,
+    90,
+    13
+   ],
+   "bbox_old": [
+    636,
+    953,
+    101,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 39,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 3,
+  "revealed_chars": 43,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 49,
+  "reason_labels": [
+   "JFK Act"
+  ]
+ },
+ "rescored": true
+}

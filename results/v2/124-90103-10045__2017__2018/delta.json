@@ -1,0 +1,476 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 8,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 1.0,
+   "inliers": 3953,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    0.999897,
+    -2.8e-05,
+    0.024434,
+    -2.9e-05,
+    0.999886,
+    0.028189,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.999,
+   "inliers": 3926,
+   "fit": 0.999,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.973,
+   "inliers": 4700,
+   "fit": 0.973,
+   "status": "ok",
+   "H": [
+    1.000008,
+    1e-06,
+    -0.002016,
+    3e-06,
+    1.000007,
+    -0.002806,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 3
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.971,
+   "inliers": 4682,
+   "fit": 0.971,
+   "status": "ok",
+   "H": [
+    1.000003,
+    2e-06,
+    -0.001655,
+    1e-06,
+    1.000005,
+    -0.001457,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 6
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 4,
+   "match": 0.979,
+   "inliers": 4765,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    0.999998,
+    -1e-06,
+    0.000875,
+    -1e-06,
+    0.999998,
+    0.000527,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 4
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 5,
+   "new": 5,
+   "match": 0.952,
+   "inliers": 4625,
+   "fit": 0.952,
+   "status": "ok",
+   "H": [
+    1.000041,
+    2e-06,
+    -0.012058,
+    1.4e-05,
+    1.000023,
+    -0.009804,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 6,
+   "new": 6,
+   "match": 0.68,
+   "inliers": 3527,
+   "fit": 0.68,
+   "status": "ok",
+   "H": [
+    1.000002,
+    -2.4e-05,
+    -0.002577,
+    2e-06,
+    0.999949,
+    0.011105,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 0
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 7,
+   "new": 7,
+   "match": 0.446,
+   "inliers": 3678,
+   "fit": 0.446,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mrs. DONALD DRINKHOUSE,",
+   "chars": 23,
+   "words": 3,
+   "bbox_new": [
+    475,
+    407,
+    344,
+    20
+   ],
+   "bbox_old": [
+    474,
+    406,
+    343,
+    20
+   ],
+   "conf": 93.3,
+   "salience": 47,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act 6",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    870,
+    198,
+    130,
+    16
+   ],
+   "bbox_old": [
+    870,
+    198,
+    130,
+    16
+   ],
+   "conf": 95.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ROBERT JAMES FESSLER",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    643,
+    554,
+    301,
+    18
+   ],
+   "bbox_old": [
+    642,
+    553,
+    300,
+    18
+   ],
+   "conf": 93.0,
+   "salience": 43,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FESSLER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    310,
+    828,
+    107,
+    17
+   ],
+   "bbox_old": [
+    310,
+    827,
+    107,
+    17
+   ],
+   "conf": 90.0,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "JFK Act",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    855,
+    777,
+    101,
+    15
+   ],
+   "bbox_old": [
+    855,
+    777,
+    101,
+    15
+   ],
+   "conf": 95.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FESSLER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    313,
+    246,
+    106,
+    18
+   ],
+   "bbox_old": [
+    312,
+    246,
+    106,
+    18
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FESSLER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    812,
+    571,
+    106,
+    18
+   ],
+   "bbox_old": [
+    812,
+    571,
+    106,
+    18
+   ],
+   "conf": 90.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 4,
+   "page_old": 4,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FESSLER",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    313,
+    672,
+    106,
+    17
+   ],
+   "bbox_old": [
+    312,
+    672,
+    106,
+    17
+   ],
+   "conf": 91.0,
+   "salience": 28,
+   "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 5,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JFK Law",
+   "chars": 7,
+   "words": 2,
+   "bbox_new": [
+    1044,
+    1103,
+    102,
+    16
+   ],
+   "bbox_old": [
+    1044,
+    1103,
+    102,
+    16
+   ],
+   "conf": 95.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 6,
+   "page_old": 6,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Law",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1103,
+    787,
+    43,
+    15
+   ],
+   "bbox_old": [
+    1102,
+    787,
+    42,
+    15
+   ],
+   "conf": 92.0,
+   "salience": 6,
+   "band": 0
+  }
+ ],
+ "summary": {
+  "pages_old": 8,
+  "pages_new": 8,
+  "pages_matched": 8,
+  "pages_ok": 7,
+  "ocr_pages": 10,
+  "contents": "same",
+  "revealed_spans": 7,
+  "revealed_chars": 78,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 5,
+   "2": 2,
+   "3": 0
+  },
+  "top_salience": 47,
+  "reason_labels": [
+   "JFK Act",
+   "JFK Act 6"
+  ]
+ },
+ "rescored": true
+}

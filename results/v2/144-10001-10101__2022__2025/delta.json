@@ -1,0 +1,390 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.4",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.4",
+  "producer": "iTextSharp 5.1.0 (c) 1T3XT BVBA",
+  "modDate": "D:20250318205234+00'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.883,
+   "inliers": 3613,
+   "fit": 0.883,
+   "status": "ok",
+   "H": [
+    1.000015,
+    -8e-06,
+    0.001692,
+    1e-05,
+    1.000012,
+    -0.008654,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 17
+   },
+   "revealed": 4,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.842,
+   "inliers": 2777,
+   "fit": 0.842,
+   "status": "ok",
+   "H": [
+    1.000102,
+    8e-05,
+    -0.064899,
+    9e-06,
+    1.000172,
+    -0.05393,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 27,
+    "hide": 14
+   },
+   "revealed": 8,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878905 oc Ref ID:",
+   "chars": 22,
+   "words": 5,
+   "bbox_new": [
+    82,
+    33,
+    404,
+    29
+   ],
+   "bbox_old": [
+    81,
+    33,
+    403,
+    29
+   ],
+   "conf": 90.8,
+   "salience": 24,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    417,
+    578,
+    103,
+    21
+   ],
+   "bbox_old": [
+    417,
+    578,
+    103,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICO,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    58,
+    714,
+    87,
+    21
+   ],
+   "bbox_old": [
+    58,
+    714,
+    86,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RFK, AND THE REV. DR. MLK, JR.",
+   "chars": 30,
+   "words": 7,
+   "bbox_new": [
+    27,
+    1467,
+    333,
+    14
+   ],
+   "bbox_old": [
+    27,
+    1467,
+    332,
+    14
+   ],
+   "conf": 95.4,
+   "salience": 74,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ID: 6878905 Doc Ref ID: A4268735",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    82,
+    41,
+    498,
+    21
+   ],
+   "bbox_old": [
+    82,
+    41,
+    497,
+    21
+   ],
+   "conf": 91.7,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican MXDN",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    169,
+    176,
+    288,
+    18
+   ],
+   "bbox_old": [
+    169,
+    176,
+    287,
+    18
+   ],
+   "conf": 94.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "MEXICAN",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    169,
+    321,
+    104,
+    16
+   ],
+   "bbox_old": [
+    169,
+    321,
+    103,
+    15
+   ],
+   "conf": 96.0,
+   "salience": 32,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "FR Moscow: LUCIO",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    170,
+    437,
+    285,
+    17
+   ],
+   "bbox_old": [
+    170,
+    436,
+    284,
+    17
+   ],
+   "conf": 76.3,
+   "salience": 44,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "TO Mexico City: Foreign Ministry",
+   "chars": 32,
+   "words": 5,
+   "bbox_new": [
+    169,
+    465,
+    527,
+    23
+   ],
+   "bbox_old": [
+    169,
+    464,
+    526,
+    23
+   ],
+   "conf": 88.4,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ILC 17282",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    569,
+    1352,
+    559,
+    20
+   ],
+   "bbox_old": [
+    568,
+    1352,
+    559,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 31,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Mexican",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    159,
+    1408,
+    105,
+    18
+   ],
+   "bbox_old": [
+    158,
+    1408,
+    105,
+    18
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Executive 14176, OF RECORDS OF PRES. JFK, SEN.",
+   "chars": 46,
+   "words": 8,
+   "bbox_new": [
+    258,
+    1569,
+    963,
+    14
+   ],
+   "bbox_old": [
+    257,
+    1569,
+    963,
+    14
+   ],
+   "conf": 95.6,
+   "salience": 84,
+   "band": 3
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 11,
+  "revealed_chars": 220,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 6,
+   "2": 3,
+   "3": 2
+  },
+  "top_salience": 84,
+  "reason_labels": []
+ },
+ "rescored": true
+}

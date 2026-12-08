@@ -1,0 +1,252 @@
+{
+ "version": 2,
+ "old": {
+  "file": "old.pdf",
+  "format": "PDF 1.5",
+  "title": "HighView Image",
+  "author": "APANGLE-MURRAY",
+  "creator": "PScript5.dll Version 5.2.2",
+  "producer": "Acrobat Distiller 11.0 (Windows)",
+  "creationDate": "D:20171106071505-05'00'",
+  "modDate": "D:20171106071505-05'00'",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "new.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "position",
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.988,
+   "inliers": 1754,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    1.002881,
+    0.000132,
+    -0.583877,
+    0.000407,
+    1.00134,
+    -2.629533,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.986,
+   "inliers": 2240,
+   "fit": 0.986,
+   "status": "ok",
+   "H": [
+    1.003341,
+    -0.00021,
+    -0.338222,
+    0.000945,
+    1.001546,
+    -2.745806,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 12,
+    "hide": 7
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.977,
+   "inliers": 1753,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    1.002388,
+    -0.000611,
+    -0.082282,
+    0.000426,
+    0.999915,
+    -1.917922,
+    1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 10,
+    "hide": 4
+   },
+   "revealed": 2,
+   "hidden": 1
+  }
+ ],
+ "unmatched_old_pages": [],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "P107 Note). 64578",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    649,
+    1161,
+    228,
+    17
+   ],
+   "bbox_old": [
+    647,
+    1161,
+    227,
+    17
+   ],
+   "conf": 80.7,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "JUSTIZ,",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    706,
+    795,
+    103,
+    31
+   ],
+   "bbox_old": [
+    704,
+    796,
+    102,
+    30
+   ],
+   "conf": 91.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "RENE",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    1013,
+    906,
+    60,
+    19
+   ],
+   "bbox_old": [
+    1010,
+    907,
+    59,
+    18
+   ],
+   "conf": 92.0,
+   "salience": 36,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "PELLEYA JUSTIZ",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    136,
+    941,
+    210,
+    20
+   ],
+   "bbox_old": [
+    136,
+    941,
+    209,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 2,
+   "page_old": 2,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "OTHER 1B,",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    890,
+    298,
+    108,
+    16
+   ],
+   "bbox_old": [
+    889,
+    300,
+    108,
+    16
+   ],
+   "conf": 78.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 3,
+  "pages_matched": 3,
+  "pages_ok": 3,
+  "ocr_pages": 6,
+  "contents": "same",
+  "revealed_spans": 4,
+  "revealed_chars": 42,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 1,
+   "1": 1,
+   "2": 3,
+   "3": 0
+  },
+  "top_salience": 51,
+  "reason_labels": []
+ },
+ "rescored": true
+}
