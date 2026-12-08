@@ -1,0 +1,20 @@
+{
+ "slug": "fbi-vault",
+ "versions": {},
+ "errors": {},
+ "generated": "2026-12-08T00:53:25+00:00",
+ "documents": {},
+ "discover": {
+  "seed": "",
+  "rule": "List archived vault.fbi.gov PDFs through the Wayback CDX API (status 200, collapsed by digest, paged with resumeKey). Keep URLs with 2+ distinct digests and no capture over 40 MB, rank those whose latest capture is 2015 or later first and smaller files first, keep 150. Versions are the earliest capture, the latest capture if its digest differs, and the live vault.fbi.gov file if its bytes differ from every capture. Consecutive versions are compared. Requests are at least 1.5 s apart with an honest research-bot User-Agent; on 403 or a non-PDF page requests stop and the error is recorded.",
+  "stats": {
+   "rows": 0,
+   "urls": 0,
+   "urls_with_2plus_digests": 0,
+   "documents_kept": 0
+  }
+ },
+ "discover_errors": [
+  "Wayback CDX listing: HTTPError HTTP Error 504: Gateway Time-out"
+ ]
+}
