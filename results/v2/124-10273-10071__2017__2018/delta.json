@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -27,12 +28,23 @@
    "inliers": 812,
    "fit": 0.897,
    "status": "ok",
+   "H": [
+    0.998434,
+    0.00034,
+    -3.644419,
+    -0.001702,
+    0.998507,
+    -0.952039,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 38,
     "hide": 32
    },
    "revealed": 2,
-   "hidden": 2
+   "hidden": 0
   },
   {
    "old": 217,
@@ -623,56 +635,6 @@
    "conf": 0.0,
    "salience": 13,
    "band": 0
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "@leased under the",
-   "chars": 17,
-   "words": 3,
-   "bbox_new": [
-    969,
-    1380,
-    209,
-    8
-   ],
-   "bbox_old": [
-    973,
-    1383,
-    209,
-    8
-   ],
-   "conf": 89.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "ate: 11-18-2017",
-   "chars": 15,
-   "words": 2,
-   "bbox_new": [
-    969,
-    1463,
-    185,
-    8
-   ],
-   "bbox_old": [
-    973,
-    1466,
-    185,
-    8
-   ],
-   "conf": 67.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   }
  ],
  "summary": {
@@ -688,7 +650,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 4,
+   "0": 2,
    "1": 0,
    "2": 0,
    "3": 0

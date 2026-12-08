@@ -23,8 +23,34 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
+  {
+   "old": 6,
+   "new": 1,
+   "match": 0.8,
+   "inliers": 913,
+   "fit": 0.914,
+   "status": "ok",
+   "H": [
+    0.980505,
+    -0.010059,
+    -60.651313,
+    -0.00673,
+    0.97813,
+    -30.613229,
+    -1.2e-05,
+    -3.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
   {
    "old": 1,
    "new": 2,
@@ -32,6 +58,17 @@
    "inliers": 499,
    "fit": 0.911,
    "status": "ok",
+   "H": [
+    1.000151,
+    0.004654,
+    -62.740669,
+    -0.005069,
+    1.005678,
+    -41.555615,
+    -0.0,
+    1e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 7,
     "hide": 7
@@ -46,6 +83,17 @@
    "inliers": 561,
    "fit": 0.913,
    "status": "ok",
+   "H": [
+    1.010237,
+    0.009894,
+    -68.52936,
+    -0.004618,
+    1.015802,
+    -39.722183,
+    3e-06,
+    5e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 7,
     "hide": 7
@@ -60,6 +108,17 @@
    "inliers": 609,
    "fit": 0.996,
    "status": "ok",
+   "H": [
+    1.006057,
+    0.006883,
+    -73.541115,
+    -0.004029,
+    1.013425,
+    -40.064861,
+    2e-06,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 0
@@ -68,12 +127,48 @@
    "hidden": 0
   },
   {
+   "old": 0,
+   "new": 5,
+   "match": 0.733,
+   "inliers": 772,
+   "fit": 0.909,
+   "status": "ok",
+   "H": [
+    1.009476,
+    0.009099,
+    -67.960591,
+    -0.005117,
+    1.02094,
+    -40.963283,
+    1e-06,
+    7e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
    "old": 4,
    "new": 6,
    "match": 0.729,
    "inliers": 604,
    "fit": 0.996,
    "status": "ok",
+   "H": [
+    1.005554,
+    0.006188,
+    -71.845939,
+    -0.003468,
+    1.012672,
+    -41.626694,
+    1e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 0
@@ -88,6 +183,17 @@
    "inliers": 573,
    "fit": 0.996,
    "status": "ok",
+   "H": [
+    1.006973,
+    0.006881,
+    -63.287301,
+    -0.003192,
+    1.013397,
+    -41.097589,
+    3e-06,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 0
@@ -96,14 +202,9 @@
    "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  0,
-  6
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
-  0,
-  1,
-  5
+  0
  ],
  "spans": [
   {
@@ -273,24 +374,97 @@
    "conf": 95.2,
    "salience": 16,
    "band": 1
+  },
+  {
+   "page_new": 5,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "RETURNTO CIA",
+   "chars": 12,
+   "words": 2,
+   "bbox_new": [
+    550,
+    1381,
+    188,
+    48
+   ],
+   "bbox_old": [
+    606,
+    1411,
+    188,
+    48
+   ],
+   "conf": 68.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 5,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Use Only",
+   "chars": 8,
+   "words": 2,
+   "bbox_new": [
+    660,
+    1401,
+    99,
+    57
+   ],
+   "bbox_old": [
+    716,
+    1432,
+    99,
+    56
+   ],
+   "conf": 78.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 5,
+   "page_old": 0,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Mot Reproduce",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    581,
+    1445,
+    201,
+    33
+   ],
+   "bbox_old": [
+    636,
+    1476,
+    202,
+    32
+   ],
+   "conf": 77.5,
+   "salience": 60,
+   "band": 2
   }
  ],
  "summary": {
   "pages_old": 7,
   "pages_new": 8,
-  "pages_matched": 5,
-  "pages_ok": 5,
-  "ocr_pages": 7,
+  "pages_matched": 7,
+  "pages_ok": 7,
+  "ocr_pages": 11,
   "contents": "same",
   "revealed_spans": 5,
   "revealed_chars": 168,
-  "hidden_spans": 0,
-  "hidden_chars": 0,
+  "hidden_spans": 2,
+  "hidden_chars": 25,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 3,
    "1": 2,
-   "2": 2,
+   "2": 4,
    "3": 1
   },
   "top_salience": 86,

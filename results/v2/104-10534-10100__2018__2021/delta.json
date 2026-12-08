@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 524,
    "fit": 0.745,
    "status": "ok",
+   "H": [
+    0.998945,
+    -0.007538,
+    -120.510135,
+    0.007151,
+    1.007832,
+    -17.351233,
+    -2e-06,
+    -1.1e-05,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 83,
     "hide": 34
    },
-   "revealed": 17,
-   "hidden": 12
+   "revealed": 16,
+   "hidden": 8
   }
  ],
  "unmatched_old_pages": [],
@@ -362,31 +374,6 @@
    "page_old": 0,
    "kind": "revealed",
    "method": "white-out",
-   "text": "APPROVED",
-   "chars": 8,
-   "words": 1,
-   "bbox_new": [
-    70,
-    1244,
-    109,
-    13
-   ],
-   "bbox_old": [
-    199,
-    1232,
-    107,
-    13
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "PROVIDE NEW DISPOSITION INSTRUCTIONS.",
    "chars": 37,
    "words": 4,
@@ -453,56 +440,6 @@
    "conf": 89.0,
    "salience": 25,
    "band": 1
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "ON SEPARATE PAGE",
-   "chars": 16,
-   "words": 3,
-   "bbox_new": [
-    972,
-    851,
-    167,
-    10
-   ],
-   "bbox_old": [
-    1089,
-    845,
-    166,
-    8
-   ],
-   "conf": 94.7,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "RECORDS DATE",
-   "chars": 12,
-   "words": 2,
-   "bbox_new": [
-    679,
-    880,
-    399,
-    10
-   ],
-   "bbox_old": [
-    800,
-    874,
-    394,
-    9
-   ],
-   "conf": 95.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -629,31 +566,6 @@
    "page_old": 0,
    "kind": "hidden",
    "method": "white-out",
-   "text": "APPROVED",
-   "chars": 8,
-   "words": 1,
-   "bbox_new": [
-    68,
-    1255,
-    108,
-    15
-   ],
-   "bbox_old": [
-    198,
-    1245,
-    107,
-    14
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
    "text": "14. JUSTIFICATION FOR CONTINUED",
    "chars": 31,
    "words": 4,
@@ -720,31 +632,6 @@
    "conf": 81.0,
    "salience": 63,
    "band": 2
-  },
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "ON SEPARATE PAGE",
-   "chars": 16,
-   "words": 3,
-   "bbox_new": [
-    983,
-    1519,
-    167,
-    10
-   ],
-   "bbox_old": [
-    1098,
-    1489,
-    165,
-    9
-   ],
-   "conf": 95.7,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   }
  ],
  "summary": {
@@ -760,7 +647,7 @@
   "hidden_chars": 311,
   "image_spans": 0,
   "bands": {
-   "0": 13,
+   "0": 8,
    "1": 5,
    "2": 4,
    "3": 7

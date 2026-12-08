@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 871,
    "fit": 0.958,
    "status": "ok",
+   "H": [
+    1.003059,
+    0.000457,
+    -3.701241,
+    -0.000156,
+    1.008806,
+    -88.862257,
+    -1e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 11,
     "hide": 17
@@ -46,11 +58,22 @@
    "inliers": 744,
    "fit": 0.984,
    "status": "ok",
+   "H": [
+    0.9927,
+    -0.010057,
+    13.664265,
+    0.002243,
+    0.991439,
+    -34.505317,
+    -1e-06,
+    -6e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 4
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -60,6 +83,17 @@
    "inliers": 910,
    "fit": 0.968,
    "status": "ok",
+   "H": [
+    0.997003,
+    0.004125,
+    6.189216,
+    -0.009335,
+    0.990931,
+    -8.791479,
+    1e-06,
+    -9e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 5
@@ -74,11 +108,22 @@
    "inliers": 490,
    "fit": 0.959,
    "status": "ok",
+   "H": [
+    0.988602,
+    -0.001013,
+    16.268153,
+    -0.004435,
+    0.992905,
+    -22.134685,
+    -0.0,
+    -7e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 5
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -88,6 +133,17 @@
    "inliers": 640,
    "fit": 0.959,
    "status": "ok",
+   "H": [
+    0.980513,
+    -8.5e-05,
+    17.688408,
+    -0.013436,
+    0.991655,
+    -19.974147,
+    -8e-06,
+    -6e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 10
@@ -102,9 +158,45 @@
    "inliers": 681,
    "fit": 0.964,
    "status": "ok",
+   "H": [
+    0.988256,
+    -4e-05,
+    13.197113,
+    -0.007678,
+    0.991507,
+    -23.561407,
+    -1e-06,
+    -7e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 2
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 8,
+   "new": 8,
+   "match": 0.621,
+   "inliers": 684,
+   "fit": 0.977,
+   "status": "ok",
+   "H": [
+    0.989312,
+    -0.006323,
+    11.262801,
+    -0.004896,
+    0.99633,
+    -34.416889,
+    -5e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 5
    },
    "revealed": 0,
    "hidden": 0
@@ -116,6 +208,17 @@
    "inliers": 693,
    "fit": 0.975,
    "status": "ok",
+   "H": [
+    0.98874,
+    -0.001433,
+    8.372097,
+    -0.006814,
+    0.994141,
+    -30.36213,
+    -2e-06,
+    -6e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 5
@@ -130,6 +233,17 @@
    "inliers": 950,
    "fit": 0.981,
    "status": "ok",
+   "H": [
+    0.995791,
+    -0.017356,
+    7.984558,
+    0.009355,
+    0.997607,
+    -46.553183,
+    -0.0,
+    -5e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 2,
     "hide": 3
@@ -139,13 +253,11 @@
   }
  ],
  "unmatched_old_pages": [
-  3,
-  8
+  3
  ],
  "unmatched_new_pages": [
   0,
-  4,
-  8
+  4
  ],
  "spans": [
   {
@@ -197,56 +309,6 @@
    "band": 2
   },
   {
-   "page_new": 2,
-   "page_old": 1,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "\u201cPage",
-   "chars": 5,
-   "words": 1,
-   "bbox_new": [
-    286,
-    1542,
-    58,
-    33
-   ],
-   "bbox_old": [
-    287,
-    1573,
-    58,
-    32
-   ],
-   "conf": 64.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 5,
-   "page_old": 4,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "NW Page",
-   "chars": 7,
-   "words": 2,
-   "bbox_new": [
-    23,
-    1551,
-    319,
-    20
-   ],
-   "bbox_old": [
-    8,
-    1568,
-    319,
-    20
-   ],
-   "conf": 90.5,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
    "page_new": 9,
    "page_old": 7,
    "kind": "revealed",
@@ -274,9 +336,9 @@
  "summary": {
   "pages_old": 10,
   "pages_new": 11,
-  "pages_matched": 8,
-  "pages_ok": 8,
-  "ocr_pages": 16,
+  "pages_matched": 9,
+  "pages_ok": 9,
+  "ocr_pages": 18,
   "contents": "same",
   "revealed_spans": 3,
   "revealed_chars": 12,
@@ -284,7 +346,7 @@
   "hidden_chars": 0,
   "image_spans": 2,
   "bands": {
-   "0": 2,
+   "0": 0,
    "1": 1,
    "2": 2,
    "3": 0

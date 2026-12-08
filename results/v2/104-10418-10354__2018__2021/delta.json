@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 1093,
    "fit": 0.97,
    "status": "ok",
+   "H": [
+    1.003396,
+    0.01918,
+    -26.863583,
+    -0.01839,
+    1.009071,
+    -1.28032,
+    3e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 3
    },
    "revealed": 0,
-   "hidden": 1
+   "hidden": 0
   },
   {
    "old": 1,
@@ -46,6 +58,17 @@
    "inliers": 1450,
    "fit": 0.979,
    "status": "ok",
+   "H": [
+    1.002362,
+    -0.000399,
+    -24.185797,
+    0.001613,
+    1.009576,
+    -27.945287,
+    4e-06,
+    -2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 9,
     "hide": 7
@@ -58,33 +81,7 @@
  "unmatched_new_pages": [
   0
  ],
- "spans": [
-  {
-   "page_new": 1,
-   "page_old": 0,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "104-10418-10354",
-   "chars": 15,
-   "words": 1,
-   "bbox_new": [
-    -14,
-    10,
-    104,
-    19
-   ],
-   "bbox_old": [
-    12,
-    14,
-    104,
-    17
-   ],
-   "conf": 71.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  }
- ],
+ "spans": [],
  "summary": {
   "pages_old": 2,
   "pages_new": 3,
@@ -98,7 +95,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 0,
    "1": 0,
    "2": 0,
    "3": 0

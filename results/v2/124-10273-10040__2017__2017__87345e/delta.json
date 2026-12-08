@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -54,6 +55,105 @@
    "status": "poor-fit"
   },
   {
+   "old": 302,
+   "new": 9,
+   "match": 0.641,
+   "inliers": 8,
+   "fit": 0.182,
+   "status": "poor-fit"
+  },
+  {
+   "old": 441,
+   "new": 13,
+   "match": 0.708,
+   "inliers": 383,
+   "fit": 0.822,
+   "status": "ok",
+   "H": [
+    0.99063,
+    -0.001856,
+    0.575199,
+    0.001864,
+    0.993185,
+    2.125977,
+    2e-06,
+    -3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 28,
+    "hide": 18
+   },
+   "revealed": 9,
+   "hidden": 3
+  },
+  {
+   "old": 305,
+   "new": 21,
+   "match": 0.368,
+   "inliers": 253,
+   "fit": 0.382,
+   "status": "poor-fit"
+  },
+  {
+   "old": 315,
+   "new": 25,
+   "match": 0.417,
+   "inliers": 104,
+   "fit": 0.539,
+   "status": "poor-fit"
+  },
+  {
+   "old": 317,
+   "new": 26,
+   "match": 0.579,
+   "inliers": 458,
+   "fit": 0.827,
+   "status": "ok",
+   "H": [
+    1.012419,
+    9.3e-05,
+    12.255415,
+    0.000887,
+    1.017406,
+    -4.047395,
+    3e-06,
+    2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 26,
+    "hide": 36
+   },
+   "revealed": 4,
+   "hidden": 3
+  },
+  {
+   "old": 318,
+   "new": 27,
+   "match": 0.651,
+   "inliers": 769,
+   "fit": 0.787,
+   "status": "ok",
+   "H": [
+    1.005835,
+    -0.003199,
+    38.815771,
+    0.002731,
+    1.012209,
+    64.40844,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 19
+   },
+   "revealed": 0,
+   "hidden": 3
+  },
+  {
    "old": 28,
    "new": 28,
    "match": 0.271,
@@ -62,11 +162,52 @@
    "status": "poor-fit"
   },
   {
+   "old": 326,
+   "new": 31,
+   "match": 0.468,
+   "inliers": 307,
+   "fit": 0.72,
+   "status": "ok",
+   "H": [
+    1.015309,
+    -0.012652,
+    -8.491285,
+    0.010535,
+    0.97037,
+    -1.11081,
+    2e-05,
+    -5.9e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 26
+   },
+   "revealed": 4,
+   "hidden": 1
+  },
+  {
    "old": 57,
    "new": 57,
    "match": 0.28,
    "inliers": 14,
    "fit": 0.048,
+   "status": "poor-fit"
+  },
+  {
+   "old": 496,
+   "new": 147,
+   "match": 0.694,
+   "inliers": 6,
+   "fit": 0.097,
+   "status": "poor-fit"
+  },
+  {
+   "old": 446,
+   "new": 226,
+   "match": 0.436,
+   "inliers": 230,
+   "fit": 0.574,
    "status": "poor-fit"
   },
   {
@@ -83,6 +224,14 @@
    "match": 0.202,
    "inliers": 10,
    "fit": 0.255,
+   "status": "poor-fit"
+  },
+  {
+   "old": 261,
+   "new": 289,
+   "match": 0.615,
+   "inliers": 238,
+   "fit": 0.339,
    "status": "poor-fit"
   },
   {
@@ -107,6 +256,463 @@
    "match": 0.8,
    "inliers": 9,
    "fit": 0.295,
+   "status": "poor-fit"
+  },
+  {
+   "old": 37,
+   "new": 355,
+   "match": 0.498,
+   "inliers": 23,
+   "fit": 0.184,
+   "status": "poor-fit"
+  },
+  {
+   "old": 101,
+   "new": 369,
+   "match": 0.576,
+   "inliers": 1823,
+   "fit": 0.949,
+   "status": "ok",
+   "H": [
+    0.999999,
+    -0.001343,
+    -6.372477,
+    0.000776,
+    0.996783,
+    4.049835,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 102,
+   "new": 370,
+   "match": 0.897,
+   "inliers": 1712,
+   "fit": 0.644,
+   "status": "ok",
+   "H": [
+    0.998488,
+    0.001653,
+    -0.277547,
+    -0.003449,
+    0.998431,
+    3.409438,
+    -1e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 1,
+   "hidden": 3
+  },
+  {
+   "old": 104,
+   "new": 371,
+   "match": 0.812,
+   "inliers": 1979,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.998603,
+    -5.8e-05,
+    1.050204,
+    -0.001209,
+    0.99925,
+    -0.534743,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 105,
+   "new": 372,
+   "match": 0.854,
+   "inliers": 1771,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    1.000443,
+    -0.00054,
+    -0.182924,
+    -0.000235,
+    1.000012,
+    0.208059,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 106,
+   "new": 373,
+   "match": 0.855,
+   "inliers": 1591,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    0.999191,
+    -0.000208,
+    -1.46699,
+    -0.000705,
+    0.997964,
+    -0.40156,
+    1e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 107,
+   "new": 374,
+   "match": 0.848,
+   "inliers": 1590,
+   "fit": 0.991,
+   "status": "ok",
+   "H": [
+    0.998331,
+    0.000393,
+    -0.917056,
+    -0.000554,
+    1.000031,
+    0.48191,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 108,
+   "new": 375,
+   "match": 0.799,
+   "inliers": 2335,
+   "fit": 0.749,
+   "status": "ok",
+   "H": [
+    1.000024,
+    -0.008545,
+    1.553954,
+    0.000486,
+    1.008034,
+    -5.679564,
+    -4e-06,
+    8e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 11,
+    "hide": 12
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 109,
+   "new": 376,
+   "match": 0.911,
+   "inliers": 2097,
+   "fit": 0.996,
+   "status": "ok",
+   "H": [
+    0.998398,
+    0.000148,
+    -0.793211,
+    -0.000695,
+    0.999623,
+    0.404824,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 110,
+   "new": 377,
+   "match": 0.866,
+   "inliers": 1337,
+   "fit": 0.99,
+   "status": "ok",
+   "H": [
+    0.992916,
+    0.003324,
+    0.76934,
+    -0.005554,
+    0.995049,
+    6.221759,
+    -3e-06,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 5
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 111,
+   "new": 378,
+   "match": 0.759,
+   "inliers": 1843,
+   "fit": 0.992,
+   "status": "ok",
+   "H": [
+    0.998887,
+    0.000156,
+    2.034416,
+    -0.000896,
+    0.999449,
+    0.85948,
+    -1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 112,
+   "new": 379,
+   "match": 0.859,
+   "inliers": 1629,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    0.994631,
+    -0.000574,
+    0.25219,
+    -0.001641,
+    0.998044,
+    2.391217,
+    -3e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 7
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 19,
+   "new": 380,
+   "match": 0.571,
+   "inliers": 1669,
+   "fit": 0.854,
+   "status": "ok",
+   "H": [
+    0.998365,
+    -0.00175,
+    -2.920895,
+    -0.000371,
+    0.996252,
+    4.321972,
+    0.0,
+    -2e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 16
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 23,
+   "new": 381,
+   "match": 0.727,
+   "inliers": 1706,
+   "fit": 0.978,
+   "status": "ok",
+   "H": [
+    0.998258,
+    0.000106,
+    2.857493,
+    -0.001114,
+    1.000104,
+    2.487746,
+    -1e-06,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 2
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
+   "old": 24,
+   "new": 382,
+   "match": 0.889,
+   "inliers": 1641,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    0.997972,
+    -0.000375,
+    0.518831,
+    9.9e-05,
+    0.999581,
+    1.487929,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 25,
+   "new": 383,
+   "match": 0.823,
+   "inliers": 1400,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    0.999825,
+    -0.000239,
+    2.25276,
+    3.1e-05,
+    0.999478,
+    2.26261,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 26,
+   "new": 384,
+   "match": 0.747,
+   "inliers": 1470,
+   "fit": 0.988,
+   "status": "ok",
+   "H": [
+    0.997329,
+    0.000244,
+    -0.560727,
+    0.000857,
+    0.998926,
+    -0.064875,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 3
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 27,
+   "new": 385,
+   "match": 0.674,
+   "inliers": 1495,
+   "fit": 0.979,
+   "status": "ok",
+   "H": [
+    0.997728,
+    -0.002566,
+    -2.166992,
+    -0.003105,
+    0.994815,
+    0.206805,
+    -3e-06,
+    -4e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 6
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 276,
+   "new": 394,
+   "match": 0.362,
+   "inliers": 31,
+   "fit": 0.29,
+   "status": "poor-fit"
+  },
+  {
+   "old": 61,
+   "new": 520,
+   "match": 0.356,
+   "inliers": 95,
+   "fit": 0.206,
+   "status": "poor-fit"
+  },
+  {
+   "old": 533,
+   "new": 545,
+   "match": 0.38,
+   "inliers": 36,
+   "fit": 0.045,
    "status": "poor-fit"
   },
   {
@@ -136,15 +742,9 @@
   16,
   17,
   18,
-  19,
   20,
   21,
   22,
-  23,
-  24,
-  25,
-  26,
-  27,
   29,
   30,
   31,
@@ -153,7 +753,6 @@
   34,
   35,
   36,
-  37,
   38,
   39,
   40,
@@ -176,7 +775,6 @@
   58,
   59,
   60,
-  61,
   62,
   63,
   64,
@@ -216,18 +814,7 @@
   98,
   99,
   100,
-  101,
-  102,
   103,
-  104,
-  105,
-  106,
-  107,
-  108,
-  109,
-  110,
-  111,
-  112,
   113,
   114,
   115,
@@ -374,7 +961,6 @@
   258,
   259,
   260,
-  261,
   262,
   263,
   264,
@@ -389,7 +975,6 @@
   273,
   274,
   275,
-  276,
   277,
   278,
   279,
@@ -413,10 +998,8 @@
   299,
   300,
   301,
-  302,
   303,
   304,
-  305,
   306,
   307,
   308,
@@ -426,10 +1009,7 @@
   312,
   313,
   314,
-  315,
   316,
-  317,
-  318,
   319,
   320,
   321,
@@ -437,7 +1017,6 @@
   323,
   324,
   325,
-  326,
   327,
   328,
   329,
@@ -551,12 +1130,10 @@
   438,
   439,
   440,
-  441,
   442,
   443,
   444,
   445,
-  446,
   447,
   448,
   449,
@@ -606,7 +1183,6 @@
   493,
   494,
   495,
-  496,
   497,
   498,
   499,
@@ -643,7 +1219,6 @@
   530,
   531,
   532,
-  533,
   534,
   535,
   536,
@@ -714,11 +1289,9 @@
   6,
   7,
   8,
-  9,
   10,
   11,
   12,
-  13,
   14,
   15,
   16,
@@ -726,16 +1299,11 @@
   18,
   19,
   20,
-  21,
   22,
   23,
   24,
-  25,
-  26,
-  27,
   29,
   30,
-  31,
   32,
   33,
   34,
@@ -850,7 +1418,6 @@
   144,
   145,
   146,
-  147,
   148,
   149,
   150,
@@ -929,7 +1496,6 @@
   223,
   224,
   225,
-  226,
   227,
   228,
   229,
@@ -990,7 +1556,6 @@
   286,
   287,
   288,
-  289,
   292,
   293,
   294,
@@ -1053,7 +1618,6 @@
   352,
   353,
   354,
-  355,
   356,
   357,
   358,
@@ -1067,23 +1631,6 @@
   366,
   367,
   368,
-  369,
-  370,
-  371,
-  372,
-  373,
-  374,
-  375,
-  376,
-  377,
-  378,
-  379,
-  380,
-  381,
-  382,
-  383,
-  384,
-  385,
   386,
   387,
   388,
@@ -1092,7 +1639,6 @@
   391,
   392,
   393,
-  394,
   395,
   396,
   397,
@@ -1218,7 +1764,6 @@
   517,
   518,
   519,
-  520,
   521,
   522,
   523,
@@ -1243,7 +1788,6 @@
   542,
   543,
   544,
-  545,
   546,
   547,
   548,
@@ -1254,26 +1798,892 @@
   554,
   555
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "4/20/73",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    811,
+    218,
+    105,
+    23
+   ],
+   "bbox_old": [
+    819,
+    215,
+    106,
+    23
+   ],
+   "conf": 95.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Civil Rights Division",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    151,
+    252,
+    318,
+    23
+   ],
+   "bbox_old": [
+    152,
+    250,
+    321,
+    23
+   ],
+   "conf": 95.3,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "ATTENTION: CARLTON STOIBER",
+   "chars": 26,
+   "words": 3,
+   "bbox_new": [
+    655,
+    292,
+    407,
+    26
+   ],
+   "bbox_old": [
+    661,
+    290,
+    412,
+    26
+   ],
+   "conf": 93.7,
+   "salience": 11,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "SPECIAL ASSISTANT ATTORNEY GENERAL",
+   "chars": 34,
+   "words": 4,
+   "bbox_new": [
+    657,
+    316,
+    512,
+    25
+   ],
+   "bbox_old": [
+    663,
+    314,
+    518,
+    25
+   ],
+   "conf": 95.2,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "UNKNOWN SUBJECTS; SISTER JOY",
+   "chars": 28,
+   "words": 4,
+   "bbox_new": [
+    453,
+    360,
+    420,
+    39
+   ],
+   "bbox_old": [
+    457,
+    359,
+    424,
+    39
+   ],
+   "conf": 89.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CONNEALY \u2018VICTIM",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    213,
+    404,
+    257,
+    22
+   ],
+   "bbox_old": [
+    215,
+    403,
+    259,
+    22
+   ],
+   "conf": 73.5,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CIVIL",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    213,
+    432,
+    77,
+    19
+   ],
+   "bbox_old": [
+    215,
+    432,
+    77,
+    19
+   ],
+   "conf": 96.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NOTE: In view of the victim's statement, no further investigation will be",
+   "chars": 73,
+   "words": 12,
+   "bbox_new": [
+    56,
+    1368,
+    1112,
+    28
+   ],
+   "bbox_old": [
+    58,
+    1369,
+    1121,
+    29
+   ],
+   "conf": 95.1,
+   "salience": 22,
+   "band": 1
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "conducted in this case unless specifically requested by the Department.",
+   "chars": 71,
+   "words": 10,
+   "bbox_new": [
+    56,
+    1381,
+    1063,
+    45
+   ],
+   "bbox_old": [
+    58,
+    1382,
+    1071,
+    46
+   ],
+   "conf": 93.4,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "18/25/73",
+   "chars": 8,
+   "words": 1,
+   "bbox_new": [
+    749,
+    248,
+    114,
+    20
+   ],
+   "bbox_old": [
+    757,
+    247,
+    116,
+    21
+   ],
+   "conf": 92.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "repeated-stamp"
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "RIGHTS DIVISION",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    267,
+    275,
+    223,
+    19
+   ],
+   "bbox_old": [
+    270,
+    275,
+    226,
+    19
+   ],
+   "conf": 92.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 13,
+   "page_old": 441,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "SEG NOTE PAGE TWO...",
+   "chars": 20,
+   "words": 4,
+   "bbox_new": [
+    801,
+    1315,
+    291,
+    21
+   ],
+   "bbox_old": [
+    809,
+    1319,
+    295,
+    20
+   ],
+   "conf": 86.5,
+   "salience": 19,
+   "band": 1
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "nor the is the the is to agency",
+   "chars": 31,
+   "words": 8,
+   "bbox_new": [
+    486,
+    1461,
+    626,
+    12
+   ],
+   "bbox_old": [
+    470,
+    1446,
+    623,
+    14
+   ],
+   "conf": 87.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "if to be",
+   "chars": 8,
+   "words": 3,
+   "bbox_new": [
+    111,
+    1484,
+    258,
+    11
+   ],
+   "bbox_old": [
+    97,
+    1468,
+    256,
+    11
+   ],
+   "conf": 85.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "55294",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    61,
+    1582,
+    59,
+    12
+   ],
+   "bbox_old": [
+    48,
+    1565,
+    58,
+    12
+   ],
+   "conf": 87.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    5,
+    9,
+    620,
+    47
+   ],
+   "bbox_old": [
+    -7,
+    12,
+    613,
+    46
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "nor It is fo agency;",
+   "chars": 20,
+   "words": 5,
+   "bbox_new": [
+    480,
+    1469,
+    631,
+    13
+   ],
+   "bbox_old": [
+    465,
+    1456,
+    629,
+    15
+   ],
+   "conf": 83.2,
+   "salience": 18,
+   "band": 1
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    341,
+    19,
+    616,
+    111
+   ],
+   "bbox_old": [
+    325,
+    21,
+    611,
+    109
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 26,
+   "page_old": 317,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    88,
+    1272,
+    1083,
+    17
+   ],
+   "bbox_old": [
+    74,
+    1258,
+    1077,
+    20
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 27,
+   "page_old": 318,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    349,
+    70,
+    227,
+    106
+   ],
+   "bbox_old": [
+    308,
+    4,
+    226,
+    105
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 27,
+   "page_old": 318,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    696,
+    71,
+    212,
+    119
+   ],
+   "bbox_old": [
+    654,
+    4,
+    211,
+    118
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 27,
+   "page_old": 318,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    27,
+    1486,
+    469,
+    162
+   ],
+   "bbox_old": [
+    -7,
+    1406,
+    467,
+    160
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 31,
+   "page_old": 326,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "that he did not",
+   "chars": 15,
+   "words": 4,
+   "bbox_new": [
+    823,
+    421,
+    225,
+    20
+   ],
+   "bbox_old": [
+    816,
+    422,
+    225,
+    20
+   ],
+   "conf": 95.8,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 31,
+   "page_old": 326,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "wish any further investigation conducted in this case because",
+   "chars": 61,
+   "words": 9,
+   "bbox_new": [
+    167,
+    446,
+    926,
+    30
+   ],
+   "bbox_old": [
+    174,
+    447,
+    911,
+    30
+   ],
+   "conf": 96.0,
+   "salience": 15,
+   "band": 1
+  },
+  {
+   "page_new": 31,
+   "page_old": 326,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "it lacks prosecutive merit. He then requested a copy of a",
+   "chars": 57,
+   "words": 11,
+   "bbox_new": [
+    171,
+    471,
+    878,
+    26
+   ],
+   "bbox_old": [
+    178,
+    472,
+    862,
+    26
+   ],
+   "conf": 95.1,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 31,
+   "page_old": 326,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "report in this matter.",
+   "chars": 22,
+   "words": 4,
+   "bbox_new": [
+    170,
+    496,
+    329,
+    26
+   ],
+   "bbox_old": [
+    177,
+    497,
+    318,
+    25
+   ],
+   "conf": 94.8,
+   "salience": 2,
+   "band": 0
+  },
+  {
+   "page_new": 31,
+   "page_old": 326,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "inter-",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    1005,
+    346,
+    87,
+    19
+   ],
+   "bbox_old": [
+    1003,
+    347,
+    87,
+    19
+   ],
+   "conf": 90.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 370,
+   "page_old": 102,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    544,
+    532,
+    372,
+    81
+   ],
+   "bbox_old": [
+    543,
+    530,
+    372,
+    82
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 370,
+   "page_old": 102,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    193,
+    526,
+    209,
+    87
+   ],
+   "bbox_old": [
+    192,
+    523,
+    209,
+    87
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 370,
+   "page_old": 102,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    403,
+    540,
+    434,
+    206
+   ],
+   "bbox_old": [
+    402,
+    538,
+    434,
+    207
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 370,
+   "page_old": 102,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    519,
+    652,
+    285,
+    253
+   ],
+   "bbox_old": [
+    517,
+    650,
+    285,
+    253
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 376,
+   "page_old": 109,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    291,
+    1493,
+    160,
+    92
+   ],
+   "bbox_old": [
+    292,
+    1493,
+    160,
+    92
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 19,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    303,
+    799,
+    535,
+    82
+   ],
+   "bbox_old": [
+    307,
+    796,
+    534,
+    82
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 19,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    2,
+    1407,
+    150,
+    145
+   ],
+   "bbox_old": [
+    7,
+    1403,
+    149,
+    144
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 380,
+   "page_old": 19,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    287,
+    734,
+    804,
+    95
+   ],
+   "bbox_old": [
+    291,
+    731,
+    804,
+    95
+   ],
+   "conf": 0.0,
+   "salience": 21,
+   "band": 1
+  },
+  {
+   "page_new": 381,
+   "page_old": 23,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1167,
+    81,
+    147
+   ],
+   "bbox_old": [
+    -3,
+    1164,
+    81,
+    147
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  }
+ ],
  "summary": {
   "pages_old": 596,
   "pages_new": 556,
-  "pages_matched": 10,
-  "pages_ok": 1,
-  "ocr_pages": 2,
+  "pages_matched": 41,
+  "pages_ok": 22,
+  "ocr_pages": 41,
   "contents": "different",
-  "revealed_spans": 0,
-  "revealed_chars": 0,
-  "hidden_spans": 0,
-  "hidden_chars": 0,
-  "image_spans": 0,
+  "revealed_spans": 3,
+  "revealed_chars": 205,
+  "hidden_spans": 13,
+  "hidden_chars": 61,
+  "image_spans": 9,
   "bands": {
-   "0": 0,
-   "1": 0,
+   "0": 20,
+   "1": 16,
    "2": 0,
    "3": 0
   },
-  "top_salience": 0,
+  "top_salience": 22,
   "reason_labels": []
  },
  "rescored": true

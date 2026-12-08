@@ -22,6 +22,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -31,11 +32,22 @@
    "inliers": 1063,
    "fit": 0.954,
    "status": "ok",
+   "H": [
+    0.991262,
+    -0.000745,
+    20.443989,
+    0.002073,
+    1.008028,
+    47.268914,
+    -3e-06,
+    4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 15,
     "hide": 7
    },
-   "revealed": 4,
+   "revealed": 3,
    "hidden": 0
   }
  ],
@@ -216,31 +228,6 @@
    "conf": 95.2,
    "salience": 82,
    "band": 3
-  },
-  {
-   "page_new": 0,
-   "page_old": 66,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "information from \"CLOGS.\"",
-   "chars": 25,
-   "words": 3,
-   "bbox_new": [
-    191,
-    1169,
-    374,
-    23
-   ],
-   "bbox_old": [
-    173,
-    1114,
-    378,
-    24
-   ],
-   "conf": 91.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   }
  ],
  "summary": {
@@ -256,7 +243,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 2,
+   "0": 1,
    "1": 0,
    "2": 0,
    "3": 2

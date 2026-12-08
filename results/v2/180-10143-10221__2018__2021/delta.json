@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,11 +33,47 @@
    "inliers": 599,
    "fit": 0.992,
    "status": "ok",
+   "H": [
+    0.996042,
+    -0.007533,
+    -63.713769,
+    0.000857,
+    0.987414,
+    19.64864,
+    1e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 10,
     "hide": 1
    },
    "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.725,
+   "inliers": 884,
+   "fit": 0.997,
+   "status": "ok",
+   "H": [
+    0.999329,
+    -0.003132,
+    -65.009187,
+    0.003262,
+    0.99991,
+    0.100515,
+    1e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 2
+   },
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -46,6 +83,17 @@
    "inliers": 967,
    "fit": 0.989,
    "status": "ok",
+   "H": [
+    0.993856,
+    -0.010239,
+    -53.872448,
+    0.008577,
+    0.990717,
+    -3.416564,
+    0.0,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 11,
     "hide": 7
@@ -60,6 +108,17 @@
    "inliers": 1384,
    "fit": 0.99,
    "status": "ok",
+   "H": [
+    0.997142,
+    -0.000521,
+    -65.946453,
+    -0.002583,
+    0.994529,
+    4.236169,
+    1e-06,
+    -3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 2
@@ -74,6 +133,17 @@
    "inliers": 1504,
    "fit": 0.882,
    "status": "ok",
+   "H": [
+    0.989333,
+    -0.004716,
+    -75.131289,
+    -0.005078,
+    0.970166,
+    11.36734,
+    7e-06,
+    -4.6e-05,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 5,
     "hide": 4
@@ -82,12 +152,9 @@
    "hidden": 0
   }
  ],
- "unmatched_old_pages": [
-  2
- ],
+ "unmatched_old_pages": [],
  "unmatched_new_pages": [
-  0,
-  2
+  0
  ],
  "spans": [
   {
@@ -190,9 +257,9 @@
  "summary": {
   "pages_old": 5,
   "pages_new": 6,
-  "pages_matched": 4,
-  "pages_ok": 4,
-  "ocr_pages": 8,
+  "pages_matched": 5,
+  "pages_ok": 5,
+  "ocr_pages": 10,
   "contents": "same",
   "revealed_spans": 2,
   "revealed_chars": 12,

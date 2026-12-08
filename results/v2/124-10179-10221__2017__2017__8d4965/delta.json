@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "different",
  "page_pairs": [
   {
@@ -54,6 +55,14 @@
    "status": "poor-fit"
   },
   {
+   "old": 105,
+   "new": 14,
+   "match": 0.422,
+   "inliers": 35,
+   "fit": 0.501,
+   "status": "poor-fit"
+  },
+  {
    "old": 21,
    "new": 28,
    "match": 0.622,
@@ -85,6 +94,47 @@
    },
    "revealed": 3,
    "hidden": 2
+  },
+  {
+   "old": 146,
+   "new": 44,
+   "match": 0.66,
+   "inliers": 580,
+   "fit": 0.797,
+   "status": "ok",
+   "H": [
+    0.99911,
+    -0.002494,
+    -13.182269,
+    -0.000172,
+    0.994474,
+    -34.814699,
+    -6e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 33
+   },
+   "revealed": 6,
+   "hidden": 5
+  },
+  {
+   "old": 40,
+   "new": 109,
+   "match": 0.472,
+   "inliers": 7,
+   "fit": 0.042,
+   "status": "poor-fit"
+  },
+  {
+   "old": 148,
+   "new": 119,
+   "match": 0.437,
+   "inliers": 12,
+   "fit": 0.161,
+   "status": "poor-fit"
   },
   {
    "old": 103,
@@ -145,11 +195,60 @@
    "hidden": 0
   },
   {
+   "old": 246,
+   "new": 246,
+   "match": 0.438,
+   "inliers": 9,
+   "fit": 0.101,
+   "status": "poor-fit"
+  },
+  {
+   "old": 99,
+   "new": 258,
+   "match": 0.367,
+   "inliers": 10,
+   "fit": 0.106,
+   "status": "poor-fit"
+  },
+  {
    "old": 176,
    "new": 314,
    "match": 0.515,
    "inliers": 548,
    "fit": 0.529,
+   "status": "poor-fit"
+  },
+  {
+   "old": 122,
+   "new": 398,
+   "match": 0.429,
+   "inliers": 676,
+   "fit": 0.627,
+   "status": "ok",
+   "H": [
+    1.000706,
+    -0.001337,
+    -22.540027,
+    -0.001753,
+    0.993496,
+    35.971195,
+    -3e-06,
+    -1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 25,
+    "hide": 27
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 22,
+   "new": 410,
+   "match": 0.565,
+   "inliers": 2,
+   "fit": 0.383,
    "status": "poor-fit"
   },
   {
@@ -189,7 +288,6 @@
   18,
   19,
   20,
-  22,
   23,
   25,
   26,
@@ -206,7 +304,6 @@
   37,
   38,
   39,
-  40,
   41,
   42,
   43,
@@ -265,12 +362,10 @@
   96,
   97,
   98,
-  99,
   100,
   101,
   102,
   104,
-  105,
   106,
   107,
   108,
@@ -285,7 +380,6 @@
   117,
   118,
   121,
-  122,
   123,
   124,
   125,
@@ -309,9 +403,7 @@
   143,
   144,
   145,
-  146,
   147,
-  148,
   149,
   150,
   151,
@@ -407,7 +499,6 @@
   243,
   244,
   245,
-  246,
   247,
   248,
   249,
@@ -475,7 +566,6 @@
   10,
   11,
   12,
-  14,
   15,
   16,
   17,
@@ -503,7 +593,6 @@
   41,
   42,
   43,
-  44,
   45,
   46,
   47,
@@ -568,7 +657,6 @@
   106,
   107,
   108,
-  109,
   110,
   111,
   112,
@@ -578,7 +666,6 @@
   116,
   117,
   118,
-  119,
   120,
   121,
   122,
@@ -702,7 +789,6 @@
   243,
   244,
   245,
-  246,
   247,
   248,
   249,
@@ -714,7 +800,6 @@
   255,
   256,
   257,
-  258,
   259,
   260,
   261,
@@ -853,7 +938,6 @@
   395,
   396,
   397,
-  398,
   399,
   400,
   401,
@@ -865,7 +949,6 @@
   407,
   408,
   409,
-  410,
   411,
   412,
   413,
@@ -1478,23 +1561,359 @@
    "conf": 94.3,
    "salience": 20,
    "band": 1
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "WASHINGTON, D.C. 20535",
+   "chars": 22,
+   "words": 3,
+   "bbox_new": [
+    783,
+    192,
+    257,
+    15
+   ],
+   "bbox_old": [
+    793,
+    226,
+    254,
+    15
+   ],
+   "conf": 84.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "January 31,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    780,
+    221,
+    162,
+    21
+   ],
+   "bbox_old": [
+    790,
+    256,
+    160,
+    21
+   ],
+   "conf": 95.0,
+   "salience": 3,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Very truly yours,",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    664,
+    1228,
+    170,
+    20
+   ],
+   "bbox_old": [
+    677,
+    1263,
+    168,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(Photo",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    570,
+    1395,
+    87,
+    26
+   ],
+   "bbox_old": [
+    585,
+    1431,
+    86,
+    26
+   ],
+   "conf": 62.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Street, N. C. (RH)",
+   "chars": 18,
+   "words": 4,
+   "bbox_new": [
+    475,
+    1422,
+    561,
+    26
+   ],
+   "bbox_old": [
+    490,
+    1455,
+    556,
+    30
+   ],
+   "conf": 76.2,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    650,
+    1260,
+    427,
+    115
+   ],
+   "bbox_old": [
+    664,
+    1293,
+    422,
+    118
+   ],
+   "conf": 0.0,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "WASHINGTON, 20535",
+   "chars": 17,
+   "words": 2,
+   "bbox_new": [
+    444,
+    194,
+    258,
+    26
+   ],
+   "bbox_old": [
+    457,
+    230,
+    257,
+    26
+   ],
+   "conf": 94.5,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "December 14, 1971",
+   "chars": 17,
+   "words": 3,
+   "bbox_new": [
+    450,
+    220,
+    256,
+    25
+   ],
+   "bbox_old": [
+    463,
+    256,
+    255,
+    25
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Very yours,",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    447,
+    1222,
+    168,
+    21
+   ],
+   "bbox_old": [
+    463,
+    1261,
+    167,
+    20
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Edgar",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    500,
+    1325,
+    59,
+    19
+   ],
+   "bbox_old": [
+    516,
+    1363,
+    59,
+    19
+   ],
+   "conf": 93.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 44,
+   "page_old": 146,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "SECURITY IN FORMATION",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    709,
+    1364,
+    352,
+    49
+   ],
+   "bbox_old": [
+    724,
+    1399,
+    348,
+    48
+   ],
+   "conf": 96.0,
+   "salience": 20,
+   "band": 1
+  },
+  {
+   "page_new": 398,
+   "page_old": 122,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NATIONAL TO COMBAT",
+   "chars": 18,
+   "words": 3,
+   "bbox_new": [
+    490,
+    470,
+    432,
+    20
+   ],
+   "bbox_old": [
+    511,
+    436,
+    429,
+    20
+   ],
+   "conf": 93.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 398,
+   "page_old": 122,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "55141",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    61,
+    1559,
+    59,
+    13
+   ],
+   "bbox_old": [
+    85,
+    1529,
+    58,
+    13
+   ],
+   "conf": 89.0,
+   "salience": 1,
+   "band": 0
+  },
+  {
+   "page_new": 398,
+   "page_old": 122,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "Matter Anarchist",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    719,
+    572,
+    274,
+    18
+   ],
+   "bbox_old": [
+    740,
+    540,
+    274,
+    19
+   ],
+   "conf": 94.5,
+   "salience": 20,
+   "band": 1
   }
  ],
  "summary": {
   "pages_old": 301,
   "pages_new": 640,
-  "pages_matched": 10,
-  "pages_ok": 4,
-  "ocr_pages": 8,
+  "pages_matched": 18,
+  "pages_ok": 6,
+  "ocr_pages": 12,
   "contents": "different",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 3,
-  "hidden_chars": 35,
+  "hidden_spans": 9,
+  "hidden_chars": 122,
   "image_spans": 1,
   "bands": {
-   "0": 13,
-   "1": 3,
+   "0": 21,
+   "1": 9,
    "2": 0,
    "3": 0
   },

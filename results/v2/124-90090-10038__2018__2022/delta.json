@@ -18,6 +18,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -35,11 +36,22 @@
    "inliers": 377,
    "fit": 0.637,
    "status": "ok",
+   "H": [
+    1.375404,
+    0.004235,
+    -30.992992,
+    -0.021134,
+    1.346084,
+    -112.144179,
+    1e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 51,
     "hide": 44
    },
-   "revealed": 5,
+   "revealed": 4,
    "hidden": 7
   }
  ],
@@ -97,31 +109,6 @@
    "conf": 93.8,
    "salience": 0,
    "band": 0
-  },
-  {
-   "page_new": 1,
-   "page_old": 2,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "FK Act 5",
-   "chars": 8,
-   "words": 3,
-   "bbox_new": [
-    1184,
-    1681,
-    125,
-    35
-   ],
-   "bbox_old": [
-    875,
-    1340,
-    90,
-    27
-   ],
-   "conf": 92.3,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -401,7 +388,7 @@
   "hidden_chars": 0,
   "image_spans": 10,
   "bands": {
-   "0": 3,
+   "0": 2,
    "1": 7,
    "2": 4,
    "3": 0

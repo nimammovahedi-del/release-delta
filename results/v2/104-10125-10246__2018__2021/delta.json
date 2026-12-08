@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,6 +33,17 @@
    "inliers": 1197,
    "fit": 0.958,
    "status": "ok",
+   "H": [
+    0.995966,
+    -0.002732,
+    11.647726,
+    -0.002805,
+    1.007868,
+    -0.038285,
+    -1e-06,
+    -4e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 24,
     "hide": 10

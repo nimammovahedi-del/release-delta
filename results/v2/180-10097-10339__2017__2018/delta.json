@@ -28,6 +28,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -37,11 +38,22 @@
    "inliers": 4353,
    "fit": 0.967,
    "status": "ok",
+   "H": [
+    1.000002,
+    -0.0,
+    0.000179,
+    -1e-06,
+    0.999998,
+    0.001076,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 3,
     "hide": 3
    },
-   "revealed": 3,
+   "revealed": 2,
    "hidden": 0
   },
   {
@@ -51,6 +63,17 @@
    "inliers": 4127,
    "fit": 0.975,
    "status": "ok",
+   "H": [
+    0.999997,
+    0.0,
+    0.002134,
+    6e-06,
+    1.0,
+    -0.002769,
+    0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 6,
     "hide": 2
@@ -65,11 +88,22 @@
    "inliers": 1581,
    "fit": 0.873,
    "status": "ok",
+   "H": [
+    1.000005,
+    -1e-06,
+    0.005455,
+    -0.0,
+    1.000011,
+    -0.004296,
+    -0.0,
+    0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 28,
     "hide": 6
    },
-   "revealed": 21,
+   "revealed": 20,
    "hidden": 0
   },
   {
@@ -79,11 +113,22 @@
    "inliers": 1084,
    "fit": 0.811,
    "status": "ok",
+   "H": [
+    0.999917,
+    -1.1e-05,
+    0.010166,
+    -9e-06,
+    0.999886,
+    0.032634,
+    -0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 19,
     "hide": 0
    },
-   "revealed": 13,
+   "revealed": 12,
    "hidden": 0
   }
  ],
@@ -147,31 +192,6 @@
    "conf": 92.5,
    "salience": 22,
    "band": 1
-  },
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "CIA,",
-   "chars": 4,
-   "words": 1,
-   "bbox_new": [
-    358,
-    725,
-    39,
-    18
-   ],
-   "bbox_old": [
-    357,
-    725,
-    38,
-    18
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 1,
@@ -412,31 +432,6 @@
    "conf": 80.8,
    "salience": 63,
    "band": 2
-  },
-  {
-   "page_new": 2,
-   "page_old": 2,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "Soviet Operations for the CIA,",
-   "chars": 30,
-   "words": 5,
-   "bbox_new": [
-    233,
-    537,
-    441,
-    22
-   ],
-   "bbox_old": [
-    232,
-    537,
-    440,
-    21
-   ],
-   "conf": 95.8,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
   },
   {
    "page_new": 2,
@@ -803,31 +798,6 @@
    "page_old": 7,
    "kind": "revealed",
    "method": "white-out",
-   "text": "John",
-   "chars": 4,
-   "words": 1,
-   "bbox_new": [
-    189,
-    133,
-    58,
-    17
-   ],
-   "bbox_old": [
-    189,
-    132,
-    58,
-    17
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 7,
-   "page_old": 7,
-   "kind": "revealed",
-   "method": "white-out",
    "text": "E. Maury Interview Page six",
    "chars": 27,
    "words": 5,
@@ -1125,7 +1095,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 10,
+   "0": 7,
    "1": 5,
    "2": 15,
    "3": 12

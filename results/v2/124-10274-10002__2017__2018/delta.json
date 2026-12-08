@@ -23,6 +23,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -32,12 +33,23 @@
    "inliers": 1140,
    "fit": 0.954,
    "status": "ok",
+   "H": [
+    1.002214,
+    0.002851,
+    32.688097,
+    0.000394,
+    1.006083,
+    30.452961,
+    3e-06,
+    3e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 1,
     "hide": 3
    },
    "revealed": 1,
-   "hidden": 1
+   "hidden": 0
   }
  ],
  "unmatched_old_pages": [
@@ -356,31 +368,6 @@
   {
    "page_new": 0,
    "page_old": 257,
-   "kind": "hidden",
-   "method": "white-out",
-   "text": "HW 55021",
-   "chars": 8,
-   "words": 2,
-   "bbox_new": [
-    58,
-    1601,
-    97,
-    20
-   ],
-   "bbox_old": [
-    22,
-    1569,
-    98,
-    20
-   ],
-   "conf": 85.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
-  {
-   "page_new": 0,
-   "page_old": 257,
    "kind": "reason-label",
    "method": "label",
    "text": "JFK Act 6 (1) (B)",
@@ -416,7 +403,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 3,
+   "0": 2,
    "1": 0,
    "2": 0,
    "3": 0

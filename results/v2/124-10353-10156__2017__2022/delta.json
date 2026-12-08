@@ -24,6 +24,7 @@
  },
  "dpi": 150,
  "matching": "words",
+ "pairing": 3,
  "contents": "same",
  "page_pairs": [
   {
@@ -33,11 +34,22 @@
    "inliers": 1700,
    "fit": 0.987,
    "status": "ok",
+   "H": [
+    1.002534,
+    5e-06,
+    -0.438521,
+    0.000356,
+    1.000972,
+    -2.512537,
+    -0.0,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 2
    },
-   "revealed": 1,
+   "revealed": 0,
    "hidden": 0
   },
   {
@@ -47,6 +59,17 @@
    "inliers": 2075,
    "fit": 0.997,
    "status": "ok",
+   "H": [
+    1.003753,
+    -0.000539,
+    -0.117364,
+    0.001618,
+    1.001871,
+    -3.285751,
+    1e-06,
+    -0.0,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 2,
     "hide": 2
@@ -61,6 +84,17 @@
    "inliers": 1800,
    "fit": 0.978,
    "status": "ok",
+   "H": [
+    1.005398,
+    0.000983,
+    -1.437305,
+    0.000914,
+    1.003759,
+    -3.175095,
+    2e-06,
+    2e-06,
+    1.0
+   ],
    "changed_areas": {
     "reveal": 4,
     "hide": 5
@@ -74,31 +108,6 @@
  ],
  "unmatched_new_pages": [],
  "spans": [
-  {
-   "page_new": 0,
-   "page_old": 0,
-   "kind": "revealed",
-   "method": "white-out",
-   "text": "the John",
-   "chars": 8,
-   "words": 2,
-   "bbox_new": [
-    1087,
-    220,
-    62,
-    13
-   ],
-   "bbox_old": [
-    1084,
-    221,
-    61,
-    13
-   ],
-   "conf": 96.0,
-   "salience": 0,
-   "band": 0,
-   "flag": "stamp"
-  },
   {
    "page_new": 2,
    "page_old": 2,
@@ -137,7 +146,7 @@
   "hidden_chars": 0,
   "image_spans": 0,
   "bands": {
-   "0": 1,
+   "0": 0,
    "1": 1,
    "2": 0,
    "3": 0
