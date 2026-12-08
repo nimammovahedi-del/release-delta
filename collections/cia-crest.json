@@ -1,0 +1,21 @@
+{
+  "slug": "cia-crest",
+  "name": "CIA CREST",
+  "publisher": "Central Intelligence Agency",
+  "description": "Documents in the CIA's CREST reading room that were declassified more than once, each time with its own redactions. For each document the earliest and the latest released copy are compared.",
+  "image_prefix": "cia-crest",
+  "note": "Phase 1: pairs are discovered from searches on ~20 seed topics, not listed by hand. Version ids are lowercase CIA-RDP ids; dates are the release decision date from the document page, falling back to the document date. If cia.gov blocks the runner, versions.json records it in discover_errors and nothing is evaded.",
+  "discover": {
+    "mode": "crest",
+    "search_url": "https://www.cia.gov/readingroom/search/site/{query}",
+    "topics": ["Stargate", "MKULTRA", "Bay of Pigs", "U-2", "Glomar", "Cuban missile crisis", "Berlin tunnel", "Phoenix program", "Operation Mongoose", "Gulf of Tonkin", "Soviet missile", "Khrushchev", "Castro", "Lumumba", "Guatemala coup", "Iran Mossadegh", "Vietnam estimate", "Able Archer", "Tet offensive", "Project Azorian"],
+    "pages_per_topic": 3,
+    "max_doc_pages": 700,
+    "max_groups": 150,
+    "rule": "Search the reading room for each seed topic (3 result pages each). Group hits by normalized title; for groups with 2+ distinct CIA-RDP ids fetch each document page for its document date and PDF link; regroup by title plus document date and keep groups with 2+ ids (max 150). The earliest and the latest release (by release decision date) are compared. On 403 or a bot challenge discovery stops and records the error.",
+    "sleep_seconds": 1.5
+  },
+  "documents": [],
+  "versions": [],
+  "comparisons": []
+}
