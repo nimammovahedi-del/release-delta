@@ -346,7 +346,7 @@ def build():
 <p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
 <form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
 <div class="colls">{colls_html}<a href="/collections/" class="all">All collections →</a></div></div>
-<div class="hero-doc"><div class="stagewrap">{wipe("fbi-old", "fbi-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
+<div class="hero-doc"><div class="stagewrap">{wipe("fbi-hero-old", "fbi-hero-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
 <a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
 <section class="row c4 stats4" style="padding:0">{home_stats}</section>
 <section class="sect"><div class="sect-h"><h2>Finds worth a look</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
