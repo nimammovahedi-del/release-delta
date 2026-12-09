@@ -34,7 +34,7 @@ BROWSER_UA = {
     "Accept-Language": "en-US,en;q=0.9",
 }
 RETRIES = 3
-CREST_UA = "Overlaid research bot (+https://github.com/nimammovahedi-del/release-delta)"
+CREST_UA = "Covalescent research bot (+https://github.com/nimammovahedi-del/release-delta)"
 FINAL = []              # [final url, status] of the last crest_get
 HONEST_UA = [False]      # vault mode: identify as the research bot on every request, Wayback included
 VAULT_BLOCKED = []       # set when vault.fbi.gov answers 401/403/429 or a non-PDF page; no further live requests

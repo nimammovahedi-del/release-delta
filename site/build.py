@@ -95,7 +95,7 @@ def page(path, title, body, desc=None, active=None):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/site.css?v={VERSION}"></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="/"><i></i>{E(NAME)}</a><nav class="nav">{navh}</nav>
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect x="6" y="10" width="52" height="44" fill="#7CF5B0" stroke="currentColor" stroke-width="4"/><rect x="6" y="10" width="26" height="44" fill="#fff" stroke="currentColor" stroke-width="4"/><rect x="29" y="3" width="6" height="58" fill="currentColor"/></svg>{E(NAME)}</a><nav class="nav">{navh}</nav>
 <form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
