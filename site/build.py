@@ -101,7 +101,7 @@ def page(path, title, body, desc=None, active=None):
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
 <div class="mintblock"><p style="max-width:34em;font-size:18px">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers. More are on the way.</p></div>
 <div><div class="lbl" style="margin-bottom:10px">Explore</div><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
-<div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a></div>
+<div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
 </div><div class="bigmark" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
     out = os.path.join(DIST, path.strip("/"), "index.html") if path != "/" else os.path.join(DIST, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
