@@ -99,10 +99,10 @@ def page(path, title, body, desc=None, active=None):
 <form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
 <main class="wrap">{body}</main>
 <footer class="wrap" style="border-top:var(--line)"><div class="foot">
-<div class="mintblock"><div class="display">{E(NAME)}</div><p style="margin-top:18px;max-width:34em">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers. More are on the way.</p></div>
+<div class="mintblock"><p style="max-width:34em;font-size:18px">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers. More are on the way.</p></div>
 <div><div class="lbl" style="margin-bottom:10px">Explore</div><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
 <div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a></div>
-</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
+</div><div class="bigmark" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
     out = os.path.join(DIST, path.strip("/"), "index.html") if path != "/" else os.path.join(DIST, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w").write(full)
