@@ -468,3 +468,5 @@ a.cc:hover .st{outline-color:var(--paper)}
 }
 .hero-doc .stage.wipe img.old{bottom:auto!important;height:auto!important}
 @media (max-width:1000px){.hero-doc .stage.wipe{max-height:75vh!important;overflow:hidden}}
+/* giant faded wordmark at the foot of every page */
+.bigmark{font-weight:600;letter-spacing:-.065em;line-height:.74;font-size:min(23.5vw,376px);color:#EDEDED;text-align:center;white-space:nowrap;overflow:hidden;padding-top:.12em;height:.7em;border-top:var(--line);user-select:none}
