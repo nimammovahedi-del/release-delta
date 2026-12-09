@@ -1,5 +1,5 @@
 name: site
-# Builds the static site and deploys it to Cloudflare Pages (project "overlaid", unvault account).
+# Builds the static site and deploys it to Cloudflare Pages (project "covalescent", unvault account; the old "overlaid" project redirects to it).
 # Runs on site changes, and after each run that commits new data (delta, pages, summaries).
 on:
   push:
@@ -28,6 +28,16 @@ jobs:
           P=$(python -c "import json;print(json.load(open('site/brand.json'))['pages_project'])")
           npx --yes wrangler@4 pages project list | grep -q "\b$P\b" || npx --yes wrangler@4 pages project create $P --production-branch main
           npx --yes wrangler@4 pages deploy dist --project-name $P --branch main --commit-dirty=true
+      - name: Redirect the old overlaid.pages.dev address
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 605419df56f382e24ff5b0e9f69da85f
+        run: |
+          U=$(python -c "import json;print(json.load(open('site/brand.json'))['site_url'])")
+          mkdir -p /tmp/old/site && cd /tmp/old
+          printf '/* %s/:splat 301\n' "$U" > site/_redirects
+          printf '<!doctype html><meta http-equiv="refresh" content="0;url=%s/">' "$U" > site/index.html
+          npx --yes wrangler@4 pages deploy site --project-name overlaid --branch main --commit-dirty=true
       - name: Smoke test
         run: |
           sleep 20
