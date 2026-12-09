@@ -458,3 +458,13 @@ a.cc:hover .st{outline-color:var(--paper)}
 .hero-doc .stagewrap{overflow:visible;align-items:center;padding:var(--pad)}
 @media (max-width:1000px){.hero-doc .stage.wipe{max-height:none!important}.hero-doc .stagewrap{padding:16px}}
 .hero-a{height:auto!important;max-height:none!important;min-height:0!important}
+/* hero sizing option 1 (Nima 2026-12-08): top section fits one screen on desktop */
+@media (min-width:1001px){
+.hero-a{height:calc(100vh - 56px)!important;min-height:620px!important;max-height:900px!important;overflow:hidden}
+.hero-doc .stagewrap{flex:1;min-height:0;padding:var(--pad);align-items:stretch}
+.hero-doc .stage.wipe{height:100%;max-height:100%!important;overflow:hidden}
+.hero-copy{gap:18px}.hero-copy .display{font-size:min(15cqi,104px)!important}
+.colls a,.colls .soon{padding:6px 0!important}
+}
+.hero-doc .stage.wipe img.old{bottom:auto!important;height:auto!important}
+@media (max-width:1000px){.hero-doc .stage.wipe{max-height:75vh!important;overflow:hidden}}
