@@ -428,3 +428,18 @@
     run();
   }
 })();
+
+/* hub tabs, pill filters, record filter rail */
+document.querySelectorAll('[data-tabs]').forEach(function(g){var bs=g.querySelectorAll('[role=tab]');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected',x===b);var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=x!==b;});});});});
+document.querySelectorAll('[data-filter]').forEach(function(g){var bs=g.querySelectorAll('.pill');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var y=b.dataset.y;document.querySelectorAll('[data-y]').forEach(function(el){if(el.classList.contains('pill'))return;el.hidden=!!y&&el.dataset.y!==y;});});});});
+
+(function(){var X=document.getElementById('cdata');if(!X)return;var M=X.dataset.mode,D=JSON.parse(X.textContent),L=document.getElementById('clist'),C=document.getElementById('ccount'),P=document.getElementById('cmore'),n=20;
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var KN={names:'People',code:'Code names',places:'Places',numbers:'Numbers',other:'Other'},BN={3:'Major',2:'Notable'};
+function sel(nm){return [].map.call(document.querySelectorAll('input[name='+nm+']:checked'),function(i){return i.value})}
+function draw(){var b=sel('b'),y=sel('y'),k=sel('k'),a=sel('a'),q=document.getElementById('cq').value.toUpperCase();
+var R=D.filter(function(d){return(!b.length||b.indexOf(String(d.b))>=0)&&(!y.length||d.y.some(function(v){return y.indexOf(v)>=0}))&&(!k.length||d.k.some(function(v){return k.indexOf(v)>=0}))&&(!a.length||a.indexOf(d.a)>=0)&&(!q||(d.t+' '+d.q.join(' ')).toUpperCase().indexOf(q)>=0)});
+C.textContent=R.length.toLocaleString()+' records';
+L.innerHTML=R.slice(0,n).map(function(d){return '<div class="grp"><div class="gh"><a href="'+d.u+'">'+esc(d.t)+'</a><span class="chip b'+d.b+'">'+BN[d.b]+'</span></div><div class="gm">'+d.id+' · '+esc(d.a)+' · '+d.y.join(', ')+' · '+d.n+' passage'+(d.n>1?'s':'')+' · '+d.k.map(function(x){return KN[x]}).join(', ')+'</div><ul>'+d.q.map(function(t){return '<li><span class="q '+M+'">'+esc(t)+'</span></li>'}).join('')+'</ul></div>'}).join('');
+P.hidden=R.length<=n;}
+document.querySelectorAll('.rail input').forEach(function(i){i.addEventListener('input',function(){n=20;draw()})});P.addEventListener('click',function(){n+=20;draw()});draw();})();

@@ -3,6 +3,7 @@ Usage: python site/build.py   (run from the repo root)"""
 import collections, datetime, html, json, os, re, shutil, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
 import records
+import lists
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
@@ -179,10 +180,7 @@ def page(path, title, body, desc=None, active=None, full=False):
 <a class="mi ms" href="/search/" aria-label="Search">{mag}</a><button class="mi mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button></div>
 <nav class="mnav" id="mnav" aria-label="Menu" hidden><div class="w"><form action="/search/" role="search"><input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>{mnav}</div></nav></header>
 <main id="main"{"" if full else ' class="w pgw"'}>{body}</main>
-<footer class="foot"><div class="w cols"><div><a class="logo" href="/">{mark_svg(28)}{E(NAME)}</a><p class="mu">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers.</p></div>
-<div><h4>Explore</h4><a href="/collections/">Collections</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/names/">People</a><a href="/topics/">Topics</a><a href="/timeline/">Timeline</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
-<div><h4>About</h4><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
-</div><div class="big" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
+{lists.footer_html(mark_svg, E(NAME))}<script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
     out = os.path.join(DIST, path.strip("/"), "index.html") if path != "/" else os.path.join(DIST, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w").write(full_html)
@@ -422,7 +420,6 @@ def build():
 <div class="stat mint"><span class="lbl">Records with a notable reveal</span><b data-count="{len(top_reveals)}">{len(top_reveals):,}</b></div></section>
 <section class="sect"><table class="tbl">{head_row}<tbody>{reveal_rows(top_reveals[:500])}</tbody></table>
 <div class="pager"><span class="muted">Showing the top 500.</span><a class="btn ghost" href="/browse/?band=2">Browse all of them</a></div></section>"""
-    page("/reveals/", f"Biggest reveals · {NAME}", rv, active="/reveals/")
 
     # ---------- hidden ----------
     hrows = []
@@ -436,7 +433,6 @@ def build():
 <p class="lead" style="margin-top:18px">Text that could be read in an earlier release but is covered in a later one. Some of these are real re-redactions; some are scan or stamp differences. Open the page and drag across it to check.</p></div>
 <div class="stat coral"><span class="lbl">Records with something hidden again</span><b data-count="{len(hid_recs)}">{len(hid_recs):,}</b></div></section>
 <section class="sect"><table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Importance</th><th>Passages</th><th class="hide-xs">What was covered</th></tr></thead><tbody>{''.join(hrows)}</tbody></table></section>"""
-    page("/hidden/", f"Hidden again · {NAME}", hd, active="/hidden/")
 
     # ---------- release pages: what each JFK release revealed and covered ----------
     rel_urls = []
@@ -978,9 +974,7 @@ def build():
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /lab/\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
     page("/404/", f"Not found · {NAME}", '<section class="cta"><div class="display up">Not found</div><p class="lead" style="margin-top:20px">That page does not exist. Try the search.</p><form class="searchbar" action="/search/"><input name="q" aria-label="Search"><button class="btn">Search</button></form></section>')
     shutil.move(os.path.join(DIST, "404/index.html"), os.path.join(DIST, "404.html")); os.rmdir(os.path.join(DIST, "404"))
-    if os.environ.get("LAB"):
-        import lab
-        lab.run({**globals(), **locals()})
+    lists.run({**globals(), **locals()})
     nfiles = sum(len(f) for _, _, f in os.walk(DIST))
     print(f"{len(recs)} record pages, {len(shards)} search shards, {nfiles} files")
     if nfiles > 19500:
