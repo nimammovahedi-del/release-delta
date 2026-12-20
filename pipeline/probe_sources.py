@@ -32,47 +32,10 @@ def pdf_links(html, base):
     return sorted(links)
 
 
-jfk = set(json.load(open(os.path.join(ROOT, "index/meta.json"))))
-for name, url in (("rfk", "https://www.archives.gov/research/rfk"), ("mlk", "https://www.archives.gov/research/mlk")):
-    st, final, body = get(url)
-    html = body.decode("utf-8", "replace")
-    pages = sorted({urllib.parse.urljoin(url, h) for h in re.findall(r'href="([^"]*/research/%s/[^"#]*)"' % name, html)})
-    res = {"status": st, "final": final, "bytes": len(body), "subpages": pages[:60]}
-    links = pdf_links(html, url)
-    for p in pages[:40]:
-        if p.rstrip("/") == url.rstrip("/"):
-            continue
-        time.sleep(1.5)
-        s2, _, b2 = get(p)
-        if s2 == 200:
-            links += pdf_links(b2.decode("utf-8", "replace"), p)
-    links = sorted(set(links))
-    by_tranche = collections.defaultdict(list)
-    for l in links:
-        m = re.search(r"/releases/(\d{4})/(\d{4})/", l)
-        by_tranche["/".join(m.groups()) if m else "other"].append(l)
-    rifs = {r for l in links for r in RIF.findall(l)}
-    fn = collections.defaultdict(set)
-    for t, ls in by_tranche.items():
-        for l in ls:
-            fn[l.rsplit("/", 1)[-1].lower()].add(t)
-    res.update({"pdfs": len(links), "tranches": {t: len(v) for t, v in by_tranche.items()},
-                "sample": links[:15], "rif_in_filename": len(rifs), "rif_in_jfk_index": len(rifs & jfk),
-                "rif_sample": sorted(rifs)[:20], "rif_jfk_sample": sorted(rifs & jfk)[:20],
-                "same_filename_in_2plus_tranches": sum(len(v) > 1 for v in fn.values()),
-                "same_filename_sample": [k for k, v in fn.items() if len(v) > 1][:20]})
-    OUT[name] = res
-    with open(os.path.join(ROOT, f"runs/probe-{name}-links.txt"), "w") as f:
-        f.write("\n".join(links))
-
-st, final, body = get("https://www.cia.gov/readingroom/search/site/vietnam")
-OUT["crest_search"] = {"status": st, "final": final, "bytes": len(body), "has_results": b"/readingroom/document/" in body}
-time.sleep(1.5)
-st, final, body = get("https://www.cia.gov/readingroom/document/cia-rdp80b01676r001900160013-3")
-OUT["crest_document"] = {"status": st, "final": final, "bytes": len(body), "has_pdf": b".pdf" in body}
-
-q = urllib.parse.urlencode([("q", "collection:cia-collection"), ("fl[]", "identifier"), ("fl[]", "title"), ("fl[]", "date"),
-                            ("rows", "2000"), ("page", "1"), ("output", "json")])
+if os.environ.get("PROBE_NARA") == "1":
+    pass
+q = urllib.parse.urlencode([("q", "collection:cia-collection AND identifier:CIA-RDP*"), ("fl[]", "identifier"), ("fl[]", "title"), ("fl[]", "date"),
+                            ("rows", "10000"), ("page", "1"), ("output", "json")])
 st, final, body = get("https://archive.org/advancedsearch.php?" + q, 180)
 ia = {"status": st, "bytes": len(body)}
 try:
@@ -85,14 +48,15 @@ try:
         t = re.sub(r"[^a-z0-9 ]", "", str(d.get("title", "")).lower()).strip()
         if len(t) > 25:
             groups[(t, str(d.get("date", ""))[:10])].append(d["identifier"])
+    ia["title_only_dups"] = sum(1 for v in collections.Counter(re.sub(r"[^a-z0-9 ]", "", str(d.get("title", "")).lower()).strip() for d in docs).values() if v > 1)
     dups = [(k, v) for k, v in groups.items() if len(v) > 1]
-    ia["dup_groups_in_first_2000"] = len(dups)
+    ia["dup_groups_in_first_10000"] = len(dups)
     ia["dup_sample"] = [{"title": k[0], "date": k[1], "ids": v[:4]} for k, v in dups[:15]]
 except Exception as e:  # noqa: BLE001
     ia["error"] = repr(e)[:300]
     ia["body"] = body[:300].decode("utf-8", "replace")
 OUT["archive_org_crest"] = ia
 
-with open(os.path.join(ROOT, "runs/probe-sources.json"), "w") as f:
+with open(os.path.join(ROOT, "runs/probe-crest.json"), "w") as f:
     json.dump(OUT, f, indent=1)
 print(json.dumps(OUT, indent=1)[:6000])
