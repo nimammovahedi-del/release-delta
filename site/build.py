@@ -180,7 +180,7 @@ def page(path, title, body, desc=None, active=None, full=False):
 <nav class="mnav" id="mnav" aria-label="Menu" hidden><div class="w"><form action="/search/" role="search"><input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>{mnav}</div></nav></header>
 <main id="main"{"" if full else ' class="w pgw"'}>{body}</main>
 <footer class="foot"><div class="w cols"><div><a class="logo" href="/">{mark_svg(28)}{E(NAME)}</a><p class="mu">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers.</p></div>
-<div><h4>Explore</h4><a href="/collections/">Collections</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
+<div><h4>Explore</h4><a href="/collections/">Collections</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/names/">People</a><a href="/topics/">Topics</a><a href="/timeline/">Timeline</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
 <div><h4>About</h4><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
 </div><div class="big" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
     out = os.path.join(DIST, path.strip("/"), "index.html") if path != "/" else os.path.join(DIST, "index.html")
@@ -379,7 +379,7 @@ def build():
     nrel = len(jfk["releases"])
     page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
 <h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
-<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/round-trips/">Round trips</a><a class="btn" href="/files/">File numbers</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
+<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div><p class="xby"><span class="mu">Explore by</span> <a href="/names/">People</a> <a href="/topics/">Topics</a> <a href="/timeline/">Timeline</a> <a href="/files/">File numbers</a> <a href="/round-trips/">Round trips</a></p></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
 <section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to see its page.</p></div>{ag_bars}</div></section>
@@ -722,6 +722,45 @@ def build():
 <table class="tbl"><thead><tr><th>File</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{frow}</tbody></table>""",
          desc="CIA and FBI case files in the JFK collection, and what changed in each.", active="/collections/")
     rel_urls += ["/files/"] + file_urls
+
+    # ---------- timeline: when the records were written ----------
+    def _yr(r):
+        m = re.search(r"(19[3-9]\d|20[0-2]\d)", r["meta"].get("date") or "")
+        return int(m.group(1)) if m else None
+    yrev, yrec = {}, {}
+    for r in recs:
+        y = _yr(r)
+        if y:
+            yrec[y] = yrec.get(y, 0) + 1
+    for f, r, c in reveals:
+        y = _yr(r)
+        if y:
+            yrev[y] = yrev.get(y, 0) + 1
+    tl = []
+    for d in range(1940, 2020, 10):
+        ys = [y for y in range(d, d + 10)]
+        nrec = sum(yrec.get(y, 0) for y in ys)
+        if nrec < 20:
+            continue
+        ymax = max([yrev.get(y, 0) for y in ys] + [1])
+        bars = '<div class="bars">' + "".join(
+            f'<div class="r"><div><b>{y}</b> <span class="mu">{yrec.get(y, 0):,} record{"" if yrec.get(y, 0) == 1 else "s"}</span></div><div class="t"><i style="width:{100 * yrev.get(y, 0) / ymax:.2f}%"></i></div><div class="n">{yrev.get(y, 0):,}</div></div>'
+            for y in ys if yrec.get(y)) + "</div>"
+        seen_, top = set(), []
+        for f, r, c in reveals:
+            if _yr(r) in ys and r["rif"] not in seen_:
+                seen_.add(r["rif"])
+                top.append((f, r, c))
+            if len(top) == 8:
+                break
+        tl.append(f'<section class="sect" id="d{d}"><div class="sect-h"><h2>The {d}s</h2><span class="lbl hide-xs">{nrec:,} records written</span></div>'
+                  f'<p class="muted" style="margin-bottom:16px">Notable and major passages revealed, by the year the record was written.</p>{bars}'
+                  + (f'<table class="tbl" style="margin-top:28px">{head_row}<tbody>{reveal_rows(top)}</tbody></table>' if top else "") + "</section>")
+    jump = " ".join(f'<a class="btn" href="#d{d}">{d}s</a>' for d in range(1940, 2020, 10) if f'id="d{d}"' in "".join(tl))
+    page("/timeline/", f"Timeline · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Timeline</span></p>
+<h1>Timeline</h1><p class="lede">The JFK files sorted by when each record was written, from the Second World War to the 1990s review board, with the biggest reveals from each decade.</p><div class="acts">{jump}</div></section>
+{"".join(tl)}""", desc="What the JFK releases revealed, decade by decade, by the year each record was written.", active="/collections/")
+    rel_urls.append("/timeline/")
 
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
