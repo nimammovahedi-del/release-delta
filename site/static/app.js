@@ -38,6 +38,39 @@
     sl.addEventListener("input", function () { old.style.clipPath = "inset(0 " + (100 - sl.value) + "% 0 0)"; h.style.left = sl.value + "%"; });
   });
 
+  /* ---- landing wipe: drag 1:1, a short spring nudge on load shows that it moves ---- */
+  $$(".xwipe").forEach(function (w) {
+    var r = $("input", w), stop = false;
+    function set(x) { w.style.setProperty("--x", x + "%"); }
+    r.addEventListener("input", function () { stop = true; set(r.value); });
+    r.addEventListener("pointerdown", function () { stop = true; w.classList.add("drag"); });
+    ["pointerup", "pointercancel", "blur"].forEach(function (ev) { r.addEventListener(ev, function () { w.classList.remove("drag"); }); });
+    if (reduce || !w.classList.contains("hint")) return;
+    var t0 = null, started = false;
+    function step(t) {
+      if (stop) return;
+      if (t0 === null) t0 = t;
+      var s = (t - t0) / 1000 - 0.6;
+      if (s < 0) { requestAnimationFrame(step); return; }
+      var x = 50 + 16 * Math.exp(-4.2 * s) * Math.sin(9 * s);
+      set(x); r.value = x;
+      if (s < 1.6) requestAnimationFrame(step); else { set(50); r.value = 50; }
+    }
+    function go() { if (!started) { started = true; requestAnimationFrame(step); } }
+    if ("IntersectionObserver" in window) {
+      var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { threshold: 0.5 });
+      o.observe(w);
+    } else go();
+  });
+
+  /* ---- phone menu ---- */
+  var mb = $(".mb"), mn = $("#mnav");
+  if (mb && mn) mb.addEventListener("click", function () {
+    var open = mb.getAttribute("aria-expanded") !== "true";
+    mb.setAttribute("aria-expanded", open); mn.hidden = !open;
+    if (open) { var i = $("input", mn); if (i) i.focus(); }
+  });
+
   /* ---- whole table rows act as links ---- */
   document.addEventListener("click", function (e) {
     var tr = e.target.closest && e.target.closest("tr.go[data-href]");
@@ -145,7 +178,7 @@
         '<div class="ig">' + ib('data-z="-1"', "zout", "Smaller") + '<span class="zl" id="zl">' + Math.round(state.zoom * 100) + "%</span>" + ib('data-z="1"', "zin", "Larger") + "</div>" +
         '<div class="ig end">' + ib('id="bx"', "boxes", "Show boxes", state.boxes) + ib('id="fsb"', "fs", "Full screen") + "</div>" +
         '</div><div class="thumbs" id="thumbs">' + thumbs + '</div></div><div class="stagewrap" id="stagewrap"></div></div>' +
-        '<div class="findings"><div class="ffilter">' +
+        '<div class="findings"><div class="fhead"><h2>What changed</h2><span>' + fmt(c.findings.length) + (c.findings.length === 1 ? " passage" : " passages") + '</span></div><div class="ffilter">' +
         btn("all", "All " + c.findings.length) + btn("big", "Major + notable " + nB) + btn("r", "Revealed " + nR) + (nH ? btn("h", "Hidden again " + nH) : "") +
         '</div><div class="flist" id="flist"></div></div>';
       function btn(k, t) { return '<button data-f="' + k + '" aria-pressed="' + (state.filter === k) + '">' + t + "</button>"; }
@@ -289,7 +322,7 @@
       sw.style.setProperty("--z", state.zoom);
       if (state.page == null) { sw.innerHTML = '<div class="noimg"><p class="lbl plain">No page-level changes to show</p></div>'; mark(null); return; }
       var list = state.view === "all" ? ps : [state.page];
-      sw.innerHTML = list.map(pageHTML).join("") + '<p class="lbl plain muted vhint">' + (state.mode === "wipe" ? "Drag across a page to wipe between releases. " : "") + "Click a box to read its text. Green: revealed. Coral: hidden again. Arrow keys change page.</p>";
+      sw.innerHTML = list.map(pageHTML).join("") + '<p class="lbl plain muted vhint">' + (state.mode === "wipe" ? "Drag across a page to wipe between releases. " : "") + "Click a box to read its text. Green: revealed. Orange: hidden again. Arrow keys change page.</p>";
       $$(".wipe-st", sw).forEach(function (st) {
         var sl = $(".slider", st);
         var set = function (v) { state.pos = v; $(".old", st).style.clipPath = "inset(0 " + (100 - v) + "% 0 0)"; $(".handle", st).style.left = v + "%"; };

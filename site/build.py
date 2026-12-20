@@ -84,28 +84,108 @@ def kc(k):
     return "h" if k in ("h", "hi") else "r"
 
 
-def page(path, title, body, desc=None, active=None):
+# ---------- Overlain look (Combined v2, Pearl blue) ----------
+C_INK, C_MU, C_LN, C_SO, C_RV, C_RVI, C_HD, C_HDI, C_ACC = "#0F172A", "#55606E", "#E1E5EB", "#F3F5F8", "#A7F3D0", "#047857", "#FDBA74", "#9A3412", "#2563EB"
+NUMWORD = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}
+
+
+def mark_svg(sz=28, ink="currentColor", bg="#fff", acc=C_ACC, extra=' class="mark" aria-hidden="true"'):
+    """Logo D27 "Split year": a page split on its diagonal, the earlier copy dark and barred, the later copy light and readable."""
+    ln = lambda x, y, w, c: f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="2.5" fill="{c}"/>'
+    s = f'<path d="M6 6h52v52z" fill="{bg}" stroke="{ink}" stroke-width="2.5"/><path d="M6 6v52h52z" fill="{ink}"/>'
+    s += "".join(ln(10, y + 4, round((y - 6) * .7, 1), bg) for y in (18, 26, 34, 42))
+    s += "".join(ln(26 + i * 6, y, 24 - i * 6, acc if i == 1 else ink) for i, y in enumerate((14, 22, 30)))
+    return f'<svg{extra} viewBox="0 0 64 64" width="{sz}" height="{sz}">{s}</svg>'
+
+
+def flow_svg(n_rev, n_hid):
+    def P(x, y, w, h, lines):
+        out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff" stroke="{C_INK}" stroke-width="1.5"/>'
+        for i, (f, c) in enumerate(lines):
+            out += f'<rect x="{x + 6}" y="{y + 8 + i * 7}" width="{(w - 12) * f:.1f}" height="3.5" fill="{c or C_INK}"{"" if c else " opacity=\".75\""}/>'
+        return out
+    L = lambda *a: [(x, None) if not isinstance(x, tuple) else x for x in a]
+    INK, RV, HD = C_INK, C_RV, C_HD
+    def node(x, step, title, c1, c2, art):
+        return (f'<g><rect class="nd" x="{x}" y="40" width="180" height="250"/>{art}<text class="t3" x="{x + 16}" y="32">{step}</text>'
+                f'<text class="t1" x="{x + 16}" y="226">{title}</text><text class="t2" x="{x + 16}" y="248">{c1}</text><text class="t2" x="{x + 16}" y="266">{c2}</text></g>')
+    a1 = (P(36, 92, 56, 74, L(1, .7, (1, INK), .8, .5)) + '<text class="t3" x="40" y="182">2017</text>' + P(66, 80, 56, 74, L(1, .7, (1, RV), .8, .5)) +
+          P(96, 68, 56, 74, L(1, .7, (1, RV), (.8, HD), .5)) + '<text class="t3" x="116" y="62">2022</text>')
+    six = L(1, .8, (1, INK), .6, 1, .9)
+    a2 = P(238, 72, 56, 90, six) + P(326, 72, 56, 90, six) + "".join(f'<path d="M294 {81.5 + i * 7}H326" stroke="{INK}" stroke-width="1" stroke-dasharray="2 2"/>' for i in range(6)) + '<text class="t3" x="244" y="182">p.4 ↔ p.4</text>'
+    a3 = (P(446, 70, 80, 104, L(1, .8, (1, INK), .6, 1, .9, 1, .7, (1, INK), .8, .9, .6)) +
+          f'<rect x="466" y="82" width="80" height="104" fill="{RV}" opacity=".35" stroke="{INK}" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="472" y="92" width="68" height="4" fill="{C_RVI}"/><rect x="472" y="148" width="68" height="4" fill="{C_RVI}"/>')
+    a4 = (P(662, 70, 96, 112, L(1, .8, .9, .6, (1, RV), .9, 1, .7, .9, (.8, HD), .9, .6, .8)) +
+          f'<circle cx="742" cy="108" r="22" fill="none" stroke="{INK}" stroke-width="3"/><path d="M758 124l14 14" stroke="{INK}" stroke-width="5"/><text class="t3" x="666" y="200">2 areas read</text>')
+    def out(y, col, lab, n, dash=False):
+        dd = ' stroke-dasharray="5 4"' if dash else ""
+        return (f'<g><rect class="nd" x="880" y="{y}" width="190" height="78"{dd}/><rect x="896" y="{y + 16}" width="14" height="14" fill="{col}"/>'
+                f'<text class="t1" x="918" y="{y + 28}">{lab}</text><text class="num{" dim" if dash else ""}" x="896" y="{y + 64}">{n}</text></g>')
+    fin = ('<g><rect class="nd" x="1110" y="40" width="170" height="250"/><text class="t3" x="1126" y="32">Step 6</text>' +
+           "".join(f'<text class="t2" x="1126" y="{78 + i * 30}">{l}</text><rect x="1186" y="{68 + i * 30}" width="{78 * w:.1f}" height="12" fill="{RV}"/>' for i, (l, w) in enumerate([("Major", .95), ("Notable", .65), ("Minor", .35)])) +
+           f'<rect x="1126" y="160" width="138" height="40" fill="{C_SO}" stroke="{C_LN}"/><rect x="1192" y="154" width="3" height="52" fill="{INK}"/><rect x="1186" y="174" width="15" height="12" fill="{INK}"/>'
+           '<text class="t1" x="1126" y="236">Ranked and shown</text><text class="t2" x="1126" y="258">Most important first,</text><text class="t2" x="1126" y="276">with a slider</text></g>')
+    return ('<svg class="flowsvg" viewBox="0 -10 1290 320" role="img" aria-label="Flow chart: collect every release, match the pages, overlay them, read only what changed, sort each change into revealed, hidden again or unchanged, then rank and show.">'
+            '<path class="cn" d="M200 165H230"/><path class="cn" d="M410 165H440"/><path class="cn" d="M620 165H650"/>'
+            '<path class="cn" d="M830 165C855 165 855 79 880 79"/><path class="cn" d="M830 165C855 165 855 165 880 165"/><path class="cn mu" d="M830 165C855 165 855 251 880 251"/>'
+            '<path class="cn" d="M1070 79C1090 79 1090 140 1110 140"/><path class="cn" d="M1070 165C1090 165 1090 165 1110 165"/>'
+            + node(20, "Step 1", "Collect every release", "Each public version,", "archived or saved", a1)
+            + node(230, "Step 2", "Match the pages", "Page 4 in 2017 is found", "in 2018, even if it moved", a2)
+            + node(440, "Step 3", "Overlay them", "Pixel by pixel, so only", "the differences stand out", a3)
+            + node(650, "Step 4", "Read the changes", "Text is read only in", "the areas that changed", a4)
+            + '<text class="t3" x="880" y="32">Step 5 · sort each change</text>'
+            + out(40, RV, "Revealed", f"{n_rev:,}") + out(126, HD, "Hidden again", f"{n_hid:,}") + out(212, C_LN, "Unchanged", "skipped", True)
+            + fin + "</svg>")
+
+
+def flow_list(n_rev, n_hid):
+    st = [("Step 1", "Collect every release", "Each public version, archived or saved."), ("Step 2", "Match the pages", "Page 4 in 2017 is found in 2018, even if it moved."),
+          ("Step 3", "Overlay them", "Pixel by pixel, so only the differences stand out."), ("Step 4", "Read the changes", "Text is read only in the areas that changed.")]
+    return ('<ol class="flowm">' + "".join(f"<li><small>{a}</small><b>{b}</b><p>{c}</p></li>" for a, b, c in st) +
+            f'<li><small>Step 5</small><b>Sort each change</b><div class="outs"><span><span><i class="k krv"></i>Revealed</span><em>{n_rev:,}</em></span>'
+            f'<span><span><i class="k khd"></i>Hidden again</span><em>{n_hid:,}</em></span><span class="dim"><span>Unchanged</span><em>skipped</em></span></div></li>'
+            '<li><small>Step 6</small><b>Ranked and shown</b><p>Most important first, with a slider on the page.</p></li></ol>')
+
+
+def xwipe(base, a, b, alt, cls="", link=None):
+    """Two releases of one page; drag to wipe. The older copy sits underneath, the newer copy is clipped from the left at --x."""
+    return (f'<div class="xwipe {cls}"><img src="/static/feature/{base}-old.webp" alt="{E(alt)}, {a} release" width="1200" height="1270">'
+            f'<div class="nw"><img src="/static/feature/{base}-new.webp" alt="{E(alt)}, {b} release" width="1200" height="1270"></div><div class="bar"></div>'
+            f'<span class="tg a">{a}</span><span class="tg b">{b}</span>'
+            f'<input type="range" min="0" max="100" value="50" step="0.1" aria-label="Wipe between the {a} and {b} releases"></div>')
+
+
+def nums_html(items):
+    return '<div class="nums">' + "".join(f'<div><b data-count="{v}">{v:,}</b><span>{E(l)}</span></div>' for v, l in items) + "</div>"
+
+
+def page(path, title, body, desc=None, active=None, full=False):
     desc = desc or BRAND["tagline"]
-    nav = [("/collections/", "Collections"), ("/reveals/", "Reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse")]
-    navh = "".join(f'<a href="{u}"{" aria-current=page" if u == active else ""}>{t}</a>' for u, t in nav)
-    full = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)}</title><meta name="description" content="{E(desc)}">
+    nav = [("/collections/", "Collections"), ("/reveals/", "Biggest reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse records")]
+    navh = "".join(f'<a href="{u}"{" aria-current=page class=on" if u == active else ""}>{t}</a>' for u, t in nav)
+    mnav = "".join(f'<a href="{u}">{t}</a>' for u, t in nav + [("/how/", "How it works")])
+    mag = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l5 5"/></svg>'
+    full_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="theme-color" content="#EEF2FA">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:type" content="website">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/site.css?v={VERSION}"></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="/"><svg class="mark" viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect x="6" y="10" width="52" height="44" fill="#7CF5B0" stroke="currentColor" stroke-width="4"/><rect x="6" y="10" width="26" height="44" fill="#fff" stroke="currentColor" stroke-width="4"/><rect x="29" y="3" width="6" height="58" fill="currentColor"/></svg>{E(NAME)}</a><nav class="nav">{navh}</nav>
-<form class="hsearch" action="/search/" role="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input name="q" placeholder="Search names, agencies, record numbers" aria-label="Search"></form></div></header>
-<main class="wrap">{body}</main>
-<footer class="wrap" style="border-top:var(--line)"><div class="foot">
-<div class="mintblock"><p style="max-width:34em;font-size:18px">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers. More are on the way.</p></div>
-<div><div class="lbl" style="margin-bottom:10px">Explore</div><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
-<div><div class="lbl" style="margin-bottom:10px">About</div><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
-</div><div class="bigmark" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="w"><a class="logo" href="/" aria-label="{E(NAME)} home">{mark_svg(28)}{E(NAME)}</a><nav class="nav" aria-label="Main">{navh}</nav>
+<form class="hs" action="/search/" role="search">{mag}<input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>
+<a class="cta" href="/how/"{" aria-current=page" if active == "/how/" else ""}>How it works</a>
+<a class="mi ms" href="/search/" aria-label="Search">{mag}</a><button class="mi mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button></div>
+<nav class="mnav" id="mnav" aria-label="Menu" hidden><div class="w"><form action="/search/" role="search"><input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>{mnav}</div></nav></header>
+<main id="main"{"" if full else ' class="w pgw"'}>{body}</main>
+<footer class="foot"><div class="w cols"><div><a class="logo" href="/">{mark_svg(28)}{E(NAME)}</a><p class="mu">{E(BRAND['tagline'])} Collections so far: the JFK Assassination Records, the Epstein files, the Mueller report and the Pentagon Papers.</p></div>
+<div><h4>Explore</h4><a href="/collections/">Collections</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse every record</a><a href="/search/">Search</a></div>
+<div><h4>About</h4><a href="/how/">How it works</a><a href="https://www.archives.gov/research/jfk" rel="noopener">National Archives JFK collection</a><a href="https://github.com/nimammovahedi-del/release-delta" rel="noopener">Source code</a><a href="mailto:contactunvault@gmail.com">Corrections: contactunvault@gmail.com</a></div>
+</div><div class="big" aria-hidden="true">{E(NAME)}</div></footer><script src="/static/app.js?v={VERSION}" defer></script></body></html>"""
     out = os.path.join(DIST, path.strip("/"), "index.html") if path != "/" else os.path.join(DIST, "index.html")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    open(out, "w").write(full)
+    open(out, "w").write(full_html)
 
 
 def rel_pair(c):
@@ -118,6 +198,7 @@ def build():
         shutil.rmtree(DIST)
     os.makedirs(DIST)
     shutil.copytree(os.path.join(ROOT, "site/static"), os.path.join(DIST, "static"))
+    open(os.path.join(DIST, "static/favicon.svg"), "w").write(mark_svg(64, C_INK, "#fff", C_ACC, ' xmlns="http://www.w3.org/2000/svg"'))
     for f in ("_headers", "_redirects"):
         if os.path.exists(os.path.join(ROOT, "site", f)):
             shutil.copy(os.path.join(ROOT, "site", f), DIST)
@@ -207,48 +288,7 @@ def build():
         for y in ["2017", "2018", "2021", "2022", "2023", "2025"])
     rel_section = f"""<section class="sect"><div class="sect-h"><h2>Release by release</h2><span class="lbl hide-xs">Notable and major changes that each release brought</span></div><div class="tl6">{rel_cols}</div></section>"""
 
-    # ---------- home ----------
-    stats = [("Records compared", totals["records_compared"], ""), ("Pages lined up", totals["pages"], "mint"),
-             ("Passages revealed", totals["revealed"], "dark"), ("Passages hidden again", n_hidden_text, "coral")]
-    stat_html = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in stats)
-    hid_cards = []
-    for rif, (r, c, fs) in list(hid_recs.items())[:12]:
-        f = next((x for x in fs if x["k"] == "h" and len(x["t"]) >= 6), None)
-        if not f:
-            continue
-        hid_cards.append(f'<a class="hcard" href="/r/{rif}/#{c["old"]}-{c["new"]}"><span class="lbl">{c["old"]} → {c["new"]} · {E(agency(r["meta"]))}</span>'
-                         f'<blockquote><span>“{E(short(f["t"], 140))}”</span></blockquote><span class="muted" style="margin-top:auto">Shown in {c["old"]}, covered in {c["new"]}. {E(short(title_of(r), 80))}</span></a>')
-        if len(hid_cards) == 3:
-            break
-    icons = [
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14" fill="#7CF5B0" stroke="none"/><rect x="8" y="44" width="56" height="14"/><rect x="8" y="68" width="68" height="14"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="20" width="80" height="14"/><rect x="8" y="44" width="56" height="14" fill="#FF6B4A" stroke="none"/><rect x="8" y="68" width="68" height="14"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="60" width="18" height="28"/><rect x="38" y="36" width="18" height="52"/><rect x="68" y="8" width="18" height="80" fill="#7CF5B0" stroke="none"/></svg>',
-        '<svg viewBox="0 0 96 96" fill="none" stroke="currentColor"><rect x="8" y="8" width="52" height="68"/><rect x="36" y="20" width="52" height="68" fill="#111111" stroke="#fff"/><path d="M48 54h28M48 64h20" stroke="#7CF5B0"/></svg>']
-    how_cards = [("01", "Revealed", "Text that was blacked out or whited out in the older release and can be read in the newer one. Shown in green."),
-                 ("02", "Hidden again", "Text you could read in the older release that the newer release covers up. Rare, and worth a look. Shown in coral."),
-                 ("03", "Importance", "Every change gets a score. Names, file numbers, agencies and long passages score higher. Major, Notable and Minor sort the rest from noise."),
-                 ("04", "Check the page", "Each change links to the page itself. Drag across it to wipe between the two releases, and open the originals at the National Archives.")]
-    cards = "".join(f'<div class="card"><span class="num">{n}</span><h3>{t}</h3><p>{d}</p>{icons[i]}</div>' for i, (n, t, d) in enumerate(how_cards))
-    pairs_html = "".join(f'<tr class="go" data-href="/browse/?rel={k}"><td class="mono">{k.replace(">", " → ")}</td><td style="text-align:right" class="mono">{v:,} records</td></tr>'
-                         for k, v in sorted(pair_counts.items(), key=lambda x: -x[1]) if v >= 5)
-    def wipe(old, new, a, b, pos=48, alt=""):
-        return (f'<div class="stage wipe" style="aspect-ratio:auto"><img class="new" src="/static/feature/{new}.webp" alt="{E(alt)} ({b} release)">'
-                f'<img class="old" src="/static/feature/{old}.webp" alt="{E(alt)} ({a} release)" style="clip-path:inset(0 {100 - pos}% 0 0)">'
-                f'<div class="handle" style="left:{pos}%"></div><span class="side l lbl plain">◀ {a} release</span><span class="side rr lbl plain">{b} release ▶</span>'
-                f'<input class="slider" type="range" min="0" max="100" value="{pos}" aria-label="Wipe between the {a} and {b} release"></div>')
     n_fbi = next((c["n"]["r"] for r in recs if r["rif"] == "124-10287-10403" for c in r["comps"] if c["old"] == "2017" and c["new"] == "2018"), 7)
-    feats = [
-        ("157-10011-10121", "2017-2018", "wiley-old", "CIA · 2017 → 2018 · Hidden again", "A name readable in 2017, blank in 2018",
-         "The subject line of a 1974 security memo read Charles William Wiley. A year later it was covered again.", ""),
-        ("124-10287-10403", "2017-2018", "fbi-new", "FBI · 2017 → 2018 · Major", "A weapons list behind an anti-Castro raid",
-         "Recoilless rifle, 2½ pounds of C-4, time delay devices: the passage the FBI held back in 2017.", ""),
-        ("104-10012-10024", "2018-2022", None, "CIA · 2018 → 2022 · Major", "“He is identified KGB and served in Mexico City from 1961–71”",
-         "A counterintelligence memo names a Soviet officer the 2018 release still covered.", ""),
-    ]
-    fcards = "".join(
-        f'<a class="story" href="/r/{rif}/#{h}"><div class="thumb"' + (f'><img src="/static/feature/{img}.webp" alt="">' if img else ' style="background:var(--mint)"><img src="/static/halftone-ink.png" alt="" style="image-rendering:pixelated">') +
-        f'</div><span class="kicker">{k}</span><h3>{E(t)}</h3><p class="muted">{E(d)}</p></a>' for rif, h, img, k, t, d, _ in feats)
     # ---------- collections ----------
     COLLS = json.load(open(os.path.join(ROOT, "site/collections.json")))
     STATUS = {"live": "Live", "next": "Next up", "planned": "Planned"}
@@ -299,60 +339,82 @@ def build():
     for c in COLLS:
         live = c["status"] == "live"
         cr, ch = (totals["revealed"], n_hidden_text) if c["slug"] == "jfk" else ((EXTRA[c["slug"]]["totals"]["revealed"], EXTRA[c["slug"]]["totals"]["hidden"]) if c["slug"] in EXTRA else (0, 0))
-        nums = (f'<div class="nums"><div><big>{cr:,}</big>Revealed</div><div><big>{ch:,}</big>Hidden again</div></div>' if live
-                else '<div class="nums muted"><div><big>—</big>Revealed</div><div><big>—</big>Hidden again</div></div>')
+        nums = (f'<div class="cnums"><div><big>{cr:,}</big>Revealed</div><div><big>{ch:,}</big>Hidden again</div></div>' if live
+                else '<div class="cnums muted"><div><big>—</big>Revealed</div><div><big>—</big>Hidden again</div></div>')
         inner = (f'<span class="st {c["status"]}">{STATUS[c["status"]]}</span><div class="lbl plain muted">{E(c["publisher"])}</div><h3>{E(c["name"])}</h3>'
                  f'<p style="font-size:15px">{E(c["description"])}</p>{nums}{track(c["releases"], live)}')
         ccards.append(f'<a href="{c["url"]}" class="cc">{inner}</a>' if live and c["url"] else f'<div class="cc off">{inner}</div>')
     n_live = sum(1 for c in COLLS if c["status"] == "live")
-    cstats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in [
-        ("Collections live", n_live, ""), ("Records tracked", n_all, ""), ("Passages revealed", totals["revealed"] + sum(x["totals"]["revealed"] for x in EXTRA.values()), "mint"), ("Collections in the queue", len(COLLS) - n_live, "")])
-    page("/collections/", f"Collections · {NAME}", f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:20px">Collections</div><div class="display" style="font-size:clamp(56px,9vw,160px)">Every release,<br>overlaid.</div></div>
-<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:16px"><p class="lead">Governments release the same documents more than once. Each collection lines up every version and shows what was revealed, and what was covered again.</p></div></section>
-<section class="row c4 stats4" style="padding:0">{cstats}</section>
+    n_all_coll = totals["revealed"] + sum(x["totals"]["revealed"] for x in EXTRA.values())
+    page("/collections/", f"Collections · {NAME}", f"""<section class="phead"><p class="crumbs"><span>Collections</span></p><h1>Every release, overlaid.</h1>
+<p class="lede">Governments release the same documents more than once. Each collection lines up every version and shows what was revealed, and what was covered again.</p></section>
+<div class="band">{nums_html([(n_live, "collections live"), (n_all, "JFK records tracked"), (n_all_coll, "passages revealed"), (len(COLLS) - n_live, "collections in the queue")])}</div>
 <section class="cgrid">{''.join(ccards)}</section>""", desc="Collections of government records that were released more than once, compared version by version.", active="/collections/")
 
+    def find_cards(items):
+        out = []
+        for rif, h, img, k, t, d, kind in items:
+            out.append(f'<a href="/r/{rif}/#{h}"><div class="im"><img src="/static/feature/{img}.webp" alt="" loading="lazy"></div><div class="tx">'
+                       f'<div class="cmeta"><i class="k {"khd" if kind == "h" else "krv"}"></i>{E(k)}</div><h3>{E(t)}</h3><p>{E(d)}</p></div></a>')
+        return '<div class="cards">' + "".join(out) + "</div>"
+    finds3 = [
+        ("157-10011-10121", "2017-2018", "wiley-old", "CIA · 2017 → 2018 · Hidden again", "A name readable in 2017, blank in 2018",
+         "The subject line of a 1974 security memo read Charles William Wiley. A year later it was covered again.", "h"),
+        ("124-10287-10403", "2017-2018", "fbi-new", "FBI · 2017 → 2018", "A weapons list behind an anti-Castro raid",
+         "Recoilless rifle, 2½ pounds of C-4, time delay devices: the passage the FBI held back in 2017.", "r"),
+        ("104-10012-10024", "2018-2022", "cia-new", "CIA · 2018 → 2022", "“He is identified KGB and served in Mexico City from 1961–71”",
+         "A counterintelligence memo names a Soviet officer the 2018 release still covered.", "r"),
+    ]
     jfk = next(c for c in COLLS if c["slug"] == "jfk")
-    sub = f'<nav class="sub" aria-label="Collection"><a href="/collections/">← All collections</a><a class="on" href="/c/jfk/" aria-current="page">Overview</a><a href="/reveals/">Biggest reveals</a><a href="/hidden/">Hidden again</a><a href="/browse/">Browse {n_all:,} records</a></nav>'
-    jstats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in [
-        ("Records", n_all, ""), ("Records that changed", n_changed, ""), ("Passages revealed", totals["revealed"], "mint"), ("Hidden again", n_hidden_text, "coral")])
-    start_cards = "".join(
-        f'<a class="story sh" href="/r/{rif}/#{h}">' + (f'<img src="/static/feature/{img}.webp" alt="">' if img else '<div class="ph m"></div>') +
-        f'<div class="lbl">{k}</div><div class="sh-t">{E(t)}</div></a>' for rif, h, img, k, t, d, _ in feats)
-    page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""{sub}
-<section class="row c31"><div><span class="st live" style="display:inline-block;margin-bottom:18px">Live</span><div class="display" style="font-size:clamp(48px,7.6vw,132px)">{E(jfk['name'])}</div></div>
-<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:14px"><p class="lead">The National Archives has released this collection {len(jfk['releases'])} times since {jfk['releases'][0]}. Each version is compared with the one before.</p><a class="btn" href="/reveals/">Biggest reveals</a></div></section>
-<section class="row c4 stats4" style="padding:0">{jstats}</section>
-{rel_section}
-<section class="row split"><div style="padding:0"><div class="sect-h"><h2>By agency</h2><span class="lbl hide-xs">Revealed passages</span></div>
-<table class="tbl agt"><thead><tr><th>Agency</th><th>Revealed</th><th>Records changed</th></tr></thead><tbody>{ag_rows}</tbody></table></div>
-<div style="padding:0"><div class="sect-h"><h2>Start here</h2></div>{start_cards}</div></section>""",
-         desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {len(jfk['releases'])} releases.", active="/collections/")
+    REL_ORDER = ["2017", "2018", "2021", "2022", "2023", "2025"]
+    rmax = max([rel_r[y] + rel_h[y] for y in REL_ORDER] or [1])
+    rel_bars = '<div class="bars">' + "".join(
+        f'<div class="r"><div><b>{y}</b> <span class="mu">{REL_NOTE.get(y, "")}</span></div><div class="t"><i style="width:{100 * rel_r[y] / rmax:.2f}%"></i>'
+        f'<em style="left:{100 * rel_r[y] / rmax:.2f}%;width:{(max(100 * rel_h[y] / rmax, .6) if rel_h[y] else 0):.2f}%"></em></div>'
+        f'<div class="n">{rel_r[y]:,}{f" <span class=mu>/ {rel_h[y]:,}</span>" if rel_h[y] else ""}</div></div>' for y in REL_ORDER) + "</div>" + \
+        '<p class="cmeta key"><span><i class="k krv"></i>Revealed</span><span><i class="k khd"></i>Hidden again</span><span>Notable and major changes only</span></p>'
+    ag_bars = '<div class="bars ag">' + "".join(
+        f'<a class="r" href="/search/?q={urllib.parse.quote_plus(a)}"><div>{E(a)}</div><div class="t"><i style="width:{100 * v / ag_max:.2f}%"></i></div>'
+        f'<div class="n">{v:,}</div><div class="n2 mu">{ag_chg[a]:,} of {ag_n[a]:,} records changed</div></a>' for a, v in ag_top) + "</div>"
+    nrel = len(jfk["releases"])
+    page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
+<h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
+<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
+<div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
+<section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought.</p></div>{rel_bars}</div></section>
+<section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to search its records.</p></div>{ag_bars}</div></section>
+<section class="sec pt0"><div class="w"><div class="sh"><h2>Start here</h2><p>Three changes worth opening first.</p></div>{find_cards(finds3)}</div></section>""",
+         desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {nrel} releases.", active="/collections/", full=True)
 
     n_live = sum(1 for c in COLLS if c["status"] == "live")
     all_docs = totals["records_compared"] + sum(len(x["docs"]) for x in EXTRA.values())
     all_rev = totals["revealed"] + sum(x["totals"]["revealed"] for x in EXTRA.values())
     all_hid = n_hidden_text + sum(x["totals"]["hidden"] for x in EXTRA.values())
-    hstats = [("Collections live", n_live, ""), ("Documents compared", all_docs, ""),
-              ("Passages revealed", all_rev, "mint"), ("Hidden again", all_hid, "coral")]
-    home_stats = "".join(f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in hstats)
-    legend = ('<section class="sect legend"><span><i class="k r"></i><b>Revealed</b> <span class="muted">blacked out before, readable now</span></span>'
-              '<span><i class="k h"></i><b>Hidden again</b> <span class="muted">readable before, blacked out now</span></span>'
-              '<span class="muted">Every change links to the page, with a slider to wipe between versions.</span>'
-              '<a class="lbl" href="/how/">How it works →</a></section>')
-    home = f"""
-<section class="hero hero-a"><div class="dark hero-copy"><div class="lbl">Government records, release by release</div>
-<div class="display">See what the<br>government<br>covered.</div>
-<p class="lead">Governments release the same records more than once, and each time the black boxes change. {E(NAME)} lines up every version page by page and shows what came out, and what went back in.</p>
-<form class="searchbar inv" action="/search/"><input name="q" placeholder="Search a name, place, agency or record number" aria-label="Search"><button class="btn">Search</button></form>
-<div class="colls">{colls_html}<a href="/collections/" class="all">All collections →</a></div></div>
-<div class="hero-doc"><div class="stagewrap">{wipe("fbi-hero-old", "fbi-hero-new", "2017", "2018", 48, "FBI memo, Miami, April 1966")}</div>
-<a class="cap" href="/r/124-10287-10403/#2017-2018"><span>JFK files · FBI memo, Miami, April 1966</span><span>{n_fbi} passages revealed in 2018 →</span></a></div></section>
-<section class="row c4 stats4" style="padding:0">{home_stats}</section>
-<section class="sect"><div class="sect-h"><h2>Finds worth a look</h2><a class="btn ghost" href="/reveals/">All reveals</a></div>
-<div class="row c3 finds" style="border-bottom:0">{fcards}</div></section>
-{legend}"""
-    page("/", f"{NAME}: what each new release of government records revealed", home)
+    tiles = []
+    for c in sorted(COLLS, key=lambda c: c["status"] != "live"):
+        if c["status"] != "live" or not c.get("url"):
+            continue
+        ys = c["releases"]
+        yrs = f"{len(ys)} releases, {ys[0]}–{ys[-1]}" if len(ys) > 2 else (f"{ys[0]} and {ys[-1]} releases" if len(ys) == 2 else "")
+        if c["slug"] == "jfk":
+            big, cap = totals["revealed"], "passages revealed"
+        else:
+            t_ = EXTRA[c["slug"]]["totals"]
+            big, cap = (t_["hidden"], "passages hidden again") if EXTRA[c["slug"]]["docinfo"] is not None else (t_["revealed"], "passages revealed")
+        tiles.append(f'<a href="{c["url"]}"><span class="by">{E(c["publisher"])}</span><h3>{E(c["name"])}</h3><span class="yrs">{E(yrs)}</span>'
+                     f'<b>{big:,}</b><span class="cap">{cap}</span></a>')
+    home = f"""<div class="blk"><div class="w"><section class="hero"><div class="copy"><h1>See what the<br>government<br>covered.</h1>
+<p>Every release of the same records, laid over the last one. What came out from under the black bars, and what went back under.</p>
+<div class="acts"><a class="btn inv" href="/reveals/">See the biggest reveals</a><a class="btn ghost" href="/collections/">Browse collections</a></div></div>
+<figure class="herofig">{xwipe("fbi-hero", "2017", "2018", "FBI memo, Miami, April 1966", "crop hint")}
+<figcaption><a href="/r/124-10287-10403/#2017-2018">JFK files · FBI memo, Miami, April 1966 <span>{n_fbi} passages revealed in 2018 →</span></a></figcaption></figure></section>
+{nums_html([(n_live, "collections live"), (all_docs, "documents compared"), (all_rev, "passages revealed"), (all_hid, "passages hidden again")])}</div></div>
+<section class="flow"><div class="w"><div class="sh"><h2>How a comparison is made.</h2><p>No one reads the pages side by side. Every page of every release goes through the same six steps.</p></div>
+{flow_svg(all_rev, all_hid)}{flow_list(all_rev, all_hid)}<p class="more"><a href="/how/">More on the method and its limits →</a></p></div></section>
+<section class="sec soft"><div class="w"><div class="sh"><h2>{NUMWORD.get(len(tiles), str(len(tiles)))} collections.</h2><p>Each one is every public release of a set of records, compared page by page.</p></div>
+<div class="colg">{"".join(tiles)}</div></div></section>
+<section class="sec"><div class="w"><div class="sh"><h2>Finds worth a look.</h2><p>Three changes from the JFK files, out of more than {all_rev // 1000 * 1000:,}.</p></div>{find_cards(finds3)}</div></section>"""
+    page("/", f"{NAME}: what each new release of government records revealed", home, full=True)
 
     # ---------- reveals ----------
     rv = f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:18px">Ranked by importance</div><div class="h1">Biggest reveals</div>
@@ -402,28 +464,28 @@ def build():
 <div class="stat dark"><span class="lbl">Pages lined up so far</span><b data-count="{totals['pages']}">{totals['pages']:,}</b></div></section>
 """ + step("01", "Collect every release", "<p>We download each version of each record from the official release lists. In the JFK collection, a record can appear in up to six releases between 2017 and 2025, with fewer black boxes each time.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true">
 <g font-family="Geist Mono,monospace" font-size="12">
-<g transform="translate(20,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#111111"/><rect x="12" y="34" width="50" height="8" fill="#111111"/><rect x="12" y="50" width="66" height="8" fill="#111111"/><rect x="12" y="66" width="40" height="8" fill="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2017</text></g>
-<g transform="translate(120,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2018</text></g>
-<g transform="translate(220,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#FF6B4A" stroke="#111111"/><rect x="12" y="82" width="60" height="8" fill="#111111"/><text x="0" y="145">2022</text></g>
-<g transform="translate(320,40)"><rect width="90" height="120" fill="#fff" stroke="#111111"/><rect x="12" y="18" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="34" width="50" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="50" width="66" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="66" width="40" height="8" fill="#7CF5B0" stroke="#111111"/><rect x="12" y="82" width="60" height="8" fill="#7CF5B0" stroke="#111111"/><text x="0" y="145">2025</text></g>
-<path d="M20 225H410" stroke="#111111"/><g fill="#111111"><rect x="16" y="221" width="8" height="8"/><rect x="116" y="221" width="8" height="8"/><rect x="216" y="221" width="8" height="8"/><rect x="316" y="221" width="8" height="8"/><rect x="402" y="221" width="8" height="8"/></g>
+<g transform="translate(20,40)"><rect width="90" height="120" fill="#fff" stroke="#0F172A"/><rect x="12" y="18" width="66" height="8" fill="#0F172A"/><rect x="12" y="34" width="50" height="8" fill="#0F172A"/><rect x="12" y="50" width="66" height="8" fill="#0F172A"/><rect x="12" y="66" width="40" height="8" fill="#0F172A"/><rect x="12" y="82" width="60" height="8" fill="#0F172A"/><text x="0" y="145">2017</text></g>
+<g transform="translate(120,40)"><rect width="90" height="120" fill="#fff" stroke="#0F172A"/><rect x="12" y="18" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="34" width="50" height="8" fill="#0F172A"/><rect x="12" y="50" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="66" width="40" height="8" fill="#0F172A"/><rect x="12" y="82" width="60" height="8" fill="#0F172A"/><text x="0" y="145">2018</text></g>
+<g transform="translate(220,40)"><rect width="90" height="120" fill="#fff" stroke="#0F172A"/><rect x="12" y="18" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="34" width="50" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="50" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="66" width="40" height="8" fill="#FDBA74" stroke="#0F172A"/><rect x="12" y="82" width="60" height="8" fill="#0F172A"/><text x="0" y="145">2022</text></g>
+<g transform="translate(320,40)"><rect width="90" height="120" fill="#fff" stroke="#0F172A"/><rect x="12" y="18" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="34" width="50" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="50" width="66" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="66" width="40" height="8" fill="#A7F3D0" stroke="#0F172A"/><rect x="12" y="82" width="60" height="8" fill="#A7F3D0" stroke="#0F172A"/><text x="0" y="145">2025</text></g>
+<path d="M20 225H410" stroke="#0F172A"/><g fill="#0F172A"><rect x="16" y="221" width="8" height="8"/><rect x="116" y="221" width="8" height="8"/><rect x="216" y="221" width="8" height="8"/><rect x="316" y="221" width="8" height="8"/><rect x="402" y="221" width="8" height="8"/></g>
 <text x="20" y="250">ONE RECORD, FOUR RELEASES</text></g></svg>""") + step("02", "Line up the pages", "<p>Old scans are shifted, tilted or scaled differently. We match each old page to its new page and line it up using hundreds of landmarks on the page. Then we check how much of the ink lands in the same place.</p><p>Pages that line up badly are left out rather than guessed. So far 90% of page pairs line up at 98% or better.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
-<g transform="translate(40,30) rotate(-4)"><rect width="140" height="180" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><rect x="16" y="24" width="100" height="8" fill="#8A8A8A"/><rect x="16" y="44" width="80" height="8" fill="#8A8A8A"/><rect x="16" y="64" width="108" height="8" fill="#8A8A8A"/><rect x="16" y="84" width="60" height="8" fill="#8A8A8A"/></g>
+<g transform="translate(40,30) rotate(-4)"><rect width="140" height="180" fill="#fff" stroke="#55606E" stroke-dasharray="4 3"/><rect x="16" y="24" width="100" height="8" fill="#55606E"/><rect x="16" y="44" width="80" height="8" fill="#55606E"/><rect x="16" y="64" width="108" height="8" fill="#55606E"/><rect x="16" y="84" width="60" height="8" fill="#55606E"/></g>
 <text x="40" y="240">OLD SCAN: SHIFTED, TILTED</text>
-<path d="M200 120h40" stroke="#111111" stroke-width="1.5"/><path d="M234 114l8 6-8 6" fill="none" stroke="#111111" stroke-width="1.5"/>
-<g transform="translate(260,30)"><rect width="140" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="100" height="8" fill="#111111"/><rect x="16" y="44" width="80" height="8" fill="#111111"/><rect x="16" y="64" width="108" height="8" fill="#111111"/><rect x="16" y="84" width="60" height="8" fill="#111111"/>
-<g stroke="#0B8A47" stroke-width="1.5"><circle cx="16" cy="24" r="4" fill="#7CF5B0"/><circle cx="116" cy="28" r="4" fill="#7CF5B0"/><circle cx="124" cy="68" r="4" fill="#7CF5B0"/><circle cx="76" cy="88" r="4" fill="#7CF5B0"/></g></g>
-<text x="260" y="240">LINED UP</text></g></svg>""", True) + step("03", "Find what changed", "<p>With the pages on top of each other, we look for places where a black or white box came off and text appeared (green), or where readable text was covered (coral). Then we read just those areas with text recognition.</p><p>On every record page you can click a box to read its text, or drag across the page to wipe between the two releases.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
-<g transform="translate(20,30)"><rect width="180" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="148" height="8" fill="#111111"/><rect x="16" y="44" width="148" height="22" fill="#111111"/><rect x="16" y="76" width="120" height="8" fill="#111111"/><rect x="16" y="96" width="148" height="8" fill="#111111"/><rect x="16" y="116" width="90" height="8" fill="#111111"/></g>
+<path d="M200 120h40" stroke="#0F172A" stroke-width="1.5"/><path d="M234 114l8 6-8 6" fill="none" stroke="#0F172A" stroke-width="1.5"/>
+<g transform="translate(260,30)"><rect width="140" height="180" fill="#fff" stroke="#0F172A"/><rect x="16" y="24" width="100" height="8" fill="#0F172A"/><rect x="16" y="44" width="80" height="8" fill="#0F172A"/><rect x="16" y="64" width="108" height="8" fill="#0F172A"/><rect x="16" y="84" width="60" height="8" fill="#0F172A"/>
+<g stroke="#047857" stroke-width="1.5"><circle cx="16" cy="24" r="4" fill="#A7F3D0"/><circle cx="116" cy="28" r="4" fill="#A7F3D0"/><circle cx="124" cy="68" r="4" fill="#A7F3D0"/><circle cx="76" cy="88" r="4" fill="#A7F3D0"/></g></g>
+<text x="260" y="240">LINED UP</text></g></svg>""", True) + step("03", "Find what changed", "<p>With the pages on top of each other, we look for places where a black or white box came off and text appeared (green), or where readable text was covered (orange). Then we read just those areas with text recognition.</p><p>On every record page you can click a box to read its text, or drag across the page to wipe between the two releases.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
+<g transform="translate(20,30)"><rect width="180" height="180" fill="#fff" stroke="#0F172A"/><rect x="16" y="24" width="148" height="8" fill="#0F172A"/><rect x="16" y="44" width="148" height="22" fill="#0F172A"/><rect x="16" y="76" width="120" height="8" fill="#0F172A"/><rect x="16" y="96" width="148" height="8" fill="#0F172A"/><rect x="16" y="116" width="90" height="8" fill="#0F172A"/></g>
 <text x="20" y="240">OLDER RELEASE</text>
-<g transform="translate(220,30)"><rect width="180" height="180" fill="#fff" stroke="#111111"/><rect x="16" y="24" width="148" height="8" fill="#111111"/>
-<rect x="12" y="40" width="156" height="30" fill="#7CF5B0" stroke="#0B8A47"/><text x="20" y="53" font-size="10">KOSTIKOV, BORN 17 MARCH</text><text x="20" y="65" font-size="10">SERVED IN MEXICO CITY</text>
-<rect x="16" y="76" width="120" height="8" fill="#111111"/><rect x="12" y="92" width="156" height="16" fill="#FF6B4A" stroke="#B42B10"/><rect x="16" y="116" width="90" height="8" fill="#111111"/></g>
+<g transform="translate(220,30)"><rect width="180" height="180" fill="#fff" stroke="#0F172A"/><rect x="16" y="24" width="148" height="8" fill="#0F172A"/>
+<rect x="12" y="40" width="156" height="30" fill="#A7F3D0" stroke="#047857"/><text x="20" y="53" font-size="10">KOSTIKOV, BORN 17 MARCH</text><text x="20" y="65" font-size="10">SERVED IN MEXICO CITY</text>
+<rect x="16" y="76" width="120" height="8" fill="#0F172A"/><rect x="12" y="92" width="156" height="16" fill="#FDBA74" stroke="#9A3412"/><rect x="16" y="116" width="90" height="8" fill="#0F172A"/></g>
 <text x="220" y="240">NEWER RELEASE: WHAT CHANGED</text></g></svg>""") + step("04", "Rate what matters", "<p>Every change gets an importance score. Names, file numbers, agencies and long passages score higher. Release stamps, page numbers and other markings are filtered out.</p>", """<svg viewBox="0 0 420 260" class="ill" aria-hidden="true"><g font-family="Geist Mono,monospace" font-size="12">
-<rect x="20" y="30" width="380" height="54" fill="#111111"/><text x="34" y="52" fill="#fff">MAJOR</text><text x="34" y="72" fill="#7CF5B0" font-family="Geist,sans-serif" font-size="14">Names, file numbers, agencies, long passages</text>
-<rect x="20" y="96" width="290" height="54" fill="#7CF5B0" stroke="#111111"/><text x="34" y="118">NOTABLE</text><text x="34" y="138" font-family="Geist,sans-serif" font-size="14">Real text, shorter or less certain</text>
-<rect x="20" y="162" width="180" height="54" fill="#fff" stroke="#111111"/><text x="34" y="184">MINOR</text><text x="34" y="204" font-family="Geist,sans-serif" font-size="14">Fragments, single words</text>
-<rect x="220" y="162" width="180" height="54" fill="#fff" stroke="#8A8A8A" stroke-dasharray="4 3"/><text x="234" y="184" fill="#8A8A8A">FILTERED OUT</text><text x="234" y="204" fill="#8A8A8A" font-family="Geist,sans-serif" font-size="14">Stamps, page numbers</text>
+<rect x="20" y="30" width="380" height="54" fill="#0F172A"/><text x="34" y="52" fill="#fff">MAJOR</text><text x="34" y="72" fill="#A7F3D0" font-family="Geist,sans-serif" font-size="14">Names, file numbers, agencies, long passages</text>
+<rect x="20" y="96" width="290" height="54" fill="#A7F3D0" stroke="#0F172A"/><text x="34" y="118">NOTABLE</text><text x="34" y="138" font-family="Geist,sans-serif" font-size="14">Real text, shorter or less certain</text>
+<rect x="20" y="162" width="180" height="54" fill="#fff" stroke="#0F172A"/><text x="34" y="184">MINOR</text><text x="34" y="204" font-family="Geist,sans-serif" font-size="14">Fragments, single words</text>
+<rect x="220" y="162" width="180" height="54" fill="#fff" stroke="#55606E" stroke-dasharray="4 3"/><text x="234" y="184" fill="#55606E">FILTERED OUT</text><text x="234" y="204" fill="#55606E" font-family="Geist,sans-serif" font-size="14">Stamps, page numbers</text>
 <text x="20" y="246">EVERY CHANGE GETS A SCORE</text></g></svg>""", True) + f"""
 {rel_section}
 <section class="prose">
@@ -456,15 +518,16 @@ def build():
         data = {"rif": r["rif"], "topcomp": r["topcomp"], "comps": [
             {k: c[k] for k in ("key", "old", "new", "old_url", "new_url", "different", "findings", "img", "summary", "labels")} for c in r["comps"]]}
         desc = (s or {}).get("headline") or f'{topc["n"]["r"]} passages revealed between the {topc["old"]} and {topc["new"]} releases. {short(find_text(r["top"]), 120)}'
-        body = f"""<section class="rec-head2"><div class="lbl muted">Record {r["rif"]}</div><h1>{E(title_of(r))}</h1>
-<div class="rh-chips">{''.join(f'<a class="tag" href="/search/?q={urllib.parse.quote_plus(t)}">{E(t)}</a>' for t in tags_of(r))}<span class="chip b{r['band']}">{BAND[r['band']]}</span><span class="chip r">{r['n']['r']} revealed</span>{f'<span class="chip h">{r["n"]["h"]} hidden again</span>' if r['n']['h'] else ''}</div></section>
-<section class="meta">{meta_html}</section>
-<nav class="tabs" aria-label="Comparisons">{tabs}</nav>
-<section class="note" id="note" hidden></section>
+        ncomp = len(r["comps"])
+        rline = f'{r["n"]["r"]:,} passage{"s" if r["n"]["r"] != 1 else ""} revealed' + (f', {r["n"]["h"]:,} hidden again' if r["n"]["h"] else "") + f' across {ncomp} comparison{"s" if ncomp != 1 else ""} of {len(rel_set)} releases.'
+        ag = agency(m)
+        body = f"""<div class="w"><section class="rhead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a>{f' / <a href="/search/?q={urllib.parse.quote_plus(ag)}">{E(ag)}</a>' if ag else ''} / <span>{r["rif"]}</span></p>
+<div class="rhg"><h1>{E(title_of(r))}</h1><div><p class="rsum">{rline}</p><div class="rh-chips"><span class="chip b{r['band']}">{BAND[r['band']]}</span>{''.join(f'<a class="tag" href="/search/?q={urllib.parse.quote_plus(t)}">{E(t)}</a>' for t in tags_of(r))}</div></div></div></section>
+<nav class="tabs" aria-label="Comparisons">{tabs}</nav><section class="note" id="note" hidden></section></div>
 <section class="work" id="work"><noscript><div class="prose"><p>Changes between {topc["old"]} and {topc["new"]}:</p><ul>{static_list}</ul></div></noscript></section>
-<section class="links" id="links"></section>
+<div class="w recfoot"><details class="more"><summary>Record details</summary><section class="meta">{meta_html}</section></details><section class="links" id="links"></section></div>
 <script type="application/json" id="rec-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>"""
-        page(f"/r/{r['rif']}/", f"{short(title_of(r), 70)} · {r['rif']} · {NAME}", body, desc=short(desc, 200))
+        page(f"/r/{r['rif']}/", f"{short(title_of(r), 70)} · {r['rif']} · {NAME}", body, desc=short(desc, 200), full=True)
 
     # ---------- other collections: /c/<slug>/ and /c/<slug>/r/<doc>/ ----------
     extra_urls = []
@@ -483,8 +546,7 @@ def build():
             if X["docinfo"] is not None:       # many documents: lead with what was covered again
                 st = [("Hidden again", tot["hidden"], "coral"), ("Passages revealed", tot["revealed"], "mint"),
                       ("Documents compared", len(X["docs"]), ""), ("Comparisons", tot["pairs"], "")]
-            stats_html = '<section class="row c4 stats4" style="padding:0">' + "".join(
-                f'<div class="stat {cls}"><span class="lbl">{E(l)}</span><b data-count="{v}">{v:,}</b></div>' for l, v, cls in st) + "</section>"
+            stats_html = '<div class="band">' + nums_html([(v, l[0] + l[1:].lower()) for l, v, cls in st]) + "</div>"
         else:
             stats_html = '<section class="prose"><p><b>Data is coming.</b> This collection is set up, but its comparisons have not finished running yet. Check back after the first run.</p></section>'
         vrows = "".join(
@@ -532,9 +594,8 @@ def build():
 <table class="tbl"><thead><tr><th>Date</th><th>Version</th><th class="hide-xs">Released by</th><th class="hide-xs">Pages</th></tr></thead><tbody>{vrows}</tbody></table></section>
 <section class="sect"><div class="sect-h"><h2>Comparisons</h2><span class="lbl hide-xs">Older version → newer version</span></div>
 <table class="tbl"><thead><tr><th>Compared</th><th>Revealed</th><th>Hidden again</th><th class="hide-xs">Pages</th></tr></thead><tbody>{"".join(crow)}</tbody></table>{errnote}</section>'''
-        page(base, f"{c['name']} · {NAME}", f"""{subnav}
-<section class="row c31"><div><span class="st live" style="display:inline-block;margin-bottom:18px">Live</span><div class="display" style="font-size:clamp(48px,7.6vw,132px)">{E(c['name'])}</div></div>
-<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:14px"><p class="lead">{E(c['description'])}</p><p class="muted">Published by {E(c['publisher'])}.</p></div></section>
+        page(base, f"{c['name']} · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(c['publisher'])}</span></p>
+<h1>{E(c['name'])}</h1><p class="lede">{E(c['description'])}</p></section>
 {stats_html}
 {main_html}""",
              desc=short(c["description"], 200), active="/collections/")
@@ -574,17 +635,14 @@ def build():
             chips_html = (chip_h + chip_r) if X["docinfo"] is not None else (chip_r + chip_h)
             vnote = ('<p class="muted" style="max-width:46em;margin:0 0 18px">Version labels are capture dates. Older versions come from Internet Archive captures of the same justice.gov address; the date is when the archive saw the file, not when the DOJ posted it. "Hidden again" means a passage readable in the older version is covered in the newer one.</p>'
                      if X["docinfo"] is not None else "")
-            body = f"""<section class="rec-head2"><div class="lbl muted">{E(c['name'])}</div><h1>{E(title)}</h1>
-<div class="rh-chips">{chips_html}</div></section>
-<section class="meta">{meta_html}</section>
-{vnote}
-<nav class="tabs" aria-label="Comparisons">{tabs}</nav>
-<section class="note" id="note" hidden></section>
+            body = f"""<div class="w"><section class="rhead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="{base}">{E(c['name'])}</a> / <span>{E(d['doc'])}</span></p>
+<div class="rhg"><h1>{E(title)}</h1><div><p class="rsum">Published by {E(c['publisher'])}. Compared across {len(comps)} pair{"s" if len(comps) != 1 else ""} of versions.</p><div class="rh-chips">{chips_html}</div></div></div></section>
+{vnote}<nav class="tabs" aria-label="Comparisons">{tabs}</nav><section class="note" id="note" hidden></section></div>
 <section class="work" id="work"><noscript><div class="prose"><p>Changes between {E(top["ol"])} and {E(top["nl"])}:</p><ul>{static_list}</ul></div></noscript></section>
-<section class="links" id="links"></section>
+<div class="w recfoot"><details class="more"><summary>Document details</summary><section class="meta">{meta_html}</section></details><section class="links" id="links"></section></div>
 <script type="application/json" id="rec-data">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>"""
             page(f"{base}r/{d['doc']}/", f"{short(title, 70)} · {c['name']} · {NAME}", body,
-                 desc=short(f"{nr} passages revealed across {len(comps)} comparisons. {find_text(topf)}", 200))
+                 desc=short(f"{nr} passages revealed across {len(comps)} comparisons. {find_text(topf)}", 200), full=True)
             extra_urls.append(f"{base}r/{d['doc']}/")
 
     # ---------- misc ----------
