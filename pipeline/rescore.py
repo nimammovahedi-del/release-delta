@@ -65,8 +65,20 @@ def min_match(root):
         return 0.0
 
 
+def extra_stamps(root):
+    """A collection can list "stamp_patterns" (regexes) in collections/<slug>.json: release
+    stamps and routing boilerplate that differ between versions but are not redactions."""
+    cfg = os.path.join(os.path.dirname(__file__), "..", "collections", os.path.basename(os.path.normpath(root)) + ".json")
+    try:
+        pats = json.load(open(cfg)).get("stamp_patterns", [])
+    except (OSError, ValueError):
+        pats = []
+    return re.compile("|".join(f"(?:{p})" for p in pats), re.I) if pats else None
+
+
 def main(root):
     floor = min_match(root)
+    xst = extra_stamps(root)
     hidden_df = collections.Counter()
     token_df = collections.Counter()
     for key, _, r in load(root):
@@ -98,7 +110,7 @@ def main(root):
             flag = None
             if s["page_new"] in weak and s["kind"] in ("revealed", "hidden"):
                 sc, band, flag = 0, 0, "poor-alignment"
-            elif s["text"] and s["kind"] != "reason-label" and is_boilerplate(s["text"]):
+            elif s["text"] and s["kind"] != "reason-label" and (is_boilerplate(s["text"]) or (xst and xst.search(s["text"]))):
                 sc, band, flag = 0, 0, "stamp"
             elif s["kind"] == "hidden" and s["text"] and hidden_records[norm(s["text"])] >= 5:
                 sc, band, flag = 0, 0, "repeated-stamp"
