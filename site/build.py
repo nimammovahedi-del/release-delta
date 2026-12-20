@@ -379,7 +379,7 @@ def build():
     nrel = len(jfk["releases"])
     page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
 <h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
-<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/round-trips/">Round trips</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
+<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/round-trips/">Round trips</a><a class="btn" href="/files/">File numbers</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
 <section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to see its page.</p></div>{ag_bars}</div></section>
@@ -677,6 +677,51 @@ def build():
 <p class="muted" style="padding-top:24px;max-width:46em">Matched on the first words of each passage as the text recognition read them. A few may be scan differences rather than a real cover and uncover. Open the record to compare the pages.</p>""",
          desc=f"{n_trip:,} passages in the JFK files were shown, covered again, then shown again.", active="/hidden/")
     rel_urls.append("/round-trips/")
+
+    # ---------- file-number pages: CIA 201 files and FBI case files ----------
+    FBI_CLASS = {"92": "Organized crime (anti-racketeering)", "62": "Miscellaneous and administrative", "105": "Foreign counterintelligence",
+                 "100": "Domestic security", "97": "Foreign agents registration", "44": "Civil rights", "29": "Bank fraud", "87": "Interstate stolen property",
+                 "52": "Theft of government property", "166": "Interstate travel in aid of racketeering", "201": "CIA personality file"}
+    FILE_KNOWN = {"201-289248": "Lee Harvey Oswald (CIA personality file)", "105-82555": "Lee Harvey Oswald (FBI headquarters file)",
+                  "62-109060": "The JFK assassination (FBI headquarters file)", "44-24016": "Jack Ruby (FBI headquarters file)",
+                  "62-116395": "Senate Church Committee (FBI file)", "62-117290": "House Select Committee on Assassinations (FBI file)"}
+    fgrp = {}
+    for r in recs:
+        m = re.match(r"\s*(\d{2,3}-\d{3,7})\b", r["meta"].get("file") or "")
+        if m:
+            fgrp.setdefault(m.group(1), []).append(r)
+    file_urls, fidx = [], []
+    for fn, frs in sorted(fgrp.items(), key=lambda x: -len(x[1])):
+        if len(frs) < 5:
+            continue
+        cls = FBI_CLASS.get(fn.split("-")[0], "")
+        who = FILE_KNOWN.get(fn, "")
+        ff = [(f, r, c) for r in frs for c in r["comps"] for f in c["findings"] if f["b"] >= 1 and f.get("t")]
+        ff.sort(key=lambda x: (-x[0]["b"], -x[0]["s"]))
+        nrv = sum(1 for f, _, _ in ff if f["k"] == "r")
+        nhd = sum(1 for f, _, _ in ff if f["k"] in ("h", "hi"))
+        rows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
+                       f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {c["old"]} → {c["new"]}</div></td>'
+                       f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>' for f, r, c in ff[:200])
+        rrows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 110))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(r["meta"].get("date") or "")}</div></td>'
+                        f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in sorted(frs, key=lambda r: -(r["n"]["r"] + r["n"]["h"]))[:300])
+        head = who or (cls + " file" if cls else "Case file")
+        ag = agency(frs[0]["meta"])
+        body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <a href="/files/">File numbers</a> / <span>{fn}</span></p>'
+                f'<h1 class="mono">{fn}</h1><p class="lede">{E(head)}. {E(ag)} file{f", class {fn.split(chr(45))[0]}: {E(cls.lower())}" if cls and fn[:3] != "201" else ""}. Every record filed under this number, and what changed in it.</p></section>'
+                f'<div class="band">{nums_html([(len(frs), "records in the file"), (sum(1 for r in frs if r["n"]["r"] + r["n"]["h"]), "records that changed"), (nrv, "passages revealed"), (nhd, "passages hidden again")])}</div>'
+                + (f'<section class="sect"><div class="sect-h"><h2>Changes in this file</h2><span class="lbl hide-xs">Most important first</span></div><table class="tbl"><thead><tr><th>Record</th><th>Change</th><th class="hide-xs">Passage</th></tr></thead><tbody>{rows}</tbody></table></section>' if rows else "")
+                + f'<section class="sect"><div class="sect-h"><h2>Records in this file</h2></div><table class="tbl"><thead><tr><th>Record</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{rrows}</tbody></table></section>')
+        page(f"/file/{fn}/", f"File {fn} in the JFK files · {NAME}", body, desc=f"{head}: {len(frs)} records, {nrv:,} passages revealed.", active="/collections/")
+        file_urls.append(f"/file/{fn}/")
+        fidx.append((fn, head, ag, len(frs), nrv, nhd))
+    frow = "".join(f'<tr class="go" data-href="/file/{fn}/"><td><a class="t-title mono" href="/file/{fn}/">{fn}</a><div class="muted" style="font-size:14px;margin-top:4px">{E(hd_)} · {E(ag_)}</div></td>'
+                   f'<td class="mono">{n_:,}</td><td class="mono">{rv_:,}</td><td class="mono">{hh_:,}</td></tr>' for fn, hd_, ag_, n_, rv_, hh_ in fidx)
+    page("/files/", f"File numbers in the JFK files · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>File numbers</span></p>
+<h1>File numbers</h1><p class="lede">Agencies file records under case numbers: a CIA 201 file for a person, an FBI file for a case. These are the files with five or more records in the collection.</p></section>
+<table class="tbl"><thead><tr><th>File</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{frow}</tbody></table>""",
+         desc="CIA and FBI case files in the JFK collection, and what changed in each.", active="/collections/")
+    rel_urls += ["/files/"] + file_urls
 
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
