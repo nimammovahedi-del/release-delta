@@ -314,7 +314,7 @@ def build():
          else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in sorted(COLLS, key=lambda c: c["status"] != "live"))
     n_all = len(meta) or len(recs)
     n_changed = len(recs)
-    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department"}
+    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department", "NATIONAL SECURITY AGENCY": "NSA", "WH": "White House", "LBJ": "LBJ Library"}
     def agname(m):
         a = agency(m) or "Unknown"
         return AG_NAME.get(a.upper(), a)
@@ -374,7 +374,7 @@ def build():
         f'<div class="n">{rel_r[y]:,}{f" <span class=mu>/ {rel_h[y]:,}</span>" if rel_h[y] else ""}</div></a>' for y in REL_ORDER) + "</div>" + \
         '<p class="cmeta key"><span><i class="k krv"></i>Revealed</span><span><i class="k khd"></i>Hidden again</span><span>Notable and major changes only</span></p>'
     ag_bars = '<div class="bars ag">' + "".join(
-        f'<a class="r" href="/search/?q={urllib.parse.quote_plus(a)}"><div>{E(a)}</div><div class="t"><i style="width:{100 * v / ag_max:.2f}%"></i></div>'
+        f'<a class="r" href="{f"/agency/{re.sub(r'[^a-z0-9]+', '-', a.lower()).strip('-')}/" if ag_chg[a] >= 5 else f"/search/?q={urllib.parse.quote_plus(a)}"}"><div>{E(a)}</div><div class="t"><i style="width:{100 * v / ag_max:.2f}%"></i></div>'
         f'<div class="n">{v:,}</div><div class="n2 mu">{ag_chg[a]:,} of {ag_n[a]:,} records changed</div></a>' for a, v in ag_top) + "</div>"
     nrel = len(jfk["releases"])
     page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
@@ -382,7 +382,7 @@ def build():
 <div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
 <section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
-<section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to search its records.</p></div>{ag_bars}</div></section>
+<section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to see its page.</p></div>{ag_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>Start here</h2><p>Three changes worth opening first.</p></div>{find_cards(finds3)}</div></section>""",
          desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {nrel} releases.", active="/collections/", full=True)
 
@@ -467,6 +467,46 @@ def build():
         page(f"/release/{y}/", f"The {y} JFK release · {NAME}", body, desc=f"What the {y} release of the JFK Assassination Records revealed: {rel_r[y]:,} notable passages.", active="/collections/")
         rel_urls.append(f"/release/{y}/")
 
+    # ---------- agency pages ----------
+    def aslug(a):
+        return re.sub(r"[^a-z0-9]+", "-", a.lower()).strip("-")
+    ag_pages = []
+    ag_set = set()
+    for a, _ in ag_rev.most_common():
+        if a == "Unknown" or ag_chg[a] < 5 or ("-" in a and " " not in a):
+            continue
+        ag_pages.append(a); ag_set.add(a)
+    for a in ag_pages:
+        rv_a = [x for x in top_reveals if agname(x[1]["meta"]) == a]
+        hd_a = [(rif, rcf) for rif, rcf in hid_recs.items() if agname(rcf[0]["meta"]) == a]
+        ar, ah = collections.Counter(), collections.Counter()
+        for r in recs:
+            if agname(r["meta"]) != a:
+                continue
+            for c in r["comps"]:
+                for f in c["findings"]:
+                    if f["b"] >= 2:
+                        (ah if f["k"] in ("h", "hi") else ar)[c["new"]] += 1
+        am = max([ar[y] + ah[y] for y in REL_YEARS] or [1]) or 1
+        bars = '<div class="bars">' + "".join(
+            f'<a class="r" href="/release/{y}/"><div><b>{y}</b> <span class="mu">{REL_NOTE.get(y, "")}</span></div><div class="t"><i style="width:{100 * ar[y] / am:.2f}%"></i>'
+            f'<em style="left:{100 * ar[y] / am:.2f}%;width:{(max(100 * ah[y] / am, .6) if ah[y] else 0):.2f}%"></em></div>'
+            f'<div class="n">{ar[y]:,}{f" <span class=mu>/ {ah[y]:,}</span>" if ah[y] else ""}</div></a>' for y in REL_YEARS) + "</div>"
+        hrow = "".join(
+            f'<tr class="go" data-href="/r/{rif}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{rif}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
+            f'<div class="mono muted" style="font-size:12px;margin-top:4px">{rif} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
+            f'<td><span class="chip b{fs[0]["b"]}">{BAND[fs[0]["b"]]}</span></td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(find_text(fs[0]), 200))}</span></td></tr>'
+            for n, (rif, (r, c, fs)) in enumerate(hd_a[:50], 1))
+        body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Agencies</span></p>'
+                f'<h1>{E(a)}</h1><p class="lede">JFK records made by the {E(a)}, and what each release revealed in them or covered again.</p>'
+                f'<div class="acts"><a class="btn" href="/search/?q={urllib.parse.quote_plus(a)}">Search its records</a></div></section>'
+                f'<div class="band">{nums_html([(ag_n[a], "records"), (ag_chg[a], "records that changed"), (ag_rev[a], "passages revealed"), (len(hd_a), "records with something hidden again")])}</div>'
+                f'<section class="sect"><div class="sect-h"><h2>Release by release</h2><span class="lbl hide-xs">Notable and major passages, revealed / hidden again</span></div>{bars}</section>'
+                + (f'<section class="sect"><div class="sect-h"><h2>Biggest reveals</h2><span class="lbl hide-xs">One passage per record, strongest first</span></div><table class="tbl">{head_row}<tbody>{reveal_rows(rv_a[:150])}</tbody></table></section>' if rv_a else "")
+                + (f'<section class="sect"><div class="sect-h"><h2>Hidden again</h2><span class="lbl hide-xs">Readable in one release, covered in a later one</span></div><table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Importance</th><th class="hide-xs">What was covered</th></tr></thead><tbody>{hrow}</tbody></table></section>' if hrow else ""))
+        page(f"/agency/{aslug(a)}/", f"{a} records in the JFK files · {NAME}", body, desc=f"{a}: {ag_rev[a]:,} passages revealed across the JFK releases.", active="/collections/")
+        rel_urls.append(f"/agency/{aslug(a)}/")
+
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
 <div class="filters" id="browse"><input id="bq" placeholder="Filter by words in the title, agency or passage" aria-label="Filter">
@@ -550,7 +590,7 @@ def build():
         ncomp = len(r["comps"])
         rline = f'{r["n"]["r"]:,} passage{"s" if r["n"]["r"] != 1 else ""} revealed' + (f', {r["n"]["h"]:,} hidden again' if r["n"]["h"] else "") + f' across {ncomp} comparison{"s" if ncomp != 1 else ""} of {len(rel_set)} releases.'
         ag = agency(m)
-        body = f"""<div class="w"><section class="rhead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a>{f' / <a href="/search/?q={urllib.parse.quote_plus(ag)}">{E(ag)}</a>' if ag else ''} / <span>{r["rif"]}</span></p>
+        body = f"""<div class="w"><section class="rhead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a>{f' / <a href="/agency/{aslug(agname(m))}/">{E(ag)}</a>' if ag and agname(m) in ag_set else (f' / <span>{E(ag)}</span>' if ag else '')} / <span>{r["rif"]}</span></p>
 <div class="rhg"><h1>{E(title_of(r))}</h1><div><p class="rsum">{rline}</p><div class="rh-chips"><span class="chip b{r['band']}">{BAND[r['band']]}</span>{''.join(f'<a class="tag" href="/search/?q={urllib.parse.quote_plus(t)}">{E(t)}</a>' for t in tags_of(r))}</div></div></div></section>
 <nav class="tabs" aria-label="Comparisons">{tabs}</nav><section class="note" id="note" hidden></section></div>
 <section class="work" id="work"><noscript><div class="prose"><p>Changes between {topc["old"]} and {topc["new"]}:</p><ul>{static_list}</ul></div></noscript></section>
