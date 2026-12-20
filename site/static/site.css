@@ -45,8 +45,9 @@ h1,h2,h3{font-weight:400;letter-spacing:-.035em;font-feature-settings:"ss01"}
 .hs:focus-within{border-color:var(--ink)}
 .hs input{border:0;outline:0;background:transparent;flex:1;font-size:15px;color:var(--ink);min-width:0}
 .hs input::placeholder{color:var(--mu)}
-.cta{display:flex;align-items:center;justify-content:space-between;gap:26px;padding:0 24px;min-width:200px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:16px;flex:none}
-.cta:after{content:"→"}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 22px;min-width:150px;background:var(--br);color:var(--ink);border-left:var(--line);text-decoration:none;font-size:16px;flex:none;transition:background .15s}
+.cta:hover,.cta[aria-current]{background:#E2E8F5}
+.cta:after{content:"→";color:var(--acc)}
 .mi{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;color:var(--ink);text-decoration:none}
 .mnav{border-top:var(--line);background:var(--bg)}
 .mnav .w{display:flex;flex-direction:column;padding-top:12px;padding-bottom:20px}

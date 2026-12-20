@@ -41,7 +41,7 @@ def footer_html(mark_svg, NAME):
             + col("Changes", [("Biggest reveals", "/reveals/"), ("Hidden again", "/hidden/"), ("Round trips", "/round-trips/"), ("Browse records", "/browse/")], ("Search", "/search/"))
             + col("Explore by", [("People", "/names/"), ("Topics", "/topics/"), ("Agencies", "/agency/cia/"), ("File numbers", "/files/"), ("Timeline", "/timeline/")])
             + col("Collections", live, ("All collections", "/collections/"))
-            + col("About", [("How it works", "/how/"), ("Corrections", "mailto:contactunvault@gmail.com"), ("Source code", "https://github.com/nimammovahedi-del/release-delta")])
+            + col("About", [("Method", "/how/"), ("Corrections", "mailto:contactunvault@gmail.com"), ("Source code", "https://github.com/nimammovahedi-del/release-delta")])
             + '</div><div class="rows"><div><b>Releases</b>' + "".join(f'<a href="/release/{y}/">{y}</a>' for y in REL)
             + '</div><div><b>Agencies</b>' + "".join(f'<a href="/agency/{s}/">{n}</a>' for n, s in [("CIA", "cia"), ("FBI", "fbi"), ("Army", "army"), ("NSA", "nsa"), ("State Department", "state-department"), ("White House", "white-house"), ("Church Committee", "senate-church-committee"), ("House Select Committee", "house-select-committee")])
             + '</div></div><div class="legal"><span>Overlain compares public releases. It shows what changed, not why.</span><span><a href="/how/">Sources and methods</a></span></div>'

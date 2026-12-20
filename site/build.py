@@ -164,7 +164,7 @@ def page(path, title, body, desc=None, active=None, full=False):
     desc = desc or BRAND["tagline"]
     nav = [("/collections/", "Collections"), ("/reveals/", "Biggest reveals"), ("/hidden/", "Hidden again"), ("/browse/", "Browse records")]
     navh = "".join(f'<a href="{u}"{" aria-current=page class=on" if u == active else ""}>{t}</a>' for u, t in nav)
-    mnav = "".join(f'<a href="{u}">{t}</a>' for u, t in nav + [("/how/", "How it works")])
+    mnav = "".join(f'<a href="{u}">{t}</a>' for u, t in nav + [("/how/", "Method")])
     mag = '<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M12 12l5 5"/></svg>'
     full_html = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><meta name="theme-color" content="#EEF2FA">
@@ -176,7 +176,7 @@ def page(path, title, body, desc=None, active=None, full=False):
 <a class="skip" href="#main">Skip to content</a>
 <header class="hd"><div class="w"><a class="logo" href="/" aria-label="{E(NAME)} home">{mark_svg(28)}{E(NAME)}</a><nav class="nav" aria-label="Main">{navh}</nav>
 <form class="hs" action="/search/" role="search">{mag}<input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>
-<a class="cta" href="/how/"{" aria-current=page" if active == "/how/" else ""}>How it works</a>
+<a class="cta" href="/how/"{" aria-current=page" if active == "/how/" else ""}>Method</a>
 <a class="mi ms" href="/search/" aria-label="Search">{mag}</a><button class="mi mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg></button></div>
 <nav class="mnav" id="mnav" aria-label="Menu" hidden><div class="w"><form action="/search/" role="search"><input name="q" placeholder="Search names, agencies, numbers" aria-label="Search"></form>{mnav}</div></nav></header>
 <main id="main"{"" if full else ' class="w pgw"'}>{body}</main>
@@ -818,7 +818,7 @@ def build():
 <li>A few records were posted under the same number but are different documents. Those are flagged on the record page.</li></ul>
 <h2>Updates and new collections</h2><p>The comparison runs every night and picks up any new release. The JFK files are the first collection; more are being added.</p>
 </section>"""
-    page("/how/", f"How it works · {NAME}", hw, active="/how/")
+    page("/how/", f"Method · {NAME}", hw, active="/how/")
 
     # ---------- record pages ----------
     for r in recs:
