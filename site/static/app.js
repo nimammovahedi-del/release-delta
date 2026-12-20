@@ -442,12 +442,13 @@
         ftRecs = a[0];
         var sets = ts.map(function (t, i) {
           var j = a[i + 1] || {}, hit = {};
-          if (j[t]) j[t].forEach(function (x) { hit[x] = 1; });
-          if (t.length >= 4) Object.keys(j).filter(function (k) { return k !== t && k.indexOf(t) === 0; }).slice(0, 40).forEach(function (k) { j[k].forEach(function (x) { hit[x] = 1; }); });
+          if (j[t]) j[t].forEach(function (x) { hit[x] = 2; });
+          if (t.length >= 4) Object.keys(j).filter(function (k) { return k !== t && k.indexOf(t) === 0 && /^[a-z]{0,2}$|^(s|es|ed|ing|ian|ians)$/.test(k.slice(t.length)); }).forEach(function (k) { j[k].forEach(function (x) { if (!hit[x]) hit[x] = 1; }); });
           return hit;
         });
         var ids = Object.keys(sets[0]).filter(function (id) { return sets.every(function (s) { return s[id]; }); }).map(Number);
-        ids.sort(function (x, y) { return (onSite[ftRecs[y][0]] ? 1 : 0) - (onSite[ftRecs[x][0]] ? 1 : 0) || x - y; });
+        var sc = function (i) { var v = 0; sets.forEach(function (s) { v += s[i]; }); return v; };
+        ids.sort(function (x, y) { return sc(y) - sc(x) || (onSite[ftRecs[y][0]] ? 1 : 0) - (onSite[ftRecs[x][0]] ? 1 : 0) || x - y; });
         if (!ids.length) { ft.innerHTML = '<div class="sect-h"><span class="lbl">Full text</span></div><div class="empty">No page in the newest version of any record mentions <b>' + esc(qs) + "</b>.</div>"; return; }
         var lim = 50;
         function line(text, t0) {
