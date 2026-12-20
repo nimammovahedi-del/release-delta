@@ -644,7 +644,7 @@ def build():
                 comps_d = [cm for cm in dd["comps"] if cm["findings"]] if dd else []
                 nr, nh = sum(cm["n"]["r"] for cm in comps_d), sum(cm["n"]["h"] for cm in comps_d)
                 kept = info.get("kept") or []
-                ds = f'Data Set {info["dataset"]}' if info.get("dataset") else "unknown"
+                ds = (cfg.get("folder_label", "Data Set {}").format(info["dataset"])) if info.get("dataset") else "unknown"
                 span = f'{kept[0]} → {kept[-1]}' if len(kept) > 1 else ""
                 if comps_d:
                     href = f"{base}r/{efta}/"
@@ -656,7 +656,7 @@ def build():
                                   f'<td class="mono hide-xs">{E(ds)}</td><td class="mono">0</td><td class="mono">0</td><td class="mono hide-xs">{len(kept)}</td></tr>'))
             drows.sort(key=lambda t: (-t[0], -t[1]))
             main_html = ('''<section class="sect"><div class="sect-h"><h2>Documents</h2><span class="lbl hide-xs">Most hidden again first</span></div>
-<p class="muted" style="max-width:46em;margin-bottom:18px">The Department of Justice re-posted these files with new redactions and published no change log. Each file's earliest archived copy is compared with its latest copy. Older copies come from Internet Archive captures of the same justice.gov address, so the date shown is when the archive saw the file, not when the DOJ posted it.</p>
+''' + (f'<p class="muted" style="max-width:46em;margin-bottom:18px">{E(cfg["doc_note"])}</p>' if cfg.get("doc_note") else '''<p class="muted" style="max-width:46em;margin-bottom:18px">The Department of Justice re-posted these files with new redactions and published no change log. Each file's earliest archived copy is compared with its latest copy. Older copies come from Internet Archive captures of the same justice.gov address, so the date shown is when the archive saw the file, not when the DOJ posted it.</p>''') + '''
 <table class="tbl"><thead><tr><th>Document</th><th class="hide-xs">Folder</th><th>Hidden again</th><th>Revealed</th><th class="hide-xs">Versions</th></tr></thead><tbody>''' + "".join(t[2] for t in drows) + "</tbody></table></section>")
         else:
             main_html = f'''<section class="sect"><div class="sect-h"><h2>Versions</h2><span class="lbl hide-xs">Oldest first</span></div>{vtl}
@@ -676,10 +676,11 @@ def build():
             dvers = vers
             if X["docinfo"] is not None:       # per-document versions: Internet Archive captures and the live DOJ file
                 inf = X["docinfo"].get(d["doc"], {})
-                dvers = [{"id": v["id"], "date": v["date"], "short": "Internet Archive" if v["kind"] == "wayback" else "DOJ live file",
-                          "sources": [{"urls": [f'https://web.archive.org/web/{v["timestamp"]}id_/{inf["url"]}' if v["kind"] == "wayback" else inf["url"]]}]}
+                dvers = [{"id": v["id"], "date": v["date"],
+                          "short": v["label"] if v.get("url") else ("Internet Archive" if v["kind"] == "wayback" else "DOJ live file"),
+                          "sources": [{"urls": [v.get("url") or (f'https://web.archive.org/web/{v["timestamp"]}id_/{inf["url"]}' if v["kind"] == "wayback" else inf["url"])]}]}
                          for v in inf.get("versions", [])]
-                dtitle[d["doc"]] = f'{d["doc"]} (Data Set {inf["dataset"]})' if inf.get("dataset") else d["doc"]
+                dtitle[d["doc"]] = (f'{d["doc"]}: {short(meta[d["doc"]].get("title", ""), 90)}' if d["doc"] in meta else d["doc"]) if cfg.get("folder_label") else (f'{d["doc"]} (Data Set {inf["dataset"]})' if inf.get("dataset") else d["doc"])
             for cm in comps:
                 for side, vid in (("old_url", cm["old"]), ("new_url", cm["new"])):
                     v = next((x for x in dvers if x["id"] == vid), None)
@@ -702,7 +703,8 @@ def build():
             chip_h = f'<span class="chip h">{nh} hidden again</span>' if nh else ''
             chip_r = f'<span class="chip r">{nr} revealed</span>'
             chips_html = (chip_h + chip_r) if X["docinfo"] is not None else (chip_r + chip_h)
-            vnote = ('<p class="muted" style="max-width:46em;margin:0 0 18px">Version labels are capture dates. Older versions come from Internet Archive captures of the same justice.gov address; the date is when the archive saw the file, not when the DOJ posted it. "Hidden again" means a passage readable in the older version is covered in the newer one.</p>'
+            vnote = (f'<p class="muted" style="max-width:46em;margin:0 0 18px">{E(cfg["version_note"])}</p>' if cfg.get("version_note") and X["docinfo"] is not None else
+'<p class="muted" style="max-width:46em;margin:0 0 18px">Version labels are capture dates. Older versions come from Internet Archive captures of the same justice.gov address; the date is when the archive saw the file, not when the DOJ posted it. "Hidden again" means a passage readable in the older version is covered in the newer one.</p>'
                      if X["docinfo"] is not None else "")
             body = f"""<div class="w"><section class="rhead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="{base}">{E(c['name'])}</a> / <span>{E(d['doc'])}</span></p>
 <div class="rhg"><h1>{E(title)}</h1><div><p class="rsum">Published by {E(c['publisher'])}. Compared across {len(comps)} pair{"s" if len(comps) != 1 else ""} of versions.</p><div class="rh-chips">{chips_html}</div></div></div></section>

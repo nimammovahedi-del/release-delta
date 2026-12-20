@@ -1,0 +1,20 @@
+{
+  "slug": "mlk-rfk",
+  "name": "MLK and RFK records",
+  "publisher": "National Archives",
+  "description": "In 2025 the National Archives released files on the assassinations of Martin Luther King Jr. and Robert F. Kennedy. Some of them are CIA records already released in the JFK collection. Each one is compared with its latest JFK release.",
+  "image_prefix": "mlk-rfk",
+  "min_page_match": 0.9,
+  "folder_label": "{} release",
+  "doc_note": "These records appear in both the JFK collection and the 2025 MLK or RFK release, under the same record number. The latest JFK copy is compared with the 2025 copy, so a difference shows where the two releases blacked out different text.",
+  "version_note": "The older version is the record's latest JFK release; the newer one is the 2025 MLK or RFK release of the same record number.",
+  "note": "Discovery: filenames on archives.gov/research/mlk and /rfk that carry a JFK record number (RIF) found in index/pairs.json. File list in collections/data/mlk-rfk-links.txt, read by pipeline/probe_sources.py on 2026-12-20 (6,302 MLK + 1,969 RFK PDFs; 190 MLK and 9 RFK RIFs match the JFK index).",
+  "discover": {
+    "mode": "rifpairs",
+    "links": "collections/data/mlk-rfk-links.txt",
+    "max_docs": 400
+  },
+  "documents": [],
+  "versions": [],
+  "comparisons": []
+}

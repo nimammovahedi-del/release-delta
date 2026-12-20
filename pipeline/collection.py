@@ -509,6 +509,48 @@ def plan_vault(cfg, root, report):
     return documents, versions
 
 
+def plan_rifpairs(cfg, root, report):
+    """MLK and RFK 2025 files whose filename carries a JFK record number (RIF) that is also in the
+    JFK collection: compare the latest JFK release of that record with the 2025 MLK/RFK copy.
+    The file list (disc["links"]) was read from archives.gov/research/mlk and /rfk by pipeline/probe_sources.py."""
+    disc = cfg["discover"]
+    rif_re = re.compile(r"\d{3}-\d{5}-\d{5}")
+    latest = {}
+    for p in json.load(open(os.path.join(root, "index/pairs.json"))):
+        for side in ("old", "new"):
+            v = p[side]
+            if v.get("url") and (p["rif"] not in latest or v["release"] > latest[p["rif"]]["release"]):
+                latest[p["rif"]] = v
+    links = [l.strip() for l in open(os.path.join(root, disc["links"])) if l.strip()]
+    cap = int(os.environ.get("MAX_DOCS") or disc.get("max_docs", 400))
+    documents, versions, seen = {}, [], set()
+    for url in links:
+        m = re.search(r"/research/(mlk|rfk)/releases/(\d{4})/(\d{2})(\d{2})/", url)
+        rifs = [r for r in rif_re.findall(url.rsplit("/", 1)[-1]) if r in latest]
+        if not m or not rifs or rifs[0] in seen:
+            continue
+        rif = rifs[0]
+        seen.add(rif)
+        coll, yr, mo, dd = m.groups()
+        j = latest[rif]
+        try:
+            jdate = datetime.datetime.strptime(j.get("date", ""), "%m/%d/%Y").date().isoformat()
+        except ValueError:
+            jdate = j["release"] + "-01-01"
+        info = {"efta": rif, "dataset": coll.upper(), "url": url, "versions": [], "skipped": None}
+        documents[rif] = info
+        for vid, kind, date, u, label in ((f"jfk-{j['release']}", "jfk", jdate, j["url"], f"JFK files, {j['release']} release"),
+                                          (f"{coll}-{yr}-{mo}", coll, f"{yr}-{mo}-{dd}", url, f"{coll.upper()} records, {yr} release")):
+            v = {"id": vid, "kind": kind, "date": date, "timestamp": "", "digest": "", "label": label, "tok": f"{rif}~{vid}", "doc": rif,
+                 "sources": [{"name": "PDF", "urls": [u]}]}
+            info["versions"].append({"id": vid, "kind": kind, "date": date, "timestamp": "", "digest": "", "label": label, "url": u})
+            versions.append(v)
+        if len(documents) >= cap:
+            break
+    DISCOVER_STATS.update(links=len(links), documents_kept=len(documents))
+    return documents, versions
+
+
 def plan_discover(cfg, root, report):
     """Returns (documents, versions): documents[efta] = info dict, versions = flat list of version
     dicts (id, tok, doc, date, sources) in document then date order."""
@@ -517,6 +559,8 @@ def plan_discover(cfg, root, report):
         return plan_crest(cfg, root, report)
     if disc.get("mode") == "vault":
         return plan_vault(cfg, root, report)
+    if disc.get("mode") == "rifpairs":
+        return plan_rifpairs(cfg, root, report)
     seed = json.load(open(os.path.join(root, disc["seed"])))
     ids = seed["ids"]
     cap = os.environ.get("MAX_DOCS")
