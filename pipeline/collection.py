@@ -509,6 +509,150 @@ def plan_vault(cfg, root, report):
     return documents, versions
 
 
+# ---------------------------------------------------------------- CIA CREST via the archive.org mirror
+
+GENERIC_TITLES = ("central intelligence bulletin", "memorandum for the record", "public voucher for purchases",
+                  "national intelligence daily", "daily summary", "current intelligence", "weekly summary",
+                  "memorandum for", "routing and record sheet", "contact report", "cable", "distribution")
+IA_BASE = "https://archive.org"
+
+
+def crest_norm_title(t):
+    return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (t or "").lower())).strip()
+
+
+def crest_job_prefix(ident):
+    """CIA-RDP87M01152R000100340002-6 -> CIA-RDP87M01152R (the filing job; the rest is box/folder digits)."""
+    m = re.match(r"^(CIA-RDP.*?\d[A-Z])\d{6,}", ident, re.I)
+    if m:
+        return m.group(1).upper()
+    return re.sub(r"[\d-]+$", "", ident.upper())
+
+
+def crest_ia_groups(rows, max_docs=150, min_title=25, max_same_title=6):
+    """Pure grouping. rows: dicts with identifier, title, date. Returns a ranked list of
+    {"key", "title", "date", "ids"}: same normalized title and same YYYY-MM-DD date, 2-4 ids, and the ids
+    come from different job prefixes (same prefix = copies filed together, not re-releases)."""
+    by_title, buckets = {}, {}
+    for r in rows:
+        ident = r.get("identifier") or ""
+        if not ident.upper().startswith("CIA-RDP"):
+            continue
+        nt = crest_norm_title(r.get("title") if isinstance(r.get("title"), str) else "")
+        if len(nt) < min_title or any(nt.startswith(g) for g in GENERIC_TITLES):
+            continue
+        by_title[nt] = by_title.get(nt, 0) + 1
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", str(r.get("date") or ""))
+        if m:
+            buckets.setdefault((nt, m.group(1)), set()).add(ident)
+    out = []
+    for (nt, date), ids in buckets.items():
+        if by_title[nt] > max_same_title or not 2 <= len(ids) <= 4:
+            continue
+        if len({crest_job_prefix(i) for i in ids}) != len(ids):
+            continue
+        out.append({"key": f"{nt}|{date}", "title": nt, "date": date, "ids": sorted(ids)})
+    out.sort(key=lambda g: (-len(g["title"]), g["date"], g["key"]))
+    return out[:max_docs]
+
+
+def ia_get(url, headers=None, timeout=60):
+    h = {"User-Agent": CREST_UA}
+    h.update(headers or {})
+    return http_get(url, h, timeout)
+
+
+def crest_ia_list(disc, deadline):
+    """Page through the archive.org scrape API; returns rows (identifier, title, date)."""
+    q = urllib.parse.quote(disc.get("query", "collection:cia-collection AND identifier:CIA-RDP*"))
+    rows, cursor, page = [], None, 0
+    while time.time() < deadline:
+        url = f"{IA_BASE}/services/search/v1/scrape?q={q}&fields=identifier,title,date&count={int(disc.get('page_size', 10000))}"
+        if cursor:
+            url += "&cursor=" + urllib.parse.quote(cursor)
+        try:
+            data = json.loads(ia_get(url, timeout=120).decode("utf-8", "replace"))
+        except Exception as e:
+            DISCOVER_ERRORS.append(f"archive.org listing page {page}: {type(e).__name__} {str(e)[:120]}")
+            log("listing failed", DISCOVER_ERRORS[-1])
+            break
+        rows += data.get("items", [])
+        page += 1
+        log(f"listing page {page}: {len(rows)} items")
+        cursor = data.get("cursor")
+        if not cursor:
+            return rows
+    else:
+        DISCOVER_ERRORS.append(f"archive.org listing stopped after {page} pages: time budget used")
+    return rows
+
+
+def crest_ia_release(ident):
+    """'YYYY-MM-DD' from 'Approved For Release YYYY/MM/DD' in the first ~3 KB of the OCR text, or ''."""
+    try:
+        txt = ia_get(f"{IA_BASE}/download/{ident}/{ident}_djvu.txt", {"Range": "bytes=0-3071"}, 30).decode("utf-8", "replace")
+    except Exception:
+        return ""
+    m = re.search(r"Approved\s+For\s+Release\s+(\d{4})[/-](\d{2})[/-](\d{2})", txt, re.I)
+    return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+
+
+def crest_ia_pdf(ident):
+    """Original PDF file name from the item metadata, or ''."""
+    meta = json.loads(ia_get(f"{IA_BASE}/metadata/{ident}", timeout=60).decode("utf-8", "replace"))
+    files = meta.get("files") or []
+    pdfs = [f for f in files if str(f.get("name", "")).lower().endswith(".pdf") and "pdf" in str(f.get("format", "pdf")).lower()]
+    pdfs.sort(key=lambda f: (f.get("source") != "original", f"_text" in f.get("name", "").lower()))
+    return pdfs[0]["name"] if pdfs else ""
+
+
+def plan_crest_ia(cfg, root, report):
+    global SLEEP
+    disc = cfg["discover"]
+    if SLEEP:                      # tests set SLEEP to 0 and keep it
+        SLEEP = float(disc.get("sleep_seconds", 1.0))
+    cap = int(os.environ.get("MAX_DOCS") or disc.get("max_docs", 150))
+    deadline = time.time() + 60 * float(disc.get("max_minutes", 60))
+    rows = crest_ia_list(disc, deadline)
+    groups = crest_ia_groups(rows, cap)
+    DISCOVER_STATS.update(items=len(rows), groups=len(groups))
+    documents, versions = {}, []
+    for n, g in enumerate(groups):
+        if time.time() > deadline:
+            DISCOVER_ERRORS.append(f"stopped after {len(documents)} of {len(groups)} groups: time budget used")
+            break
+        log(f"[{n + 1}/{len(groups)}] {g['title'][:60]}")
+        vs = []
+        for ident in g["ids"]:
+            try:
+                name = crest_ia_pdf(ident)
+            except Exception as e:
+                DISCOVER_ERRORS.append(f"metadata {ident}: {type(e).__name__} {str(e)[:120]}")
+                continue
+            if not name:
+                DISCOVER_ERRORS.append(f"metadata {ident}: no PDF file listed")
+                continue
+            vs.append({"ident": ident, "url": f"{IA_BASE}/download/{ident}/{urllib.parse.quote(name)}",
+                       "release": crest_ia_release(ident)})
+        if len(vs) < 2:
+            continue
+        vs.sort(key=lambda v: (v["release"] or "9999-99-99", v["ident"]))
+        first = g["ids"][0]
+        info = {"efta": first, "dataset": "CREST", "url": f"{IA_BASE}/details/{first}", "versions": [], "skipped": None}
+        for v in vs:
+            vid = v["ident"].lower()
+            date = v["release"] or g["date"]
+            rel = v["release"].replace("-", "/") if v["release"] else "date unknown"
+            label = f"CREST release {rel} ({v['ident']})"
+            ver = {"id": vid, "kind": "crest", "date": date, "timestamp": "", "digest": "", "label": label,
+                   "tok": f"{first}~{vid}", "doc": first, "sources": [{"name": "PDF", "urls": [v["url"]]}]}
+            info["versions"].append({"id": vid, "kind": "crest", "date": date, "timestamp": "", "digest": "", "label": label, "url": v["url"]})
+            versions.append(ver)
+        documents[first] = info
+    DISCOVER_STATS["documents_kept"] = len(documents)
+    return documents, versions
+
+
 def plan_rifpairs(cfg, root, report):
     """MLK and RFK 2025 files whose filename carries a JFK record number (RIF) that is also in the
     JFK collection: compare the latest JFK release of that record with the 2025 MLK/RFK copy.
@@ -559,6 +703,8 @@ def plan_discover(cfg, root, report):
         return plan_crest(cfg, root, report)
     if disc.get("mode") == "vault":
         return plan_vault(cfg, root, report)
+    if disc.get("mode") == "crest-ia":
+        return plan_crest_ia(cfg, root, report)
     if disc.get("mode") == "rifpairs":
         return plan_rifpairs(cfg, root, report)
     seed = json.load(open(os.path.join(root, disc["seed"])))
