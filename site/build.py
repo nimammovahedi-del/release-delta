@@ -507,6 +507,88 @@ def build():
         page(f"/agency/{aslug(a)}/", f"{a} records in the JFK files · {NAME}", body, desc=f"{a}: {ag_rev[a]:,} passages revealed across the JFK releases.", active="/collections/")
         rel_urls.append(f"/agency/{aslug(a)}/")
 
+    # ---------- name pages: people whose names came out from under the black bars ----------
+    PEOPLE = [
+        ("lee-harvey-oswald", "Lee Harvey Oswald", r"\bOSWALD\b", "The accused assassin."),
+        ("jack-ruby", "Jack Ruby", r"\bJACK RUBY\b|\bRUBY, JACK\b|\bRUBENSTEIN\b", "The man who shot Oswald."),
+        ("valeriy-kostikov", "Valeriy Kostikov", r"\bKOSTIKOV\b", "Soviet consular officer in Mexico City, identified by the CIA as KGB."),
+        ("yuri-nosenko", "Yuri Nosenko", r"\bNOSENKO\b", "KGB officer who defected in 1964 and said the KGB had no tie to Oswald."),
+        ("david-atlee-phillips", "David Atlee Phillips", r"\bDAVID ATLEE PHILLIPS\b|\bPHILLIPS, DAVID\b|\bDAVID A\.? PHILLIPS\b", "CIA officer in Mexico City and Miami."),
+        ("e-howard-hunt", "E. Howard Hunt", r"\bHOWARD HUNT\b|\bHUNT, E\b|\bHUNT, EVERETTE\b", "CIA officer, later a Watergate burglar."),
+        ("lucien-conein", "Lucien Conein", r"\bCONEIN\b", "CIA officer in Vietnam."),
+        ("orlando-bosch", "Orlando Bosch", r"\bBOSCH\b", "Anti-Castro militant."),
+        ("luis-posada", "Luis Posada Carriles", r"\bPOSADA\b", "Anti-Castro militant and CIA asset."),
+        ("frank-sturgis", "Frank Sturgis", r"\bSTURGIS\b|\bFIORINI\b", "Anti-Castro adventurer, later a Watergate burglar."),
+        ("gerald-patrick-hemming", "Gerald Patrick Hemming", r"\bHEMMING\b", "Leader of an anti-Castro training group."),
+        ("bernard-barker", "Bernard Barker", r"\bBERNARD BARKER\b|\bBARKER, BERNARD\b", "CIA contact in Miami, later a Watergate burglar."),
+        ("rolando-masferrer", "Rolando Masferrer", r"\bMASFERRER\b", "Cuban exile leader."),
+        ("manuel-artime", "Manuel Artime", r"\bARTIME\b", "Bay of Pigs leader."),
+        ("antonio-veciana", "Antonio Veciana", r"\bVECIANA\b", "Founder of the anti-Castro group Alpha 66."),
+        ("george-de-mohrenschildt", "George de Mohrenschildt", r"\bMOHRENSCHILDT\b", "Oswald's friend in Dallas."),
+        ("sylvia-duran", "Sylvia Duran", r"\bDURAN\b", "Cuban consulate employee who dealt with Oswald in Mexico City."),
+        ("winston-scott", "Winston Scott", r"\bWINSTON SCOTT\b|\bSCOTT, WINSTON\b", "CIA station chief in Mexico City."),
+        ("james-angleton", "James Angleton", r"\bANGLETON\b", "CIA counterintelligence chief."),
+        ("richard-helms", "Richard Helms", r"\bHELMS\b", "CIA Director, 1966 to 1973."),
+        ("william-harvey", "William Harvey", r"\bWILLIAM HARVEY\b|\bHARVEY, WILLIAM\b|\bWILLIAM K\.? HARVEY\b", "CIA officer who ran operations against Castro."),
+        ("desmond-fitzgerald", "Desmond FitzGerald", r"\bFITZGERALD\b", "CIA officer in charge of Cuban operations."),
+        ("allen-dulles", "Allen Dulles", r"\bDULLES\b", "CIA Director, later a Warren Commission member."),
+        ("clay-shaw", "Clay Shaw", r"\bCLAY SHAW\b|\bSHAW, CLAY\b", "New Orleans businessman tried by Jim Garrison."),
+        ("david-ferrie", "David Ferrie", r"\bFERRIE\b", "New Orleans pilot named by Jim Garrison."),
+        ("jim-garrison", "Jim Garrison", r"\bGARRISON\b", "New Orleans district attorney who brought the Clay Shaw case."),
+        ("carlos-marcello", "Carlos Marcello", r"\bMARCELLO\b", "New Orleans mob boss."),
+        ("santo-trafficante", "Santo Trafficante", r"\bTRAFFICANTE\b", "Tampa mob boss."),
+        ("sam-giancana", "Sam Giancana", r"\bGIANCANA\b", "Chicago mob boss."),
+        ("johnny-roselli", "Johnny Roselli", r"\bROSELLI\b|\bROSSELLI\b", "Mobster recruited in CIA plots against Castro."),
+        ("robert-maheu", "Robert Maheu", r"\bMAHEU\b", "Go-between in the CIA and mob plots against Castro."),
+        ("rolando-cubela", "Rolando Cubela", r"\bCUBELA\b|\bAMLASH\b", "Cuban official the CIA recruited to kill Castro (code name AMLASH)."),
+        ("george-joannides", "George Joannides", r"\bJOANNIDES\b", "CIA officer who ran a Cuban student group Oswald clashed with."),
+        ("anne-goodpasture", "Anne Goodpasture", r"\bGOODPASTURE\b", "CIA officer in Mexico City."),
+        ("ruth-paine", "Ruth Paine", r"\bRUTH PAINE\b|\bPAINE, RUTH\b", "Marina Oswald's friend, in whose house Oswald kept the rifle."),
+        ("mitchell-werbell", "Mitchell WerBell", r"\bWERBELL\b", "Arms dealer and anti-Castro adviser."),
+        ("nikolai-leonov", "Nikolai Leonov", r"\bLEONOV\b", "KGB officer in Mexico City."),
+        ("oleg-nechiporenko", "Oleg Nechiporenko", r"\bNECHIPORENKO\b", "KGB officer who met Oswald in Mexico City."),
+        ("june-cobb", "June Cobb", r"\bJUNE COBB\b|\bCOBB, (?:VIOLA|JUNE)\b", "CIA informant in Mexico City and Cuba."),
+        ("elena-garro", "Elena Garro", r"\bGARRO\b", "Mexican writer who said she saw Oswald at a party."),
+    ]
+    name_urls = []
+    names_idx = []
+    for slug, nm, pat, who in PEOPLE:
+        rx = re.compile(pat)
+        hits = [(f, r, c) for f, r, c in finds if f.get("t") and f["b"] >= 1 and rx.search(f["t"].upper())]
+        trecs = [r for r in recs if rx.search((r["meta"].get("title") or "").upper())]
+        if len(hits) + len(trecs) < 3:
+            continue
+        hits.sort(key=lambda x: (-x[0]["b"], -x[0]["s"]))
+        nrv = sum(1 for f, _, _ in hits if f["k"] == "r")
+        nhd = sum(1 for f, _, _ in hits if f["k"] in ("h", "hi"))
+        rset = {r["rif"] for _, r, _ in hits} | {r["rif"] for r in trecs}
+        rows = []
+        for n, (f, r, c) in enumerate(hits[:250], 1):
+            rows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
+                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
+                        f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>')
+        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+                        f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in trecs[:100])
+        body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <a href="/names/">Names</a> / <span>{E(nm)}</span></p>'
+                f'<h1>{E(nm)}</h1><p class="lede">{E(who)} Every passage that names {E(nm)} and changed between two releases of the JFK files.</p></section>'
+                f'<div class="band">{nums_html([(len(rset), "records"), (nrv, "passages revealed"), (nhd, "passages hidden again"), (len(trecs), "records with the name in the title")])}</div>'
+                + (f'<section class="sect"><div class="sect-h"><h2>Passages that name {E(nm)}</h2><span class="lbl hide-xs">Most important first</span></div>'
+                   f'<table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Change</th><th class="hide-xs">Passage</th></tr></thead><tbody>{"".join(rows)}</tbody></table></section>' if rows else "")
+                + (f'<section class="sect"><div class="sect-h"><h2>Records about {E(nm)}</h2><span class="lbl hide-xs">Name in the record title</span></div>'
+                   f'<table class="tbl"><thead><tr><th>Record</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{trows}</tbody></table></section>' if trows else "")
+                + '<p class="muted" style="padding-top:24px;max-width:46em">Passages are matched on the name as the text recognition read it, so misspelled scans can be missed and a common surname can match someone else. Check each record.</p>')
+        page(f"/name/{slug}/", f"{nm} in the JFK files · {NAME}", body, desc=f"{nm}: {nrv:,} passages revealed and {nhd:,} hidden again across the JFK releases.", active="/collections/")
+        name_urls.append(f"/name/{slug}/")
+        names_idx.append((slug, nm, who, len(rset), nrv, nhd))
+    names_idx.sort(key=lambda x: -(x[4] + x[5]))
+    nrows = "".join(f'<tr class="go" data-href="/name/{sl}/"><td><a class="t-title" href="/name/{sl}/">{E(nm)}</a><div class="muted" style="font-size:14px;margin-top:4px">{E(who)}</div></td>'
+                    f'<td class="mono">{nr_:,}</td><td class="mono">{rv_:,}</td><td class="mono">{hd_:,}</td></tr>' for sl, nm, who, nr_, rv_, hd_ in names_idx)
+    page("/names/", f"Names in the JFK files · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Names</span></p>
+<h1>Names</h1><p class="lede">People who come up again and again in the JFK files, and how often their names came out from under the black bars, or went back under.</p></section>
+<table class="tbl"><thead><tr><th>Person</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{nrows}</tbody></table>""",
+         desc="People named in passages that changed between releases of the JFK files.", active="/collections/")
+    rel_urls += ["/names/"] + name_urls
+
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
 <div class="filters" id="browse"><input id="bq" placeholder="Filter by words in the title, agency or passage" aria-label="Filter">

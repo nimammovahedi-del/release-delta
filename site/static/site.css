@@ -94,7 +94,7 @@ h1,h2,h3{font-weight:400;letter-spacing:-.035em;font-feature-settings:"ss01"}
 
 /* ---------- landing: colour block ---------- */
 .blk{background-image:var(--brbg);background-color:var(--br);color:var(--ob)}
-.blk .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;padding:72px 0 64px;align-items:center}
+.blk .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;padding:61px 0 64px;align-items:center}
 .blk h1{font-size:clamp(56px,6.4vw,100px);line-height:.98;letter-spacing:-.045em}
 .blk .copy p{font-size:22px;margin:28px 0 40px;max-width:26em;line-height:1.4;color:color-mix(in srgb,var(--ob) 82%,transparent)}
 .blk .nums{border-top:1px solid color-mix(in srgb,var(--ob) 22%,transparent)}
