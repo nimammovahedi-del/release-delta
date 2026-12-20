@@ -369,9 +369,9 @@ def build():
     REL_ORDER = ["2017", "2018", "2021", "2022", "2023", "2025"]
     rmax = max([rel_r[y] + rel_h[y] for y in REL_ORDER] or [1])
     rel_bars = '<div class="bars">' + "".join(
-        f'<div class="r"><div><b>{y}</b> <span class="mu">{REL_NOTE.get(y, "")}</span></div><div class="t"><i style="width:{100 * rel_r[y] / rmax:.2f}%"></i>'
+        f'<a class="r" href="/release/{y}/"><div><b>{y}</b> <span class="mu">{REL_NOTE.get(y, "")}</span></div><div class="t"><i style="width:{100 * rel_r[y] / rmax:.2f}%"></i>'
         f'<em style="left:{100 * rel_r[y] / rmax:.2f}%;width:{(max(100 * rel_h[y] / rmax, .6) if rel_h[y] else 0):.2f}%"></em></div>'
-        f'<div class="n">{rel_r[y]:,}{f" <span class=mu>/ {rel_h[y]:,}</span>" if rel_h[y] else ""}</div></div>' for y in REL_ORDER) + "</div>" + \
+        f'<div class="n">{rel_r[y]:,}{f" <span class=mu>/ {rel_h[y]:,}</span>" if rel_h[y] else ""}</div></a>' for y in REL_ORDER) + "</div>" + \
         '<p class="cmeta key"><span><i class="k krv"></i>Revealed</span><span><i class="k khd"></i>Hidden again</span><span>Notable and major changes only</span></p>'
     ag_bars = '<div class="bars ag">' + "".join(
         f'<a class="r" href="/search/?q={urllib.parse.quote_plus(a)}"><div>{E(a)}</div><div class="t"><i style="width:{100 * v / ag_max:.2f}%"></i></div>'
@@ -381,7 +381,7 @@ def build():
 <h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
 <div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
-<section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought.</p></div>{rel_bars}</div></section>
+<section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to search its records.</p></div>{ag_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>Start here</h2><p>Three changes worth opening first.</p></div>{find_cards(finds3)}</div></section>""",
          desc=f"{jfk['name']}: {totals['revealed']:,} passages revealed across {nrel} releases.", active="/collections/", full=True)
@@ -437,6 +437,35 @@ def build():
 <div class="stat coral"><span class="lbl">Records with something hidden again</span><b data-count="{len(hid_recs)}">{len(hid_recs):,}</b></div></section>
 <section class="sect"><table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Importance</th><th>Passages</th><th class="hide-xs">What was covered</th></tr></thead><tbody>{''.join(hrows)}</tbody></table></section>"""
     page("/hidden/", f"Hidden again · {NAME}", hd, active="/hidden/")
+
+    # ---------- release pages: what each JFK release revealed and covered ----------
+    rel_urls = []
+    REL_YEARS = ["2017", "2018", "2021", "2022", "2023", "2025"]
+    for i, y in enumerate(REL_YEARS):
+        rv_y = [x for x in top_reveals if x[2]["new"] == y]
+        hd_y = [(rif, rcf) for rif, rcf in hid_recs.items() if rcf[1]["new"] == y]
+        recs_y = {r["rif"] for r in recs for c in r["comps"] if c["new"] == y}
+        prev = REL_YEARS[i - 1] if i else None
+        nxt = REL_YEARS[i + 1] if i + 1 < len(REL_YEARS) else None
+        pager = ('<p class="crumbs" style="margin-top:28px">' + (f'<a href="/release/{prev}/">← {prev} release</a>' if prev else "") +
+                 ("<span>·</span>" if prev and nxt else "") + (f'<a href="/release/{nxt}/">{nxt} release →</a>' if nxt else "") + "</p>")
+        hrow = []
+        for n, (rif, (r, c, fs)) in enumerate(hd_y[:100], 1):
+            f = fs[0]
+            hrow.append(f'<tr class="go" data-href="/r/{rif}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{rif}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
+                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{rif} · {E(agency(r["meta"]))} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
+                        f'<td><span class="chip b{f["b"]}">{BAND[f["b"]]}</span></td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(find_text(f), 200))}</span></td></tr>')
+        hid_html = (f'<section class="sect"><div class="sect-h"><h2>Covered again in {y}</h2><span class="lbl hide-xs">Readable before {y}, blacked out in {y}</span></div>'
+                    f'<table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Importance</th><th class="hide-xs">What was covered</th></tr></thead><tbody>{"".join(hrow)}</tbody></table></section>') if hrow else ""
+        rv_html = (f'<section class="sect"><div class="sect-h"><h2>Biggest reveals in {y}</h2><span class="lbl hide-xs">One passage per record, strongest first</span></div>'
+                   f'<table class="tbl">{head_row}<tbody>{reveal_rows(rv_y[:200])}</tbody></table>'
+                   + (f'<div class="pager"><span class="muted">Showing 200 of {len(rv_y):,}.</span></div>' if len(rv_y) > 200 else "") + "</section>") if rv_y else '<p class="lead" style="padding:40px 0">No notable reveals were found in this release.</p>'
+        body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>{y} release</span></p>'
+                f'<h1>The {y} release</h1><p class="lede">{E(REL_NOTE.get(y, ""))}. What the National Archives\' {y} release of the JFK records showed that the release before it had covered, and what it covered again.</p>{pager}</section>'
+                f'<div class="band">{nums_html([(len(recs_y), "records that changed"), (rel_r[y], "notable passages revealed"), (rel_h[y], "notable passages hidden again"), (len(rv_y), "records with a notable reveal")])}</div>'
+                + rv_html + hid_html)
+        page(f"/release/{y}/", f"The {y} JFK release · {NAME}", body, desc=f"What the {y} release of the JFK Assassination Records revealed: {rel_r[y]:,} notable passages.", active="/collections/")
+        rel_urls.append(f"/release/{y}/")
 
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
@@ -646,7 +675,7 @@ def build():
             extra_urls.append(f"{base}r/{d['doc']}/")
 
     # ---------- misc ----------
-    urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + [f"/r/{r['rif']}/" for r in recs] + extra_urls
+    urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + rel_urls + [f"/r/{r['rif']}/" for r in recs] + extra_urls
     open(os.path.join(DIST, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
                                                         "".join(f"<url><loc>{BRAND['site_url']}{u}</loc></url>" for u in urls) + "</urlset>")
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
