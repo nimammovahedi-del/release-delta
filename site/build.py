@@ -975,9 +975,12 @@ def build():
     urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + rel_urls + [f"/r/{r['rif']}/" for r in recs] + extra_urls
     open(os.path.join(DIST, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
                                                         "".join(f"<url><loc>{BRAND['site_url']}{u}</loc></url>" for u in urls) + "</urlset>")
-    open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
+    open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /lab/\nSitemap: {BRAND['site_url']}/sitemap.xml\n")
     page("/404/", f"Not found · {NAME}", '<section class="cta"><div class="display up">Not found</div><p class="lead" style="margin-top:20px">That page does not exist. Try the search.</p><form class="searchbar" action="/search/"><input name="q" aria-label="Search"><button class="btn">Search</button></form></section>')
     shutil.move(os.path.join(DIST, "404/index.html"), os.path.join(DIST, "404.html")); os.rmdir(os.path.join(DIST, "404"))
+    if os.environ.get("LAB"):
+        import lab
+        lab.run({**globals(), **locals()})
     nfiles = sum(len(f) for _, _, f in os.walk(DIST))
     print(f"{len(recs)} record pages, {len(shards)} search shards, {nfiles} files")
     if nfiles > 19500:
