@@ -1,0 +1,59 @@
+name: fulltext
+# Full text of each JFK record's newest version, for site search (text and index go to R2).
+# Start by changing runs/fulltext.txt. A line "trial" reads 3 records per shard.
+on:
+  push:
+    paths: ["runs/fulltext.txt"]
+  workflow_dispatch:
+concurrency: { group: fulltext, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y -q tesseract-ocr && pip install -q -r requirements.txt
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          OMP_THREAD_LIMIT: "1"
+          BUDGET_MIN: "320"
+        run: |
+          if grep -q trial runs/fulltext.txt; then export LIMIT=3; fi
+          mkdir -p words
+          python pipeline/fulltext.py index/pairs.json ${{ matrix.shard }} 20 words/words-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "words-${{ matrix.shard }}", path: words }
+  index:
+    needs: read
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q boto3
+      - uses: actions/download-artifact@v4
+        with: { pattern: "words-*", path: words, merge-multiple: true }
+      - env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          python pipeline/fulltext.py --index words out
+          ls out/ft | wc -l; du -sh out/ft
+          python - <<'PY'
+          import json
+          r = json.load(open("out/ft/recs.json"))
+          json.dump({"records": len(r), "pages": sum(x[2] for x in r)}, open("runs/fulltext-status.json", "w"))
+          PY
+          git config user.name "release-delta bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add runs/fulltext-status.json
+          git commit -qm "Full-text index status" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

@@ -398,7 +398,7 @@
     function run() {
       var qs = input.value.trim(), ts = toks(qs);
       history.replaceState(null, "", qs ? "?q=" + encodeURIComponent(qs) : location.pathname);
-      if (!ts.length) { res.innerHTML = '<div class="empty muted">Type a name, place, agency or record number (at least 3 letters).</div>'; return; }
+      if (!ts.length) { if (ft) ft.innerHTML = ""; res.innerHTML = '<div class="empty muted">Type a name, place, agency or record number (at least 3 letters).</div>'; return; }
       var rifq = qs.match(/\d{3}-\d{5}-\d{5}/);
       Promise.all([recs || Promise.all([fetch("/data/records.json").then(function (r) { return r.json(); }), fetch("/data/xrows.json").then(function (r) { return r.ok ? r.json() : { rows: [] }; }).catch(function () { return { rows: [] }; }), fetch("/data/pages.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })]).then(function (a) { recs = { rows: a[0].rows.concat(a[1].rows), pages: a[2] }; return recs; })].concat(ts.map(shard))).then(function (all) {
         var D = all[0], sh = all.slice(1), sets = ts.map(function (t, i) {
@@ -411,6 +411,8 @@
         ids.sort(function (a, b) { var sa = 0, sb = 0; sets.forEach(function (s) { sa += s[a]; sb += s[b]; }); return sb - sa || a - b; });
         var rows = ids.map(function (i) { return D.rows[i]; });
         if (rifq) rows = D.rows.filter(function (r) { return r[0] === rifq[0]; }).concat(rows.filter(function (r) { return r[0] !== rifq[0]; }));
+        var onSite = {}; D.rows.forEach(function (r) { if (!r[11]) onSite[r[0]] = r; });
+        ftRun(qs, ts, onSite);
         var pg = (D.pages || []).filter(function (p) { var w = (p[0] + " " + p[3]).toLowerCase().match(/[a-z0-9]+/g) || []; return ts.every(function (t) { return w.some(function (x) { return x.indexOf(t) === 0; }); }); }).map(function (p) { var w = p[0].toLowerCase().match(/[a-z0-9]+/g) || []; return [ts.every(function (t) { return w.some(function (x) { return x.indexOf(t) === 0; }); }) ? 0 : 1, p]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; }).slice(0, 8);
         var pgh = pg.length ? '<div class="spages"><span class="lbl">Pages</span>' + pg.map(function (p) { return '<a href="' + p[1] + '"><b>' + esc(p[0]) + '</b><span>' + esc(p[2]) + (p[3] ? " · " + esc(p[3]) : "") + "</span></a>"; }).join("") + "</div>" : "";
         if (!rows.length) { res.innerHTML = pgh + '<div class="empty">No changed passages or record details match <b>' + esc(qs) + '</b>. Search covers record titles, record details and the passages that changed between releases, not every word of every page yet.</div>'; return; }
@@ -422,6 +424,54 @@
             return '<tr class="go" data-href="' + u + '"><td><a class="t-title" href="' + u + '">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
           }).join("") + "</tbody></table>" + (rows.length > lim ? '<div class="pager"><button class="btn ghost" id="smore">Show more</button></div>' : "");
           var sm = $("#smore"); if (sm) sm.onclick = function () { lim += 200; draw(); };
+        }
+        draw();
+      });
+    }
+    /* full text of every page (newest version of each record), from /ft/ */
+    var ft = $("#sft"), ftc = {}, ftRecs = null, ftSeq = 0;
+    function ftGet(u) { if (ftc[u]) return ftc[u]; ftc[u] = fetch(u).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); return ftc[u]; }
+    function ftRun(qs, ts, onSite) {
+      if (!ft) return;
+      var seq = ++ftSeq;
+      if (!ts.length) { ft.innerHTML = ""; return; }
+      ft.innerHTML = '<div class="muted" style="padding:16px 0">Searching the full text of every page…</div>';
+      Promise.all([ftRecs || ftGet("/ft/recs.json")].concat(ts.map(function (t) { return ftGet("/ft/" + t.slice(0, 2) + ".json"); }))).then(function (a) {
+        if (seq !== ftSeq) return;
+        if (!a[0]) { ft.innerHTML = ""; return; }
+        ftRecs = a[0];
+        var sets = ts.map(function (t, i) {
+          var j = a[i + 1] || {}, hit = {};
+          if (j[t]) j[t].forEach(function (x) { hit[x] = 1; });
+          if (t.length >= 4) Object.keys(j).filter(function (k) { return k !== t && k.indexOf(t) === 0; }).slice(0, 40).forEach(function (k) { j[k].forEach(function (x) { hit[x] = 1; }); });
+          return hit;
+        });
+        var ids = Object.keys(sets[0]).filter(function (id) { return sets.every(function (s) { return s[id]; }); }).map(Number);
+        ids.sort(function (x, y) { return (onSite[ftRecs[y][0]] ? 1 : 0) - (onSite[ftRecs[x][0]] ? 1 : 0) || x - y; });
+        if (!ids.length) { ft.innerHTML = '<div class="sect-h"><span class="lbl">Full text</span></div><div class="empty">No page in the newest version of any record mentions <b>' + esc(qs) + "</b>.</div>"; return; }
+        var lim = 50;
+        function line(text, t0) {
+          var lo = text.toLowerCase(), i = -1;
+          ts.some(function (t) { i = lo.search(new RegExp("\\b" + t)); return i >= 0; });
+          if (i < 0) return "";
+          var s = Math.max(0, i - 90), e = Math.min(text.length, i + 140);
+          var out = (s ? "…" : "") + text.slice(s, e).replace(/\s+/g, " ") + (e < text.length ? "…" : "");
+          var h = esc(out); ts.forEach(function (t) { h = h.replace(new RegExp("\\b(" + t + "[a-z]*)", "gi"), "<mark>$1</mark>"); });
+          return h;
+        }
+        function draw() {
+          ft.innerHTML = '<div class="sect-h"><span class="lbl">Full text · ' + fmt(ids.length) + " record" + (ids.length === 1 ? "" : "s") + " mention " + esc(qs) + '</span></div><p class="muted" style="margin:-6px 0 14px;font-size:14px">Every page of the newest version of each record, read by text recognition. Spelling in old scans can be off.</p><div class="ilist">' +
+            ids.slice(0, lim).map(function (i) {
+              var r = ftRecs[i], ours = onSite[r[0]], u = ours ? "/r/" + r[0] + "/" : r[3];
+              return '<a href="' + u + '"' + (ours ? "" : ' rel="noopener"') + ' data-ft="' + r[0] + '"><span class="tt">' + esc(ours ? (ours[1] || r[0]) : r[0]) + '</span><span class="bd"><span class="chip">' + (ours ? "Changed between releases" : "National Archives PDF") + '</span></span><span class="mm">' + r[0] + " · " + r[1] + " release · " + r[2] + " pages</span><span class=\"qq\"></span></a>";
+            }).join("") + "</div>" + (ids.length > lim ? '<div class="pager"><button class="btn ghost" id="ftmore">Show more</button></div>' : "");
+          var m = $("#ftmore"); if (m) m.onclick = function () { lim += 100; draw(); };
+          [].slice.call(ft.querySelectorAll("[data-ft]")).slice(0, 12).forEach(function (el) {
+            ftGet("/ft/text/" + el.dataset.ft + ".json").then(function (j) {
+              if (!j || seq !== ftSeq) return;
+              for (var p = 0; p < j.pages.length; p++) { var h = line(j.pages[p]); if (h) { el.querySelector(".qq").innerHTML = '<span class="mono muted" style="font-size:12px">Page ' + (p + 1) + "</span> " + h; break; } }
+            });
+          });
         }
         draw();
       });

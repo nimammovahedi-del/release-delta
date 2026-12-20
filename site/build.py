@@ -792,7 +792,7 @@ def build():
     # ---------- search ----------
     sr = f"""<section class="cta" style="padding-bottom:var(--pad)"><div class="lbl" style="margin-bottom:18px">Names, places, agencies, record numbers</div><div class="display up" style="font-size:clamp(44px,8vw,128px)">Search</div>
 <div class="searchbar" id="search"><input id="sq" placeholder="e.g. Oswald, Mexico City, 104-10012-10024" aria-label="Search" autofocus><span class="btn" aria-hidden="true">Search</span></div></section>
-<section class="sect" id="sres"></section>"""
+<section class="sect" id="sres"></section><section class="sect" id="sft"></section>"""
     page("/search/", f"Search · {NAME}", sr)
 
     # ---------- how it works ----------
