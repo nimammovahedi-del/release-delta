@@ -314,7 +314,7 @@ def build():
          else f'<span class="soon"><i></i>{E(c["name"])} <span>{E(span_txt(c))}</span></span>') for c in sorted(COLLS, key=lambda c: c["status"] != "live"))
     n_all = len(meta) or len(recs)
     n_changed = len(recs)
-    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department", "NATIONAL SECURITY AGENCY": "NSA", "WH": "White House", "LBJ": "LBJ Library"}
+    AG_NAME = {"HSCA": "House Select Committee", "SSCIA": "Senate Church Committee", "SSCSGO": "Senate Church Committee", "ARMY": "Army", "USA": "Army", "ROCKCOM": "Rockefeller Commission", "ROCK": "Rockefeller Commission", "JCS": "Joint Chiefs of Staff", "OSD": "Secretary of Defense", "NARA": "National Archives", "ARRB": "Review Board", "DOS": "State Department", "NATIONAL SECURITY AGENCY": "NSA", "WH": "White House", "LBJ": "LBJ Library", "INSCOM/CSF": "Army Intelligence (INSCOM)"}
     def agname(m):
         a = agency(m) or "Unknown"
         return AG_NAME.get(a.upper(), a)
@@ -473,7 +473,7 @@ def build():
     ag_pages = []
     ag_set = set()
     for a, _ in ag_rev.most_common():
-        if a == "Unknown" or ag_chg[a] < 5 or ("-" in a and " " not in a):
+        if a == "Unknown" or ag_chg[a] < 5 or (re.search(r"[-/]", a) and " " not in a):
             continue
         ag_pages.append(a); ag_set.add(a)
     for a in ag_pages:
