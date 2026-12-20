@@ -400,7 +400,7 @@
       history.replaceState(null, "", qs ? "?q=" + encodeURIComponent(qs) : location.pathname);
       if (!ts.length) { res.innerHTML = '<div class="empty muted">Type a name, place, agency or record number (at least 3 letters).</div>'; return; }
       var rifq = qs.match(/\d{3}-\d{5}-\d{5}/);
-      Promise.all([recs || fetch("/data/records.json").then(function (r) { return r.json(); }).then(function (j) { recs = j; return j; })].concat(ts.map(shard))).then(function (all) {
+      Promise.all([recs || Promise.all([fetch("/data/records.json").then(function (r) { return r.json(); }), fetch("/data/xrows.json").then(function (r) { return r.ok ? r.json() : { rows: [] }; }).catch(function () { return { rows: [] }; }), fetch("/data/pages.json").then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })]).then(function (a) { recs = { rows: a[0].rows.concat(a[1].rows), pages: a[2] }; return recs; })].concat(ts.map(shard))).then(function (all) {
         var D = all[0], sh = all.slice(1), sets = ts.map(function (t, i) {
           var j = sh[i], hit = {}, exact = j[t];
           if (exact) exact.forEach(function (x) { hit[x] = 2; });
@@ -411,12 +411,15 @@
         ids.sort(function (a, b) { var sa = 0, sb = 0; sets.forEach(function (s) { sa += s[a]; sb += s[b]; }); return sb - sa || a - b; });
         var rows = ids.map(function (i) { return D.rows[i]; });
         if (rifq) rows = D.rows.filter(function (r) { return r[0] === rifq[0]; }).concat(rows.filter(function (r) { return r[0] !== rifq[0]; }));
-        if (!rows.length) { res.innerHTML = '<div class="empty">No records with changes match <b>' + esc(qs) + '</b>. Try fewer or shorter words.</div>'; return; }
+        var pg = (D.pages || []).filter(function (p) { var w = (p[0] + " " + p[3]).toLowerCase().match(/[a-z0-9]+/g) || []; return ts.every(function (t) { return w.some(function (x) { return x.indexOf(t) === 0; }); }); }).map(function (p) { var w = p[0].toLowerCase().match(/[a-z0-9]+/g) || []; return [ts.every(function (t) { return w.some(function (x) { return x.indexOf(t) === 0; }); }) ? 0 : 1, p]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; }).slice(0, 8);
+        var pgh = pg.length ? '<div class="spages"><span class="lbl">Pages</span>' + pg.map(function (p) { return '<a href="' + p[1] + '"><b>' + esc(p[0]) + '</b><span>' + esc(p[2]) + (p[3] ? " · " + esc(p[3]) : "") + "</span></a>"; }).join("") + "</div>" : "";
+        if (!rows.length) { res.innerHTML = pgh + '<div class="empty">No changed passages or record details match <b>' + esc(qs) + '</b>. Search covers record titles, record details and the passages that changed between releases, not every word of every page yet.</div>'; return; }
         var lim = 100;
         function draw() {
-          res.innerHTML = '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records" + (rows.length > lim ? ", showing " + lim : "") + "</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, lim).map(function (r) {
+          res.innerHTML = pgh + '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records" + (rows.length > lim ? ", showing " + lim : "") + "</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, lim).map(function (r) {
             var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
-            return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a class="t-title" href="/r/' + r[0] + '/">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
+            var u = r[11] || "/r/" + r[0] + "/";
+            return '<tr class="go" data-href="' + u + '"><td><a class="t-title" href="' + u + '">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
           }).join("") + "</tbody></table>" + (rows.length > lim ? '<div class="pager"><button class="btn ghost" id="smore">Show more</button></div>' : "");
           var sm = $("#smore"); if (sm) sm.onclick = function () { lim += 200; draw(); };
         }

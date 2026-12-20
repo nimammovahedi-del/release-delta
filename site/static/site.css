@@ -571,3 +571,4 @@ details.more[open] summary:after{content:"−"}
 .foot2 .bigw{font-size:min(19vw,300px);font-weight:600;letter-spacing:-.06em;line-height:.8;color:#1E293B;margin:10px 0 -40px;white-space:nowrap}
 @media (max-width:1000px){.cards3,.dgrid{grid-template-columns:1fr 1fr}.lay{grid-template-columns:1fr}.rail{position:static}.foot2 .top{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){.cards3,.dgrid,.two{grid-template-columns:1fr}.lab-strip{grid-template-columns:1fr 1fr}.lab-strip div:nth-child(3){border-left:0}.lab-strip div{border-top:var(--line)}}
+.spages{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin:0 0 32px}.spages .lbl{grid-column:1/-1}.spages a{display:flex;flex-direction:column;gap:4px;border:var(--line);padding:14px 16px;background:var(--br);color:var(--ink);text-decoration:none}.spages a:hover{border-color:var(--ink)}.spages a span{font-size:13px;color:var(--mu)}

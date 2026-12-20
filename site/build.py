@@ -247,7 +247,7 @@ def build():
         for t in set(re.findall(r"[a-z0-9]+", text.lower())) | tagtoks:
             if len(t) >= 3 and t not in STOP and len(t) <= 30:
                 lst = inv[t]
-                if len(lst) < 400 or t in tagtoks:
+                if len(lst) < 3000 or t in tagtoks:
                     lst.append(i)
     shards = collections.defaultdict(dict)
     for t, lst in inv.items():
@@ -302,6 +302,27 @@ def build():
         EXTRA[c["slug"]] = {"coll": c, "cfg": cfg, "docs": cdocs, "totals": ctot,
                             "vinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("versions", {}),
                             "docinfo": records.load_json(os.path.join(ROOT, "results", c["slug"], "versions.json"), {}).get("documents", {}) if cfg.get("discover") else None}
+    # ---------- search: add documents from the other collections ----------
+    xrows = []
+    for slug, X in EXTRA.items():
+        for d in X["docs"]:
+            fs = [f for cm in d["comps"] for f in cm["findings"]]
+            if not fs:
+                continue
+            i = len(recs) + len(xrows)
+            topf = max(fs, key=lambda f: f["s"])
+            band = max(f["b"] for f in fs)
+            url = f'{X["coll"]["url"]}r/{d["doc"]}/'
+            xrows.append([d["doc"], f'{X["coll"]["name"]}: {d["doc"]}', X["coll"]["name"], "", " ".join(sorted({rel_pair(cm) for cm in d["comps"]})), band,
+                          sum(cm["n"]["r"] for cm in d["comps"]), sum(cm["n"]["h"] for cm in d["comps"]), short(find_text(topf), 140), topf["k"], X["coll"]["name"], url])
+            text = " ".join([d["doc"], X["coll"]["name"], slug] + [f["t"] for f in fs] + [(cm.get("summary") or {}).get(k, "") for cm in d["comps"] for k in ("headline", "summary")])
+            for t in set(re.findall(r"[a-z0-9]+", text.lower())):
+                if len(t) >= 3 and t not in STOP and len(t) <= 30:
+                    shards[t[:2]].setdefault(t, []).append(i)
+    json.dump({"rows": xrows}, open(os.path.join(DIST, "data/xrows.json"), "w"), separators=(",", ":"))
+    for k, d in shards.items():
+        json.dump(d, open(os.path.join(DIST, f"data/s/{k}.json"), "w"), separators=(",", ":"))
+
     def span_txt(c):
         ys = c["releases"]
         if c["status"] == "live":
@@ -966,6 +987,15 @@ def build():
             page(f"{base}r/{d['doc']}/", f"{short(title, 70)} · {c['name']} · {NAME}", body,
                  desc=short(f"{nr} passages revealed across {len(comps)} comparisons. {find_text(topf)}", 200), full=True)
             extra_urls.append(f"{base}r/{d['doc']}/")
+
+    # ---------- search: pages about people, topics, agencies, files, releases ----------
+    pidx = [[nm, f"/name/{sl}/", "Person", who] for sl, nm, who, *_ in names_idx]
+    pidx += [[nm, f"/topic/{sl}/", "Topic", who] for sl, nm, who, *_ in topics_idx]
+    pidx += [[a, f"/agency/{aslug(a)}/", "Agency", ""] for a in ag_pages]
+    pidx += [[f"File {fn}", f"/file/{fn}/", "File", hd_] for fn, hd_, *_ in fidx]
+    pidx += [[f"{y} release", f"/release/{y}/", "Release", REL_NOTE.get(y, "")] for y in REL_ORDER]
+    pidx += [[c["name"], c["url"], "Collection", c.get("publisher", "")] for c in COLLS if c["status"] == "live" and c.get("url")]
+    json.dump(pidx, open(os.path.join(DIST, "data/pages.json"), "w"), separators=(",", ":"))
 
     # ---------- misc ----------
     urls = ["/", "/collections/", "/c/jfk/", "/reveals/", "/hidden/", "/browse/", "/how/", "/search/"] + rel_urls + [f"/r/{r['rif']}/" for r in recs] + extra_urls
