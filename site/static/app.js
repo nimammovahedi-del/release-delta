@@ -376,7 +376,7 @@
         cnt.textContent = fmt(list.length) + " records";
         out.innerHTML = list.slice(0, shown).map(function (r) {
           var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
-          return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a href="/r/' + r[0] + '/" class="t-title">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + "</div></td>" +
+          return '<tr class="go" data-href="/r/' + r[0] + '/"><td><a href="/r/' + r[0] + '/" class="t-title">' + esc(r[1] || r[0]) + '</a><div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">' + r[0] + "</div></td>" +
             '<td class="hide-s">' + esc(r[2]) + '</td><td class="hide-xs mono" style="font-size:13px">' + esc(r[3]) + '</td><td class="hide-s mono" style="font-size:13px">' + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + "</td>" +
             '<td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
         }).join("");
@@ -421,7 +421,7 @@
           res.innerHTML = pgh + '<div class="sect-h"><span class="lbl">' + fmt(rows.length) + " records" + (rows.length > lim ? ", showing " + lim : "") + "</span></div><table class=\"tbl\"><tbody>" + rows.slice(0, lim).map(function (r) {
             var kc = r[9] === "h" || r[9] === "hi" ? "h" : "r";
             var u = r[11] || "/r/" + r[0] + "/";
-            return '<tr class="go" data-href="' + u + '"><td><a class="t-title" href="' + u + '">' + esc(r[1] || r[0]) + '</a><div class="mono muted" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
+            return '<tr class="go" data-href="' + u + '"><td><a class="t-title" href="' + u + '">' + esc(r[1] || r[0]) + '</a><div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">' + r[0] + " · " + esc(r[10] || r[2]) + " · " + esc(r[4].replace(/>/g, "→").split(" ").join(", ")) + '</div></td><td><span class="chip b' + r[5] + '">' + BAND[r[5]] + '</span></td><td class="hide-xs"><span class="q ' + kc + '">' + esc(r[8]) + "</span></td></tr>";
           }).join("") + "</tbody></table>" + (rows.length > lim ? '<div class="pager"><button class="btn ghost" id="smore">Show more</button></div>' : "");
           var sm = $("#smore"); if (sm) sm.onclick = function () { lim += 200; draw(); };
         }
@@ -470,7 +470,7 @@
           [].slice.call(ft.querySelectorAll("[data-ft]")).slice(0, 12).forEach(function (el) {
             ftGet("/ft/text/" + el.dataset.ft + ".json").then(function (j) {
               if (!j || seq !== ftSeq) return;
-              for (var p = 0; p < j.pages.length; p++) { var h = line(j.pages[p]); if (h) { el.querySelector(".qq").innerHTML = '<span class="mono muted" style="font-size:12px">Page ' + (p + 1) + "</span> " + h; break; } }
+              for (var p = 0; p < j.pages.length; p++) { var h = line(j.pages[p]); if (h) { el.querySelector(".qq").innerHTML = '<span class="mono muted" translate="no" style="font-size:12px">Page ' + (p + 1) + "</span> " + h; break; } }
             });
           });
         }
@@ -484,7 +484,7 @@
 })();
 
 /* hub tabs, pill filters, record filter rail */
-document.querySelectorAll('[data-tabs]').forEach(function(g){var bs=g.querySelectorAll('[role=tab]');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-selected',x===b);var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=x!==b;});});});});
+document.querySelectorAll('[data-tabs]').forEach(function(g){var bs=g.querySelectorAll('[role=tab]');function pick(b,push){bs.forEach(function(x){x.setAttribute('aria-selected',x===b);var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=x!==b;});if(push)history.replaceState(null,'','#'+b.getAttribute('aria-controls'));}bs.forEach(function(b){b.addEventListener('click',function(){pick(b,true);});if(location.hash==='#'+b.getAttribute('aria-controls'))pick(b,false);});});
 document.querySelectorAll('[data-filter]').forEach(function(g){var bs=g.querySelectorAll('.pill');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('on',x===b)});var y=b.dataset.y;document.querySelectorAll('[data-y]').forEach(function(el){if(el.classList.contains('pill'))return;el.hidden=!!y&&el.dataset.y!==y;});});});});
 
 (function(){var X=document.getElementById('cdata');if(!X)return;var M=X.dataset.mode,D=JSON.parse(X.textContent),L=document.getElementById('clist'),C=document.getElementById('ccount'),P=document.getElementById('cmore'),n=20;

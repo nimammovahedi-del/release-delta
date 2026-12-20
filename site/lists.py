@@ -141,12 +141,12 @@ def run(L):
         cnt = lambda key, vals: collections.Counter(v for d in data for v in (d[key] if isinstance(d[key], list) else [d[key]]))
         cy, ca, cb, ck = cnt("y", 0), cnt("a", 0), cnt("b", 0), cnt("k", 0)
         box = lambda h, name, opts: f'<div><h4>{h}</h4>' + "".join(f'<label><span style="color:var(--ink);font-size:14px"><input type="checkbox" name="{name}" value="{v}">{E(t)}</span><span>{n:,}</span></label>' for v, t, n in opts) + "</div>"
-        rail = ('<aside class="rail"><input class="hs-in" id="cq" placeholder="Filter by word" style="font:inherit;padding:10px 12px;border:var(--line)">'
+        rail = ('<aside class="rail"><label for="cq" class="rail-l">Filter by word</label><input class="hs-in" id="cq" type="search" placeholder="e.g. Havana…" style="font:inherit;padding:10px 12px;border:var(--line)">'
                 + box("Importance", "b", [(3, "Major", cb[3]), (2, "Notable", cb[2])])
                 + box("Release", "y", [(y, y, cy[y]) for y in REL if cy[y]])
                 + box("Kind", "k", [(k, t, ck[k]) for k, t in KINDS if ck[k]])
                 + box("Agency", "a", [(a, a, n) for a, n in ca.most_common(9) if a][:8]) + "</aside>")
-        every = (f'<div class="lay">{rail}<div><p class="cnt" id="ccount"></p><div id="clist"></div><button class="btn" id="cmore" type="button">Show 20 more</button></div></div>'
+        every = (f'<div class="lay">{rail}<div><p class="cnt" id="ccount" aria-live="polite"></p><div id="clist"></div><button class="btn" id="cmore" type="button">Show 20 more</button></div></div>'
                  f'<script type="application/json" id="cdata" data-mode="{mode}">{json.dumps(data, separators=(",", ":")).replace("</", "<\\/")}</script>')
         body = head + tabset(f"{slug}A", [("Overview", 0, overview), ("Every record" if len(grp) <= 2000 else "Top 2,000 records", len(data), every), ("By release", 0, byrel), ("By agency", 0, byag), ("By kind", 0, bykd)] + extra) + "</div>"
         write(f"/{slug}/", f"{word} · {NAME}", body, f"{len(items):,} notable passages {verb} across the JFK releases, by kind, release and agency.")

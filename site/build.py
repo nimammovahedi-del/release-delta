@@ -262,7 +262,7 @@ def build():
             head = (c.get("summary") or {}).get("headline")
             out.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td>'
                        f'<td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
-                       f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div>'
+                       f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div>'
                        + (f'<div style="margin-top:8px">{E(head)}</div>' if head else "") +
                        f'</td><td><span class="chip b{f["b"]}">{BAND[f["b"]]}</span></td>'
                        f'<td class="hide-xs" style="width:45%"><span class="q {kc(f["k"])}">{E(short(find_text(f), 220))}</span></td></tr>')
@@ -447,7 +447,7 @@ def build():
     for n, (rif, (r, c, fs)) in enumerate(hid_recs.items(), 1):
         f = fs[0]
         hrows.append(f'<tr class="go" data-href="/r/{rif}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{rif}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
-                     f'<div class="mono muted" style="font-size:12px;margin-top:4px">{rif} · {E(agency(r["meta"]))} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
+                     f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{rif} · {E(agency(r["meta"]))} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
                      f'<td><span class="chip b{f["b"]}">{BAND[f["b"]]}</span></td><td class="mono" style="font-size:13px">{len(fs)}</td>'
                      f'<td class="hide-xs" style="width:42%"><span class="q h">{E(short(find_text(f), 200))}</span></td></tr>')
     hd = f"""<section class="row c31"><div><div class="lbl" style="margin-bottom:18px">Covered up in a later release</div><div class="h1">Hidden again</div>
@@ -470,7 +470,7 @@ def build():
         for n, (rif, (r, c, fs)) in enumerate(hd_y[:100], 1):
             f = fs[0]
             hrow.append(f'<tr class="go" data-href="/r/{rif}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{rif}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
-                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{rif} · {E(agency(r["meta"]))} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
+                        f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{rif} · {E(agency(r["meta"]))} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
                         f'<td><span class="chip b{f["b"]}">{BAND[f["b"]]}</span></td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(find_text(f), 200))}</span></td></tr>')
         hid_html = (f'<section class="sect"><div class="sect-h"><h2>Covered again in {y}</h2><span class="lbl hide-xs">Readable before {y}, blacked out in {y}</span></div>'
                     f'<table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Importance</th><th class="hide-xs">What was covered</th></tr></thead><tbody>{"".join(hrow)}</tbody></table></section>') if hrow else ""
@@ -511,7 +511,7 @@ def build():
             f'<div class="n">{ar[y]:,}{f" <span class=mu>/ {ah[y]:,}</span>" if ah[y] else ""}</div></a>' for y in REL_YEARS) + "</div>"
         hrow = "".join(
             f'<tr class="go" data-href="/r/{rif}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{rif}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 110))}</a>'
-            f'<div class="mono muted" style="font-size:12px;margin-top:4px">{rif} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
+            f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{rif} · shown in {c["old"]}, covered in {c["new"]}</div></td>'
             f'<td><span class="chip b{fs[0]["b"]}">{BAND[fs[0]["b"]]}</span></td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(find_text(fs[0]), 200))}</span></td></tr>'
             for n, (rif, (r, c, fs)) in enumerate(hd_a[:50], 1))
         body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Agencies</span></p>'
@@ -582,9 +582,9 @@ def build():
         rows = []
         for n, (f, r, c) in enumerate(hits[:250], 1):
             rows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
-                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
+                        f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
                         f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>')
-        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
                         f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in trecs[:100])
         body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <a href="/names/">Names</a> / <span>{E(nm)}</span></p>'
                 f'<h1>{E(nm)}</h1><p class="lede">{E(who)} Every passage that names {E(nm)} and changed between two releases of the JFK files.</p></section>'
@@ -636,9 +636,9 @@ def build():
         rows = []
         for n, (f, r, c) in enumerate(hits[:250], 1):
             rows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
-                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
+                        f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
                         f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>')
-        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
                         f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in trecs[:100])
         body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <a href="/topics/">Topics</a> / <span>{E(nm)}</span></p>'
                 f'<h1>{E(nm)}</h1><p class="lede">{E(who)} Every passage on this topic that changed between two releases of the JFK files.</p></section>'
@@ -684,7 +684,7 @@ def build():
         items.sort(key=lambda x: (-x[0]["b"], -len(x[0]["t"])))
         f, c, back = items[0]
         trows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
-                     f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+                     f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
                      f'<td class="mono" style="font-size:13px"><a href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{c["old"]}</a> shown<br><a href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{c["new"]}</a> covered<br><a href="/r/{r["rif"]}/#{back["old"]}-{back["new"]}">{back["new"]}</a> shown</td>'
                      f'<td class="mono hide-xs">{len(items)}</td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(f["t"], 200))}</span></td></tr>')
     page("/round-trips/", f"Shown, covered, shown again · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Round trips</span></p>
@@ -718,9 +718,9 @@ def build():
         nrv = sum(1 for f, _, _ in ff if f["k"] == "r")
         nhd = sum(1 for f, _, _ in ff if f["k"] in ("h", "hi"))
         rows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
-                       f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {c["old"]} → {c["new"]}</div></td>'
+                       f'<div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {c["old"]} → {c["new"]}</div></td>'
                        f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>' for f, r, c in ff[:200])
-        rrows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 110))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(r["meta"].get("date") or "")}</div></td>'
+        rrows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 110))}</a><div class="mono muted" translate="no" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(r["meta"].get("date") or "")}</div></td>'
                         f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in sorted(frs, key=lambda r: -(r["n"]["r"] + r["n"]["h"]))[:300])
         head = who or (cls + " file" if cls else "Case file")
         ag = agency(frs[0]["meta"])
@@ -780,7 +780,7 @@ def build():
     rel_urls.append("/timeline/")
 
     # ---------- browse ----------
-    bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
+    bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount" aria-live="polite"></span></div>
 <div class="filters" id="browse"><input id="bq" placeholder="Filter by words in the title, agency or passage" aria-label="Filter">
 <select id="bag" aria-label="Agency"><option value="">All agencies</option></select>
 <select id="brel" aria-label="Releases"><option value="">All releases</option></select>
@@ -792,7 +792,7 @@ def build():
     # ---------- search ----------
     sr = f"""<section class="cta" style="padding-bottom:var(--pad)"><div class="lbl" style="margin-bottom:18px">Names, places, agencies, record numbers</div><div class="display up" style="font-size:clamp(44px,8vw,128px)">Search</div>
 <div class="searchbar" id="search"><input id="sq" placeholder="e.g. Oswald, Mexico City, 104-10012-10024" aria-label="Search" autofocus><span class="btn" aria-hidden="true">Search</span></div></section>
-<section class="sect" id="sres"></section><section class="sect" id="sft"></section>"""
+<section class="sect" id="sres" aria-live="polite"></section><section class="sect" id="sft" aria-live="polite"></section>"""
     page("/search/", f"Search · {NAME}", sr)
 
     # ---------- how it works ----------
