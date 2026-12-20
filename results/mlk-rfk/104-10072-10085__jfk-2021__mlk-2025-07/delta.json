@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "old": {
+  "file": "104-10072-10085~jfk-2021.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "104-10072-10085~mlk-2025-07.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250618144829-04'00'",
+  "modDate": "D:20250618144829-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.429,
+   "inliers": 1497,
+   "fit": 0.91,
+   "status": "ok",
+   "H": [
+    0.998175,
+    -0.001298,
+    59.382371,
+    0.006966,
+    0.996524,
+    -20.888745,
+    -2e-06,
+    6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 7,
+    "hide": 8
+   },
+   "revealed": 2,
+   "hidden": 1
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.731,
+   "inliers": 1639,
+   "fit": 0.954,
+   "status": "ok",
+   "H": [
+    0.984384,
+    -0.006166,
+    63.585963,
+    0.003505,
+    0.980913,
+    -19.628372,
+    -7e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 13,
+    "hide": 22
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "7 JE PRESIDENT ENNE! Cc 1992",
+   "chars": 28,
+   "words": 6,
+   "bbox_new": [
+    72,
+    12,
+    1054,
+    28
+   ],
+   "bbox_old": [
+    12,
+    25,
+    1053,
+    35
+   ],
+   "conf": 73.7,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "0 THE PRI",
+   "chars": 9,
+   "words": 3,
+   "bbox_new": [
+    60,
+    0,
+    416,
+    31
+   ],
+   "bbox_old": [
+    0,
+    18,
+    416,
+    34
+   ],
+   "conf": 83.3,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1187,
+    756,
+    77,
+    794
+   ],
+   "bbox_old": [
+    1133,
+    772,
+    84,
+    806
+   ],
+   "conf": 0.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  }
+ ],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 3,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

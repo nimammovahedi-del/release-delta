@@ -1,0 +1,81 @@
+{
+ "version": 2,
+ "old": {
+  "file": "104-10071-10119~jfk-2021.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "104-10071-10119~mlk-2025-07.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250618145059-04'00'",
+  "modDate": "D:20250618145059-04'00'",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.635,
+   "inliers": 831,
+   "fit": 0.876,
+   "status": "ok",
+   "H": [
+    1.006389,
+    0.00272,
+    -7.484824,
+    0.005695,
+    1.003466,
+    13.388855,
+    -2e-06,
+    1.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 24,
+    "hide": 17
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

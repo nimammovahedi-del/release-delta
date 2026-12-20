@@ -1,0 +1,106 @@
+{
+ "version": 2,
+ "old": {
+  "file": "104-10071-10418~jfk-2021.pdf",
+  "format": "PDF 1.2",
+  "page_count": 3,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "104-10071-10418~mlk-2025-07.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250618144417-04'00'",
+  "modDate": "D:20250618144417-04'00'",
+  "page_count": 2,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.519,
+   "inliers": 1029,
+   "fit": 0.954,
+   "status": "ok",
+   "H": [
+    1.000285,
+    0.001988,
+    58.632742,
+    0.000435,
+    0.986836,
+    3.081073,
+    -3e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 8,
+    "hide": 15
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 2,
+   "new": 1,
+   "match": 0.265,
+   "inliers": 1306,
+   "fit": 0.858,
+   "status": "ok",
+   "H": [
+    1.007616,
+    0.001795,
+    58.435348,
+    0.000592,
+    0.991029,
+    -0.721226,
+    2e-06,
+    3e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 10
+   },
+   "revealed": 0,
+   "hidden": 0
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [],
+ "summary": {
+  "pages_old": 3,
+  "pages_new": 2,
+  "pages_matched": 2,
+  "pages_ok": 2,
+  "ocr_pages": 4,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 0,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}

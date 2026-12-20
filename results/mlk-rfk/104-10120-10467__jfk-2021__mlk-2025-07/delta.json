@@ -1,0 +1,182 @@
+{
+ "version": 2,
+ "old": {
+  "file": "104-10120-10467~jfk-2021.pdf",
+  "format": "PDF 1.2",
+  "page_count": 2,
+  "has_text_layer": false,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "new": {
+  "file": "104-10120-10467~mlk-2025-07.pdf",
+  "format": "PDF 1.5",
+  "creator": "Aspose Pty Ltd.",
+  "producer": "Aspose.PDF for .NET 23.2.0",
+  "creationDate": "D:20250618144911-04'00'",
+  "modDate": "D:20250618144911-04'00'",
+  "page_count": 1,
+  "has_text_layer": true,
+  "vector_boxes": 0,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 1,
+   "new": 0,
+   "match": 0.834,
+   "inliers": 841,
+   "fit": 0.889,
+   "status": "ok",
+   "H": [
+    0.984488,
+    -0.005064,
+    -5.581006,
+    -0.002616,
+    0.986338,
+    10.069209,
+    -5e-06,
+    -5e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 23
+   },
+   "revealed": 0,
+   "hidden": 4
+  }
+ ],
+ "unmatched_old_pages": [
+  0
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1216,
+    455,
+    50,
+    230
+   ],
+   "bbox_old": [
+    1231,
+    450,
+    50,
+    230
+   ],
+   "conf": 0.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    693,
+    33,
+    687
+   ],
+   "bbox_old": [
+    9,
+    689,
+    36,
+    688
+   ],
+   "conf": 0.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    1207,
+    719,
+    60,
+    719
+   ],
+   "bbox_old": [
+    1221,
+    714,
+    60,
+    715
+   ],
+   "conf": 0.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  },
+  {
+   "page_new": 0,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    0,
+    1608,
+    1263,
+    36
+   ],
+   "bbox_old": [
+    13,
+    1597,
+    1262,
+    43
+   ],
+   "conf": 0.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
+  }
+ ],
+ "summary": {
+  "pages_old": 2,
+  "pages_new": 1,
+  "pages_matched": 1,
+  "pages_ok": 1,
+  "ocr_pages": 2,
+  "contents": "same",
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
+  "bands": {
+   "0": 4,
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "top_salience": 0,
+  "reason_labels": []
+ },
+ "rescored": true
+}
