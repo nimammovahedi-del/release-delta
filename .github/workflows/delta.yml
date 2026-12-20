@@ -75,6 +75,7 @@ jobs:
         with: { pattern: "deltas-*", path: deltas, merge-multiple: true }
       - uses: actions/download-artifact@v4
         with: { name: index, path: index }
+      - run: pip install -q opencv-python-headless==4.* numpy
       - run: python pipeline/collect.py deltas index summary
       - run: cat summary/summary.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
