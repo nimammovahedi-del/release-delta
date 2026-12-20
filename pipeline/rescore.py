@@ -53,7 +53,20 @@ def years_of(key):
         return None
 
 
+def min_match(root):
+    """A collection can set "min_page_match" in collections/<slug>.json. Spans on pages whose
+    alignment score is below it are dropped: for Wayback captures and re-scans of the same file
+    a badly aligned page floods with false "hidden again" text (FBI Vault trial review, 2026-12-19).
+    Collections compared by layout (re-typeset reports) keep low scores by design, so it is opt-in."""
+    cfg = os.path.join(os.path.dirname(__file__), "..", "collections", os.path.basename(os.path.normpath(root)) + ".json")
+    try:
+        return float(json.load(open(cfg)).get("min_page_match", 0))
+    except (OSError, ValueError):
+        return 0.0
+
+
 def main(root):
+    floor = min_match(root)
     hidden_df = collections.Counter()
     token_df = collections.Counter()
     for key, _, r in load(root):
@@ -77,10 +90,15 @@ def main(root):
                 s["kind"], s["method"] = "reason-label", "label"
             if s["kind"] == "reason-label":
                 reason_pages.add(s["page_new"])
+        weak = set()
+        if floor:
+            weak = {pp["new"] for pp in r.get("page_pairs", []) if pp.get("match", 1) < floor}
         for s in r["spans"]:
             sc, band = score_span(s, yrs, s["page_new"] in reason_pages, r.get("contents", "same"))
             flag = None
-            if s["text"] and s["kind"] != "reason-label" and is_boilerplate(s["text"]):
+            if s["page_new"] in weak and s["kind"] in ("revealed", "hidden"):
+                sc, band, flag = 0, 0, "poor-alignment"
+            elif s["text"] and s["kind"] != "reason-label" and is_boilerplate(s["text"]):
                 sc, band, flag = 0, 0, "stamp"
             elif s["kind"] == "hidden" and s["text"] and hidden_records[norm(s["text"])] >= 5:
                 sc, band, flag = 0, 0, "repeated-stamp"

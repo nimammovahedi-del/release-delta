@@ -4,6 +4,7 @@
   "publisher": "Federal Bureau of Investigation",
   "description": "PDFs on the FBI Vault that changed over time at the same URL. For each file the earliest archived copy is compared with the latest copy (and the live file if it differs).",
   "image_prefix": "fbi-vault",
+  "min_page_match": 0.9,
   "note": "Phase 1: URLs come from a Wayback CDX wildcard listing of vault.fbi.gov PDFs, not a hand list. Version ids are capture dates (YYYY-MM-DD). Many files differ only by re-encoding of the same scan; the pipeline reports nothing for those. If vault.fbi.gov or the Wayback Machine blocks the runner, versions.json records it in discover_errors and nothing is evaded.",
   "discover": {
     "mode": "vault",

@@ -125,8 +125,9 @@
     106
    ],
    "conf": 0.0,
-   "salience": 16,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 2,
@@ -184,18 +185,18 @@
   "pages_ok": 1,
   "ocr_pages": 2,
   "contents": "different",
-  "revealed_spans": 1,
+  "revealed_spans": 0,
   "revealed_chars": 0,
   "hidden_spans": 0,
   "hidden_chars": 0,
-  "image_spans": 1,
+  "image_spans": 0,
   "bands": {
-   "0": 2,
-   "1": 1,
+   "0": 3,
+   "1": 0,
    "2": 0,
    "3": 0
   },
-  "top_salience": 16,
+  "top_salience": 0,
   "reason_labels": [
    "It",
    "to"
