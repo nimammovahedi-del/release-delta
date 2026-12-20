@@ -379,7 +379,7 @@ def build():
     nrel = len(jfk["releases"])
     page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
 <h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
-<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
+<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/round-trips/">Round trips</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
 <section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to see its page.</p></div>{ag_bars}</div></section>
@@ -642,6 +642,41 @@ def build():
 <table class="tbl"><thead><tr><th>Topic</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{nrows}</tbody></table>""",
          desc="Subjects of passages that changed between releases of the JFK files.", active="/collections/")
     rel_urls += ["/topics/"] + topic_urls
+
+    # ---------- round trips: shown, covered again, then shown again ----------
+    def _nz(t):
+        return re.sub(r"[^A-Z0-9]", "", (t or "").upper())
+    trips = {}
+    for r in recs:
+        for c in r["comps"]:
+            for f in c["findings"]:
+                k = _nz(f.get("t"))
+                if f["k"] != "h" or len(k) < 12:
+                    continue
+                back = None
+                for c2 in sorted(r["comps"], key=lambda x: x["new"]):
+                    if c2["old"] >= c["new"] and any(g["k"] == "r" and k[:30] in _nz(g.get("t")) for g in c2["findings"]):
+                        back = c2
+                        break
+                if back:
+                    trips.setdefault(r["rif"], (r, []))[1].append((f, c, back))
+    trip_list = sorted(trips.values(), key=lambda x: (-max(f["b"] for f, _, _ in x[1]), -len(x[1])))
+    n_trip = sum(len(v) for _, v in trip_list)
+    trows = []
+    for n, (r, items) in enumerate(trip_list, 1):
+        items.sort(key=lambda x: (-x[0]["b"], -len(x[0]["t"])))
+        f, c, back = items[0]
+        trows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
+                     f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+                     f'<td class="mono" style="font-size:13px"><a href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{c["old"]}</a> shown<br><a href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{c["new"]}</a> covered<br><a href="/r/{r["rif"]}/#{back["old"]}-{back["new"]}">{back["new"]}</a> shown</td>'
+                     f'<td class="mono hide-xs">{len(items)}</td><td class="hide-xs" style="width:42%"><span class="q h">{E(short(f["t"], 200))}</span></td></tr>')
+    page("/round-trips/", f"Shown, covered, shown again · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Round trips</span></p>
+<h1>Shown, covered, shown again</h1><p class="lede">Passages that could be read in one release, were blacked out in the next, and came back in a later one. The same words went under the bar and out again.</p></section>
+<div class="band">{nums_html([(len(trip_list), "records"), (n_trip, "passages that made the round trip")])}</div>
+<table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Releases</th><th class="hide-xs">Passages</th><th class="hide-xs">The passage</th></tr></thead><tbody>{"".join(trows)}</tbody></table>
+<p class="muted" style="padding-top:24px;max-width:46em">Matched on the first words of each passage as the text recognition read them. A few may be scan differences rather than a real cover and uncover. Open the record to compare the pages.</p>""",
+         desc=f"{n_trip:,} passages in the JFK files were shown, covered again, then shown again.", active="/hidden/")
+    rel_urls.append("/round-trips/")
 
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>

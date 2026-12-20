@@ -446,6 +446,7 @@ details.more[open] summary:after{content:"−"}
 
 /* ---------- phones ---------- */
 @media (max-width:700px){
+  .tbl td{overflow-wrap:anywhere}.tbl .rank{padding-right:6px}
   :root{--hdh:58px}
   .w{padding:0 18px}
   .logo{font-size:20px}
