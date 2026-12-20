@@ -379,7 +379,7 @@ def build():
     nrel = len(jfk["releases"])
     page("/c/jfk/", f"{jfk['name']} · {NAME}", f"""<div class="w"><section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <span>{E(jfk['publisher'])}</span></p>
 <h1>{E(jfk['name'])}</h1><p class="lede">Released {NUMWORD.get(nrel, str(nrel)).lower()} times since {jfk['releases'][0]}. Each version is compared with the one before it.</p>
-<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
+<div class="acts"><a class="btn solid" href="/reveals/">Biggest reveals</a><a class="btn" href="/hidden/">What was hidden again</a><a class="btn" href="/names/">People</a><a class="btn" href="/topics/">Topics</a><a class="btn" href="/browse/">Browse {n_all:,} records</a></div></section></div>
 <div class="band"><div class="w">{nums_html([(n_all, "records"), (n_changed, "records that changed"), (totals["revealed"], "passages revealed"), (n_hidden_text, "passages hidden again")])}</div></div>
 <section class="sec"><div class="w"><div class="sh"><h2>Release by release</h2><p>Notable and major changes that each release brought. Pick a year to see its records.</p></div>{rel_bars}</div></section>
 <section class="sec pt0"><div class="w"><div class="sh"><h2>By agency</h2><p>Passages revealed, by the agency that made the record. Pick one to see its page.</p></div>{ag_bars}</div></section>
@@ -588,6 +588,60 @@ def build():
 <table class="tbl"><thead><tr><th>Person</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{nrows}</tbody></table>""",
          desc="People named in passages that changed between releases of the JFK files.", active="/collections/")
     rel_urls += ["/names/"] + name_urls
+
+    # ---------- topic pages ----------
+    TOPICS = [
+        ("mexico-city", "Mexico City", r"MEXICO CITY|\bMEXI\b|LIENVOY|LIEMPTY", "Oswald's trip to the Soviet and Cuban embassies in Mexico City, and the CIA station that watched them."),
+        ("castro-plots", "Plots against Castro", r"ASSASSINAT\w* (?:OF )?CASTRO|KILL CASTRO|\bAMLASH\b|ZRRIFLE|EXECUTIVE ACTION", "CIA plans to kill Fidel Castro."),
+        ("operation-mongoose", "Operation Mongoose", r"MONGOOSE|\bJMWAVE\b|\bWAVE STATION\b", "The covert war against Cuba run from Miami, 1961 to 1963."),
+        ("bay-of-pigs", "Bay of Pigs", r"BAY OF PIGS|BRIGADE 2506|\bZAPATA\b", "The failed 1961 invasion of Cuba."),
+        ("mafia", "The Mafia", r"\bMAFIA\b|COSA NOSTRA|\bLA COSA\b|ORGANIZED CRIME|\bHOODLUM", "Organized crime figures and their dealings with the CIA."),
+        ("kgb", "KGB and Soviet intelligence", r"\bKGB\b|\bGRU\b|DEPARTMENT 13", "Soviet intelligence officers and defectors."),
+        ("cuban-exiles", "Cuban exile groups", r"\bDRE\b|ALPHA 66|\bJURE\b|\bMRR\b|\bAMSPELL\b|CUBAN EXILE|\bAMBUD\b", "Anti-Castro groups the CIA funded or watched."),
+        ("new-orleans", "New Orleans and the Garrison case", r"NEW ORLEANS|GARRISON", "Oswald's summer of 1963 and Jim Garrison's investigation."),
+        ("mail-opening", "Mail opening and surveillance", r"MAIL OPEN|HTLINGUAL|MAIL COVER|WIRETAP|\bTAP\b|SURVEILLANCE", "Programs that read Americans' mail and tapped phones."),
+        ("cryptonyms", "CIA code names", r"\b(?:KUBARK|ODENVY|ODYOKE|ODACID|ODOATH|PBRUMEN|PBPRIME|LNERGO|ZRRIFLE|JMWAVE|LIENVOY|LIEMPTY|LIRING|LITAMIL|LIOOZE|LIONION|LICOOKY|LITEMPO|LIERODE|LIFEAT|AMLASH|AMSPELL|AMBUD|AMWORLD|AMTRUNK|AMOT|AMCARBON|AMMUG|AMBIDDY|AMCLEVE|AMHALF|QKENCHANT|QJWIN|KUDESK|KUJUMP|DYVOUR|HTLINGUAL|GPFLOOR|SMOTH|WUBRINY|ZRCLIP|JMZIP|JMATE|KMSTONE)\b", "Passages that show CIA cryptonyms, the code words for people, programs and places."),
+        ("informants", "Informants and sources", r"INFORMANT|\bSOURCE\b|\bASSET\b|\bPOA\b|\bOA\b", "Passages naming or describing confidential sources."),
+        ("vietnam", "Vietnam", r"VIETNAM|SAIGON|\bDIEM\b", "The Vietnam war and the 1963 coup against Diem."),
+    ]
+    topic_urls = []
+    topics_idx = []
+    for slug, nm, pat, who in TOPICS:
+        rx = re.compile(pat)
+        hits = [(f, r, c) for f, r, c in finds if f.get("t") and f["b"] >= 1 and rx.search(f["t"].upper())]
+        trecs = [r for r in recs if rx.search((r["meta"].get("title") or "").upper())]
+        if len(hits) + len(trecs) < 3:
+            continue
+        hits.sort(key=lambda x: (-x[0]["b"], -x[0]["s"]))
+        nrv = sum(1 for f, _, _ in hits if f["k"] == "r")
+        nhd = sum(1 for f, _, _ in hits if f["k"] in ("h", "hi"))
+        rset = {r["rif"] for _, r, _ in hits} | {r["rif"] for r in trecs}
+        rows = []
+        for n, (f, r, c) in enumerate(hits[:250], 1):
+            rows.append(f'<tr class="go" data-href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}"><td class="rank">{n:02d}</td><td><a class="t-title" href="/r/{r["rif"]}/#{c["old"]}-{c["new"]}">{E(short(title_of(r), 100))}</a>'
+                        f'<div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))} · {c["old"]} → {c["new"]}</div></td>'
+                        f'<td><span class="chip {kc(f["k"])}">{KIND[f["k"]]}</span></td><td class="hide-xs" style="width:46%"><span class="q {kc(f["k"])}">{E(short(f["t"], 220))}</span></td></tr>')
+        trows = "".join(f'<tr class="go" data-href="/r/{r["rif"]}/"><td><a class="t-title" href="/r/{r["rif"]}/">{E(short(title_of(r), 120))}</a><div class="mono muted" style="font-size:12px;margin-top:4px">{r["rif"]} · {E(agency(r["meta"]))}</div></td>'
+                        f'<td class="mono">{r["n"]["r"]:,}</td><td class="mono">{r["n"]["h"]:,}</td></tr>' for r in trecs[:100])
+        body = (f'<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <a href="/topics/">Topics</a> / <span>{E(nm)}</span></p>'
+                f'<h1>{E(nm)}</h1><p class="lede">{E(who)} Every passage on this topic that changed between two releases of the JFK files.</p></section>'
+                f'<div class="band">{nums_html([(len(rset), "records"), (nrv, "passages revealed"), (nhd, "passages hidden again"), (len(trecs), "records with it in the title")])}</div>'
+                + (f'<section class="sect"><div class="sect-h"><h2>Passages</h2><span class="lbl hide-xs">Most important first</span></div>'
+                   f'<table class="tbl"><thead><tr><th>#</th><th>Record</th><th>Change</th><th class="hide-xs">Passage</th></tr></thead><tbody>{"".join(rows)}</tbody></table></section>' if rows else "")
+                + (f'<section class="sect"><div class="sect-h"><h2>Records about this</h2><span class="lbl hide-xs">Topic in the record title</span></div>'
+                   f'<table class="tbl"><thead><tr><th>Record</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{trows}</tbody></table></section>' if trows else "")
+                + '<p class="muted" style="padding-top:24px;max-width:46em">Passages are matched on key words as the text recognition read them, so some are missed and a few match by accident. Check each record.</p>')
+        page(f"/topic/{slug}/", f"{nm} in the JFK files · {NAME}", body, desc=f"{nm}: {nrv:,} passages revealed and {nhd:,} hidden again across the JFK releases.", active="/collections/")
+        topic_urls.append(f"/topic/{slug}/")
+        topics_idx.append((slug, nm, who, len(rset), nrv, nhd))
+    topics_idx.sort(key=lambda x: -(x[4] + x[5]))
+    nrows = "".join(f'<tr class="go" data-href="/topic/{sl}/"><td><a class="t-title" href="/topic/{sl}/">{E(nm)}</a><div class="muted" style="font-size:14px;margin-top:4px">{E(who)}</div></td>'
+                    f'<td class="mono">{nr_:,}</td><td class="mono">{rv_:,}</td><td class="mono">{hd_:,}</td></tr>' for sl, nm, who, nr_, rv_, hd_ in topics_idx)
+    page("/topics/", f"Topics in the JFK files · {NAME}", f"""<section class="phead"><p class="crumbs"><a href="/collections/">Collections</a> / <a href="/c/jfk/">JFK files</a> / <span>Topics</span></p>
+<h1>Topics</h1><p class="lede">Subjects that run through the JFK files, and how many passages about each came out from under the black bars, or went back under.</p></section>
+<table class="tbl"><thead><tr><th>Topic</th><th>Records</th><th>Revealed</th><th>Hidden again</th></tr></thead><tbody>{nrows}</tbody></table>""",
+         desc="Subjects of passages that changed between releases of the JFK files.", active="/collections/")
+    rel_urls += ["/topics/"] + topic_urls
 
     # ---------- browse ----------
     bw = f"""<section class="sect"><div class="sect-h" style="border-bottom:0"><div><div class="lbl" style="margin-bottom:14px">Every record with a change</div><div class="h1">Browse</div></div><span class="lbl plain" id="bcount"></span></div>
