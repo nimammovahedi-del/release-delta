@@ -1,0 +1,79 @@
+{
+  "slug": "carter-page-fisa",
+  "name": "Carter Page FISA applications",
+  "publisher": "FBI and Department of Justice",
+  "description": "The FBI's four surveillance applications for Carter Page (October 2016 and three renewals), from the heavily redacted July 2018 FOIA release to the February and March 2020 declassification the Justice Department sent to the Senate.",
+  "image_prefix": "carter-page-fisa",
+  "note": "Sources from /mnt/project-files/overlain-sources/carter-page.md (Sonnet research 2026-12-21). The 2018 file holds all four applications in one PDF; the 2020 version is the four Senate PDFs joined in order. Pages are matched by their words because the 2020 files add two cover-letter pages.",
+  "min_page_match": 0.9,
+  "documents": [
+    {
+      "id": "applications",
+      "title": "FISA applications and renewals for Carter Page (October 2016 to June 2017)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "2018-07",
+      "date": "2018-07-21",
+      "short": "Jul 2018",
+      "label": "FBI FOIA release",
+      "released_by": "FBI (FOIA, The Vault)",
+      "description": "412 pages, all four applications in one file, heavily redacted.",
+      "sources": [
+        {
+          "name": "All four applications",
+          "urls": [
+            "https://web.archive.org/web/20250822013705id_/https://vault.fbi.gov/d1-release/FISA%20Surveillance%20Court%20Orders%20and%20Applications%20Part%2001%20(Final)/at_download/file",
+            "https://vault.fbi.gov/d1-release/FISA%20Surveillance%20Court%20Orders%20and%20Applications%20Part%2001%20%28Final%29/at_download/file"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2020-04",
+      "date": "2020-04-16",
+      "short": "Feb to Apr 2020",
+      "label": "Declassified for the Senate",
+      "released_by": "Department of Justice, posted by the Senate Judiciary Committee",
+      "description": "Declassified 14 February to 6 March 2020 with what DOJ called minimal redactions; posted 16 April 2020.",
+      "sources": [
+        {
+          "name": "Original application (Oct 2016)",
+          "urls": [
+            "https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page.pdf",
+            "https://web.archive.org/web/20210416210828id_/https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page.pdf"
+          ]
+        },
+        {
+          "name": "Renewal one (Jan 2017)",
+          "urls": [
+            "https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20One.pdf",
+            "https://web.archive.org/web/20200422161217id_/https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20One.pdf"
+          ]
+        },
+        {
+          "name": "Renewal two (Apr 2017)",
+          "urls": [
+            "https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20Two.pdf",
+            "https://web.archive.org/web/20200422161442id_/https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20Two.pdf"
+          ]
+        },
+        {
+          "name": "Renewal three (Jun 2017)",
+          "urls": [
+            "https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20Three.pdf",
+            "https://web.archive.org/web/20200422161758id_/https://www.judiciary.senate.gov/imo/media/doc/FISA%20Warrant%20Application%20for%20Carter%20Page%20Renewal%20Three.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "applications",
+      "old": "2018-07",
+      "new": "2020-04"
+    }
+  ]
+}
