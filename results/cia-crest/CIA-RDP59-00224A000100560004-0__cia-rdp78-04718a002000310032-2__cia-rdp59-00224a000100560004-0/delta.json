@@ -85,7 +85,7 @@
    "conf": 89.7,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -108,8 +108,9 @@
     22
    ],
    "conf": 96.0,
-   "salience": 41,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -132,8 +133,9 @@
     18
    ],
    "conf": 96.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -158,7 +160,7 @@
    "conf": 89.0,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -181,8 +183,9 @@
     17
    ],
    "conf": 79.5,
-   "salience": 56,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -205,8 +208,9 @@
     26
    ],
    "conf": 92.0,
-   "salience": 65,
-   "band": 3
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -231,7 +235,7 @@
    "conf": 74.5,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -254,8 +258,9 @@
     93
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 0,
@@ -278,8 +283,9 @@
     100
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   }
  ],
  "summary": {
@@ -289,18 +295,18 @@
   "pages_ok": 1,
   "ocr_pages": 2,
   "contents": "same",
-  "revealed_spans": 1,
-  "revealed_chars": 14,
-  "hidden_spans": 5,
-  "hidden_chars": 28,
-  "image_spans": 2,
+  "revealed_spans": 0,
+  "revealed_chars": 0,
+  "hidden_spans": 0,
+  "hidden_chars": 0,
+  "image_spans": 0,
   "bands": {
-   "0": 3,
-   "1": 2,
-   "2": 2,
-   "3": 2
+   "0": 9,
+   "1": 0,
+   "2": 0,
+   "3": 0
   },
-  "top_salience": 65,
+  "top_salience": 0,
   "reason_labels": []
  },
  "rescored": true

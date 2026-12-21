@@ -260,7 +260,7 @@
    "conf": 73.0,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 1,
@@ -453,8 +453,9 @@
     38
    ],
    "conf": 63.0,
-   "salience": 43,
-   "band": 2
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 5,
@@ -479,7 +480,7 @@
    "conf": 87.3,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 5,
@@ -504,7 +505,7 @@
    "conf": 83.0,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 5,
@@ -529,7 +530,7 @@
    "conf": 94.5,
    "salience": 0,
    "band": 0,
-   "flag": "repeated-stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 5,
@@ -552,8 +553,9 @@
     77
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 6,
@@ -578,7 +580,7 @@
    "conf": 89.0,
    "salience": 0,
    "band": 0,
-   "flag": "stamp"
+   "flag": "poor-alignment"
   },
   {
    "page_new": 6,
@@ -601,8 +603,9 @@
     73
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 7,
@@ -625,8 +628,9 @@
     62
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 7,
@@ -649,8 +653,9 @@
     54
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   },
   {
    "page_new": 7,
@@ -673,8 +678,9 @@
     33
    ],
    "conf": 0.0,
-   "salience": 30,
-   "band": 1
+   "salience": 0,
+   "band": 0,
+   "flag": "poor-alignment"
   }
  ],
  "summary": {
@@ -686,13 +692,13 @@
   "contents": "same",
   "revealed_spans": 0,
   "revealed_chars": 0,
-  "hidden_spans": 11,
-  "hidden_chars": 164,
-  "image_spans": 7,
+  "hidden_spans": 5,
+  "hidden_chars": 159,
+  "image_spans": 2,
   "bands": {
-   "0": 7,
-   "1": 7,
-   "2": 2,
+   "0": 13,
+   "1": 2,
+   "2": 1,
    "3": 2
   },
   "top_salience": 65,

@@ -8,10 +8,9 @@
   "discover": {
     "mode": "crest-ia",
     "query": "collection:cia-collection AND identifier:CIA-RDP*",
-    "max_docs": 150,
-    "max_minutes": 60,
+    "max_docs": 330,
+    "max_minutes": 90,
     "sleep_seconds": 1.0,
-    "min_page_match": 0.9,
     "folder_label": "{}",
     "doc_note": "The same document was declassified more than once, each time under a different CREST number.",
     "version_note": "The copies are compared from the earliest to the latest release.",
@@ -42,6 +41,16 @@
     "^\\s*25X1",
     "approved.{0,6}release",
     "STATINTL",
-    "for\\s*release\\s*\\d{4}"
-  ]
+    "for\\s*release\\s*\\d{4}",
+    "^\\s*(top\\s+)?s[ea]c?gret\\s*$",
+    "^\\s*confidentia",
+    "^\\s*security\\s*(information)?\\s*$",
+    "us\\s+(officials\\s+)?only",
+    "^\\s*unclassified\\s*$",
+    "review\\(?s\\)?\\s+completed",
+    "\\bchrono\\b",
+    "addressee",
+    "fa[gr]\\s*release"
+  ],
+  "min_page_match": 0.9
 }
