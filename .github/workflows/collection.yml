@@ -14,7 +14,7 @@ on:
       force:
         description: "Redo comparisons that already have results (1 = yes)"
         required: false
-concurrency: { group: collection, cancel-in-progress: false }
+concurrency: { group: "collection-${{ github.sha }}", cancel-in-progress: false }
 permissions:
   contents: write
 jobs:
