@@ -5,7 +5,6 @@
   "description": "Legal opinions behind warrantless surveillance and CIA interrogation, released more than once as courts and FOIA suits forced fewer redactions.",
   "image_prefix": "olc-memos",
   "note": "Sources from /mnt/project-files/overlain-sources/olc-memos.md (Sonnet research 2026-12-22; captures not opened yet). Mostly archive.org captures because justice.gov and aclu.org may block runners.",
-  "min_page_match": 0.9,
   "documents": [
     {
       "id": "yoo-2001-11-02",
@@ -164,5 +163,9 @@
       "old": "goldsmith-2011-03",
       "new": "goldsmith-2014-09"
     }
+  ],
+  "stamp_patterns": [
+    "^\\W*(?:B\\.\\s*)?b[1ilt]\\s*,\\s*b?3\\s*,\\s*b[5s](?:\\s+b[1i]\\s*,\\s*b3)?\\W*$",
+    "^\\W*(?:DOJ\\s+)?OLC\\s*\\d{1,4}\\W*$"
   ]
 }

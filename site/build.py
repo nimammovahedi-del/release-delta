@@ -874,7 +874,7 @@ def build():
     extra_urls = []
     for slug, X in EXTRA.items():
         c, cfg = X["coll"], X["cfg"]
-        vers = cfg["versions"]
+        vers = sorted(cfg["versions"], key=lambda v: v.get("date", ""))
         vname = {v["id"]: v.get("short") or v.get("label") or v["id"] for v in vers}
         tot = X["totals"]
         have = {(d["doc"], cm["key"]): cm for d in X["docs"] for cm in d["comps"]}

@@ -21,7 +21,7 @@ environment: MAX_DOCS limits the number of seed files. results/SLUG/versions.jso
 Version ids must not be bare four-digit years: rescore.py applies a JFK-only rule to keys
 whose third part is "2025". Use "2019-04" style ids.
 """
-import datetime, hashlib, json, os, re, shutil, sys, time, urllib.parse, urllib.request
+import collections, datetime, hashlib, json, os, re, shutil, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -588,13 +588,16 @@ def crest_ia_list(disc, deadline):
 
 
 def crest_ia_release(ident):
-    """'YYYY-MM-DD' from 'Approved For Release YYYY/MM/DD' in the first ~3 KB of the OCR text, or ''."""
+    """'YYYY-MM-DD' from the 'Approved For Release YYYY/MM/DD' stamps in the OCR text, or ''.
+    Reads the whole text (the stamp is on every page, the first one is often garbled), tolerates
+    OCR errors in the words, and takes the most common date. No guessing from the document date."""
     try:
-        txt = ia_get(f"{IA_BASE}/download/{ident}/{ident}_djvu.txt", {"Range": "bytes=0-3071"}, 30).decode("utf-8", "replace")
+        txt = ia_get(f"{IA_BASE}/download/{ident}/{ident}_djvu.txt", {"Range": "bytes=0-400000"}, 60).decode("utf-8", "replace")
     except Exception:
         return ""
-    m = re.search(r"Approved\s+For\s+Release\s+(\d{4})[/-](\d{2})[/-](\d{2})", txt, re.I)
-    return f"{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else ""
+    pat = r"A\w{0,3}pro\w{0,4}\s*F\w{1,3}\s*Rel\w{0,5}\s*:?\s*((?:19|20)\d\d)\s*[/-]\s*([01]\d)\s*[/-]\s*([0-3]\d)"
+    found = collections.Counter(f"{a}-{b}-{c}" for a, b, c in re.findall(pat, txt, re.I))
+    return found.most_common(1)[0][0] if found else ""
 
 
 def crest_ia_pdf(ident):
@@ -634,9 +637,13 @@ def plan_crest_ia(cfg, root, report):
                 continue
             vs.append({"ident": ident, "url": f"{IA_BASE}/download/{ident}/{urllib.parse.quote(name)}",
                        "release": crest_ia_release(ident)})
-        if len(vs) < 2:
+        undated = [v["ident"] for v in vs if not v["release"]]
+        if undated:                # order unknown: a guessed order turns reveals into re-redactions
+            DISCOVER_ERRORS.append(f"release date unreadable, group skipped: {', '.join(undated)}")
+            vs = [v for v in vs if v["release"]]
+        if len(vs) < 2 or len({v["release"] for v in vs}) < len(vs):
             continue
-        vs.sort(key=lambda v: (v["release"] or "9999-99-99", v["ident"]))
+        vs.sort(key=lambda v: (v["release"], v["ident"]))
         first = g["ids"][0]
         info = {"efta": first, "dataset": "CREST", "url": f"{IA_BASE}/details/{first}", "versions": [], "skipped": None}
         for v in vs:

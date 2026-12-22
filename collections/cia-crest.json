@@ -50,7 +50,16 @@
     "review\\(?s\\)?\\s+completed",
     "\\bchrono\\b",
     "addressee",
-    "fa[gr]\\s*release"
+    "fa[gr]\\s*release",
+    "review(\\(?s\\)?)?\\s+completed",
+    "[a-z]*[ltf][ae]{1,2}[as]e\\s*(19|20)\\d\\d\\s*/",
+    "^\\s*sanitized(\\s+for)?\\s*$",
+    "internal\\s+use\\s+only",
+    "down\\s*graded\\s+to",
+    "^\\s*eyes\\s+only\\s*$",
+    "^\\s*(c\\s*o\\s*n\\s*f\\s*i[\\s\\-a-z]{0,10}|i?dential)\\s*$",
+    "^\\s*org\\s+HR\\s*\\d+",
+    "^\\s*OGC\\s+subject\\s*$"
   ],
   "min_page_match": 0.9
 }
