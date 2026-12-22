@@ -584,3 +584,26 @@ p,.lede,.lead{text-wrap:pretty}
 .pill:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 .pill small{font-size:12px}
+
+/* Nima 2026-12-21 picks: 2b underline tabs and text-link filters, 3b one-column card lists */
+.pills{gap:28px;border-bottom:1px solid var(--ln)}
+.pills .pill{border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:var(--mu);padding:10px 0;margin-bottom:-1px}
+.pills .pill[aria-selected=true]{background:none;color:var(--ink);border-bottom-color:var(--ink)}
+.sub{gap:6px 22px}
+.sub .pill{border:0;border-radius:0;background:none;color:var(--mu);padding:4px 0}
+.sub .pill[aria-selected=true],.sub .pill.on{background:none;color:var(--ink);font-weight:600}
+.lcard .cs{gap:6px 18px}
+.lcard .cs a{border:0;border-radius:0;padding:0;font-size:13px;color:var(--mu)}
+.chip.b3{background:transparent;color:var(--mu);border-color:var(--ln)}
+.cards{grid-template-columns:minmax(0,1fr);border-left:0;border-top:1px solid var(--ln)}
+.cards>a{flex-direction:row;gap:28px;align-items:center;border-right:0;padding:18px 0}
+.cards .im{flex:none;width:200px;height:120px;border:1px solid var(--ln)}
+.cards .tx{padding:0;max-width:760px}
+.cards h3{font-size:21px;margin:4px 0 6px}
+.cards3{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--ln)}
+.cards3 .lcard{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-areas:"h pv" "cs pv";grid-template-rows:auto 1fr;gap:8px 32px;border:0;border-bottom:1px solid var(--ln);background:none;padding:18px 0}
+.cards3 .lcard h3{grid-area:h;justify-content:flex-start;gap:10px}
+.cards3 .lcard .cs{grid-area:cs;margin:0;align-content:flex-start}
+.cards3 .lcard .pv{grid-area:pv;background:none;border:0;padding:0;min-height:0;gap:6px}
+@media (max-width:700px){.cards>a{gap:14px;align-items:flex-start}.cards .im{width:88px;height:88px}.cards h3{font-size:17px}.cards p{font-size:14px}
+.cards3 .lcard{grid-template-columns:minmax(0,1fr);grid-template-areas:"h" "pv" "cs";grid-template-rows:none}}
