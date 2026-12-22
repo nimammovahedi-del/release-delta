@@ -1,0 +1,87 @@
+{
+  "slug": "cia-ig-interrogation",
+  "name": "CIA inspector general report on interrogation",
+  "publisher": "CIA Office of Inspector General",
+  "description": "The CIA inspector general's 2004 review of detention and interrogation, released in 2008, 2009 and 2016 with less blacked out each time.",
+  "image_prefix": "cia-ig-interrogation",
+  "note": "Sources: /mnt/project-files/overlain-sources/cia-ig-2004.md",
+  "documents": [
+    {
+      "id": "special-review",
+      "title": "Special Review: Counterterrorism Detention and Interrogation Activities (7 May 2004)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "cia-ig-2008",
+      "doc": "special-review",
+      "date": "2008-05-27",
+      "short": "2008",
+      "label": "ACLU FOIA release",
+      "released_by": "CIA (ACLU FOIA)",
+      "description": "Long ranges denied in full.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20250514154729id_/https://www.thetorturedatabase.org/files/foia_subsite/pdfs/CIA000107.pdf",
+            "https://web.archive.org/web/20260819173103id_/https://nsarchive2.gwu.edu/torture_archive/20040507_redact.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cia-ig-2009",
+      "doc": "special-review",
+      "date": "2009-08-24",
+      "short": "Aug 2009",
+      "label": "Released with redactions",
+      "released_by": "CIA (ACLU FOIA)",
+      "description": "Heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20260706184533id_/https://www.thetorturedatabase.org/files/foia_subsite/pdfs/CIA000349.pdf",
+            "https://web.archive.org/web/20260508141424id_/https://nsarchive2.gwu.edu/torture_archive/20040507.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cia-ig-2016",
+      "doc": "special-review",
+      "date": "2016-09-30",
+      "short": "Sep 2016",
+      "label": "Re-released with fewer redactions",
+      "released_by": "CIA",
+      "description": "Names such as Gul Rahman now shown.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20240604015457id_/https://www.thetorturedatabase.org/files/foia_subsite/cia_prod_c05856717_special_review.pdf",
+            "https://web.archive.org/web/20261029071418id_/https://www.thetorturedatabase.org/files/foia_subsite/pdfs/cia_production_c05856717_cia_oig_special_review.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "special-review",
+      "old": "cia-ig-2008",
+      "new": "cia-ig-2009"
+    },
+    {
+      "doc": "special-review",
+      "old": "cia-ig-2009",
+      "new": "cia-ig-2016"
+    }
+  ],
+  "stamp_patterns": [
+    "^\\W*TOP\\s*SECRET",
+    "Approved for Release",
+    "C0\\d{7}"
+  ]
+}

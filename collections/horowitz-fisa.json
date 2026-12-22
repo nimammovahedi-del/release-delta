@@ -1,0 +1,58 @@
+{
+  "slug": "horowitz-fisa",
+  "name": "Inspector general report on the Carter Page FISA",
+  "publisher": "Justice Department Inspector General",
+  "description": "The inspector general's review of the Crossfire Hurricane FISA applications; several footnotes were declassified in 2020.",
+  "image_prefix": "horowitz-fisa",
+  "note": "Trial: checks whether the posted copy differs from Dec 2019. Sources: /mnt/project-files/overlain-sources/horowitz-fisa.md",
+  "documents": [
+    {
+      "id": "report",
+      "title": "Review of Four FISA Applications and Other Aspects of the FBI's Crossfire Hurricane Investigation"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ig-2019-12",
+      "doc": "report",
+      "date": "2019-12-09",
+      "short": "Dec 2019",
+      "label": "Released by the Inspector General",
+      "released_by": "Justice Department Inspector General",
+      "description": "Redacted footnotes.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20191211001826id_/https://www.justice.gov/storage/120919-examination.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ig-current",
+      "doc": "report",
+      "date": "2020-04-15",
+      "short": "2020+",
+      "label": "Current posted copy",
+      "released_by": "Justice Department Inspector General",
+      "description": "Copy posted after footnotes were declassified (to be confirmed).",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/2026id_/https://www.justice.gov/storage/120919-examination.pdf",
+            "https://www.justice.gov/storage/120919-examination.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "report",
+      "old": "ig-2019-12",
+      "new": "ig-current"
+    }
+  ]
+}

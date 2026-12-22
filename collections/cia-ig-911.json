@@ -1,0 +1,62 @@
+{
+  "slug": "cia-ig-911",
+  "name": "CIA inspector general report on 9/11 accountability",
+  "publisher": "CIA Office of Inspector General",
+  "description": "The CIA inspector general's 2005 report on the agency's performance before 9/11: a redacted summary in 2007, the fuller report in 2015.",
+  "image_prefix": "cia-ig-911",
+  "note": "Summary pages matched by words inside the full report. Sources: /mnt/project-files/overlain-sources/cia-ig-911.md",
+  "documents": [
+    {
+      "id": "report",
+      "title": "Report on CIA Accountability With Respect to the 9/11 Attacks (June 2005)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "oig911-2007",
+      "doc": "report",
+      "date": "2007-08-21",
+      "short": "Aug 2007",
+      "label": "Executive summary released",
+      "released_by": "CIA",
+      "description": "19-page summary.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://documents.theblackvault.com/documents/terrorism/CIA911AccountabilityES.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oig911-2015",
+      "doc": "report",
+      "date": "2015-06-12",
+      "short": "Jun 2015",
+      "label": "Full report released (FOIA)",
+      "released_by": "CIA",
+      "description": "490 pages, includes the summary.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://documents.theblackvault.com/documents/cia/DOC_0006184107.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "report",
+      "old": "oig911-2007",
+      "new": "oig911-2015"
+    }
+  ],
+  "stamp_patterns": [
+    "^\\W*TOP\\s*SECRET",
+    "Approved for Release",
+    "C0\\d{7}"
+  ]
+}

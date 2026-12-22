@@ -1,0 +1,58 @@
+{
+  "slug": "ukraine-aid-emails",
+  "name": "Ukraine aid hold emails",
+  "publisher": "Department of Defense and OMB",
+  "description": "Pentagon and budget office emails about the 2019 hold on military aid to Ukraine, released heavily redacted and re-released after a court ruling.",
+  "image_prefix": "ukraine-aid-emails",
+  "note": "Sources: /mnt/project-files/overlain-sources/omb-ukraine.md. Separate productions, pages matched by words.",
+  "documents": [
+    {
+      "id": "emails",
+      "title": "Emails on the Ukraine security assistance hold (2019)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "ukr-2019-12",
+      "doc": "emails",
+      "date": "2019-12-12",
+      "short": "Dec 2019",
+      "label": "FOIA release to the Center for Public Integrity",
+      "released_by": "Department of Defense",
+      "description": "Heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://www.justsecurity.org/wp-content/uploads/2019/12/ukraine-clearinghouse-cpi-v-dod-12-dec-19-release.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ukr-2020-09",
+      "doc": "emails",
+      "date": "2020-09-09",
+      "short": "Sep 2020",
+      "label": "Court-ordered re-release",
+      "released_by": "Department of Defense",
+      "description": "Some redactions lifted after an August 2020 ruling.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/2021id_/https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Ukraine/CPI_v_DoD_9-Sept-20.pdf",
+            "https://www.esd.whs.mil/Portals/54/Documents/FOID/Special_Collection/Ukraine/CPI_v_DoD_9-Sept-20.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "emails",
+      "old": "ukr-2019-12",
+      "new": "ukr-2020-09"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "flynn-302",
+  "name": "Michael Flynn FBI interview report",
+  "publisher": "FBI",
+  "description": "The FBI's report of its January 2017 interview with Michael Flynn, released in 2018 and 2019 with fewer redactions, then again in 2026 with new ones.",
+  "image_prefix": "flynn-302",
+  "note": "Sources: /mnt/project-files/overlain-sources/flynn-302.md",
+  "documents": [
+    {
+      "id": "fd302",
+      "title": "FD-302 of the interview with Michael Flynn (24 January 2017)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "flynn-2018-12",
+      "doc": "fd302",
+      "date": "2018-12-17",
+      "short": "Dec 2018",
+      "label": "Filed in court (ECF 62-1)",
+      "released_by": "U.S. District Court, D.D.C.",
+      "description": "Redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://www.justsecurity.org/wp-content/uploads/2018/12/181217-Flynn-302-1.pdf",
+            "https://s3.documentcloud.org/documents/5633260/12-17-18-Redacted-Flynn-Interview-302.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flynn-2019-06",
+      "doc": "fd302",
+      "date": "2019-06-06",
+      "short": "Jun 2019",
+      "label": "Less redacted copy",
+      "released_by": "U.S. District Court, D.D.C.",
+      "description": "Fewer redactions.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://s3.documentcloud.org/documents/6140195/190606-Flynn-302-Unredacted.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flynn-2026-07",
+      "doc": "fd302",
+      "date": "2026-07-30",
+      "short": "Jul 2026",
+      "label": "Declassified by the FBI",
+      "released_by": "FBI",
+      "description": "Adds new redactions.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://justthenews.com/sites/default/files/2026-09/FLYNN%20FBI%20302%20-%20redacted%20and%20declassified%20by%20FBI%207.30.26.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "fd302",
+      "old": "flynn-2018-12",
+      "new": "flynn-2019-06"
+    },
+    {
+      "doc": "fd302",
+      "old": "flynn-2019-06",
+      "new": "flynn-2026-07"
+    }
+  ],
+  "stamp_patterns": [
+    "Case\\s*1:17-cr-00232",
+    "Document\\s+\\d+",
+    "Filed\\s+\\d+/\\d+/\\d+",
+    "Page\\s+\\d+\\s+of\\s+\\d+"
+  ]
+}
