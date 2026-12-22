@@ -1,0 +1,43 @@
+{
+ "slug": "flynn-302",
+ "versions": {
+  "flynn-2018-12": {
+   "id": "flynn-2018-12",
+   "date": "2018-12-17",
+   "doc": "fd302",
+   "pages": 10,
+   "sha256": "a083b18db86fae51e7220fb058e98bb523d3188418a39335cc7eae2a02503c54",
+   "bytes": 1889999,
+   "parts": [
+    {
+     "name": "PDF",
+     "url": "https://www.justsecurity.org/wp-content/uploads/2018/12/181217-Flynn-302-1.pdf",
+     "pages": 10,
+     "sha256": "a083b18db86fae51e7220fb058e98bb523d3188418a39335cc7eae2a02503c54",
+     "bytes": 1889999
+    }
+   ]
+  },
+  "flynn-2026-07": {
+   "id": "flynn-2026-07",
+   "date": "2026-07-30",
+   "doc": "fd302",
+   "pages": 5,
+   "sha256": "92dc1d91043872a8cfab98a193e50744f0627eb5c844e88ade6896aa05998629",
+   "bytes": 291836,
+   "parts": [
+    {
+     "name": "PDF",
+     "url": "https://justthenews.com/sites/default/files/2026-09/FLYNN%20FBI%20302%20-%20redacted%20and%20declassified%20by%20FBI%207.30.26.pdf",
+     "pages": 5,
+     "sha256": "92dc1d91043872a8cfab98a193e50744f0627eb5c844e88ade6896aa05998629",
+     "bytes": 291836
+    }
+   ]
+  }
+ },
+ "errors": {
+  "flynn-2019-06": "no source worked: https://s3.documentcloud.org/documents/6140195/190606-Flynn-302-Unredacted.pdf: HTTPError HTTP Error 403: Forbidden"
+ },
+ "generated": "2026-12-22T07:39:00+00:00"
+}
