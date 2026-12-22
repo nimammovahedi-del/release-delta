@@ -1,0 +1,168 @@
+{
+  "slug": "olc-memos",
+  "name": "OLC surveillance and torture memos",
+  "publisher": "Department of Justice, Office of Legal Counsel",
+  "description": "Legal opinions behind warrantless surveillance and CIA interrogation, released more than once as courts and FOIA suits forced fewer redactions.",
+  "image_prefix": "olc-memos",
+  "note": "Sources from /mnt/project-files/overlain-sources/olc-memos.md (Sonnet research 2026-12-22; captures not opened yet). Mostly archive.org captures because justice.gov and aclu.org may block runners.",
+  "min_page_match": 0.9,
+  "documents": [
+    {
+      "id": "yoo-2001-11-02",
+      "title": "Yoo to the Attorney General on warrantless surveillance (2 November 2001)"
+    },
+    {
+      "id": "bybee-2002-08-01",
+      "title": "Bybee to Rizzo, interrogation of al Qaeda operative (1 August 2002)"
+    },
+    {
+      "id": "goldsmith-2004-05-06",
+      "title": "Goldsmith, review of the STELLAR WIND program (6 May 2004)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "yoo-2011-03",
+      "doc": "yoo-2001-11-02",
+      "date": "2011-03-18",
+      "short": "Mar 2011",
+      "label": "Justice Department release",
+      "released_by": "Department of Justice",
+      "description": "Heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20250521154743id_/https://www.justice.gov/sites/default/files/olc/legacy/2011/03/25/johnyoo-memo-for-ag.pdf",
+            "https://www.justice.gov/sites/default/files/olc/legacy/2011/03/25/johnyoo-memo-for-ag.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yoo-2014-09",
+      "doc": "yoo-2001-11-02",
+      "date": "2014-09-22",
+      "short": "Sep 2014",
+      "label": "ACLU FOIA release",
+      "released_by": "Department of Justice (ACLU FOIA)",
+      "description": "About 17 of 24 pages withheld in full.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20260505151224id_/https://assets.aclu.org/live/uploads/document/foia/Memorandum_for_the_Attorney_General_0.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yoo-2018-05",
+      "doc": "yoo-2001-11-02",
+      "date": "2018-05-04",
+      "short": "May 2018",
+      "label": "ACLU FOIA re-release",
+      "released_by": "Department of Justice (ACLU FOIA)",
+      "description": "Mostly readable.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20260504070835id_/https://assets.aclu.org/live/uploads/document/foia/OLC_8__Redacted_with_Codes_OCR.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bybee-2008-07",
+      "doc": "bybee-2002-08-01",
+      "date": "2008-07-24",
+      "short": "Jul 2008",
+      "label": "ACLU FOIA release",
+      "released_by": "CIA/DOJ (ACLU FOIA)",
+      "description": "Heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20240606104650id_/https://www.thetorturedatabase.org/files/foia_subsite/pdfs/DOJOLC000601.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bybee-2009-04",
+      "doc": "bybee-2002-08-01",
+      "date": "2009-04-16",
+      "short": "Apr 2009",
+      "label": "Released by the Obama administration",
+      "released_by": "Department of Justice",
+      "description": "Largely open.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20260517062251id_/https://www.thetorturedatabase.org/files/foia_subsite/pdfs/DOJOLC000780.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goldsmith-2011-03",
+      "doc": "goldsmith-2004-05-06",
+      "date": "2011-03-18",
+      "short": "Mar 2011",
+      "label": "Justice Department release",
+      "released_by": "Department of Justice",
+      "description": "Heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20261018074631id_/https://www.aclu.org/files/assets/NSA_Wiretapping_OLC_Memo_May_6_2004_Goldsmith.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goldsmith-2014-09",
+      "doc": "goldsmith-2004-05-06",
+      "date": "2014-09-05",
+      "short": "Sep 2014",
+      "label": "Plaintiff release (EPIC/ACLU FOIA)",
+      "released_by": "Department of Justice",
+      "description": "Less redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://web.archive.org/web/20250708220236id_/https://www2.epic.org/foia/doj/olc/OLC54-09-05-14-Plaintiff-Release.pdf",
+            "https://web.archive.org/web/20260806012443id_/https://www.justice.gov/sites/default/files/pages/attachments/2014/09/19/may_6_2004_goldsmith_opinion.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "yoo-2001-11-02",
+      "old": "yoo-2011-03",
+      "new": "yoo-2014-09"
+    },
+    {
+      "doc": "yoo-2001-11-02",
+      "old": "yoo-2014-09",
+      "new": "yoo-2018-05"
+    },
+    {
+      "doc": "bybee-2002-08-01",
+      "old": "bybee-2008-07",
+      "new": "bybee-2009-04"
+    },
+    {
+      "doc": "goldsmith-2004-05-06",
+      "old": "goldsmith-2011-03",
+      "new": "goldsmith-2014-09"
+    }
+  ]
+}
