@@ -49,23 +49,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "flynn-2026-07",
-      "doc": "fd302",
-      "date": "2026-07-30",
-      "short": "Jul 2026",
-      "label": "Declassified by the FBI",
-      "released_by": "FBI",
-      "description": "Adds new redactions.",
-      "sources": [
-        {
-          "name": "PDF",
-          "urls": [
-            "https://justthenews.com/sites/default/files/2026-09/FLYNN%20FBI%20302%20-%20redacted%20and%20declassified%20by%20FBI%207.30.26.pdf"
-          ]
-        }
-      ]
     }
   ],
   "comparisons": [
@@ -73,17 +56,14 @@
       "doc": "fd302",
       "old": "flynn-2018-12",
       "new": "flynn-2019-06"
-    },
-    {
-      "doc": "fd302",
-      "old": "flynn-2019-06",
-      "new": "flynn-2026-07"
     }
   ],
   "stamp_patterns": [
     "Case\\s*1:17-cr-00232",
     "Document\\s+\\d+",
     "Filed\\s+\\d+/\\d+/\\d+",
-    "Page\\s+\\d+\\s+of\\s+\\d+"
+    "Page\\s+\\d+\\s+of\\s+\\d+",
+    "NSISC-\\d+",
+    "DOJSCO-\\d+"
   ]
 }
