@@ -1,0 +1,314 @@
+{
+ "version": 2,
+ "old": {
+  "file": "flynn-2019-06.pdf",
+  "format": "PDF 1.4",
+  "producer": "iText\u00ae 5.5.9 \u00a92000-2015 iText Group NV (AGPL-version); modified using iText\u00ae 5.5.9 \u00a92000-2015 iText Group NV (AGPL-version)",
+  "creationDate": "D:20190605115211-04'00'",
+  "modDate": "D:20190606150601-04'00'",
+  "page_count": 10,
+  "has_text_layer": true,
+  "vector_boxes": 78,
+  "annotations": 0
+ },
+ "new": {
+  "file": "flynn-2026-07.pdf",
+  "format": "PDF 1.6",
+  "creationDate": "D:20260730135152-04'00'",
+  "modDate": "D:20260730135152-04'00'",
+  "page_count": 5,
+  "has_text_layer": true,
+  "vector_boxes": 43,
+  "annotations": 0
+ },
+ "dpi": 150,
+ "matching": "words",
+ "pairing": 3,
+ "contents": "same",
+ "page_pairs": [
+  {
+   "old": 0,
+   "new": 0,
+   "match": 0.512,
+   "inliers": 187,
+   "fit": 0.998,
+   "status": "ok",
+   "H": [
+    1.100733,
+    0.000408,
+    -63.036476,
+    0.001533,
+    1.101877,
+    -82.390353,
+    1e-06,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 10
+   },
+   "revealed": 3,
+   "hidden": 0
+  },
+  {
+   "old": 1,
+   "new": 1,
+   "match": 0.787,
+   "inliers": 309,
+   "fit": 0.934,
+   "status": "ok",
+   "H": [
+    1.05443,
+    0.000328,
+    -81.195018,
+    0.000565,
+    1.054095,
+    -37.6195,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 5,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 2
+  },
+  {
+   "old": 2,
+   "new": 2,
+   "match": 0.779,
+   "inliers": 279,
+   "fit": 0.956,
+   "status": "ok",
+   "H": [
+    1.059128,
+    0.000394,
+    -84.505037,
+    1e-06,
+    1.058279,
+    -44.702956,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 3,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 3,
+   "new": 3,
+   "match": 0.768,
+   "inliers": 292,
+   "fit": 0.932,
+   "status": "ok",
+   "H": [
+    1.054245,
+    0.000345,
+    -81.152708,
+    0.000341,
+    1.054608,
+    -37.739867,
+    0.0,
+    1e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 6,
+    "hide": 9
+   },
+   "revealed": 0,
+   "hidden": 1
+  },
+  {
+   "old": 9,
+   "new": 4,
+   "match": 0.79,
+   "inliers": 84,
+   "fit": 0.53,
+   "status": "poor-fit"
+  }
+ ],
+ "unmatched_old_pages": [
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "unmatched_new_pages": [],
+ "spans": [
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "BY: H68P53P53",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    49,
+    135,
+    180,
+    18
+   ],
+   "bbox_old": [
+    101,
+    196,
+    163,
+    16
+   ],
+   "conf": 92.0,
+   "salience": 5,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Reason:",
+   "chars": 7,
+   "words": 1,
+   "bbox_new": [
+    404,
+    1263,
+    91,
+    14
+   ],
+   "bbox_old": [
+    424,
+    1222,
+    82,
+    12
+   ],
+   "conf": 96.0,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 0,
+   "page_old": 0,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "NSISC-20090615",
+   "chars": 14,
+   "words": 1,
+   "bbox_new": [
+    404,
+    1322,
+    191,
+    15
+   ],
+   "bbox_old": [
+    424,
+    1276,
+    173,
+    13
+   ],
+   "conf": 90.0,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "black-box",
+   "text": "FLYNN took his son with him",
+   "chars": 27,
+   "words": 6,
+   "bbox_new": [
+    472,
+    729,
+    402,
+    15
+   ],
+   "bbox_old": [
+    525,
+    728,
+    382,
+    15
+   ],
+   "conf": 95.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 1,
+   "page_old": 1,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DOJSCO-700021183",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    938,
+    1624,
+    164,
+    12
+   ],
+   "bbox_old": [
+    968,
+    1578,
+    156,
+    12
+   ],
+   "conf": 82.0,
+   "salience": 58,
+   "band": 2
+  },
+  {
+   "page_new": 3,
+   "page_old": 3,
+   "kind": "hidden",
+   "method": "white-out",
+   "text": "DOJSCO-700021185",
+   "chars": 16,
+   "words": 1,
+   "bbox_new": [
+    938,
+    1624,
+    164,
+    12
+   ],
+   "bbox_old": [
+    968,
+    1578,
+    156,
+    12
+   ],
+   "conf": 66.0,
+   "salience": 46,
+   "band": 2
+  }
+ ],
+ "summary": {
+  "pages_old": 10,
+  "pages_new": 5,
+  "pages_matched": 5,
+  "pages_ok": 4,
+  "ocr_pages": 8,
+  "contents": "same",
+  "revealed_spans": 1,
+  "revealed_chars": 14,
+  "hidden_spans": 3,
+  "hidden_chars": 59,
+  "image_spans": 0,
+  "bands": {
+   "0": 2,
+   "1": 0,
+   "2": 3,
+   "3": 1
+  },
+  "top_salience": 65,
+  "reason_labels": []
+ },
+ "rescored": true
+}

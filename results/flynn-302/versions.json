@@ -18,6 +18,23 @@
     }
    ]
   },
+  "flynn-2019-06": {
+   "id": "flynn-2019-06",
+   "date": "2019-06-06",
+   "doc": "fd302",
+   "pages": 10,
+   "sha256": "ea26139530c7b8485494c06de8f25d6971d8ac99be9f535e8e5b189c7bbb9632",
+   "bytes": 647214,
+   "parts": [
+    {
+     "name": "PDF",
+     "url": "https://web.archive.org/web/2019id_/https://assets.documentcloud.org/documents/6140195/190606-Flynn-302-Unredacted.pdf",
+     "pages": 10,
+     "sha256": "ea26139530c7b8485494c06de8f25d6971d8ac99be9f535e8e5b189c7bbb9632",
+     "bytes": 647214
+    }
+   ]
+  },
   "flynn-2026-07": {
    "id": "flynn-2026-07",
    "date": "2026-07-30",
@@ -36,8 +53,6 @@
    ]
   }
  },
- "errors": {
-  "flynn-2019-06": "no source worked: https://s3.documentcloud.org/documents/6140195/190606-Flynn-302-Unredacted.pdf: HTTPError HTTP Error 403: Forbidden"
- },
- "generated": "2026-12-22T07:39:00+00:00"
+ "errors": {},
+ "generated": "2026-12-22T08:21:14+00:00"
 }
