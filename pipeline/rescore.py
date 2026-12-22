@@ -76,8 +76,39 @@ def extra_stamps(root):
     return re.compile("|".join(f"(?:{p})" for p in pats), re.I) if pats else None
 
 
+def _cfg(root):
+    cfg = os.path.join(os.path.dirname(__file__), "..", "collections", os.path.basename(os.path.normpath(root)) + ".json")
+    try:
+        return json.load(open(cfg))
+    except (OSError, ValueError):
+        return {}
+
+
+def withhold(root, r):
+    """A collection can set "withhold": {"patterns": [...], "pages_new": [...]}: every span on a new
+    page that is listed, or that has a span matching a pattern, is removed, so the site shows no
+    text and renders no image for it (used to keep victims' names off pages, Nima 2026-12-22)."""
+    w = _cfg(root).get("withhold") or {}
+    pats = w.get("patterns") or []
+    rx = re.compile("|".join(f"(?:{p})" for p in pats), re.I) if pats else None
+    pages = {str(p) for p in w.get("pages_new", [])}
+    if rx:
+        pages |= {str(s["page_new"]) for s in r["spans"] if s.get("text") and rx.search(s["text"])}
+    if pages:
+        r["spans"] = [s for s in r["spans"] if str(s["page_new"]) not in pages]
+        r["withheld_pages_new"] = sorted(pages, key=lambda x: int(x) if x.isdigit() else 0)
+
+
+def boost(root):
+    """"boost_patterns" in collections/<slug>.json: revealed text matching one (e.g. a name list)
+    scores at least 70, for collections where short names are the whole finding."""
+    pats = _cfg(root).get("boost_patterns") or []
+    return re.compile("|".join(f"(?:{p})" for p in pats), re.I) if pats else None
+
+
 def main(root):
     floor = min_match(root)
+    bst = boost(root)
     xst = extra_stamps(root)
     hidden_df = collections.Counter()
     token_df = collections.Counter()
@@ -97,6 +128,7 @@ def main(root):
     for key, f, r in load(root):
         yrs = years_of(key)
         reason_pages = set()
+        withhold(root, r)
         for s in r["spans"]:
             if s["text"] and s["kind"] in ("revealed", "hidden") and (REASON.search(s["text"]) or REASON_OCR.search(s["text"])):
                 s["kind"], s["method"] = "reason-label", "label"
@@ -131,6 +163,9 @@ def main(root):
                         sc -= 10
                     sc = max(0, min(100, sc))
                     band = _band(sc)
+            if bst and not flag and s["kind"] == "revealed" and s["text"] and bst.search(s["text"]):
+                sc = max(sc, 70)
+                band = _band(sc)
             s["salience"], s["band"] = sc, band
             if flag:
                 s["flag"] = flag

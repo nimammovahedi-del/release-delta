@@ -2,9 +2,9 @@
   "slug": "maxwell-unsealing",
   "name": "Giuffre v. Maxwell unsealed records",
   "publisher": "U.S. District Court, Southern District of New York",
-  "description": "Court records from Giuffre v. Maxwell, unsealed in stages from 2020 to 2024 as the court ordered more names and passages made public.",
+  "description": "Ghislaine Maxwell's 2016 deposition in Giuffre v. Maxwell, unsealed in 2020 and again in 2024 with more names shown. Pages naming women described as victims are left out.",
   "image_prefix": "maxwell-unsealing",
-  "note": "Only court-ordered unsealings. Sources: /mnt/project-files/overlain-sources/maxwell-unsealing.md. 2024 copy is an excerpt inside the January 2024 batch, pages are matched by words.",
+  "note": "Only court-ordered unsealings. Sources: /mnt/project-files/overlain-sources/maxwell-unsealing.md. 2024 copy is an excerpt inside the January 2024 batch, pages are matched by words. Pages naming women described as victims are withheld (Nima 2026-12-22): no text, no image.",
   "documents": [
     {
       "id": "maxwell-dep-2016",
@@ -61,5 +61,29 @@
     "G\\.? Maxwell.{0,4}Confidential",
     "\\bPages? \\d+ to \\d+\\b",
     "Filed\\s+\\d+/\\d+/\\d+"
+  ],
+  "withhold": {
+    "patterns": [
+      "Annie|Farmer",
+      "Johanna|Sjoberg",
+      "Nadia|Marcinkova",
+      "Kellen",
+      "Virginia|Roberts",
+      "\\bminor\\b|underage|years old"
+    ],
+    "pages_new": [
+      14,
+      30
+    ]
+  },
+  "boost_patterns": [
+    "Prince\\s+Andrew",
+    "Wexner",
+    "Dubin",
+    "Brunel",
+    "Emmy|Taylor",
+    "Eva\\s+Anderson",
+    "Breakers",
+    "Alexander"
   ]
 }
