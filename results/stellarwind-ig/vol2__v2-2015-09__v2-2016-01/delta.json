@@ -59,6 +59,31 @@
    "hidden": 0
   },
   {
+   "old": 1,
+   "new": 3,
+   "match": 0.2,
+   "inliers": 1051,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 2,
    "new": 4,
    "match": 1.0,
@@ -99,6 +124,31 @@
     -0.0,
     -0.0,
     0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 4,
+   "new": 6,
+   "match": 0.2,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
     1.0
    ],
    "changed_areas": {
@@ -245,6 +295,31 @@
     -0.0,
     0.0,
     -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 11,
+   "new": 13,
+   "match": 0.2,
+   "inliers": 5000,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
     1.0,
     0.0,
     -0.0,
@@ -1409,6 +1484,31 @@
    "hidden": 0
   },
   {
+   "old": 58,
+   "new": 60,
+   "match": 0.2,
+   "inliers": 4705,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 59,
    "new": 61,
    "match": 1.0,
@@ -1499,6 +1599,31 @@
     -0.0,
     0.0,
     0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 63,
+   "new": 65,
+   "match": 0.2,
+   "inliers": 4897,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
     1.0
    ],
    "changed_areas": {
@@ -2054,6 +2179,31 @@
    "changed_areas": {
     "reveal": 0,
     "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 86,
+   "new": 88,
+   "match": 0.2,
+   "inliers": 4881,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 2,
+    "hide": 2
    },
    "revealed": 0,
    "hidden": 0
@@ -2634,10 +2784,160 @@
    "hidden": 0
   },
   {
+   "old": 110,
+   "new": 112,
+   "match": 0.2,
+   "inliers": 4738,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 111,
    "new": 113,
    "match": 1.0,
    "inliers": 4846,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 112,
+   "new": 114,
+   "match": 0.2,
+   "inliers": 4851,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 113,
+   "new": 115,
+   "match": 0.2,
+   "inliers": 4936,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 114,
+   "new": 116,
+   "match": 0.2,
+   "inliers": 4743,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 115,
+   "new": 117,
+   "match": 0.2,
+   "inliers": 4905,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 1,
+    "hide": 1
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 116,
+   "new": 118,
+   "match": 0.2,
+   "inliers": 4879,
    "fit": 1.0,
    "status": "ok",
    "H": [
@@ -2734,6 +3034,31 @@
    "hidden": 0
   },
   {
+   "old": 120,
+   "new": 122,
+   "match": 0.2,
+   "inliers": 4867,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
    "old": 121,
    "new": 123,
    "match": 0.2,
@@ -2784,6 +3109,81 @@
    "hidden": 0
   },
   {
+   "old": 123,
+   "new": 125,
+   "match": 0.2,
+   "inliers": 4849,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 124,
+   "new": 126,
+   "match": 0.2,
+   "inliers": 4877,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    0.0,
+    -0.0,
+    0.0,
+    1.0,
+    -0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 125,
+   "new": 127,
+   "match": 0.164,
+   "inliers": 176,
+   "fit": 0.606,
+   "status": "ok",
+   "H": [
+    0.98736,
+    -0.00603,
+    -5.890207,
+    0.002893,
+    0.98403,
+    31.948006,
+    -2e-06,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 4,
+    "hide": 93
+   },
+   "revealed": 1,
+   "hidden": 0
+  },
+  {
    "old": 126,
    "new": 128,
    "match": 1.0,
@@ -2824,6 +3224,31 @@
     0.0,
     -0.0,
     0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 128,
+   "new": 130,
+   "match": 0.2,
+   "inliers": 4910,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
+    -0.0,
     1.0
    ],
    "changed_areas": {
@@ -2898,6 +3323,31 @@
     1.0,
     0.0,
     0.0,
+    -0.0,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 0,
+    "hide": 0
+   },
+   "revealed": 0,
+   "hidden": 0
+  },
+  {
+   "old": 132,
+   "new": 134,
+   "match": 0.2,
+   "inliers": 4752,
+   "fit": 1.0,
+   "status": "ok",
+   "H": [
+    1.0,
+    -0.0,
+    0.0,
+    -0.0,
+    1.0,
+    0.0,
+    -0.0,
     -0.0,
     1.0
    ],
@@ -5535,62 +5985,51 @@
   }
  ],
  "unmatched_old_pages": [
-  1,
-  4,
-  11,
-  58,
-  63,
-  86,
-  110,
-  112,
-  113,
-  114,
-  115,
-  116,
-  120,
-  123,
-  124,
-  125,
-  128,
-  132,
   238,
   239
  ],
  "unmatched_new_pages": [
   0,
   1,
-  3,
-  6,
-  13,
-  60,
-  65,
-  88,
-  112,
-  114,
-  115,
-  116,
-  117,
-  118,
-  122,
-  125,
-  126,
-  127,
-  130,
-  134,
   240,
   241,
   242
  ],
- "spans": [],
+ "spans": [
+  {
+   "page_new": 127,
+   "page_old": 125,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "((U) This is documented in a 15 March 2004 OLC memorandum to the Attorney General.",
+   "chars": 82,
+   "words": 15,
+   "bbox_new": [
+    227,
+    1415,
+    701,
+    21
+   ],
+   "bbox_old": [
+    244,
+    1400,
+    708,
+    25
+   ],
+   "conf": 89.7,
+   "salience": 82,
+   "band": 3
+  }
+ ],
  "summary": {
   "pages_old": 240,
   "pages_new": 243,
-  "pages_matched": 220,
-  "pages_ok": 220,
-  "ocr_pages": 24,
+  "pages_matched": 238,
+  "pages_ok": 238,
+  "ocr_pages": 34,
   "contents": "same",
-  "revealed_spans": 0,
-  "revealed_chars": 0,
+  "revealed_spans": 1,
+  "revealed_chars": 82,
   "hidden_spans": 0,
   "hidden_chars": 0,
   "image_spans": 0,
@@ -5598,9 +6037,9 @@
    "0": 0,
    "1": 0,
    "2": 0,
-   "3": 0
+   "3": 1
   },
-  "top_salience": 0,
+  "top_salience": 82,
   "reason_labels": []
  },
  "rescored": true
