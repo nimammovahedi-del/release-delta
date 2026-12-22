@@ -47,6 +47,34 @@ def test_change_regions_find_new_text():
     assert not regs["hide"], regs
 
 
+def test_fit_ignores_black_boxes():
+    import random, pymupdf
+    words = ("memorandum attorney general surveillance authority statute president congress intelligence "
+             "foreign collection warrant agency interrogation detainee opinion counsel legal analysis").split()
+    def page(seed):
+        r, doc = random.Random(seed), pymupdf.open()
+        p = doc.new_page()
+        for k in range(40):
+            p.insert_text((72, 70 + 17 * k), " ".join(r.choice(words) for _ in range(8))[:75], fontname="tiro")
+        pix = p.get_pixmap(dpi=D.DPI, colorspace=pymupdf.csGRAY)
+        return np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width).copy()
+    def boxed(img):
+        out = img.copy()
+        out[300:850, 130:1100] = 0              # about 40% of the text lines
+        return out
+    def fit(old, new):                          # as driver.pair_pages does it
+        H, _ = D.register(old, new)
+        v = D.residual_ok(old, new, H) if H is not None else 0.0
+        print("fit", round(v, 3))
+        return v
+    new = page(1)
+    assert fit(boxed(new), new) > 0.95
+    assert fit(boxed(page(2)), new) < 0.6
+    assert fit(page(2), new) < 0.6
+    assert D.residual_ok(np.zeros_like(new), new, np.eye(3)) == 0.0   # nothing left to judge
+
+
 if __name__ == "__main__":
     test_reason_label_and_overlay(); test_boilerplate(); test_salience_bands(); test_change_regions_find_new_text()
+    test_fit_ignores_black_boxes()
     print("ok")

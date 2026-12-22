@@ -35,6 +35,7 @@ DPI = 150
 MIN_CONF = 55          # tesseract word confidence to trust a word
 DARK = 90              # gray level below which a pixel counts as dark
 INK = 140              # gray level below which a pixel counts as ink
+MIN_FIT_INK = 2000     # ink pixels needed outside black boxes to score a fit
 
 
 # ---------------------------------------------------------------- rendering
@@ -308,9 +309,16 @@ def compare_words(words, img_other, H, page_self, page_other, kind):
 
 
 def residual_ok(img_a, img_b, H) -> float:
-    """Share of ink pixels that line up after warping; a sanity score for H."""
+    """Share of ink pixels that line up after warping; a sanity score for H.
+    img_a is the older page. Its solid black blocks are left out: they are
+    text in the newer page, so they would count as mismatch."""
     warped = cv2.warpPerspective(img_a, H, (img_b.shape[1], img_b.shape[0]), borderValue=255)
     a, b = warped < INK, img_b < INK
+    boxes = cv2.morphologyEx((warped < DARK).astype(np.uint8), cv2.MORPH_OPEN, np.ones((9, 15), np.uint8))
+    if boxes.any():
+        a &= ~cv2.dilate(boxes, np.ones((7, 7), np.uint8)).astype(bool)   # and their soft edges
+        if a.sum() < MIN_FIT_INK:       # too little left to judge the fit
+            return 0.0
     b_d = cv2.dilate(b.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
     return float((a & b_d).sum() / max(1, a.sum()))
 
