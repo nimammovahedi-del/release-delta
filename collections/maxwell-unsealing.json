@@ -1,0 +1,79 @@
+{
+  "slug": "maxwell-unsealing",
+  "name": "Giuffre v. Maxwell unsealed records",
+  "publisher": "U.S. District Court, Southern District of New York",
+  "description": "Court records from Giuffre v. Maxwell, unsealed in stages from 2020 to 2024 as the court ordered more names and passages made public.",
+  "image_prefix": "maxwell-unsealing",
+  "note": "Only court-ordered unsealings. Sources: /mnt/project-files/overlain-sources/maxwell-unsealing.md. 2024 copy is an excerpt inside the January 2024 batch, pages are matched by words.",
+  "documents": [
+    {
+      "id": "maxwell-dep-2016",
+      "title": "Ghislaine Maxwell deposition (22 April 2016)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "mxdep-2020-10",
+      "doc": "maxwell-dep-2016",
+      "date": "2020-10-22",
+      "short": "Oct 2020",
+      "label": "Unsealed by court order (ECF 1137-13)",
+      "released_by": "U.S. District Court, S.D.N.Y.",
+      "description": "Released with names of non-parties blacked out.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://www.courthousenews.com/wp-content/uploads/2020/10/Maxwell-deposition-2016.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mxdep-2022-05",
+      "doc": "maxwell-dep-2016",
+      "date": "2022-05-03",
+      "short": "May 2022",
+      "label": "Re-filed (ECF 1257-15)",
+      "released_by": "U.S. District Court, S.D.N.Y.",
+      "description": "106 pages.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.1257.15.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mxdep-2024-01",
+      "doc": "maxwell-dep-2016",
+      "date": "2024-01-03",
+      "short": "Jan 2024",
+      "label": "January 2024 unsealing (ECF 1320-5)",
+      "released_by": "U.S. District Court, S.D.N.Y.",
+      "description": "Excerpts, more names unsealed.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://uploads.guim.co.uk/2024/01/04/Final_Epstein_documents.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "maxwell-dep-2016",
+      "old": "mxdep-2020-10",
+      "new": "mxdep-2022-05"
+    },
+    {
+      "doc": "maxwell-dep-2016",
+      "old": "mxdep-2022-05",
+      "new": "mxdep-2024-01"
+    }
+  ]
+}
