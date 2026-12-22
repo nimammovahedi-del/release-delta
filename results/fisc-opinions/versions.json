@@ -1,6 +1,23 @@
 {
  "slug": "fisc-opinions",
  "versions": {
+  "directives-2009-01": {
+   "id": "directives-2009-01",
+   "date": "2009-01-15",
+   "doc": "directives-2008",
+   "pages": 29,
+   "sha256": "19aa42f1408eadec87e7b5c8b2e9e9ab3334eab1bed5b16f9e001a3c01aa4eb4",
+   "bytes": 4390749,
+   "parts": [
+    {
+     "name": "PDF",
+     "url": "https://web.archive.org/web/2009id_/http://www.fas.org/irp/agency/doj/fisa/fiscr082208.pdf",
+     "pages": 29,
+     "sha256": "19aa42f1408eadec87e7b5c8b2e9e9ab3334eab1bed5b16f9e001a3c01aa4eb4",
+     "bytes": 4390749
+    }
+   ]
+  },
   "directives-2014-09": {
    "id": "directives-2014-09",
    "date": "2014-09-11",
@@ -34,11 +51,25 @@
      "bytes": 3830400
     }
    ]
+  },
+  "bates-2014-07": {
+   "id": "bates-2014-07",
+   "date": "2014-07-16",
+   "doc": "bates-2011",
+   "pages": 85,
+   "sha256": "bb05e885d4f916d573883badd18d4bb736c8199b08fd472cca62480a6612adc2",
+   "bytes": 5455485,
+   "parts": [
+    {
+     "name": "PDF",
+     "url": "https://web.archive.org/web/2015id_/https://www.dni.gov/files/documents/0716/October-2011-Bates-Opinion-and%20Order-20140716.pdf",
+     "pages": 85,
+     "sha256": "bb05e885d4f916d573883badd18d4bb736c8199b08fd472cca62480a6612adc2",
+     "bytes": 5455485
+    }
+   ]
   }
  },
- "errors": {
-  "directives-2009-01": "no source worked: https://irp.fas.org/agency/doj/fisa/fiscr082208.pdf: not a readable PDF | https://web.archive.org/web/20261130045102id_/https://irp.fas.org/agency/doj/fisa/fiscr082208.pdf: not a readable PDF",
-  "bates-2014-07": "no source worked: https://www.intelligence.gov/assets/documents/702-documents/fisa/October%202011%20Bates%20Opinion%20and%20Order%2020140716.pdf: HTTPError HTTP Error 403: Forbidden"
- },
- "generated": "2026-12-22T06:07:43+00:00"
+ "errors": {},
+ "generated": "2026-12-22T06:13:34+00:00"
 }
