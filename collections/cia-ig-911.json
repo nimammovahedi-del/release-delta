@@ -57,6 +57,9 @@
   "stamp_patterns": [
     "^\\W*TOP\\s*SECRET",
     "Approved for Release",
-    "C0\\d{7}"
-  ]
+    "C0\\d{7}",
+    "Greenewald|black\\s*vault",
+    "^\\W*BLACK\\W*$"
+  ],
+  "min_page_match": 0.6
 }

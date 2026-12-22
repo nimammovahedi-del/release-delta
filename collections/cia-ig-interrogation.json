@@ -82,6 +82,10 @@
   "stamp_patterns": [
     "^\\W*TOP\\s*SECRET",
     "Approved for Release",
-    "C0\\d{7}"
+    "C0\\d{7}",
+    "ACLU[\\s-]*RDI",
+    "^\\W*(?:CIA\\s*\\d{1,6}\\W*)+$",
+    "^\\W*(?:4525|4611)\\s+(?:p\\.?\\s*)?\\d{1,3}\\W*$",
+    "CIA\\s+LOAN\\s+COPY"
   ]
 }
