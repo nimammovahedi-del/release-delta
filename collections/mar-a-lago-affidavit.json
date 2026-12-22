@@ -1,0 +1,107 @@
+{
+  "slug": "mar-a-lago-affidavit",
+  "name": "Mar-a-Lago search warrant affidavit",
+  "publisher": "U.S. District Court, Southern District of Florida",
+  "description": "The FBI affidavit behind the August 2022 search of Mar-a-Lago, unsealed redacted in 2022 and released again with fewer redactions in 2022, 2023 and 2024.",
+  "image_prefix": "mar-a-lago-affidavit",
+  "note": "Sources: /mnt/project-files/overlain-sources/mar-a-lago.md (Sonnet research 2026-12-22). 2024 copy sits inside a 47-page exhibit; pages matched by words.",
+  "stamp_patterns": [
+    "Subject to Protective Order",
+    "Case\\s+9:2[23]-[cm][rj]-\\d+",
+    "Page\\s+\\d+\\s+of\\s+\\d+",
+    "Entered on FLSD Docket"
+  ],
+  "documents": [
+    {
+      "id": "affidavit",
+      "title": "Affidavit in support of the Mar-a-Lago search warrant (5 August 2022)"
+    }
+  ],
+  "versions": [
+    {
+      "id": "aff-2022-08",
+      "doc": "affidavit",
+      "date": "2022-08-26",
+      "short": "Aug 2022",
+      "label": "First redacted release (ECF 102-1)",
+      "released_by": "U.S. District Court, S.D. Fla.",
+      "description": "38 pages, heavily redacted.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.flsd.617854/gov.uscourts.flsd.617854.102.1_8.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-2022-09",
+      "doc": "affidavit",
+      "date": "2022-09-13",
+      "short": "Sep 2022",
+      "label": "Fewer redactions (ECF 125)",
+      "released_by": "U.S. District Court, S.D. Fla.",
+      "description": "38 pages.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://www.justsecurity.org/wp-content/uploads/2022/09/just-security-fbi-mar-a-lago-afidavit-with-fewer-redactions-less-redacted.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-2023-07",
+      "doc": "affidavit",
+      "date": "2023-07-05",
+      "short": "Jul 2023",
+      "label": "Unsealed after media request (ECF 156-1)",
+      "released_by": "U.S. District Court, S.D. Fla.",
+      "description": "39 pages.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.flsd.617854/gov.uscourts.flsd.617854.156.1.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff-2024-05",
+      "doc": "affidavit",
+      "date": "2024-05-21",
+      "short": "May 2024",
+      "label": "Exhibit in the criminal case (23-cr-80101, ECF 566-2)",
+      "released_by": "U.S. District Court, S.D. Fla.",
+      "description": "Fewest redactions.",
+      "sources": [
+        {
+          "name": "PDF",
+          "urls": [
+            "https://storage.courtlistener.com/recap/gov.uscourts.flsd.648653/gov.uscourts.flsd.648653.566.2.pdf"
+          ]
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "doc": "affidavit",
+      "old": "aff-2022-08",
+      "new": "aff-2022-09"
+    },
+    {
+      "doc": "affidavit",
+      "old": "aff-2022-09",
+      "new": "aff-2023-07"
+    },
+    {
+      "doc": "affidavit",
+      "old": "aff-2023-07",
+      "new": "aff-2024-05"
+    }
+  ]
+}
