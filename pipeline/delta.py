@@ -143,7 +143,29 @@ def match_pages(old_words, new_words, old_imgs, new_imgs):
             if sub[a, b] >= 0.35 and int(np.argmax(sub[:, b])) == a:
                 extra.append((i, left_n[b], round(float(sub[a, b]), 3)))
         pairs = sorted(pairs + extra, key=lambda t: t[1])
-    return pairs
+    return sorted(pairs + fill_gaps(pairs, n, m, S), key=lambda t: t[1])
+
+
+def fill_gaps(pairs, n, m, S):
+    """Pages with little text score too low to pair, so a run of them is left
+    out even when it sits between two matched pages. When the runs of leftover
+    old and new pages between two matched neighbours (or before the first and
+    after the last match) are the same length, pair them in order. Page
+    registration still decides whether each pair is compared."""
+    if not pairs:
+        return []
+    used_o, used_n = {i for i, _, _ in pairs}, {j for _, j, _ in pairs}
+    anchors = sorted((i, j) for i, j, _ in pairs)
+    bounds = [(-1, -1)] + anchors + [(n, m)]
+    out = []
+    for (i0, j0), (i1, j1) in zip(bounds, bounds[1:]):
+        if i1 <= i0 or j1 <= j0:
+            continue
+        lo = [i for i in range(i0 + 1, i1) if i not in used_o]
+        ln = [j for j in range(j0 + 1, j1) if j not in used_n]
+        if lo and len(lo) == len(ln):
+            out += [(i, j, round(float(S[i, j]), 3)) for i, j in zip(lo, ln)]
+    return out
 
 
 # ---------------------------------------------------------------- registration
