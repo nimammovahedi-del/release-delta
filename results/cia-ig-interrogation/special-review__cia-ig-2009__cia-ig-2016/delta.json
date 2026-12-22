@@ -776,6 +776,14 @@
    "hidden": 2
   },
   {
+   "old": 30,
+   "new": 32,
+   "match": 0.0,
+   "inliers": 120,
+   "fit": 0.374,
+   "status": "poor-fit"
+  },
+  {
    "old": 31,
    "new": 33,
    "match": 0.366,
@@ -935,7 +943,7 @@
    "H": [
     0.981291,
     -0.020846,
-    47.136478,
+    47.136477,
     -0.005456,
     0.973468,
     46.911881,
@@ -949,6 +957,39 @@
    },
    "revealed": 19,
    "hidden": 6
+  },
+  {
+   "old": 38,
+   "new": 40,
+   "match": 0.044,
+   "inliers": 26,
+   "fit": 0.294,
+   "status": "poor-fit"
+  },
+  {
+   "old": 39,
+   "new": 41,
+   "match": 0.042,
+   "inliers": 23,
+   "fit": 0.748,
+   "status": "ok",
+   "H": [
+    0.99293,
+    -0.037966,
+    59.714303,
+    -0.002921,
+    0.961091,
+    48.786452,
+    -2e-06,
+    -6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 37,
+    "hide": 59
+   },
+   "revealed": 28,
+   "hidden": 7
   },
   {
    "old": 40,
@@ -1024,6 +1065,14 @@
    },
    "revealed": 7,
    "hidden": 3
+  },
+  {
+   "old": 43,
+   "new": 45,
+   "match": 0.049,
+   "inliers": 19,
+   "fit": 0.432,
+   "status": "poor-fit"
   },
   {
    "old": 44,
@@ -1113,7 +1162,7 @@
     42.162328,
     -0.018087,
     0.974855,
-    74.366972,
+    74.366973,
     -9e-06,
     -3e-06,
     1.0
@@ -1176,6 +1225,79 @@
    "hidden": 8
   },
   {
+   "old": 50,
+   "new": 52,
+   "match": 0.038,
+   "inliers": 30,
+   "fit": 0.625,
+   "status": "ok",
+   "H": [
+    0.815153,
+    -0.054743,
+    87.638985,
+    -0.079595,
+    0.65015,
+    286.292781,
+    -4.8e-05,
+    -0.000108,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 49,
+    "hide": 53
+   },
+   "revealed": 25,
+   "hidden": 2
+  },
+  {
+   "old": 51,
+   "new": 53,
+   "match": 0.012,
+   "inliers": 79,
+   "fit": 0.297,
+   "status": "poor-fit"
+  },
+  {
+   "old": 52,
+   "new": 54,
+   "match": 0.043,
+   "inliers": 28,
+   "fit": 0.257,
+   "status": "poor-fit"
+  },
+  {
+   "old": 53,
+   "new": 55,
+   "match": 0.045,
+   "inliers": 19,
+   "fit": 0.452,
+   "status": "poor-fit"
+  },
+  {
+   "old": 54,
+   "new": 56,
+   "match": 0.049,
+   "inliers": 68,
+   "fit": 0.248,
+   "status": "poor-fit"
+  },
+  {
+   "old": 55,
+   "new": 57,
+   "match": 0.055,
+   "inliers": 21,
+   "fit": 0.579,
+   "status": "poor-fit"
+  },
+  {
+   "old": 56,
+   "new": 58,
+   "match": 0.052,
+   "inliers": 21,
+   "fit": 0.182,
+   "status": "poor-fit"
+  },
+  {
    "old": 57,
    "new": 59,
    "match": 0.469,
@@ -1199,6 +1321,143 @@
    },
    "revealed": 36,
    "hidden": 6
+  },
+  {
+   "old": 58,
+   "new": 60,
+   "match": 0.048,
+   "inliers": 80,
+   "fit": 0.228,
+   "status": "poor-fit"
+  },
+  {
+   "old": 59,
+   "new": 61,
+   "match": 0.036,
+   "inliers": 19,
+   "fit": 0.371,
+   "status": "poor-fit"
+  },
+  {
+   "old": 60,
+   "new": 62,
+   "match": 0.036,
+   "inliers": 121,
+   "fit": 0.176,
+   "status": "poor-fit"
+  },
+  {
+   "old": 61,
+   "new": 63,
+   "match": 0.055,
+   "inliers": 20,
+   "fit": 0.563,
+   "status": "poor-fit"
+  },
+  {
+   "old": 62,
+   "new": 64,
+   "match": 0.045,
+   "inliers": 118,
+   "fit": 0.236,
+   "status": "poor-fit"
+  },
+  {
+   "old": 63,
+   "new": 65,
+   "match": 0.051,
+   "inliers": 19,
+   "fit": 0.485,
+   "status": "poor-fit"
+  },
+  {
+   "old": 64,
+   "new": 66,
+   "match": 0.043,
+   "inliers": 19,
+   "fit": 0.403,
+   "status": "poor-fit"
+  },
+  {
+   "old": 65,
+   "new": 67,
+   "match": 0.042,
+   "inliers": 114,
+   "fit": 0.141,
+   "status": "poor-fit"
+  },
+  {
+   "old": 66,
+   "new": 68,
+   "match": 0.0,
+   "inliers": 130,
+   "fit": 0.498,
+   "status": "poor-fit"
+  },
+  {
+   "old": 67,
+   "new": 69,
+   "match": 0.031,
+   "inliers": 84,
+   "fit": 0.078,
+   "status": "poor-fit"
+  },
+  {
+   "old": 68,
+   "new": 70,
+   "match": 0.021,
+   "inliers": 52,
+   "fit": 0.71,
+   "status": "ok",
+   "H": [
+    1.012304,
+    0.011761,
+    -18.689452,
+    -0.016325,
+    0.982169,
+    52.096774,
+    -1e-05,
+    9e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 38,
+    "hide": 23
+   },
+   "revealed": 8,
+   "hidden": 3
+  },
+  {
+   "old": 69,
+   "new": 71,
+   "match": 0.037,
+   "inliers": 25,
+   "fit": 0.511,
+   "status": "poor-fit"
+  },
+  {
+   "old": 70,
+   "new": 72,
+   "match": 0.035,
+   "inliers": 0,
+   "fit": 0.186,
+   "status": "poor-fit"
+  },
+  {
+   "old": 71,
+   "new": 73,
+   "match": 0.049,
+   "inliers": 19,
+   "fit": 0.535,
+   "status": "poor-fit"
+  },
+  {
+   "old": 72,
+   "new": 74,
+   "match": 0.05,
+   "inliers": 19,
+   "fit": 0.437,
+   "status": "poor-fit"
   },
   {
    "old": 73,
@@ -1326,6 +1585,14 @@
    "hidden": 3
   },
   {
+   "old": 78,
+   "new": 80,
+   "match": 0.045,
+   "inliers": 53,
+   "fit": 0.073,
+   "status": "poor-fit"
+  },
+  {
    "old": 79,
    "new": 81,
    "match": 0.699,
@@ -1363,7 +1630,7 @@
     4.320878,
     -0.007466,
     0.973249,
-    19.016191,
+    19.016192,
     -1.2e-05,
     -5e-06,
     1.0
@@ -1435,7 +1702,7 @@
    "H": [
     0.982094,
     -0.006742,
-    36.886193,
+    36.886194,
     -0.016098,
     0.970366,
     21.235357,
@@ -1449,6 +1716,22 @@
    },
    "revealed": 0,
    "hidden": 0
+  },
+  {
+   "old": 84,
+   "new": 86,
+   "match": 0.027,
+   "inliers": 91,
+   "fit": 0.199,
+   "status": "poor-fit"
+  },
+  {
+   "old": 85,
+   "new": 87,
+   "match": 0.025,
+   "inliers": 39,
+   "fit": 0.25,
+   "status": "poor-fit"
   },
   {
    "old": 86,
@@ -1688,7 +1971,7 @@
     44.299316,
     -0.005169,
     0.977978,
-    32.186836,
+    32.186837,
     -4e-06,
     -4e-06,
     1.0
@@ -1776,6 +2059,14 @@
    "hidden": 2
   },
   {
+   "old": 99,
+   "new": 101,
+   "match": 0.049,
+   "inliers": 84,
+   "fit": 0.072,
+   "status": "poor-fit"
+  },
+  {
    "old": 100,
    "new": 102,
    "match": 0.756,
@@ -1799,6 +2090,47 @@
    },
    "revealed": 22,
    "hidden": 2
+  },
+  {
+   "old": 101,
+   "new": 103,
+   "match": 0.026,
+   "inliers": 57,
+   "fit": 0.635,
+   "status": "ok",
+   "H": [
+    0.976371,
+    -0.035252,
+    55.561308,
+    -0.009812,
+    0.956261,
+    32.729756,
+    -7e-06,
+    -1.5e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 30,
+    "hide": 29
+   },
+   "revealed": 10,
+   "hidden": 3
+  },
+  {
+   "old": 102,
+   "new": 104,
+   "match": 0.08,
+   "inliers": 139,
+   "fit": 0.452,
+   "status": "poor-fit"
+  },
+  {
+   "old": 103,
+   "new": 105,
+   "match": 0.032,
+   "inliers": 121,
+   "fit": 0.0,
+   "status": "poor-fit"
   },
   {
    "old": 104,
@@ -1951,6 +2283,97 @@
    "hidden": 1
   },
   {
+   "old": 110,
+   "new": 112,
+   "match": 0.0,
+   "inliers": 170,
+   "fit": 0.643,
+   "status": "ok",
+   "H": [
+    1.020408,
+    0.005835,
+    -9.491972,
+    0.001113,
+    1.008093,
+    19.007432,
+    0.0,
+    1.2e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 41,
+    "hide": 10
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
+   "old": 111,
+   "new": 113,
+   "match": 0.033,
+   "inliers": 30,
+   "fit": 0.652,
+   "status": "ok",
+   "H": [
+    0.902443,
+    -0.035718,
+    60.365026,
+    -0.4527,
+    0.848525,
+    198.741889,
+    -0.000285,
+    -1.7e-05,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 18,
+    "hide": 23
+   },
+   "revealed": 14,
+   "hidden": 3
+  },
+  {
+   "old": 112,
+   "new": 114,
+   "match": 0.031,
+   "inliers": 18,
+   "fit": 0.19,
+   "status": "poor-fit"
+  },
+  {
+   "old": 113,
+   "new": 115,
+   "match": 0.005,
+   "inliers": 163,
+   "fit": 0.53,
+   "status": "poor-fit"
+  },
+  {
+   "old": 114,
+   "new": 116,
+   "match": 0.054,
+   "inliers": 224,
+   "fit": 0.66,
+   "status": "ok",
+   "H": [
+    -2.331384,
+    -0.028508,
+    44.567293,
+    0.023295,
+    -5.635068,
+    5224.208423,
+    1.3e-05,
+    -0.002104,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 9,
+    "hide": 3
+   },
+   "revealed": 2,
+   "hidden": 0
+  },
+  {
    "old": 115,
    "new": 117,
    "match": 0.785,
@@ -1974,6 +2397,30 @@
    },
    "revealed": 3,
    "hidden": 1
+  },
+  {
+   "old": 116,
+   "new": 118,
+   "match": 0.049,
+   "inliers": 227,
+   "fit": 0.235,
+   "status": "poor-fit"
+  },
+  {
+   "old": 117,
+   "new": 119,
+   "match": 0.027,
+   "inliers": 64,
+   "fit": 0.497,
+   "status": "poor-fit"
+  },
+  {
+   "old": 118,
+   "new": 120,
+   "match": 0.066,
+   "inliers": 227,
+   "fit": 0.468,
+   "status": "poor-fit"
   },
   {
    "old": 119,
@@ -2035,10 +2482,10 @@
    "H": [
     1.082405,
     -0.011269,
-    -45.259334,
+    -45.259335,
     0.017023,
     1.072779,
-    5.779091,
+    5.77909,
     -8e-06,
     1.1e-05,
     1.0
@@ -2213,7 +2660,7 @@
     -74.011013,
     0.041254,
     1.108797,
-    -45.29882,
+    -45.298819,
     1.9e-05,
     2.3e-05,
     1.0
@@ -2260,10 +2707,10 @@
    "H": [
     1.108766,
     -0.001703,
-    -72.966183,
+    -72.966184,
     0.019491,
     1.083563,
-    -35.720445,
+    -35.720447,
     8e-06,
     1.6e-05,
     1.0
@@ -2313,7 +2760,7 @@
     -51.510785,
     0.02341,
     1.074769,
-    -0.988105,
+    -0.988106,
     3e-06,
     8e-06,
     1.0
@@ -2426,6 +2873,14 @@
    "hidden": 1
   },
   {
+   "old": 137,
+   "new": 139,
+   "match": 0.047,
+   "inliers": 226,
+   "fit": 0.364,
+   "status": "poor-fit"
+  },
+  {
    "old": 138,
    "new": 140,
    "match": 0.573,
@@ -2499,6 +2954,14 @@
    },
    "revealed": 1,
    "hidden": 0
+  },
+  {
+   "old": 141,
+   "new": 143,
+   "match": 0.055,
+   "inliers": 228,
+   "fit": 0.558,
+   "status": "poor-fit"
   },
   {
    "old": 142,
@@ -2599,6 +3062,14 @@
    },
    "revealed": 3,
    "hidden": 0
+  },
+  {
+   "old": 146,
+   "new": 148,
+   "match": 0.047,
+   "inliers": 224,
+   "fit": 0.416,
+   "status": "poor-fit"
   },
   {
    "old": 147,
@@ -2760,10 +3231,10 @@
    "H": [
     0.995654,
     0.008315,
-    17.184598,
+    17.184597,
     -0.016022,
     0.99646,
-    -2.697774,
+    -2.697775,
     -4e-06,
     9e-06,
     1.0
@@ -2773,6 +3244,31 @@
     "hide": 53
    },
    "revealed": 27,
+   "hidden": 4
+  },
+  {
+   "old": 154,
+   "new": 156,
+   "match": 0.032,
+   "inliers": 229,
+   "fit": 0.954,
+   "status": "ok",
+   "H": [
+    0.98514,
+    0.039678,
+    -13.305892,
+    -0.055725,
+    0.970072,
+    55.574914,
+    -3e-06,
+    -6e-06,
+    1.0
+   ],
+   "changed_areas": {
+    "reveal": 16,
+    "hide": 53
+   },
+   "revealed": 18,
    "hidden": 4
   },
   {
@@ -2827,101 +3323,11 @@
   }
  ],
  "unmatched_old_pages": [
-  30,
-  38,
-  39,
-  43,
-  50,
-  51,
-  52,
-  53,
-  54,
-  55,
-  56,
-  58,
-  59,
-  60,
-  61,
-  62,
-  63,
-  64,
-  65,
-  66,
-  67,
-  68,
-  69,
-  70,
-  71,
-  72,
-  78,
-  84,
-  85,
-  99,
-  101,
-  102,
-  103,
-  110,
-  111,
-  112,
-  113,
-  114,
-  116,
-  117,
-  118,
-  137,
-  141,
-  146,
-  154,
   157
  ],
  "unmatched_new_pages": [
   0,
   1,
-  32,
-  40,
-  41,
-  45,
-  52,
-  53,
-  54,
-  55,
-  56,
-  57,
-  58,
-  60,
-  61,
-  62,
-  63,
-  64,
-  65,
-  66,
-  67,
-  68,
-  69,
-  70,
-  71,
-  72,
-  73,
-  74,
-  80,
-  86,
-  87,
-  101,
-  103,
-  104,
-  105,
-  112,
-  113,
-  114,
-  115,
-  116,
-  118,
-  119,
-  120,
-  139,
-  143,
-  148,
-  156,
   159,
   160
  ],
@@ -18056,6 +18462,990 @@
    "band": 1
   },
   {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "cables and situation reports. The COB coordinated activities with the",
+   "chars": 69,
+   "words": 10,
+   "bbox_new": [
+    223,
+    233,
+    822,
+    28
+   ],
+   "bbox_old": [
+    171,
+    191,
+    825,
+    30
+   ],
+   "conf": 95.8,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Station and Headquarters and reported to the CTC Chief of",
+   "chars": 57,
+   "words": 10,
+   "bbox_new": [
+    222,
+    266,
+    705,
+    41
+   ],
+   "bbox_old": [
+    171,
+    226,
+    708,
+    44
+   ],
+   "conf": 95.8,
+   "salience": 98,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Renditions",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    222,
+    300,
+    129,
+    22
+   ],
+   "bbox_old": [
+    172,
+    261,
+    130,
+    23
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "The two at",
+   "chars": 10,
+   "words": 3,
+   "bbox_new": [
+    535,
+    367,
+    452,
+    23
+   ],
+   "bbox_old": [
+    489,
+    331,
+    453,
+    24
+   ],
+   "conf": 96.3,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the COB and other",
+   "chars": 17,
+   "words": 4,
+   "bbox_new": [
+    283,
+    467,
+    222,
+    22
+   ],
+   "bbox_old": [
+    240,
+    434,
+    223,
+    23
+   ],
+   "conf": 96.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "both",
+   "chars": 4,
+   "words": 1,
+   "bbox_new": [
+    876,
+    502,
+    54,
+    21
+   ],
+   "bbox_old": [
+    835,
+    471,
+    54,
+    21
+   ],
+   "conf": 96.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Headquarters and on-site Early on in the",
+   "chars": 40,
+   "words": 7,
+   "bbox_new": [
+    222,
+    534,
+    664,
+    29
+   ],
+   "bbox_old": [
+    181,
+    503,
+    665,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "development of the interrogation Program, Agency OMS",
+   "chars": 52,
+   "words": 7,
+   "bbox_new": [
+    222,
+    568,
+    675,
+    30
+   ],
+   "bbox_old": [
+    183,
+    538,
+    676,
+    31
+   ],
+   "conf": 96.1,
+   "salience": 90,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "psychologists objected to the use of on-site psychologists as",
+   "chars": 61,
+   "words": 9,
+   "bbox_new": [
+    221,
+    601,
+    703,
+    30
+   ],
+   "bbox_old": [
+    183,
+    572,
+    704,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "interrogators and raised conflict of interest and ethical concerns. This",
+   "chars": 72,
+   "words": 10,
+   "bbox_new": [
+    221,
+    634,
+    824,
+    29
+   ],
+   "bbox_old": [
+    184,
+    606,
+    825,
+    31
+   ],
+   "conf": 95.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "was based on a concern that the on-site psychologists who were",
+   "chars": 62,
+   "words": 11,
+   "bbox_new": [
+    220,
+    668,
+    756,
+    30
+   ],
+   "bbox_old": [
+    185,
+    641,
+    757,
+    31
+   ],
+   "conf": 95.1,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "administering the EITs participated in the evaluations, assessing the",
+   "chars": 69,
+   "words": 9,
+   "bbox_new": [
+    221,
+    701,
+    806,
+    30
+   ],
+   "bbox_old": [
+    187,
+    675,
+    807,
+    31
+   ],
+   "conf": 95.3,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "affectiveness and impact of the EITs on the detainees.",
+   "chars": 54,
+   "words": 9,
+   "bbox_new": [
+    220,
+    734,
+    632,
+    38
+   ],
+   "bbox_old": [
+    187,
+    709,
+    633,
+    39
+   ],
+   "conf": 94.3,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "(ES/ The interrogation intelligence",
+   "chars": 35,
+   "words": 4,
+   "bbox_new": [
+    337,
+    801,
+    563,
+    29
+   ],
+   "bbox_old": [
+    307,
+    779,
+    563,
+    30
+   ],
+   "conf": 85.8,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "requirements for Abu Zubaydah were generally developed at",
+   "chars": 57,
+   "words": 8,
+   "bbox_new": [
+    220,
+    817,
+    732,
+    50
+   ],
+   "bbox_old": [
+    190,
+    795,
+    733,
+    52
+   ],
+   "conf": 91.0,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    41,
+    845,
+    58,
+    23
+   ],
+   "bbox_old": [
+    12,
+    824,
+    59,
+    23
+   ],
+   "conf": 90.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "by CTC/Usama Bin Laden (UBL) Group and refined at",
+   "chars": 49,
+   "words": 9,
+   "bbox_new": [
+    390,
+    867,
+    655,
+    29
+   ],
+   "bbox_old": [
+    362,
+    847,
+    654,
+    30
+   ],
+   "conf": 94.6,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    41,
+    872,
+    58,
+    23
+   ],
+   "bbox_old": [
+    13,
+    851,
+    58,
+    23
+   ],
+   "conf": 87.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "CTC/RDG, CTC/LGL, CTC/UBL, and|",
+   "chars": 31,
+   "words": 4,
+   "bbox_new": [
+    361,
+    895,
+    471,
+    38
+   ],
+   "bbox_old": [
+    334,
+    875,
+    471,
+    39
+   ],
+   "conf": 86.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "provided input into the rendition",
+   "chars": 33,
+   "words": 5,
+   "bbox_new": [
+    454,
+    932,
+    483,
+    31
+   ],
+   "bbox_old": [
+    429,
+    913,
+    483,
+    32
+   ],
+   "conf": 95.4,
+   "salience": 34,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    38,
+    932,
+    58,
+    23
+   ],
+   "bbox_old": [
+    12,
+    913,
+    58,
+    23
+   ],
+   "conf": 87.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "[staff maintained daily dialogue with",
+   "chars": 37,
+   "words": 5,
+   "bbox_new": [
+    583,
+    1017,
+    457,
+    50
+   ],
+   "bbox_old": [
+    560,
+    1001,
+    457,
+    51
+   ],
+   "conf": 84.4,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Headquarters management by cable and secure telephone, and",
+   "chars": 58,
+   "words": 8,
+   "bbox_new": [
+    214,
+    1065,
+    753,
+    30
+   ],
+   "bbox_old": [
+    194,
+    1050,
+    752,
+    30
+   ],
+   "conf": 91.1,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "initiated a video conference with Headquarters to",
+   "chars": 49,
+   "words": 7,
+   "bbox_new": [
+    442,
+    1095,
+    588,
+    50
+   ],
+   "bbox_old": [
+    423,
+    1081,
+    587,
+    51
+   ],
+   "conf": 95.4,
+   "salience": 56,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Abu Zubaydah was the only detainee",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    549,
+    1197,
+    447,
+    30
+   ],
+   "bbox_old": [
+    533,
+    1185,
+    446,
+    30
+   ],
+   "conf": 95.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "until \u2018Abd Al-Rahim Al-Nashiri arrived",
+   "chars": 38,
+   "words": 5,
+   "bbox_new": [
+    347,
+    1230,
+    472,
+    22
+   ],
+   "bbox_old": [
+    333,
+    1219,
+    471,
+    22
+   ],
+   "conf": 87.4,
+   "salience": 37,
+   "band": 2
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "received The two",
+   "chars": 16,
+   "words": 3,
+   "bbox_new": [
+    219,
+    1299,
+    723,
+    22
+   ],
+   "bbox_old": [
+    207,
+    1290,
+    721,
+    22
+   ],
+   "conf": 95.7,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    41,
+    1321,
+    58,
+    23
+   ],
+   "bbox_old": [
+    31,
+    1312,
+    58,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    41,
+    1349,
+    179,
+    22
+   ],
+   "bbox_old": [
+    32,
+    1341,
+    179,
+    22
+   ],
+   "conf": 91.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "indicative of w responsibilities for running detention facilities and interrogations. For",
+   "chars": 89,
+   "words": 11,
+   "bbox_new": [
+    219,
+    1431,
+    775,
+    20
+   ],
+   "bbox_old": [
+    212,
+    1424,
+    772,
+    20
+   ],
+   "conf": 95.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "consistency purposes in this Review, OIG subsequently refers to this group as CTC/RDG.",
+   "chars": 86,
+   "words": 13,
+   "bbox_new": [
+    218,
+    1454,
+    764,
+    21
+   ],
+   "bbox_old": [
+    212,
+    1448,
+    761,
+    22
+   ],
+   "conf": 95.3,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    689,
+    1532,
+    57,
+    23
+   ],
+   "bbox_old": [
+    684,
+    1527,
+    57,
+    23
+   ],
+   "conf": 84.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "In August 2002, the group name became Renditions and DetaineesGroup,",
+   "chars": 68,
+   "words": 10,
+   "bbox_new": [
+    400,
+    1406,
+    631,
+    23
+   ],
+   "bbox_old": [
+    392,
+    1399,
+    628,
+    23
+   ],
+   "conf": 94.3,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "D0045",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    1136,
+    1565,
+    75,
+    20
+   ],
+   "bbox_old": [
+    1129,
+    1561,
+    75,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    696,
+    494,
+    270,
+    68
+   ],
+   "bbox_old": [
+    655,
+    462,
+    272,
+    70
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    396,
+    565,
+    568,
+    97
+   ],
+   "bbox_old": [
+    357,
+    535,
+    571,
+    100
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    206,
+    665,
+    775,
+    68
+   ],
+   "bbox_old": [
+    170,
+    638,
+    777,
+    71
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    323,
+    864,
+    702,
+    33
+   ],
+   "bbox_old": [
+    295,
+    843,
+    702,
+    34
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    322,
+    897,
+    588,
+    98
+   ],
+   "bbox_old": [
+    295,
+    877,
+    590,
+    101
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    572,
+    1031,
+    412,
+    63
+   ],
+   "bbox_old": [
+    550,
+    1015,
+    412,
+    64
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 41,
+   "page_old": 39,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    204,
+    1401,
+    807,
+    80
+   ],
+   "bbox_old": [
+    196,
+    1394,
+    806,
+    82
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
    "page_new": 42,
    "page_old": 40,
    "kind": "reason-label",
@@ -22099,6 +23489,822 @@
    "band": 1
   },
   {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Shaykh interrogation team",
+   "chars": 25,
+   "words": 3,
+   "bbox_new": [
+    445,
+    212,
+    530,
+    30
+   ],
+   "bbox_old": [
+    426,
+    -66,
+    603,
+    104
+   ],
+   "conf": 95.7,
+   "salience": 29,
+   "band": 1
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "exceeded the contemplated duration of 20 minutes per session with",
+   "chars": 65,
+   "words": 10,
+   "bbox_new": [
+    191,
+    242,
+    810,
+    48
+   ],
+   "bbox_old": [
+    123,
+    -53,
+    932,
+    160
+   ],
+   "conf": 94.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "the most notable session 40",
+   "chars": 27,
+   "words": 5,
+   "bbox_new": [
+    192,
+    279,
+    412,
+    27
+   ],
+   "bbox_old": [
+    126,
+    1,
+    484,
+    85
+   ],
+   "conf": 92.6,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "AND INTERROGATION 3}",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    329,
+    318,
+    424,
+    66
+   ],
+   "bbox_old": [
+    292,
+    73,
+    485,
+    136
+   ],
+   "conf": 87.0,
+   "salience": 46,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "101. Agency",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    261,
+    414,
+    421,
+    28
+   ],
+   "bbox_old": [
+    215,
+    202,
+    479,
+    79
+   ],
+   "conf": 94.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "less management mana;",
+   "chars": 21,
+   "words": 3,
+   "bbox_new": [
+    805,
+    404,
+    210,
+    64
+   ],
+   "bbox_old": [
+    828,
+    242,
+    229,
+    103
+   ],
+   "conf": 72.3,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "to",
+   "chars": 2,
+   "words": 1,
+   "bbox_new": [
+    305,
+    450,
+    23,
+    19
+   ],
+   "bbox_old": [
+    268,
+    256,
+    27,
+    28
+   ],
+   "conf": 97.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1) lead on",
+   "chars": 14,
+   "words": 3,
+   "bbox_new": [
+    38,
+    461,
+    954,
+    47
+   ],
+   "bbox_old": [
+    -45,
+    245,
+    1073,
+    149
+   ],
+   "conf": 94.3,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the primary",
+   "chars": 11,
+   "words": 2,
+   "bbox_new": [
+    790,
+    514,
+    142,
+    29
+   ],
+   "bbox_old": [
+    808,
+    386,
+    152,
+    48
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    38,
+    510,
+    57,
+    22
+   ],
+   "bbox_old": [
+    -41,
+    314,
+    69,
+    35
+   ],
+   "conf": 77.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "detention",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    191,
+    547,
+    113,
+    22
+   ],
+   "bbox_old": [
+    141,
+    378,
+    130,
+    39
+   ],
+   "conf": 96.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "NatSecAct",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    247,
+    615,
+    111,
+    19
+   ],
+   "bbox_old": [
+    208,
+    473,
+    125,
+    33
+   ],
+   "conf": 92.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "extension of CTC, essentially: singularly focused on the counter-",
+   "chars": 65,
+   "words": 9,
+   "bbox_new": [
+    192,
+    796,
+    766,
+    50
+   ],
+   "bbox_old": [
+    155,
+    701,
+    813,
+    104
+   ],
+   "conf": 90.6,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "rism mission.",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    249,
+    849,
+    161,
+    28
+   ],
+   "bbox_old": [
+    221,
+    770,
+    175,
+    43
+   ],
+   "conf": 78.5,
+   "salience": 12,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "respective roles of CTC",
+   "chars": 23,
+   "words": 4,
+   "bbox_new": [
+    530,
+    881,
+    278,
+    28
+   ],
+   "bbox_old": [
+    523,
+    824,
+    288,
+    47
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the Stationand",
+   "chars": 14,
+   "words": 2,
+   "bbox_new": [
+    317,
+    907,
+    232,
+    29
+   ],
+   "bbox_old": [
+    297,
+    844,
+    246,
+    46
+   ],
+   "conf": 75.5,
+   "salience": 8,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "(3) NatSe",
+   "chars": 9,
+   "words": 2,
+   "bbox_new": [
+    70,
+    933,
+    102,
+    23
+   ],
+   "bbox_old": [
+    28,
+    862,
+    113,
+    32
+   ],
+   "conf": 91.5,
+   "salience": 13,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "largely unaddressed at the Headquarters level. At the same time, the",
+   "chars": 68,
+   "words": 11,
+   "bbox_new": [
+    193,
+    944,
+    831,
+    33
+   ],
+   "bbox_old": [
+    164,
+    882,
+    860,
+    76
+   ],
+   "conf": 95.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Agency began taking a more active role in detention but focused on",
+   "chars": 66,
+   "words": 12,
+   "bbox_new": [
+    192,
+    980,
+    813,
+    31
+   ],
+   "bbox_old": [
+    164,
+    925,
+    838,
+    71
+   ],
+   "conf": 96.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the most high value detainees and the application of EITs.",
+   "chars": 58,
+   "words": 10,
+   "bbox_new": [
+    193,
+    1013,
+    695,
+    32
+   ],
+   "bbox_old": [
+    167,
+    963,
+    718,
+    65
+   ],
+   "conf": 95.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "considered",
+   "chars": 10,
+   "words": 1,
+   "bbox_new": [
+    365,
+    1048,
+    132,
+    21
+   ],
+   "bbox_old": [
+    351,
+    1011,
+    137,
+    29
+   ],
+   "conf": 94.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    43,
+    1062,
+    57,
+    23
+   ],
+   "bbox_old": [
+    7,
+    1014,
+    63,
+    29
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "jand did not focus on the facility\u2019s role and",
+   "chars": 45,
+   "words": 9,
+   "bbox_new": [
+    512,
+    1073,
+    511,
+    40
+   ],
+   "bbox_old": [
+    504,
+    1046,
+    509,
+    62
+   ],
+   "conf": 90.0,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "\u2018existed until summer 2002 as a de facto",
+   "chars": 40,
+   "words": 8,
+   "bbox_new": [
+    534,
+    774,
+    477,
+    39
+   ],
+   "bbox_old": [
+    528,
+    695,
+    495,
+    74
+   ],
+   "conf": 91.9,
+   "salience": 63,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "scope of activities.",
+   "chars": 20,
+   "words": 3,
+   "bbox_new": [
+    293,
+    1109,
+    219,
+    33
+   ],
+   "bbox_old": [
+    277,
+    1078,
+    227,
+    44
+   ],
+   "conf": 92.3,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    80,
+    1206,
+    180,
+    24
+   ],
+   "bbox_old": [
+    57,
+    1180,
+    190,
+    31
+   ],
+   "conf": 91.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Although this 20-minute threshold was used as one basis for the",
+   "chars": 63,
+   "words": 11,
+   "bbox_new": [
+    406,
+    1333,
+    554,
+    22
+   ],
+   "bbox_old": [
+    398,
+    1326,
+    538,
+    33
+   ],
+   "conf": 95.5,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "formation of the OLC opinion regatding acceptable use of the waterboard, it does not appear that",
+   "chars": 96,
+   "words": 16,
+   "bbox_new": [
+    195,
+    1356,
+    838,
+    25
+   ],
+   "bbox_old": [
+    185,
+    1346,
+    819,
+    40
+   ],
+   "conf": 93.9,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "ever promulgated to the field as guidance.",
+   "chars": 42,
+   "words": 7,
+   "bbox_new": [
+    354,
+    1383,
+    364,
+    20
+   ],
+   "bbox_old": [
+    347,
+    1378,
+    357,
+    26
+   ],
+   "conf": 94.9,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    464,
+    1433,
+    177,
+    23
+   ],
+   "bbox_old": [
+    457,
+    1431,
+    172,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    682,
+    1541,
+    178,
+    23
+   ],
+   "bbox_old": [
+    666,
+    1542,
+    167,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "revealed",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    608,
+    911,
+    411,
+    30
+   ],
+   "bbox_old": [
+    605,
+    864,
+    417,
+    54
+   ],
+   "conf": 0.0,
+   "salience": 45,
+   "band": 2
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    200,
+    875,
+    625,
+    67
+   ],
+   "bbox_old": [
+    168,
+    799,
+    661,
+    111
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 52,
+   "page_old": 50,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    171,
+    1326,
+    589,
+    136
+   ],
+   "bbox_old": [
+    159,
+    1314,
+    588,
+    150
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
    "page_new": 59,
    "page_old": 57,
    "kind": "reason-label",
@@ -23293,6 +25499,486 @@
     1382,
     604,
     74
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    497,
+    107,
+    57,
+    22
+   ],
+   "bbox_old": [
+    506,
+    63,
+    55,
+    23
+   ],
+   "conf": 72.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    507,
+    331,
+    56,
+    22
+   ],
+   "bbox_old": [
+    514,
+    291,
+    55,
+    23
+   ],
+   "conf": 87.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    507,
+    358,
+    177,
+    23
+   ],
+   "bbox_old": [
+    514,
+    319,
+    173,
+    25
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    703,
+    718,
+    56,
+    23
+   ],
+   "bbox_old": [
+    704,
+    688,
+    54,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    703,
+    745,
+    178,
+    23
+   ],
+   "bbox_old": [
+    703,
+    716,
+    174,
+    25
+   ],
+   "conf": 91.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "One of the was opposed tol",
+   "chars": 26,
+   "words": 6,
+   "bbox_new": [
+    186,
+    846,
+    661,
+    38
+   ],
+   "bbox_old": [
+    193,
+    815,
+    651,
+    44
+   ],
+   "conf": 90.5,
+   "salience": 49,
+   "band": 2
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "land suggested, as a minimum, that",
+   "chars": 34,
+   "words": 6,
+   "bbox_new": [
+    419,
+    882,
+    423,
+    31
+   ],
+   "bbox_old": [
+    423,
+    854,
+    415,
+    35
+   ],
+   "conf": 95.0,
+   "salience": 50,
+   "band": 2
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    491,
+    938,
+    57,
+    22
+   ],
+   "bbox_old": [
+    494,
+    912,
+    56,
+    23
+   ],
+   "conf": 90.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    491,
+    964,
+    177,
+    23
+   ],
+   "bbox_old": [
+    493,
+    939,
+    174,
+    24
+   ],
+   "conf": 91.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Notwithstanding, as of January 2003, CIA",
+   "chars": 40,
+   "words": 6,
+   "bbox_new": [
+    186,
+    1103,
+    504,
+    39
+   ],
+   "bbox_old": [
+    190,
+    1081,
+    498,
+    42
+   ],
+   "conf": 93.8,
+   "salience": 85,
+   "band": 3
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "\"CIA Detention Facility,\" subject to the requirements of the",
+   "chars": 60,
+   "words": 9,
+   "bbox_new": [
+    187,
+    1147,
+    707,
+    29
+   ],
+   "bbox_old": [
+    191,
+    1127,
+    697,
+    33
+   ],
+   "conf": 92.7,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Guidelines on Confinement Conditions for CIA Detainees, reflecting.",
+   "chars": 67,
+   "words": 8,
+   "bbox_new": [
+    187,
+    1180,
+    829,
+    29
+   ],
+   "bbox_old": [
+    190,
+    1161,
+    817,
+    33
+   ],
+   "conf": 96.0,
+   "salience": 95,
+   "band": 3
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "CIA's express recognition as of that time (1)",
+   "chars": 45,
+   "words": 8,
+   "bbox_new": [
+    187,
+    1214,
+    586,
+    37
+   ],
+   "bbox_old": [
+    190,
+    1196,
+    579,
+    40
+   ],
+   "conf": 93.2,
+   "salience": 89,
+   "band": 3
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "direct or indirect control of CLA.\"",
+   "chars": 35,
+   "words": 6,
+   "bbox_new": [
+    188,
+    1248,
+    397,
+    23
+   ],
+   "bbox_old": [
+    191,
+    1231,
+    393,
+    25
+   ],
+   "conf": 93.2,
+   "salience": 76,
+   "band": 3
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    716,
+    1255,
+    178,
+    24
+   ],
+   "bbox_old": [
+    713,
+    1241,
+    175,
+    25
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    662,
+    1520,
+    57,
+    23
+   ],
+   "bbox_old": [
+    658,
+    1515,
+    56,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "hog",
+   "chars": 3,
+   "words": 1,
+   "bbox_new": [
+    1191,
+    386,
+    29,
+    58
+   ],
+   "bbox_old": [
+    1180,
+    356,
+    28,
+    59
+   ],
+   "conf": 63.0,
+   "salience": 6,
+   "band": 0
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    159,
+    843,
+    695,
+    67
+   ],
+   "bbox_old": [
+    166,
+    812,
+    685,
+    74
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    172,
+    1142,
+    798,
+    36
+   ],
+   "bbox_old": [
+    176,
+    1121,
+    787,
+    41
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 70,
+   "page_old": 68,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    303,
+    1176,
+    702,
+    65
+   ],
+   "bbox_old": [
+    305,
+    1157,
+    692,
+    70
    ],
    "conf": 0.0,
    "salience": 30,
@@ -35541,6 +38227,630 @@
    "band": 1
   },
   {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "CO5856717",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    47,
+    35,
+    172,
+    21
+   ],
+   "bbox_old": [
+    -8,
+    2,
+    176,
+    23
+   ],
+   "conf": 80.0,
+   "salience": 9,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    60,
+    141,
+    58,
+    23
+   ],
+   "bbox_old": [
+    8,
+    113,
+    60,
+    24
+   ],
+   "conf": 88.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    60,
+    168,
+    182,
+    24
+   ],
+   "bbox_old": [
+    9,
+    141,
+    186,
+    26
+   ],
+   "conf": 89.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "b)(1)",
+   "chars": 5,
+   "words": 1,
+   "bbox_new": [
+    537,
+    119,
+    49,
+    22
+   ],
+   "bbox_old": [
+    493,
+    94,
+    50,
+    23
+   ],
+   "conf": 89.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "According to the DCI, Agency officers",
+   "chars": 37,
+   "words": 6,
+   "bbox_new": [
+    565,
+    226,
+    452,
+    28
+   ],
+   "bbox_old": [
+    525,
+    205,
+    457,
+    32
+   ],
+   "conf": 93.3,
+   "salience": 84,
+   "band": 3
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "have had theoretical discussions about the disposition of detainees.",
+   "chars": 68,
+   "words": 9,
+   "bbox_new": [
+    224,
+    254,
+    796,
+    33
+   ],
+   "bbox_old": [
+    179,
+    231,
+    806,
+    40
+   ],
+   "conf": 94.9,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "The DDO explained that a key issue is what should happen to",
+   "chars": 59,
+   "words": 12,
+   "bbox_new": [
+    225,
+    291,
+    732,
+    30
+   ],
+   "bbox_old": [
+    182,
+    270,
+    741,
+    36
+   ],
+   "conf": 95.2,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "detainees who have undergone EITs. According to the DDO, no one",
+   "chars": 63,
+   "words": 11,
+   "bbox_new": [
+    225,
+    325,
+    810,
+    29
+   ],
+   "bbox_old": [
+    183,
+    305,
+    819,
+    36
+   ],
+   "conf": 94.6,
+   "salience": 87,
+   "band": 3
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "knows the answer to that question and it is a policy decision that",
+   "chars": 66,
+   "words": 13,
+   "bbox_new": [
+    224,
+    358,
+    768,
+    30
+   ],
+   "bbox_old": [
+    183,
+    339,
+    776,
+    36
+   ],
+   "conf": 96.0,
+   "salience": 61,
+   "band": 2
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "must be made outside the Agency.",
+   "chars": 32,
+   "words": 6,
+   "bbox_new": [
+    225,
+    393,
+    407,
+    28
+   ],
+   "bbox_old": [
+    185,
+    375,
+    412,
+    31
+   ],
+   "conf": 95.8,
+   "salience": 54,
+   "band": 2
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    56,
+    399,
+    57,
+    23
+   ],
+   "bbox_old": [
+    13,
+    380,
+    58,
+    24
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    56,
+    427,
+    57,
+    22
+   ],
+   "bbox_old": [
+    14,
+    409,
+    58,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "This Review identified four options for",
+   "chars": 39,
+   "words": 6,
+   "bbox_new": [
+    564,
+    460,
+    464,
+    28
+   ],
+   "bbox_old": [
+    530,
+    447,
+    467,
+    31
+   ],
+   "conf": 96.0,
+   "salience": 55,
+   "band": 2
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the disposition of detainees. These options, discussed in more detail",
+   "chars": 69,
+   "words": 10,
+   "bbox_new": [
+    225,
+    493,
+    810,
+    29
+   ],
+   "bbox_old": [
+    188,
+    478,
+    816,
+    35
+   ],
+   "conf": 95.9,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "below, include!",
+   "chars": 15,
+   "words": 2,
+   "bbox_new": [
+    223,
+    525,
+    180,
+    27
+   ],
+   "bbox_old": [
+    187,
+    511,
+    182,
+    28
+   ],
+   "conf": 91.5,
+   "salience": 14,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(5)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    577,
+    564,
+    57,
+    22
+   ],
+   "bbox_old": [
+    546,
+    553,
+    57,
+    22
+   ],
+   "conf": 89.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    496,
+    702,
+    57,
+    23
+   ],
+   "bbox_old": [
+    469,
+    694,
+    57,
+    23
+   ],
+   "conf": 78.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    496,
+    730,
+    178,
+    22
+   ],
+   "bbox_old": [
+    469,
+    722,
+    179,
+    23
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    547,
+    974,
+    177,
+    22
+   ],
+   "bbox_old": [
+    527,
+    970,
+    177,
+    22
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(5)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    547,
+    1001,
+    56,
+    22
+   ],
+   "bbox_old": [
+    528,
+    998,
+    56,
+    22
+   ],
+   "conf": 87.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    497,
+    1271,
+    57,
+    23
+   ],
+   "bbox_old": [
+    486,
+    1269,
+    57,
+    23
+   ],
+   "conf": 88.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    497,
+    1298,
+    178,
+    23
+   ],
+   "bbox_old": [
+    487,
+    1296,
+    177,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    705,
+    1557,
+    178,
+    24
+   ],
+   "bbox_old": [
+    700,
+    1554,
+    176,
+    23
+   ],
+   "conf": 91.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    550,
+    223,
+    487,
+    63
+   ],
+   "bbox_old": [
+    509,
+    202,
+    493,
+    69
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    326,
+    288,
+    707,
+    65
+   ],
+   "bbox_old": [
+    284,
+    268,
+    715,
+    72
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 103,
+   "page_old": 101,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    553,
+    456,
+    499,
+    64
+   ],
+   "bbox_old": [
+    519,
+    442,
+    503,
+    68
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
    "page_new": 106,
    "page_old": 104,
    "kind": "reason-label",
@@ -37749,6 +41059,680 @@
    "conf": 0.0,
    "salience": 30,
    "band": 1
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    490,
+    114,
+    57,
+    23
+   ],
+   "bbox_old": [
+    489,
+    93,
+    55,
+    22
+   ],
+   "conf": 70.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "NatSecAct",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    557,
+    140,
+    376,
+    19
+   ],
+   "bbox_old": [
+    555,
+    119,
+    369,
+    19
+   ],
+   "conf": 63.0,
+   "salience": 7,
+   "band": 0
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    487,
+    462,
+    57,
+    22
+   ],
+   "bbox_old": [
+    486,
+    441,
+    56,
+    22
+   ],
+   "conf": 60.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    487,
+    488,
+    178,
+    23
+   ],
+   "bbox_old": [
+    486,
+    467,
+    175,
+    23
+   ],
+   "conf": 89.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    697,
+    1555,
+    177,
+    24
+   ],
+   "bbox_old": [
+    696,
+    1551,
+    176,
+    24
+   ],
+   "conf": 90.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 112,
+   "page_old": 110,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "for C05856717",
+   "chars": 13,
+   "words": 2,
+   "bbox_new": [
+    544,
+    1585,
+    322,
+    16
+   ],
+   "bbox_old": [
+    543,
+    1581,
+    321,
+    16
+   ],
+   "conf": 89.5,
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Approved 2016/09/30",
+   "chars": 19,
+   "words": 2,
+   "bbox_new": [
+    454,
+    53,
+    306,
+    18
+   ],
+   "bbox_old": [
+    382,
+    25,
+    246,
+    144
+   ],
+   "conf": 94.5,
+   "salience": 25,
+   "band": 1
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "NatSecAct",
+   "chars": 9,
+   "words": 1,
+   "bbox_new": [
+    587,
+    144,
+    111,
+    36
+   ],
+   "bbox_old": [
+    496,
+    175,
+    87,
+    77
+   ],
+   "conf": 91.0,
+   "salience": 10,
+   "band": 0
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(5)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    587,
+    229,
+    57,
+    23
+   ],
+   "bbox_old": [
+    498,
+    262,
+    45,
+    43
+   ],
+   "conf": 86.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "For the General Counsel. Within 10 days of",
+   "chars": 42,
+   "words": 8,
+   "bbox_new": [
+    438,
+    1054,
+    531,
+    28
+   ],
+   "bbox_old": [
+    396,
+    1056,
+    392,
+    93
+   ],
+   "conf": 95.9,
+   "salience": 59,
+   "band": 2
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "receipt of this Review, submit in writing to the Department of Justice",
+   "chars": 70,
+   "words": 12,
+   "bbox_new": [
+    219,
+    1086,
+    821,
+    29
+   ],
+   "bbox_old": [
+    199,
+    1055,
+    635,
+    129
+   ],
+   "conf": 96.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "(DoJ) a request that DoJ provide the Agency, within 60 days, a",
+   "chars": 62,
+   "words": 12,
+   "bbox_new": [
+    219,
+    1119,
+    740,
+    30
+   ],
+   "bbox_old": [
+    200,
+    1091,
+    583,
+    115
+   ],
+   "conf": 94.9,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "formal, written legal opinion revalidating and modifying, as",
+   "chars": 60,
+   "words": 8,
+   "bbox_new": [
+    218,
+    1153,
+    718,
+    29
+   ],
+   "bbox_old": [
+    200,
+    1127,
+    568,
+    106
+   ],
+   "conf": 95.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "appropriate, the guidance provided on 1 August 2002, regarding the",
+   "chars": 66,
+   "words": 10,
+   "bbox_new": [
+    218,
+    1186,
+    813,
+    29
+   ],
+   "bbox_old": [
+    201,
+    1162,
+    628,
+    107
+   ],
+   "conf": 95.2,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "use of EITs. The updated opinion should reflect actual Agency",
+   "chars": 61,
+   "words": 10,
+   "bbox_new": [
+    218,
+    1219,
+    752,
+    30
+   ],
+   "bbox_old": [
+    203,
+    1197,
+    589,
+    97
+   ],
+   "conf": 94.6,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "experience and practices in the use of the techniques to date and",
+   "chars": 65,
+   "words": 12,
+   "bbox_new": [
+    218,
+    1253,
+    766,
+    30
+   ],
+   "bbox_old": [
+    204,
+    1233,
+    597,
+    91
+   ],
+   "conf": 96.1,
+   "salience": 57,
+   "band": 2
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "expectations concerning the continued use of these techniques. For",
+   "chars": 66,
+   "words": 9,
+   "bbox_new": [
+    218,
+    1288,
+    802,
+    29
+   ],
+   "bbox_old": [
+    205,
+    1271,
+    619,
+    85
+   ],
+   "conf": 96.1,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the protection of Agency officers, request of DoJ that the updated",
+   "chars": 66,
+   "words": 11,
+   "bbox_new": [
+    218,
+    1322,
+    777,
+    30
+   ],
+   "bbox_old": [
+    206,
+    1307,
+    602,
+    77
+   ],
+   "conf": 94.8,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "opinion specifically the Agency\u2019s practice of using large",
+   "chars": 57,
+   "words": 8,
+   "bbox_new": [
+    218,
+    1357,
+    762,
+    31
+   ],
+   "bbox_old": [
+    207,
+    1343,
+    592,
+    71
+   ],
+   "conf": 95.0,
+   "salience": 65,
+   "band": 3
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "numbers of repetitions of the waterboard on single individuals and a",
+   "chars": 68,
+   "words": 11,
+   "bbox_new": [
+    217,
+    1392,
+    822,
+    30
+   ],
+   "bbox_old": [
+    208,
+    1380,
+    629,
+    65
+   ],
+   "conf": 92.0,
+   "salience": 62,
+   "band": 2
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "description of the techniques as applied in",
+   "chars": 43,
+   "words": 7,
+   "bbox_new": [
+    218,
+    1427,
+    504,
+    29
+   ],
+   "bbox_old": [
+    210,
+    1417,
+    417,
+    48
+   ],
+   "conf": 96.0,
+   "salience": 51,
+   "band": 2
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(1)",
+   "chars": 6,
+   "words": 1,
+   "bbox_new": [
+    678,
+    1529,
+    56,
+    22
+   ],
+   "bbox_old": [
+    597,
+    1531,
+    40,
+    20
+   ],
+   "conf": 77.0,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "reason-label",
+   "method": "label",
+   "text": "(b)(3) NatSecAct",
+   "chars": 16,
+   "words": 2,
+   "bbox_new": [
+    678,
+    1556,
+    178,
+    23
+   ],
+   "bbox_old": [
+    597,
+    1556,
+    124,
+    21
+   ],
+   "conf": 90.5,
+   "salience": 0,
+   "band": 0
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    203,
+    1083,
+    773,
+    137
+   ],
+   "bbox_old": [
+    183,
+    1050,
+    611,
+    220
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    203,
+    1185,
+    789,
+    98
+   ],
+   "bbox_old": [
+    187,
+    1159,
+    619,
+    165
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 113,
+   "page_old": 111,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    560,
+    1319,
+    619,
+    119
+   ],
+   "bbox_old": [
+    502,
+    1329,
+    418,
+    133
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 116,
+   "page_old": 114,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Tab A",
+   "chars": 5,
+   "words": 2,
+   "bbox_new": [
+    466,
+    491,
+    385,
+    149
+   ],
+   "bbox_old": [
+    239,
+    1029,
+    222,
+    41
+   ],
+   "conf": 87.5,
+   "salience": 4,
+   "band": 0
+  },
+  {
+   "page_new": 116,
+   "page_old": 114,
+   "kind": "revealed",
+   "method": "white-out",
+   "text": "Approved C05856717",
+   "chars": 18,
+   "words": 2,
+   "bbox_new": [
+    452,
+    1583,
+    414,
+    18
+   ],
+   "bbox_old": [
+    449,
+    1580,
+    424,
+    18
+   ],
+   "conf": 86.0,
+   "salience": 0,
+   "band": 0,
+   "flag": "stamp"
   },
   {
    "page_new": 117,
@@ -44813,6 +48797,534 @@
    "band": 1
   },
   {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "Our very limited experience with the waterboard is different. The subjects were",
+   "chars": 79,
+   "words": 12,
+   "bbox_new": [
+    270,
+    835,
+    795,
+    25
+   ],
+   "bbox_old": [
+    252,
+    813,
+    798,
+    68
+   ],
+   "conf": 95.4,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "positioned on the back but in a slightly head down (Trendelenburg) position (to protect",
+   "chars": 87,
+   "words": 14,
+   "bbox_new": [
+    201,
+    864,
+    864,
+    26
+   ],
+   "bbox_old": [
+    181,
+    838,
+    868,
+    73
+   ],
+   "conf": 95.5,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "somewhat against aspiration). A good air seal seemingly was not easily achieved by",
+   "chars": 82,
+   "words": 13,
+   "bbox_new": [
+    202,
+    893,
+    838,
+    25
+   ],
+   "bbox_old": [
+    181,
+    868,
+    842,
+    71
+   ],
+   "conf": 95.8,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "wet cloth, and the occlusion was further compromised by the subject attempting to drink",
+   "chars": 87,
+   "words": 14,
+   "bbox_new": [
+    202,
+    922,
+    878,
+    25
+   ],
+   "bbox_old": [
+    180,
+    897,
+    881,
+    73
+   ],
+   "conf": 95.9,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "the applied water. The result was that copious amounts of water sometimes were used--",
+   "chars": 85,
+   "words": 14,
+   "bbox_new": [
+    203,
+    949,
+    873,
+    25
+   ],
+   "bbox_old": [
+    179,
+    925,
+    876,
+    72
+   ],
+   "conf": 95.1,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "up to several liters of water (bottled if local water is unsafe, and with 1 tsp salt/liter if",
+   "chars": 93,
+   "words": 18,
+   "bbox_new": [
+    203,
+    977,
+    847,
+    27
+   ],
+   "bbox_old": [
+    178,
+    953,
+    850,
+    73
+   ],
+   "conf": 94.6,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "significant swallowing takes place). The resulting occlusion was primarily from water",
+   "chars": 85,
+   "words": 11,
+   "bbox_new": [
+    203,
+    1006,
+    861,
+    26
+   ],
+   "bbox_old": [
+    177,
+    983,
+    864,
+    73
+   ],
+   "conf": 95.1,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "filling the nasopharynx, breathholding, and much less frequently the oropharynx being",
+   "chars": 85,
+   "words": 11,
+   "bbox_new": [
+    203,
+    1036,
+    861,
+    25
+   ],
+   "bbox_old": [
+    176,
+    1013,
+    864,
+    71
+   ],
+   "conf": 95.2,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "filled\u2014rather than the \u201csealing\u201d effect of the saturated cloth. D/CTC policy",
+   "chars": 76,
+   "words": 11,
+   "bbox_new": [
+    204,
+    1063,
+    756,
+    24
+   ],
+   "bbox_old": [
+    176,
+    1041,
+    759,
+    65
+   ],
+   "conf": 94.5,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "occlusion limit of 40 seconds, though this was very rarely reached. Additionally, the",
+   "chars": 85,
+   "words": 13,
+   "bbox_new": [
+    204,
+    1091,
+    843,
+    25
+   ],
+   "bbox_old": [
+    175,
+    1069,
+    846,
+    70
+   ],
+   "conf": 95.5,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "procedure was repeated sequentially several times, for several sessions a day, and this",
+   "chars": 87,
+   "words": 13,
+   "bbox_new": [
+    203,
+    1120,
+    852,
+    25
+   ],
+   "bbox_old": [
+    172,
+    1099,
+    854,
+    71
+   ],
+   "conf": 96.1,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "process extended with varying degrees of frequency/intensity for over a week.",
+   "chars": 77,
+   "words": 11,
+   "bbox_new": [
+    204,
+    1149,
+    776,
+    24
+   ],
+   "bbox_old": [
+    172,
+    1128,
+    778,
+    65
+   ],
+   "conf": 95.3,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "While SERE trainers believe that trainees are unable to maintain psychological",
+   "chars": 78,
+   "words": 11,
+   "bbox_new": [
+    273,
+    1204,
+    784,
+    28
+   ],
+   "bbox_old": [
+    239,
+    1187,
+    786,
+    70
+   ],
+   "conf": 95.0,
+   "salience": 82,
+   "band": 3
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "resistance to the waterboard, our experience was otherwise. Subjects unquestionably can",
+   "chars": 87,
+   "words": 11,
+   "bbox_new": [
+    204,
+    1233,
+    886,
+    26
+   ],
+   "bbox_old": [
+    169,
+    1213,
+    888,
+    73
+   ],
+   "conf": 94.7,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "withstand a large number of applications, with no seeming cumulative impact beyond",
+   "chars": 82,
+   "words": 12,
+   "bbox_new": [
+    205,
+    1262,
+    851,
+    27
+   ],
+   "bbox_old": [
+    168,
+    1243,
+    853,
+    72
+   ],
+   "conf": 93.8,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "their strong aversion to the experience. Whether the waterboard offers a more effective",
+   "chars": 87,
+   "words": 13,
+   "bbox_new": [
+    205,
+    1289,
+    870,
+    34
+   ],
+   "bbox_old": [
+    167,
+    1270,
+    872,
+    80
+   ],
+   "conf": 95.4,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "alternative to sleep deprivation and/or stress positions, an effective supplement to",
+   "chars": 84,
+   "words": 11,
+   "bbox_new": [
+    206,
+    1322,
+    858,
+    27
+   ],
+   "bbox_old": [
+    167,
+    1303,
+    860,
+    72
+   ],
+   "conf": 94.9,
+   "salience": 60,
+   "band": 2
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "revealed",
+   "method": "black-box",
+   "text": "these techniques is-not yet known.",
+   "chars": 34,
+   "words": 5,
+   "bbox_new": [
+    206,
+    1353,
+    341,
+    27
+   ],
+   "bbox_old": [
+    165,
+    1335,
+    342,
+    45
+   ],
+   "conf": 94.4,
+   "salience": 33,
+   "band": 1
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    229,
+    831,
+    461,
+    116
+   ],
+   "bbox_old": [
+    207,
+    806,
+    468,
+    143
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    687,
+    832,
+    395,
+    172
+   ],
+   "bbox_old": [
+    664,
+    833,
+    403,
+    195
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    188,
+    948,
+    600,
+    226
+   ],
+   "bbox_old": [
+    156,
+    923,
+    612,
+    261
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
+   "page_new": 156,
+   "page_old": 154,
+   "kind": "hidden",
+   "method": "image",
+   "text": "",
+   "chars": 0,
+   "words": 0,
+   "bbox_new": [
+    673,
+    950,
+    381,
+    179
+   ],
+   "bbox_old": [
+    645,
+    952,
+    389,
+    201
+   ],
+   "conf": 0.0,
+   "salience": 30,
+   "band": 1
+  },
+  {
    "page_new": 157,
    "page_old": 155,
    "kind": "revealed",
@@ -45971,20 +50483,20 @@
  "summary": {
   "pages_old": 158,
   "pages_new": 161,
-  "pages_matched": 112,
-  "pages_ok": 112,
-  "ocr_pages": 224,
+  "pages_matched": 157,
+  "pages_ok": 120,
+  "ocr_pages": 240,
   "contents": "same",
-  "revealed_spans": 731,
-  "revealed_chars": 41796,
-  "hidden_spans": 166,
+  "revealed_spans": 817,
+  "revealed_chars": 46702,
+  "hidden_spans": 188,
   "hidden_chars": 335,
-  "image_spans": 159,
+  "image_spans": 182,
   "bands": {
-   "0": 892,
-   "1": 249,
-   "2": 333,
-   "3": 315
+   "0": 955,
+   "1": 280,
+   "2": 376,
+   "3": 349
   },
   "top_salience": 100,
   "reason_labels": [
@@ -45992,6 +50504,7 @@
    "(b)(1)",
    "(b)(1) (b)(1)",
    "(b)(1) a",
+   "(b)(1) lead on",
    "(b)(1) tp 6 NatSecAct",
    "(b)(3)",
    "(b)(3) CIAAct",
@@ -46023,6 +50536,7 @@
    "independent contractors (b)(1) then go to the facility",
    "pp",
    "that stated: (b)(3)",
+   "to",
    "~\u2014(b)(3)",
    "\u201c(b)(1)"
   ]
