@@ -9,7 +9,14 @@
     "Subject to Protective Order",
     "Case\\s+9:2[23]-[cm][rj]-\\d+",
     "Page\\s+\\d+\\s+of\\s+\\d+",
-    "Entered on FLSD Docket"
+    "Entered on FLSD Docket",
+    "Writer'?s\\s+Direct",
+    "ATTORNEYS\\s+AT\\s+LAW",
+    "^\\W*Silverman\\W*$",
+    "^\\W*Facsimile\\W*$",
+    "Evan\\s+Corcoran",
+    "400\\s+East\\s+900",
+    "^\\W*Baltimore,\\s+Maryland\\W*$"
   ],
   "documents": [
     {

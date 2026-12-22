@@ -30,35 +30,18 @@
       ]
     },
     {
-      "id": "mxdep-2022-05",
-      "doc": "maxwell-dep-2016",
-      "date": "2022-05-03",
-      "short": "May 2022",
-      "label": "Re-filed (ECF 1257-15)",
-      "released_by": "U.S. District Court, S.D.N.Y.",
-      "description": "106 pages.",
-      "sources": [
-        {
-          "name": "PDF",
-          "urls": [
-            "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.1257.15.pdf"
-          ]
-        }
-      ]
-    },
-    {
       "id": "mxdep-2024-01",
       "doc": "maxwell-dep-2016",
       "date": "2024-01-03",
       "short": "Jan 2024",
       "label": "January 2024 unsealing (ECF 1320-5)",
       "released_by": "U.S. District Court, S.D.N.Y.",
-      "description": "Excerpts, more names unsealed.",
+      "description": "Excerpts (ECF 1320-5, 56 pages); more names unsealed.",
       "sources": [
         {
           "name": "PDF",
           "urls": [
-            "https://uploads.guim.co.uk/2024/01/04/Final_Epstein_documents.pdf"
+            "https://storage.courtlistener.com/recap/gov.uscourts.nysd.447706/gov.uscourts.nysd.447706.1320.5.pdf"
           ]
         }
       ]
@@ -68,12 +51,15 @@
     {
       "doc": "maxwell-dep-2016",
       "old": "mxdep-2020-10",
-      "new": "mxdep-2022-05"
-    },
-    {
-      "doc": "maxwell-dep-2016",
-      "old": "mxdep-2022-05",
       "new": "mxdep-2024-01"
     }
+  ],
+  "min_page_match": 0.6,
+  "stamp_patterns": [
+    "Case\\s*1:15-cv-07433",
+    "\\bPage \\d+ of \\d+\\b",
+    "G\\.? Maxwell.{0,4}Confidential",
+    "\\bPages? \\d+ to \\d+\\b",
+    "Filed\\s+\\d+/\\d+/\\d+"
   ]
 }

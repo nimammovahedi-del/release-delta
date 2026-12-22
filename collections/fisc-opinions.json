@@ -2,7 +2,7 @@
   "slug": "fisc-opinions",
   "name": "Surveillance court opinions",
   "publisher": "Foreign Intelligence Surveillance Court",
-  "description": "Secret surveillance court rulings on NSA programs, first released heavily redacted and later re-released with more of the reasoning shown.",
+  "description": "A secret surveillance court ruling on NSA collection, first released in 2013 and re-released in 2014 with more of the court's findings shown.",
   "image_prefix": "fisc-opinions",
   "note": "Sources: /mnt/project-files/overlain-sources/fisc-opinions.md (Sonnet research 2026-12-22, PDFs not opened).",
   "stamp_patterns": [
@@ -13,57 +13,11 @@
   ],
   "documents": [
     {
-      "id": "directives-2008",
-      "title": "In re Directives, Court of Review (22 August 2008)"
-    },
-    {
       "id": "bates-2011",
       "title": "Bates opinion on upstream collection (3 October 2011)"
     }
   ],
   "versions": [
-    {
-      "id": "directives-2009-01",
-      "doc": "directives-2008",
-      "date": "2009-01-15",
-      "short": "Jan 2009",
-      "label": "First public release",
-      "released_by": "FISA Court of Review",
-      "description": "Published redacted.",
-      "sources": [
-        {
-          "name": "PDF",
-          "urls": [
-            "https://web.archive.org/web/2009id_/http://www.fas.org/irp/agency/doj/fisa/fiscr082208.pdf",
-            "https://web.archive.org/web/2009id_/https://fas.org/irp/agency/doj/fisa/fiscr082208.pdf",
-            "https://web.archive.org/web/2009id_/http://www.uscourts.gov/uscourts/courts/fiscr/0801.pdf",
-            "https://web.archive.org/web/2012id_/http://www.fas.org/irp/agency/doj/fisa/fiscr082208.pdf",
-            "https://web.archive.org/web/2012id_/https://fas.org/irp/agency/doj/fisa/fiscr082208.pdf",
-            "https://web.archive.org/web/2012id_/http://www.uscourts.gov/uscourts/courts/fiscr/0801.pdf",
-            "https://irp.fas.org/agency/doj/fisa/fiscr082208.pdf",
-            "https://web.archive.org/web/20261130045102id_/https://irp.fas.org/agency/doj/fisa/fiscr082208.pdf"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "directives-2014-09",
-      "doc": "directives-2008",
-      "date": "2014-09-11",
-      "short": "Sep 2014",
-      "label": "Re-released by ODNI",
-      "released_by": "Office of the Director of National Intelligence",
-      "description": "Additional sections released.",
-      "sources": [
-        {
-          "name": "PDF",
-          "urls": [
-            "https://web.archive.org/web/20250213223234id_/https://www.dni.gov/files/documents/0909/FISC%20Merits%20Opinion%2020080822.pdf",
-            "https://www.dni.gov/files/documents/0909/FISC%20Merits%20Opinion%2020080822.pdf"
-          ]
-        }
-      ]
-    },
     {
       "id": "bates-2013-08",
       "doc": "bates-2011",
@@ -107,11 +61,6 @@
     }
   ],
   "comparisons": [
-    {
-      "doc": "directives-2008",
-      "old": "directives-2009-01",
-      "new": "directives-2014-09"
-    },
     {
       "doc": "bates-2011",
       "old": "bates-2013-08",
