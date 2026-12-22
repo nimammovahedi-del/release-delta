@@ -4,7 +4,7 @@
   "publisher": "Central Intelligence Agency",
   "description": "Documents in the CIA's CREST reading room that were declassified more than once, each time under a different CREST number and with its own redactions. The copies are compared from the earliest to the latest release.",
   "image_prefix": "cia-crest",
-  "note": "Pairs are found automatically in the Internet Archive's mirror of CREST (cia.gov blocks the automated runners). Copies are matched by identical title and document date, and only when they were filed under different CREST numbers. Release dates come from the 'Approved For Release' stamp on the first page when it can be read, otherwise the order of the CREST numbers is used. Any problems met while listing are recorded in discover_errors in versions.json.",
+  "note": "Release dates read from the 'Approved For Release' stamps in the full OCR text; groups with an unreadable date are skipped.",
   "discover": {
     "mode": "crest-ia",
     "query": "collection:cia-collection AND identifier:CIA-RDP*",
