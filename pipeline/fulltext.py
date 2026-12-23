@@ -20,6 +20,9 @@ import time
 import urllib.request
 import zlib
 
+sys.path.insert(0, os.path.dirname(__file__))
+from privacy import mask  # noqa: E402
+
 UA = {"User-Agent": "release-delta research crawler (github.com/nimammovahedi-del/release-delta)"}
 STOP = set("the and for was that with this from have are not but his her has had were which will been they their there would "
            "who what when into its than then them about also any all may can our out one two per see you she him".split())
@@ -111,10 +114,11 @@ def shard_run(pairs_path, shard, nshards, out):
                 except Exception as e:  # noqa: BLE001
                     print("bad pdf", rif, e, flush=True)
                     continue
-                pages = list(pool.map(ocr_page, [(pdf, i) for i in range(npg)]))
+                pages = [mask(t) for t in pool.map(ocr_page, [(pdf, i) for i in range(npg)])]
                 body = gzip.compress(json.dumps({"rif": rif, "release": v["release"], "url": v["url"], "pages": pages}, separators=(",", ":")).encode())
                 s3.put_object(Bucket=r2.BUCKET, Key=key, Body=body, ContentType="application/json", ContentEncoding="gzip",
                               CacheControl="public, max-age=86400")
+            pages = [mask(t) for t in pages]
             res[rif] = [v["release"], len(pages), v["url"], sorted(words(" ".join(pages)))]
             if n % 25 == 0:
                 json.dump(res, open(out, "w"), separators=(",", ":"))

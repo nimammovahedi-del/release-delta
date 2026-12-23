@@ -30,6 +30,7 @@ import numpy as np
 
 from delta import (DPI, INK, DARK, Span, render, pdf_metadata, ocr, match_pages,
                    register, residual_ok, compare_words, draw_overlay)
+from privacy import mask_all
 from salience import score_spans
 
 FIT_OK = 0.6
@@ -183,7 +184,7 @@ def run(old_pdf, new_pdf, out_dir, overlays=False, years=None):
         "reason_labels": sorted({s["text"] for s in sp if s["kind"] == "reason-label"}),
     }
     with open(os.path.join(out_dir, "delta.json"), "w") as f:
-        json.dump(report, f, indent=1)
+        json.dump(mask_all(report), f, indent=1)
     return report
 
 
