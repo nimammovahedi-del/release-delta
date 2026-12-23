@@ -9,7 +9,9 @@ import json, os, sys, time
 from concurrent.futures import ThreadPoolExecutor
 import anthropic
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "site"))
+sys.path.insert(0, os.path.dirname(__file__))
 import records
+from privacy import mask_all
 
 MODEL = "claude-opus-5-5"
 OUT = "summaries/summaries.json"
@@ -98,7 +100,7 @@ def main(n=500):
         for i, (key, res) in enumerate(pool.map(work, jobs)):
             if res:
                 res["model"] = MODEL
-                done[key] = res
+                done[key] = mask_all(res)
             if i % 25 == 0:
                 print(i, "done", round(time.time() - t0), "s", flush=True)
                 os.makedirs("summaries", exist_ok=True)

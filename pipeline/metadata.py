@@ -4,6 +4,7 @@ Later releases fill in what earlier ones left blank. Run in GitHub Actions."""
 import io, json, os, re, sys
 import pandas as pd
 sys.path.insert(0, os.path.dirname(__file__))
+from privacy import mask_all
 from manifests import SHEETS, PAGES, SHEET, absolute, get, RIF
 
 FIELDS = {  # our name: possible column names (lower case)
@@ -64,7 +65,7 @@ def main(out="index/meta.json"):
             n += 1
         print(rel, url, n, "rows", file=sys.stderr)
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    json.dump(meta, open(out, "w"), separators=(",", ":"))
+    json.dump(mask_all(meta), open(out, "w"), separators=(",", ":"))
     print(len(meta), "records with details", file=sys.stderr)
 
 
