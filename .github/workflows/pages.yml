@@ -25,7 +25,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python pipeline/manifests.py index && python pipeline/metadata.py index/meta.json
       - uses: actions/upload-artifact@v4
-        with: { name: catalog, path: index }
+        with: { name: catalog, path: index, retention-days: 7 }
   images:
     needs: catalog
     runs-on: ubuntu-latest
@@ -47,7 +47,7 @@ jobs:
           mkdir -p shardout
           timeout 300m python pipeline/pages.py results/v2 index/pairs.json ${{ matrix.shard }} 10 shardout/images-${{ matrix.shard }}.json images/manifest.json || true
       - uses: actions/upload-artifact@v4
-        with: { name: "images-${{ matrix.shard }}", path: shardout }
+        with: { name: "images-${{ matrix.shard }}", path: shardout, retention-days: 7 }
   collect:
     needs: images
     if: always()

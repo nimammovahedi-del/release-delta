@@ -30,7 +30,7 @@ jobs:
           python pipeline/fulltext.py index/pairs.json ${{ matrix.shard }} 20 words/words-${{ matrix.shard }}.json
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "words-${{ matrix.shard }}", path: words }
+        with: { name: "words-${{ matrix.shard }}", path: words, retention-days: 7 }
   index:
     needs: read
     if: always()

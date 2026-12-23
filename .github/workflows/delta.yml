@@ -36,7 +36,7 @@ jobs:
       - run: python tests/test_delta.py
       - run: python pipeline/manifests.py index
       - uses: actions/upload-artifact@v4
-        with: { name: index, path: index }
+        with: { name: index, path: index, retention-days: 7 }
   delta:
     needs: [index, mode]
     runs-on: ubuntu-latest
@@ -64,7 +64,7 @@ jobs:
           fi
           timeout 300m python pipeline/run_batch.py index/pairs.json ${{ matrix.shard }} 20 deltas || true
       - uses: actions/upload-artifact@v4
-        with: { name: "deltas-${{ matrix.shard }}", path: deltas }
+        with: { name: "deltas-${{ matrix.shard }}", path: deltas, retention-days: 7 }
   collect:
     needs: [delta, mode]
     if: always()
@@ -79,7 +79,7 @@ jobs:
       - run: python pipeline/collect.py deltas index summary
       - run: cat summary/summary.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
-        with: { name: summary, path: summary }
+        with: { name: summary, path: summary, retention-days: 7 }
       - name: Save results to the repo
         run: |
           if [ "${{ needs.mode.outputs.mode }}" = "trial" ]; then dest=results/trial-${{ github.run_number }}; else dest=results/v2; fi
